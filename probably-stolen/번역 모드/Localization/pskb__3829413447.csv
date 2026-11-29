@@ -419,12 +419,12 @@ K|security_box_small_flavor,치안부는 늘 재미있는 물건을 좀 구하�
 K|security_box_small_name,소형 치안 압수 부품 상자
 K|security_merchant_greeting,야.
 K|security_merchant_name,장바이
-K|security_merchant_offer,최근에 들어온 물건이 좀 있어.
+K|security_merchant_offer,최근 압수한 물건이 좀 있어.
 K|security_merchant_question,관심 있어?
 K|serverroom_daily_settlement_fault,서버실 정산 오류로 저장과 거래를 일시 중지했습니다. 로그를 확인하세요.
 K|serverroom_daily_sleep_not_ready,서버실 데이터나 자산 거래 처리를 준비하지 못했습니다. 모드 충돌 여부를 확인하세요.
 K|serverroom_hardcore_algorithm_0,코어형
-K|serverroom_hardcore_algorithm_1,메모리 대역폭형
+K|serverroom_hardcore_algorithm_1,VRAM 대역폭형
 K|serverroom_hardcore_algorithm_2,대용량 VRAM형
 K|serverroom_hardcore_algorithm_details,알고리즘 상세
 K|serverroom_hardcore_algorithm_disclaimer,5종 코인은 각각 자체 난이도와 현재 채굴 풀을 사용합니다. 변동형 풀은 중립 운으로 계산합니다. VRAM은 카드별로 판정하며 합산할 수 없습니다. 낮은 시세가 다시 오를 것을 보장하지 않습니다.
@@ -438,8 +438,8 @@ K|serverroom_hardcore_card_detail,"그래픽카드 {0}: T{1} / {2}GB. {3}, 해�
 K|serverroom_hardcore_card_eligible,해당 코인의 요구 조건 충족
 K|serverroom_hardcore_cash_available,사용 가능 현금: {0}C
 K|serverroom_hardcore_coin_next,다음 코인으로 변경: {0}
-K|serverroom_hardcore_downshift,용량 부족 시 자동 다운클럭: {0}
-K|serverroom_hardcore_draft_current,"현재 적용: {0}. 향후 3일간 알려진 채굴기 운영 예산 합계 {1}C. 생활비, 구매비, 정비비 또는 아직 알려지지 않은 변동은 포함하지 않습니다."
+K|serverroom_hardcore_downshift,용량 부족 시 자동 하향 전환: {0}
+K|serverroom_hardcore_draft_current,"현재 적용: {0}. 앞으로 사흘 밤의 현재 확인된 채굴기 가동 예산 합계 {1}C. 생활비, 구매비, 정비비 또는 아직 확인되지 않은 변동은 포함하지 않습니다."
 K|serverroom_hardcore_draft_dirty,"초안이 아직 적용되지 않았습니다. 테마 변경, 최소화, 창을 닫았다 다시 열어도 유지되지만 저장 파일을 바꾸면 사라집니다. ""초안 적용"" 후 확인해야 실제로 적용됩니다."
 K|serverroom_hardcore_electricity,"오늘 전기요금 계수 ×{0}, 현재 이벤트 잔여 {1}일. {2}"
 K|serverroom_hardcore_electricity_announced,다음 날 전기요금 ×{0} 공지됨. {1}일 지속.
@@ -450,22 +450,22 @@ K|serverroom_hardcore_fill_maximum_terms,이번 주문은 {0} 상한을 초과�
 K|serverroom_hardcore_fill_sell_max,매도 가능 최대치 입력
 K|serverroom_hardcore_forecast,운영 예측
 K|serverroom_hardcore_forecast_capacity,"현재 실행 가능 계획: 전력 {0}/{1}W(파워 오버헤드 포함), 냉각 {2}/{3}W. 이 중 임대 장비가 {4}W를 예약합니다."
-K|serverroom_hardcore_forecast_cash,"현재 현금 {0}C. 활성 장비의 오늘 밤 예상 예산 {1}C, 현재 현금으로 가동 가능한 비용 {2}C. 향후 3일간 알려진 채굴기 운영 예산 합계 {3}C."
+K|serverroom_hardcore_forecast_cash,"현재 현금 {0}C. 활성 장비의 오늘 밤 예상 예산 {1}C, 현재 현금으로 감당 가능한 가동 비용 {2}C. 앞으로 사흘 밤의 현재 확인된 채굴기 가동 예산 합계 {3}C."
 K|serverroom_hardcore_forecast_coin,"{0}: 오늘 밤 예상 {1}개, 오늘 시세 기준 약 {2}C. 현재 {3} 사용 중."
 K|serverroom_hardcore_forecast_disclaimer,최종적으로 기본 야간 비용 차감 후 남은 현금으로 가동 순서를 결정합니다. 변동형 풀은 중립 운을 기준으로 예상하며 실제 결과와 내일 시세는 알 수 없습니다.
 K|serverroom_hardcore_forecast_estimate,"오늘 밤 채굴 참고 가치에서 채굴기 전기료를 뺀 값은 약 {0}C입니다. 생산 예상치일 뿐이며 아직 코인을 판매하지 않았고 거래 수수료, 슬리피지, 정비비, 생활비도 차감하지 않았습니다."
 K|serverroom_hardcore_former_machine,과거 장비 (랙에서 제거됨)
 K|serverroom_hardcore_guide,입문 가이드
 K|serverroom_hardcore_guide_body_0,"1. 먼저 개요에서 현금, 오늘 밤 예산, 가동 예측을 확인하세요. 잠든 뒤 기본 야간 비용이 먼저 차감되고 남은 현금으로 가동 순서를 정합니다. 내일 아침 받을 코인은 오늘 밤 전기료에 사용할 수 없습니다.\n\n2. 첫 T1 장비부터 운영 현금을 남겨 두세요. 코인을 선택한 뒤 해당 알고리즘, 카드별 VRAM, 난이도를 확인하세요. 싼 코인이 다시 오를 보장은 없으며 참고 수익은 시세, 경쟁, 전기요금에 따라 변합니다.\n\n3. 확장할 때는 확장 페이지에서 전력과 냉각을 각각 올리세요. 임대 중인 서버가 용량을 우선 예약하며, 채굴기는 우선순위대로 배치합니다. 큰 장비가 자금 부족으로 멈춰도 이후 감당 가능한 작은 장비는 계속 시도합니다.\n\n4. 기준 평가액은 단순 평가치입니다. 거래소에서 실제 매도 순수령액, 수수료, 슬리피지, 체결 상한을 확인하세요. 거래를 최종 확인해야 자산이 변경됩니다."
-K|serverroom_hardcore_guide_body_1,"1. 채굴기 관리 → 운영 상세에서 절전/표준/오버클럭과 가동 우선순위를 선택합니다. 용량 부족 시 자동 다운클럭은 직접 켜야 하며, 꺼져 있으면 용량 부족 시 장비가 정지합니다.\n\n2. 알고리즘 상세는 실제 그래픽카드별로 VRAM을 판정합니다. 여러 장의 작은 VRAM을 하나의 큰 VRAM처럼 합칠 수 없습니다. 부품 장착/분리는 먼저 장비를 정지해야 하며, 장비를 꺼냈다가 다시 올려도 정비 상태는 회복되지 않습니다.\n\n3. 정비도 60 미만이면 재료 준비를 권장합니다. 30 미만이면 오버클럭 불가 및 거부율 증가, 0이면 보호 정지됩니다. 먼저 장비를 정지한 뒤 전자 부품과 서비스비를 확인하세요. 정비는 100으로 회복하지만 파손된 그래픽카드는 수리하지 않습니다.\n\n4. 채굴 정보에서 각 코인의 다음 날 풀을 선택합니다. 안정형 풀은 2%, 변동형 풀은 0.5%를 차감하고 공통 운의 영향을 받습니다. 기존 잔액은 유지되며 풀 수수료는 생산량에서 이미 차감되어 별도 현금이 들지 않습니다."
-K|serverroom_hardcore_guide_body_2,"1. 자동 매도 기본값은 보유입니다. 운영비 충당은 지정한 코인 순서대로 향후 3일간 알려진 채굴기 전기료 예산만큼 현금을 채우려 시도합니다. 고정 비율은 오늘 밤 신규 채굴량×비율(0%–100%)을 상한으로 판매하며, 출처 분석은 전체 지갑 비율을 그대로 사용합니다.\n\n2. 코인별 최소 단가는 주문 전체 실제 순수령액÷체결 수량으로 판정합니다. 최소 순수 단가에 못 미치면 건너뛰며, 시장 깊이가 부족하면 가능한 수량만 팔고 나머지는 지갑에 남습니다. 일일 정산은 비용을 먼저 지불한 뒤 자동 매도를 실행합니다.\n\n3. 순서, 비율, 최소 순수 단가는 초안입니다. 초안을 적용하고 확인해야 실제로 반영됩니다. 다시 불러오기는 초안을 버립니다. 테마 변경, 최소화, 창을 닫았다 다시 열어도 초안은 유지되지만 저장 파일을 바꾸면 사라집니다.\n\n4. 운영 장부는 생산, 현금, 출처를 구분합니다. 선지급 임대료가 곧 이행 수익은 아니고 거래 수수료는 이미 현금에 반영됩니다. 장비/수리 실제 비용은 완전히 집계되지 않아 정확한 투자 회수 기간을 보장하지 않습니다."
+K|serverroom_hardcore_guide_body_1,"1. 채굴기 관리 → 운영 상세에서 절전/표준/오버클럭과 가동 우선순위를 선택합니다. 용량 부족 시 자동 하향 전환은 직접 켜야 하며, 꺼져 있으면 용량 부족 시 장비가 정지합니다.\n\n2. 알고리즘 상세는 실제 그래픽카드별로 VRAM을 판정합니다. 여러 장의 작은 VRAM을 하나의 큰 VRAM처럼 합칠 수 없습니다. 부품 장착/분리 전에는 장비를 정지해야 하며, 장비를 꺼냈다가 다시 올려도 정비 상태는 회복되지 않습니다.\n\n3. 정비도 60 미만이면 재료 준비를 권장합니다. 30 미만이면 오버클럭 불가 및 거부율 증가, 0이면 보호 정지됩니다. 먼저 장비를 정지한 뒤 전자 부품과 서비스비를 확인하세요. 정비는 100으로 회복하지만 파손된 그래픽카드는 수리하지 않습니다.\n\n4. 채굴 정보에서 각 코인의 다음 날 풀을 선택합니다. 안정형 풀은 2%, 변동형 풀은 0.5%를 차감하며 공통 행운 계수의 영향을 받습니다. 기존 잔액은 유지되며 풀 수수료는 생산량에서 이미 차감되어 별도 현금이 들지 않습니다."
+K|serverroom_hardcore_guide_body_2,"1. 자동 매도 기본값은 보유입니다. 운영비 충당은 지정한 코인 순서대로 앞으로 사흘 밤의 현재 확인된 채굴기 전기료 예산만큼 현금을 채우려 시도합니다. 고정 비율은 지난밤 신규 채굴량×비율(0%–100%)을 상한으로 판매하며, 매도 출처 분석은 전체 지갑의 비율을 그대로 사용합니다.\n\n2. 코인별 최소 단가는 주문 전체 실제 순수령액÷체결 수량으로 판정합니다. 최소 순수 단가에 못 미치면 건너뛰며, 시장 깊이가 부족하면 가능한 수량만 팔고 나머지는 지갑에 남습니다. 일일 정산은 비용을 먼저 지불한 뒤 자동 매도를 실행합니다.\n\n3. 순서, 비율, 최소 순수 단가는 초안입니다. 초안을 적용하고 확인해야 실제로 반영됩니다. 다시 불러오기는 초안을 버립니다. 테마 변경, 최소화, 창을 닫았다 다시 열어도 초안은 유지되지만 저장 파일을 바꾸면 사라집니다.\n\n4. 운영 장부는 생산, 현금, 출처를 구분합니다. 미리 받은 임대료가 곧 계약 이행으로 발생한 수익은 아니며 거래 수수료는 이미 현금에 반영됩니다. 장비/수리 실제 비용은 완전히 집계되지 않아 정확한 투자 회수 기간을 보장하지 않습니다."
 K|serverroom_hardcore_guide_manual,"그림 안내를 보려면 《서버실 운영 설명서》를 여세요. 예측은 현재 확인된 자료만 사용하며 미래 수익을 보장하지 않습니다."
 K|serverroom_hardcore_guide_operations,구성 및 정비
 K|serverroom_hardcore_guide_policy,자동 매도 및 장부
 K|serverroom_hardcore_guide_safety,현금 우선 확보
 K|serverroom_hardcore_hardware,알고리즘 성능 미리보기
 K|serverroom_hardcore_hardware_disclaimer,동일한 하드웨어 성능 계산식을 사용합니다. 미래 시세는 포함하지 않으며 생산량이나 투자 회수를 보장하지 않습니다. 실제 부품 및 혼합 카드 구성은 랙의 알고리즘 상세에서 확인하세요.
-K|serverroom_hardcore_hardware_explain,"아래는 각 등급의 정상 카탈로그 그래픽카드 1장, 같은 등급 케이스, 표준 모드, 정비도 100 기준의 알고리즘 유효 연산력 예시입니다. 풀 구성 채굴기나 현재 설치된 장비를 의미하지 않습니다."
+K|serverroom_hardcore_hardware_explain,"아래는 각 등급의 정상 카탈로그 그래픽카드 1장, 같은 등급 케이스, 표준 모드, 정비도 100 기준의 알고리즘 유효 연산력 예시입니다. 부품을 모두 장착한 채굴기나 현재 설치된 장비를 의미하지 않습니다."
 K|serverroom_hardcore_hardware_preview,알고리즘 성능 미리보기
 K|serverroom_hardcore_hardware_tier,T{0} 그래픽카드 / {1}GB: {2}.
 K|serverroom_hardcore_history_insufficient,완전한 7일 구간 기록이 없어 7일 추세를 계산할 수 없습니다.
@@ -493,7 +493,7 @@ K|serverroom_hardcore_ledger_total,누적
 K|serverroom_hardcore_ledger_week,최근 7일
 K|serverroom_hardcore_machine,운영 상세
 K|serverroom_hardcore_machine_algorithm,"{0} · {1} · 카드당 최소 {2}GB: 유효 연산력 {3}, 장비 전력 {4}W. 예상 {5}개 / 참고 {6}C, 단일 장비 운영비 {8}C, 참고 가치에서 이 비용을 뺀 값 약 {9}C. {7}"
-K|serverroom_hardcore_machine_hint,"정비도 60 미만이면 정비 준비를 권장합니다. 30 미만이면 오버클럭 불가 및 거부율 증가, 0이면 보호 정지됩니다. 자동 다운클럭은 용량 부족만 처리합니다. 정비 전에는 먼저 정지하세요."
+K|serverroom_hardcore_machine_hint,"정비도 60 미만이면 정비 준비를 권장합니다. 30 미만이면 오버클럭 불가 및 거부율 증가, 0이면 보호 정지됩니다. 자동 하향 전환은 용량 부족만 처리합니다. 정비 전에는 먼저 정지하세요."
 K|serverroom_hardcore_machine_missing,해당 채굴기가 더 이상 랙에 없습니다. 채굴기 관리로 돌아가 다시 선택하세요.
 K|serverroom_hardcore_machine_status,"{0} · {1}. 선택 {2} → 계획 {3}. 정비 {4}/100, 우선순위 {5}(낮을수록 먼저).\n상태: {6}. 유효 연산력 {7}, 장비 전력 {8}W, 거부율 {9}%.\n예상 {10}개, 전체 가동 계획 추가 전기료 {11}C, 참고 가치에서 이 비용을 뺀 값 약 {12}C. 아직 거래되지 않았습니다."
 K|serverroom_hardcore_machine_title,{0:00}번 T{1} 채굴기 · 운영 상세
@@ -520,14 +520,14 @@ K|serverroom_hardcore_newer_day,다음 날짜
 K|serverroom_hardcore_no_sellable,현재 체결 가능한 수량 없음
 K|serverroom_hardcore_no_trade_capacity,"현재 체결 가능한 수량이 없습니다. 현금, 보유 코인, 당일 시장 깊이, 정수 반올림 조건을 확인하세요."
 K|serverroom_hardcore_older_day,이전 날짜
-K|serverroom_hardcore_overview_note,"현재 현금으로 {0}C까지 지불 가능. 임대 {1}건은 선불 처리됨. 전력 {2}/{3}W, 냉각 {4}/{5}W.\n기본 게임의 야간 생활비는 포함하지 않습니다. 내일 아침 코인을 팔아도 오늘 밤 시작 비용에는 사용할 수 없습니다."
+K|serverroom_hardcore_overview_note,"현재 현금으로 {0}C까지 지불 가능. 임대 {1}건은 선불 처리됨. 전력 {2}/{3}W, 냉각 {4}/{5}W.\n기본 게임의 야간 생활비는 아직 차감하지 않은 상태입니다. 내일 아침 코인을 팔아도 오늘 밤 가동 비용에는 사용할 수 없습니다."
 K|serverroom_hardcore_parts,부품 장착/분리
-K|serverroom_hardcore_parts_summary,"{0} · {1}. 선택 {2} → 계획 {3}. 유효 연산력 {4}, 장비 전력 {5}W.\n정비 {6}/100. {7}. 운영비는 전체 가동 계획을 합산해 반올림하며, 운영 상세에서 알고리즘과 정지 사유를 확인할 수 있습니다."
+K|serverroom_hardcore_parts_summary,"{0} · {1}. 선택 {2} → 계획 {3}. 유효 연산력 {4}, 장비 전력 {5}W.\n정비 {6}/100. {7}. 운영비는 전체 가동 계획을 합산해 정수 단위로 처리하며, 운영 상세에서 알고리즘과 정지 사유를 확인할 수 있습니다."
 K|serverroom_hardcore_percent,고정 비율: {0}%
 K|serverroom_hardcore_policy_0,보유 (자동 매도 끄기)
-K|serverroom_hardcore_policy_1,운영비 충당 (향후 3일)
+K|serverroom_hardcore_policy_1,운영비 충당 (앞으로 사흘 밤)
 K|serverroom_hardcore_policy_2,고정 비율 (신규 채굴분)
-K|serverroom_hardcore_policy_budget_hint,"향후 3일 채굴기 운영 예산: {0}C. 아래 순서와 최소 순수 단가 조건으로 현금을 보충합니다. 생활비, 구매비, 정비비는 포함하지 않습니다."
+K|serverroom_hardcore_policy_budget_hint,"앞으로 사흘 밤의 채굴기 가동 예산: {0}C. 아래 순서와 최소 순수 단가 조건으로 현금을 보충합니다. 생활비, 구매비, 정비비는 포함하지 않습니다."
 K|serverroom_hardcore_policy_columns,매도 순서 (↑↓로 조정)                         개당 최소 순수 단가 (C; 순수령액 ÷ 전체 수량)
 K|serverroom_hardcore_policy_current,현재 적용: {0}.
 K|serverroom_hardcore_policy_help,정책 설명
@@ -583,7 +583,7 @@ K|serverroom_hardcore_trade_market,"{0}: 기준가 {1}C, 일일 시장 깊이 �
 K|serverroom_hardcore_trade_maximum,"최대 매도 {0}개: 거래 총액 {1}C, 수수료 약 {2}C, 실제 순수령 {3}C, 순평균가 {4}C/개."
 K|serverroom_hardcore_trade_payment,실제 지불액
 K|serverroom_hardcore_trade_receipt,실제 수령액
-K|serverroom_hardcore_trade_rounding,"현금은 주문 전체 기준으로 반올림합니다. 매수는 올림, 매도는 내림. 매도 순수령액이 1C 미만이면 거부됩니다. 일반 입력은 0.0001개 단위이며, 전량 매도/최대치 입력은 마이크로 코인 잔량까지 지원합니다."
+K|serverroom_hardcore_trade_rounding,"현금은 주문 전체를 기준으로 정수 단위로 처리합니다. 매수는 올림, 매도는 내림. 매도 순수령액이 1C 미만이면 거부됩니다. 일반 입력은 0.0001개 단위이며, 전량 매도/최대치 입력은 마이크로 코인 잔량까지 지원합니다."
 K|serverroom_hardcore_trade_small_order,소액 주문은 주문 전체를 올림하므로 이번 지출은 {0}C입니다.
 K|serverroom_hardcore_trade_summary,<b>{0} {1}</b>\n수량: {2}개\n<b>{3}: {4}C</b>\n거래 후 잔액: {5}C
 K|serverroom_hardcore_trade_terms,"{2}일차 · 기준가: {3}C/개\n거래액: {5}C · 수수료({11}%): {6}C\n체결 평균가: {9}C/개\n수수료 및 반올림 후 실제 평균가: {10}C/개\n현금은 주문 전체 기준으로 반올림합니다. 매수는 올림, 매도는 내림.\n주문은 전량 체결되며 부분 체결되지 않습니다."
