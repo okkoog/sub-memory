@@ -1,0 +1,142 @@
+{
+  "id": "rat_milk_guide",
+  "title": "Rat Milk Handbook",
+  "background": "notebook_manual",
+  "designWidth": 314,
+  "designHeight": 402,
+  "width": 628,
+  "height": 804,
+  "locales": ["zh", "en"],
+  "item": {
+    "id": "rat_milk_cheese_guide",
+    "nameLoc": "guide_book_name",
+    "descriptionLoc": "guide_book_desc",
+    "sprite": "rat_milk_handbook",
+    "value": 25,
+    "important": true
+  },
+  "chrome": [
+    { "type": "text", "id": "book_title", "loc": "guide_book_name", "style": "header", "fontSize": 12.5, "color": "#373541", "x": 51, "y": 15, "w": 238, "h": 24, "align": "center", "valign": "middle", "wrap": false },
+    { "type": "button", "id": "close", "action": "close", "sprite": "paper_buttons_close1", "hoverSprite": "paper_buttons_close2", "x": 290, "y": 10, "w": 14, "h": 15 },
+    { "type": "button", "id": "zoom", "action": "zoom", "sprite": "paper_buttons_screen_0", "hoverSprite": "paper_buttons_screen_1", "x": 266.5, "y": 11, "w": 14, "h": 15 },
+    { "type": "button", "id": "prev", "action": "flip_left", "sprite": "paper_buttons_l_1", "hoverSprite": "paper_buttons_l_2", "x": 124, "y": 380, "w": 16, "h": 16 },
+    { "type": "button", "id": "next", "action": "flip_right", "sprite": "paper_buttons1", "hoverSprite": "paper_buttons2", "x": 176.25, "y": 380.5, "w": 14, "h": 15 },
+    { "type": "text", "id": "page", "action": "page_indicator", "style": "page_number", "fontSize": 10, "color": "#79746E", "x": 140.5, "y": 374.25, "w": 33, "h": 25, "align": "center", "valign": "middle", "wrap": false }
+  ],
+  "templates": [
+    {
+      "id": "lesson",
+      "elements": [
+        { "type": "image", "id": "section_bar", "sprite": "notebook_manual_section", "color": "#BB9165", "x": 51, "y": 45, "w": 238, "h": 14 }
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "name": "1",
+      "template": "lesson",
+      "elements": [
+        { "type": "text", "id": "section_title", "loc": "guide_production_title", "style": "label", "fontSize": 10, "color": "#D5D2B8", "x": 51, "y": 45, "w": 238, "h": 14, "align": "center", "valign": "middle", "wrap": false },
+        { "type": "image", "id": "mother_icon_1", "sprite": "items_husbandry/rat_m_f", "fit": "fit", "x": 55.5, "y": 83, "w": 37, "h": 39 },
+        { "type": "text", "id": "mother_heading", "loc": "guide_production_mother", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 76, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "mother_text", "loc": "guide_production_mother_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 91, "w": 186, "h": 48 },
+        { "type": "image", "id": "yield_icon_1", "sprite": "water_container3/mini", "fit": "fit", "x": 55.5, "y": 152, "w": 37, "h": 39 },
+        { "type": "text", "id": "yield_heading", "loc": "guide_production_yield", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 145, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "yield_text", "loc": "guide_production_yield_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 160, "w": 186, "h": 48 },
+        { "type": "image", "id": "simple_icon_1", "sprite": "rat_milk_cheese:soda_w", "fit": "fit", "x": 55.5, "y": 221, "w": 37, "h": 39 },
+        { "type": "text", "id": "simple_heading", "loc": "guide_production_simple", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 214, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "simple_text", "loc": "guide_production_simple_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 229, "w": 186, "h": 48 },
+        { "type": "image", "id": "illness_icon_1", "sprite": "items_medical/pill1", "fit": "fit", "x": 55.5, "y": 290, "w": 37, "h": 39 },
+        { "type": "text", "id": "illness_heading", "loc": "guide_production_illness", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 283, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "illness_text", "loc": "guide_production_illness_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 298, "w": 186, "h": 48 }
+      ]
+    },
+    {
+      "name": "2",
+      "template": "lesson",
+      "elements": [
+        { "type": "text", "id": "section_title", "loc": "guide_collection_title", "style": "label", "fontSize": 10, "color": "#D5D2B8", "x": 51, "y": 45, "w": 238, "h": 14, "align": "center", "valign": "middle", "wrap": false },
+        { "type": "image", "id": "extract_icon_1", "sprite": "water_container3/mini", "fit": "fit", "x": 51, "y": 85, "w": 22, "h": 29 },
+        { "type": "image", "id": "extract_icon_2", "sprite": "items_husbandry/rat_m_f", "fit": "fit", "x": 75, "y": 85, "w": 22, "h": 29 },
+        { "type": "text", "id": "extract_heading", "loc": "guide_collection_extract", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 78, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "extract_text", "loc": "guide_collection_extract_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 93, "w": 186, "h": 62 },
+        { "type": "image", "id": "composition_icon_1", "sprite": "items_amenities/chem_scanner", "fit": "fit", "x": 55.5, "y": 177, "w": 37, "h": 39 },
+        { "type": "text", "id": "composition_heading", "loc": "guide_collection_composition", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 170, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "composition_text", "loc": "guide_collection_composition_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 185, "w": 186, "h": 62 },
+        { "type": "image", "id": "cleaning_icon_1", "sprite": "items_material/chemical1", "fit": "fit", "x": 55.5, "y": 269, "w": 37, "h": 39 },
+        { "type": "text", "id": "cleaning_heading", "loc": "guide_collection_cleaning", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 262, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "cleaning_text", "loc": "guide_collection_cleaning_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 277, "w": 186, "h": 62 }
+      ]
+    },
+    {
+      "name": "3",
+      "template": "lesson",
+      "elements": [
+        { "type": "text", "id": "section_title", "loc": "guide_cheese_title", "style": "label", "fontSize": 10, "color": "#D5D2B8", "x": 51, "y": 45, "w": 238, "h": 14, "align": "center", "valign": "middle", "wrap": false },
+        { "type": "image", "id": "finisher_icon_1", "sprite": "items_tool2/chem_finisher", "fit": "fit", "x": 55.5, "y": 85, "w": 37, "h": 39 },
+        { "type": "text", "id": "finisher_heading", "loc": "guide_cheese_finisher", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 78, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "finisher_text", "loc": "guide_cheese_finisher_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 93, "w": 186, "h": 62 },
+        { "type": "image", "id": "grades_icon_1", "sprite": "items_food/cheese", "fit": "fit", "x": 48, "y": 177, "w": 16, "h": 29 },
+        { "type": "image", "id": "grades_icon_2", "sprite": "rat_milk_cheese:original_cheese", "fit": "fit", "x": 66, "y": 177, "w": 16, "h": 29 },
+        { "type": "image", "id": "grades_icon_3", "sprite": "rat_milk_cheese:hard_cheese", "fit": "fit", "x": 84, "y": 177, "w": 16, "h": 29 },
+        { "type": "text", "id": "grades_heading", "loc": "guide_cheese_grades", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 170, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "grades_text", "loc": "guide_cheese_grades_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 185, "w": 186, "h": 62 },
+        { "type": "image", "id": "blending_icon_1", "sprite": "items_tool2/blender", "fit": "fit", "x": 55.5, "y": 269, "w": 37, "h": 39 },
+        { "type": "text", "id": "blending_heading", "loc": "guide_cheese_blending", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 262, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "blending_text", "loc": "guide_cheese_blending_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 277, "w": 186, "h": 62 }
+      ]
+    },
+    {
+      "name": "4",
+      "template": "lesson",
+      "elements": [
+        { "type": "text", "id": "section_title", "loc": "guide_package_title", "style": "label", "fontSize": 10, "color": "#D5D2B8", "x": 51, "y": 45, "w": 238, "h": 14, "align": "center", "valign": "middle", "wrap": false },
+        { "type": "image", "id": "sealing_icon_1", "sprite": "items_tool/labeler", "fit": "fit", "x": 55.5, "y": 85, "w": 37, "h": 39 },
+        { "type": "text", "id": "sealing_heading", "loc": "guide_package_sealing", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 78, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "sealing_text", "loc": "guide_package_sealing_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 93, "w": 186, "h": 62 },
+        { "type": "image", "id": "sterilizing_icon_1", "sprite": "items_amenities/uv", "fit": "fit", "x": 51, "y": 177, "w": 22, "h": 29 },
+        { "type": "image", "id": "sterilizing_icon_2", "sprite": "items_tool2/heating_plate", "fit": "fit", "x": 75, "y": 177, "w": 22, "h": 29 },
+        { "type": "text", "id": "sterilizing_heading", "loc": "guide_package_sterilizing", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 170, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "sterilizing_text", "loc": "guide_package_sterilizing_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 185, "w": 186, "h": 62 },
+        { "type": "image", "id": "opening_icon_1", "sprite": "rat_milk_cheese:soda_w", "fit": "fit", "x": 51, "y": 269, "w": 22, "h": 29 },
+        { "type": "image", "id": "opening_icon_2", "sprite": "water_container3/mini", "fit": "fit", "x": 75, "y": 269, "w": 22, "h": 29 },
+        { "type": "text", "id": "opening_heading", "loc": "guide_package_opening", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 262, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "opening_text", "loc": "guide_package_opening_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 277, "w": 186, "h": 62 }
+      ]
+    },
+    {
+      "name": "5",
+      "template": "lesson",
+      "elements": [
+        { "type": "text", "id": "section_title", "loc": "guide_sale_title", "style": "label", "fontSize": 10, "color": "#D5D2B8", "x": 51, "y": 45, "w": 238, "h": 14, "align": "center", "valign": "middle", "wrap": false },
+        { "type": "image", "id": "fridge_icon_1", "sprite": "items_ship/fridge", "fit": "fit", "x": 55.5, "y": 85, "w": 37, "h": 39 },
+        { "type": "text", "id": "fridge_heading", "loc": "guide_sale_fridge", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 78, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "fridge_text", "loc": "guide_sale_fridge_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 93, "w": 186, "h": 62 },
+        { "type": "image", "id": "safety_icon_1", "sprite": "items_amenities/chem_scanner", "fit": "fit", "x": 55.5, "y": 177, "w": 37, "h": 39 },
+        { "type": "text", "id": "safety_heading", "loc": "guide_sale_safety", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 170, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "safety_text", "loc": "guide_sale_safety_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 185, "w": 186, "h": 62 },
+        { "type": "image", "id": "merchants_icon_1", "sprite": "rat_milk_cheese:soda_w", "fit": "fit", "x": 55.5, "y": 269, "w": 37, "h": 39 },
+        { "type": "text", "id": "merchants_heading", "loc": "guide_sale_merchants", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 262, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "merchants_text", "loc": "guide_sale_merchants_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 277, "w": 186, "h": 62 }
+      ]
+    },
+    {
+      "name": "6",
+      "template": "lesson",
+      "elements": [
+        { "type": "text", "id": "section_title", "loc": "guide_aging_title", "style": "label", "fontSize": 10, "color": "#D5D2B8", "x": 51, "y": 45, "w": 238, "h": 14, "align": "center", "valign": "middle", "wrap": false },
+        { "type": "image", "id": "agewell_icon_1", "sprite": "items_winemaking/wine_rack", "fit": "fit", "x": 55.5, "y": 85, "w": 37, "h": 39 },
+        { "type": "text", "id": "agewell_heading", "loc": "guide_aging_agewell", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 78, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "agewell_text", "loc": "guide_aging_agewell_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 93, "w": 186, "h": 62 },
+        { "type": "image", "id": "starters_icon_1", "sprite": "rat_milk_cheese:parmesan_starter", "fit": "fit", "x": 48, "y": 177, "w": 16, "h": 29 },
+        { "type": "image", "id": "starters_icon_2", "sprite": "rat_milk_cheese:gouda_starter", "fit": "fit", "x": 66, "y": 177, "w": 16, "h": 29 },
+        { "type": "image", "id": "starters_icon_3", "sprite": "rat_milk_cheese:blue_starter", "fit": "fit", "x": 84, "y": 177, "w": 16, "h": 29 },
+        { "type": "text", "id": "starters_heading", "loc": "guide_aging_starters", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 170, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "starters_text", "loc": "guide_aging_starters_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 185, "w": 186, "h": 62 },
+        { "type": "image", "id": "pule_icon_1", "sprite": "rat_milk_cheese:pule", "fit": "fit", "x": 55.5, "y": 269, "w": 37, "h": 39 },
+        { "type": "text", "id": "pule_heading", "loc": "guide_aging_pule", "style": "title", "fontSize": 9, "color": "#3A3A3A", "x": 103, "y": 262, "w": 186, "h": 13, "wrap": false },
+        { "type": "text", "id": "pule_text", "loc": "guide_aging_pule_body", "style": "title", "fontSize": 7, "color": "#3A3A3A", "x": 103, "y": 277, "w": 186, "h": 62 }
+      ]
+    }
+  ]
+}

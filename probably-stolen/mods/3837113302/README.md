@@ -1,3 +1,13 @@
+# Snake Ranch 0.7.19.10 — 旧档与交配存档保护 / Legacy identity and mating save safety
+
+- 防止原版重建缩小已升级的蛇笼主格。读档时按保存的等级和物品实际占格恢复容量，保持原物品和格位。 / Native grid rebuilds preserve upgraded snake-cage capacity. Loaded cages restore capacity using their saved level and the space their contents occupy, keeping the original items and positions.
+- 归笼完成后，即使清理标签的回调出错，也能恢复保存流程。交配动画和占格规则沿用。 / Saving can recover when a tag cleanup callback fails after the snakes return to their cage. Mating visuals and footprint rules are unchanged.
+- 静养按实际笼子判断是否搬动。旧档中能唯一确认笼子的进度保留，笼号缺失或重复的进度重新计夜。 / Isolation rest detects moves using the actual cage. Old progress carries forward when the cage can be identified uniquely. Progress restarts if the cage ID is missing or duplicated.
+- 大存档的入库诊断会检查关联物品的最终归属，并记录漏入库的数量和少量样本。 / Final inventory diagnostics check related items in large saves and report counts and a few examples of missing items.
+- 旧档补号会跳过已占用编号。保留蛇的既有妊娠和蛇蛋，无法辨认亲本的配对可在下次合格时重新开始。 / Legacy ID repair skips IDs already in use. Existing pregnancies and eggs are preserved. Pairings whose parents cannot be identified can restart when eligible.
+- 交配入场转移失败时优先恢复原蛇。若有蛇暂时无法接回可存档的库存，游戏会暂停保存，直至恢复。 / A failed mating transfer restores the original snakes. If a snake cannot be reattached to a saveable inventory, saving pauses until recovery.
+- 修复旧档同编号造成的玉米蛇鉴定特性错挂和蛇蜕漏发。检查员事件遇到重复编号时保留待结算记录，避免误伤或误扣。 / Repairs misattached corn-snake claims and missed sheds caused by old ID collisions. Inspections retain unresolved records when duplicate IDs make the target ambiguous.
+
 # Snake Ranch 0.7.19.9 — 旧档繁殖修复 / Legacy breeding fix
 
 - 载入旧档时自动为仍缺少编号的自有活蛇补上原生编号。无法确认亲本的旧配对会释放预留，蛇可在下一次满足条件时重新配对。已成立的妊娠和已有蛇蛋保留。 / Loading an older save assigns native IDs to owned live snakes that lack them. Old pairings with unverifiable parents release their reservations so the snakes can pair again when eligible. Established pregnancies and existing eggs are preserved.
