@@ -72,6 +72,15 @@
 | 야간 경매 v2.1.11 | xiaowo_night_auction / 3829429358 | [야간 경매](mods/Night_Auction.md) |
 | Pen 편의 기능 개선 v1.2.1 | Pen_mod_QoL_Tweaks / 3829957165 | [Pen 편의 기능 개선](mods/Pen_QoL_Tweaks.md) |
 
+| 화학 확장 v1.11.1 | vanilla_chem_ext / 3832077837 | [화학 확장](mods/Vanilla_Chemistry_Expansion.md) |
+| 사이버 볶음밥 v0.5.25 | cyber_fried_rice / 3834071305 | [사이버 볶음밥](mods/Cyber_Fried_Rice.md) |
+| 총기 제작 확장 v2.1.1 | gunsmith_expansion / 3834619049 | [총기 제작 확장](mods/Gunsmith_Expansion.md) |
+| 감정 확장 v0.9.3 | ryohto.appraisal-buyout / 3834694965 | [감정 확장](mods/Appraisal_Buyout.md) |
+| 와이프 바 v1.0.1 | egirl_bar / 3834908067 | [와이프 바](mods/Waifu_Bar.md) |
+| Vanilla Overhaul - Storage v0.6.5 | vanilla_overhaul_storage / 3838215296 | [Vanilla Overhaul - Storage](mods/Vanilla_Overhaul_Storage.md) |
+| Vanilla Overhaul - Velvet Quay Collective v0.6.4 | vanilla_overhaul_faction_velvet_quay / 3838215537 | [Vanilla Overhaul - Velvet Quay Collective](mods/Vanilla_Overhaul_Velvet_Quay_Collective.md) |
+| 물 확장 v1.2.0 | water_expansion / 3834513542 | [물 확장](mods/Water_Expanded.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.

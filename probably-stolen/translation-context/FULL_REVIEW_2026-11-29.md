@@ -228,3 +228,22 @@ More Girls: 순수한 물과 깨끗한 물 구분, basic water 잠정 표기, �
 - 원문 키 3,075/3,075, 한국어 중복·누락·빈 번역·변수/태그/줄바꿈 불일치(대응 중·영 원문 기준)·미번역 한자 잔존 0. CSV 파싱 완료. Mechcore/More Device Upgrades의 원문 외 기존 보조 키 각 2개 총 4개 보존, 검수량 제외. MDU 중국어 원문 자체의 mat_filter 중복 1건(过滤器/滤水器)은 고유 키 한 건으로 산입. MDU의 가치 증가율 +300%/+200%는 상이한 원문을 임의로 통일하지 않았다. MDU 버전 헤더 1줄 변경.
 - 번역 최종 커밋 c8d8efc3aac7e3f6cb4228f2ac000c506d1d61b3. 누적 완료 46종, 26,382/39,735개(66.39%), 잔여 13,353개. 누적 기존 수정 2,758건, 신규 누락 19건(총 변경 2,777건).
 - [16차 ZIP](../deliveries/ProbablyStolen_Review_Batch16_20261129.zip): 변경 CSV 5개, Localization 경로 유지. ZIP blob 19577c7b578a2a8b6a0fba86abc54c24ee173df1, 335373 bytes. 파일별 원본 바이트 및 CRC32 기준: Localization/pskb__3831045337.csv 135919 bytes CRC32 4a3c7f4c; Localization/pskb__3831439549.csv 74830 bytes CRC32 2fe8a47b; Localization/pskb__3829381036.csv 60570 bytes CRC32 59d42b12; Localization/pskb__3829429358.csv 47112 bytes CRC32 ce7358bf; Localization/pskb__3829957165.csv 16210 bytes CRC32 b2e14319.
+
+
+## 17차 — 8개 모드 전체 검수 완료 (3,000개 초과 기준)
+
+| 모드 | 신규 검수 원문 키 | 기존 수정 | zh SHA | en SHA | 최종 한국어 SHA |
+|---|---:|---:|---|---|---|
+| 화학 확장 v1.11.1 (3832077837) | 612 | 65 | 74ef60b22cb12d7a571bc230ab30f4be59b8356e | 032af02796755c404d989ac57b5be18219a1940c | ad06a4bac796da3cb7d7b6dfeecac9131d7138ad |
+| 사이버 볶음밥 v0.5.25 (3834071305) | 473 | 55 | d70c593869cfadcb0fa279e8ccbe1094d671b4bb | b63016a9f4777a91943d43ec23fe2674e09d25d1 | b3c030b56781dee40f02481f432ee45b1db7e2ed |
+| 총기 제작 확장 v2.1.1 (3834619049) | 546 | 54 | f8e8c56d7c630c09ad08219c179142641ec671dd | c937c4f815f59ad61206e366e0c8d8e9d0f1def5 | d6792a0691e8e3d90a7ca4db74d6a2edd803edd0 |
+| 감정 확장 v0.9.3 (3834694965) | 429 | 44 | f440c907a563df3142c36620deceebd01147f5bd | 6b8456628f712c1c0e43c4e260091bd36010135c | b303aa0e2954c08a374b8b4002245e7b4a43c637 |
+| 와이프 바 v1.0.1 (3834908067) | 318 | 27 | db238e4645bacbe76f9fc02b5d58579b693aca9d | 2ca29fff02ac3b75c0b3331e85d822803f804496 | edaed01accc5468aa0e41deb64dfba474f951c35 |
+| Vanilla Overhaul - Storage v0.6.5 (3838215296) | 224 | 49 | a30c3c8eaa396ef34f81d5dc4c3786bbc6fafd9f | 7d420de15daaff852994c9035a4ce02d018c0c57 | eaf340d6a4d20da47fdc0a94ee21c4966955781c |
+| Vanilla Overhaul - Velvet Quay Collective v0.6.4 (3838215537) | 291 | 58 | ff9e0943299e58c843d43ada7c4ad69f0df18263 | 276251d271af13a03087f5e86464c0c21374518e | 83f38a4f3e49d27b20b0a5030cd8f6354046ae71 |
+| 물 확장 v1.2.0 (3834513542) | 226 | 23 | 9966715dd5204f397105f300834d9ce77ad6a62a | 744cc9508ae29491ca02af6fe6660690f4aa5ad1 | 1359d9b2b87f95e7c3d9c7c1885e6af0a1aae0c7 |
+
+- 신규 직접 문맥 검수 3,119키, 기존 수정 375건, 신규/삭제 0. 이전 완료 범위 중복 산입 없음. 개별 모드 컨텍스트 8종 추가. 
+- 원문 키 전부 대응, 중복/누락/빈 번역(원문이 있는 경우)/변수·태그·리터럴 줄바꿈 불일치(중·영 대응 원문 기준)/미번역 한자 잔존 0. CSV 인용부호 및 K 레코드 2열 구조 정상. Gunsmith Expansion의 기존 보조 키 1개 보존, 검수량 제외. Storage의 구버전 통합판 안내 문구를 모듈형 원문으로 교체하고 원문 줄바꿈 복구. Velvet Quay의 공통 심부름 키는 Neighborhood/Bounties의 검수본과 동기화. 본 회차 범위는 파일 기반 문맥 및 기술 검수.
+- 번역 최종 커밋 834fa0fe2814a6fccc74455ec9352898049b57a6. 누적 완료 54종, 29,501/39,735개(74.24%), 잔여 10,234개. 누적 기존 수정 3,133건, 신규 누락 19건(총 변경 3,152건).
+- [17차 ZIP](../deliveries/ProbablyStolen_Review_Batch17_20261129.zip): 수정 CSV 8개, Localization 경로 유지. ZIP blob 73fe878b0e17af2c60976c8d486422f6d23aca8b, 333879 bytes. 파일별 CRC32: Localization/pskb__3832077837.csv 80830 bytes CRC32 c533a4a1; Localization/pskb__3834071305.csv 47288 bytes CRC32 74238520; Localization/pskb__3834619049.csv 54477 bytes CRC32 364f4a7f; Localization/pskb__3834694965.csv 34854 bytes CRC32 9f5c8fe7; Localization/pskb__3834908067.csv 29586 bytes CRC32 52cba9c6; Localization/pskb__3838215296.csv 32325 bytes CRC32 0ce8a417; Localization/pskb__3838215537.csv 33860 bytes CRC32 534145f3; Localization/pskb__3834513542.csv 19501 bytes CRC32 151e136f.
