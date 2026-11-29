@@ -1,0 +1,35 @@
+name: Adult Goods config section safety audit
+on:
+  push:
+    paths: ['.github/workflows/adultgoods114-config-section-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            probably-stolen/Managed/Assembly-CSharp.dll
+          sparse-checkout-cone-mode: false
+      - shell: bash
+        run: |
+          set -euo pipefail
+          dotnet new console --framework net8.0 -o /tmp/agapi2
+          dotnet add /tmp/agapi2/agapi2.csproj package dnlib --version 4.5.0
+          cat >/tmp/agapi2/Program.cs <<'CS'
+          using dnlib.DotNet;
+          using dnlib.DotNet.Emit;
+          using var g=ModuleDefMD.Load(args[0]);
+          foreach(var t in g.GetTypes()){
+            if(t.Name=="ModHook")foreach(var e in t.Events)Console.WriteLine("HOOK "+e.FullName);
+            foreach(var m in t.Methods.Where(m=>m.HasBody)){
+              bool show=t.Name=="ConfigEntry"&&m.Name.ToString().Contains("Section")||t.Name=="ModConfig"&&(m.Name=="Save"||m.Name=="Load"||m.Name=="Register"||m.Name.ToString().Contains("Section")||m.Name.ToString().Contains("Raw"))||m.Body.Instructions.Any(i=>i.Operand is IMethod x&&x.Name=="get_Section"&&x.DeclaringType.FullName=="ConfigEntry");
+              if(!show)continue;
+              Console.WriteLine("METHOD "+m.FullName+" "+m.Attributes);
+              foreach(var i in m.Body.Instructions)Console.WriteLine(i.ToString());
+            }
+          }
+          CS
+          dotnet run --project /tmp/agapi2/agapi2.csproj -- probably-stolen/Managed/Assembly-CSharp.dll
