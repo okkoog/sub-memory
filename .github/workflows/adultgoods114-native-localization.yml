@@ -1,0 +1,228 @@
+name: Adult Goods 1.1.4 native localization bridge
+on:
+  push:
+    paths: ['.github/workflows/adultgoods114-native-localization.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            probably-stolen/local-mods/TentacleMod/Probably Adult Goods 1532 v1.1.4
+            probably-stolen/local-mods/TentacleMod번역/3842259965/Localization/ko.csv
+            probably-stolen/번역 모드/Localization
+            probably-stolen/translation-context
+      - name: Build targeted IL patch and external catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          dotnet new console --framework net8.0 -o /tmp/agbridge
+          dotnet add /tmp/agbridge/agbridge.csproj package dnlib --version 4.5.0
+          cat >/tmp/agbridge/Program.cs <<'CS'
+          using dnlib.DotNet;
+          using dnlib.DotNet.Emit;
+          using System.Text;
+          using System.Text.Json;
+          using System.Security.Cryptography;
+          static void Need(bool ok,string what){if(!ok)throw new Exception(what);}
+          static string Sha(byte[] b)=>Convert.ToHexString(SHA256.HashData(b)).ToLowerInvariant();
+          static string Op(object? x, IList<Instruction> ins)=>x switch{null=>"",Instruction i=>"@"+ins.IndexOf(i),IList<Instruction> a=>string.Join(",",a.Select(i=>ins.IndexOf(i))),_=>x.ToString()??""};
+          static string Finger(MethodDef m)=>m.HasBody?string.Join("\n",m.Body.Instructions.Select(i=>i.OpCode.Name+" "+Op(i.Operand,m.Body.Instructions)))+"|"+string.Join(",",m.Body.Variables.Select(v=>v.Type.FullName)):"";
+          var specs=new (string Type,string Method,int Offset,string Key,string Zh,string En,string Ko)[]{
+            ("DragonCase","OnTooltip",45,"bridge_case_max","收藏柜已满级（24×12）","Case is fully upgraded (24×12)","수납함이 최대 레벨에 도달했습니다(24×12)."),
+            ("DragonCase","OnTooltip",79,"bridge_case_upgrade","升级到 Lv","Upgrade to Lv. ","업그레이드 목표 Lv. "),
+            ("DragonCase","OnTooltip",101,"bridge_case_size_open","（"," ("," ("),
+            ("DragonCase","OnTooltip",155,"bridge_case_size_close","）：","): ","): "),
+            ("DragonCase","ProgressLine",11,"bridge_purity_high","高纯度","high purity","고순도"),
+            ("DragonCase","ProgressLine",18,"bridge_purity_extreme","极高纯度","very high purity","초고순도"),
+            ("DragonCase","ProgressLine",32,"bridge_metal_prefix","已投入：金属锭（","Materials added: metal ingots (","투입한 재료: 금속 주괴("),
+            ("DragonCase","ProgressLine",44,"bridge_metal_suffix","）",") ",") "),
+            ("DragonCase","ProgressLine",127,"bridge_scrap_prefix","、废金属 ",", scrap metal ",", 폐금속 "),
+            ("DragonCase","ProgressLine",210,"bridge_screw_prefix","、金属螺丝 ",", metal screws ",", 금속 나사 "),
+            ("DragonCase","ProgressLine",293,"bridge_electronic_prefix","、超科技电子元件 ",", hypertech electronic components ",", 초첨단 전자 부품 "),
+            ("DragonDisplayCase","OnTooltip",34,"bridge_display_prefix","幻龙陈列盒：","Dragon display case: ","환룡 진열함: "),
+            ("DragonDisplayCase","OnTooltip",53,"bridge_display_suffix","/9 种","/9 types","/9종"),
+            ("ItemSheet","EnsureLoaded",67,"bridge_missing_sheet","物品标签价格.csv missing.","物品标签价格.csv missing.","物品标签价格.csv 파일을 찾을 수 없습니다.")
+          };
+          using var original=ModuleDefMD.Load(args[0]);using var mod=ModuleDefMD.Load(args[0]);
+          var origMethods=original.GetTypes().SelectMany(t=>t.Methods).ToDictionary(m=>m.FullName,Finger);
+          var methods=mod.GetTypes().SelectMany(t=>t.Methods).ToArray();
+          var locale=mod.GetTypes().Single(t=>t.FullName=="ProbablyAdultGoods.ModLocale");
+          var entry=mod.GetTypes().Single(t=>t.FullName=="ProbablyAdultGoods.ModEntry");
+          var localName=locale.Methods.Single(m=>m.Name=="LocalizedModName");
+          IMethod Ref(string full)=>methods.Where(m=>m.HasBody).SelectMany(m=>m.Body.Instructions).Select(i=>i.Operand).OfType<IMethod>().First(m=>m.FullName==full);
+          IMethod getLoc=Ref("System.String ModHelper::GetLocalized(System.String,System.String,System.Object[])");
+          IMethod empty=localName.Body.Instructions.Select(i=>i.Operand).OfType<IMethod>().Single(m=>m.Name=="Empty");
+          IMethod isEmpty=Ref("System.Boolean System.String::IsNullOrEmpty(System.String)");
+          IMethod ne=Ref("System.Boolean System.String::op_Inequality(System.String,System.String)");
+          IMethod eq=Ref("System.Boolean System.String::op_Equality(System.String,System.String)");
+          IMethod starts=Ref("System.Boolean System.String::StartsWith(System.String,System.StringComparison)");
+          var isChinese=locale.Methods.Single(m=>m.Name=="IsChinese");
+          var currentCode=locale.Methods.Single(m=>m.Name=="CurrentCode");
+          var bodyMethods=new HashSet<string>();
+          MethodDefUser Add(TypeDef t,string name,TypeSig ret,params TypeSig[] pars){
+            var m=new MethodDefUser(name,MethodSig.CreateStatic(ret,pars),MethodImplAttributes.IL|MethodImplAttributes.Managed,MethodAttributes.Assembly|MethodAttributes.Static|MethodAttributes.HideBySig);
+            m.Body=new CilBody{InitLocals=true};t.Methods.Add(m);return m;
+          }
+          void Emit(MethodDef m,params Instruction[] ins){foreach(var i in ins)m.Body.Instructions.Add(i);}
+          var str=mod.CorLibTypes.String;var obj=mod.CorLibTypes.Object;var v=mod.CorLibTypes.Void;
+          var resolve=Add(locale,"BridgeResolveDisplay",str,str,str);
+          var value=new Local(str);resolve.Body.Variables.Add(value);
+          var fallback=Instruction.Create(OpCodes.Ldarg_1);
+          Emit(resolve,Instruction.Create(OpCodes.Ldstr,"probably_adult_goods"),Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Call,empty),Instruction.Create(OpCodes.Call,getLoc),Instruction.Create(OpCodes.Stloc,value),Instruction.Create(OpCodes.Ldloc,value),Instruction.Create(OpCodes.Call,isEmpty),Instruction.Create(OpCodes.Brtrue,fallback),Instruction.Create(OpCodes.Ldloc,value),Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Call,ne),Instruction.Create(OpCodes.Brfalse,fallback),Instruction.Create(OpCodes.Ldloc,value),Instruction.Create(OpCodes.Ret),fallback,Instruction.Create(OpCodes.Ret));
+          foreach(var s in specs){
+            var m=methods.Single(m=>m.DeclaringType.FullName=="ProbablyAdultGoods."+s.Type&&m.Name==s.Method);
+            var i=m.Body.Instructions.Single(i=>i.Offset==s.Offset);
+            Need(i.OpCode==OpCodes.Ldstr&&Equals(i.Operand,s.Zh),"source anchor "+s);
+            int n=m.Body.Instructions.IndexOf(i);i.Operand=s.Key;
+            m.Body.Instructions.Insert(n+1,Instruction.Create(OpCodes.Ldstr,s.Zh));m.Body.Instructions.Insert(n+2,Instruction.Create(OpCodes.Call,resolve));
+            bodyMethods.Add(m.FullName);
+          }
+          var sectionInitial=Add(locale,"BridgeInitialSection",str);
+          var chinese=Instruction.Create(OpCodes.Ldstr,"额外内容");
+          Emit(sectionInitial,Instruction.Create(OpCodes.Call,isChinese),Instruction.Create(OpCodes.Brtrue,chinese),Instruction.Create(OpCodes.Ldstr,"Additional content"),Instruction.Create(OpCodes.Ret),chinese,Instruction.Create(OpCodes.Ret));
+          var init=methods.Single(m=>m.DeclaringType==entry&&m.Name=="Init");
+          var sections=init.Body.Instructions.Where(i=>i.OpCode==OpCodes.Ldstr&&Equals(i.Operand,"额外内容")).ToArray();
+          Need(sections.Length==4,"section anchors");foreach(var i in sections){i.OpCode=OpCodes.Call;i.Operand=sectionInitial;}bodyMethods.Add(init.FullName);
+          var onAssets=methods.Single(m=>m.DeclaringType==entry&&m.Name=="OnAssetsLoaded");
+          var loadedType=onAssets.MethodSig.Params[0];
+          var manifestRef=onAssets.Body.Instructions.Select(i=>i.Operand).OfType<IField>().First(f=>f.FullName=="ModManifest LoadedMod::Manifest");
+          var idRef=onAssets.Body.Instructions.Select(i=>i.Operand).OfType<IField>().First(f=>f.FullName=="System.String ModManifest::ID");
+          var inject=methods.Single(m=>m.DeclaringType.Name=="EmbeddedAssets"&&m.Name=="InjectCsv");
+          var locRef=inject.Body.Instructions.Select(i=>i.Operand).OfType<IField>().First(f=>f.Name=="Localization");
+          var dictType=inject.Body.Variables[2].Type;
+          var outerTry=inject.Body.Instructions.Select(i=>i.Operand).OfType<IMethod>().Single(m=>m.Name=="TryGetValue");
+          var innerTry=Ref("System.Boolean System.Collections.Generic.Dictionary"+((char)96)+"2<System.String,System.String>::TryGetValue(System.String,System.String&)");
+          var readPack=Add(locale,"BridgeReadPackValue",str,loadedType,str);
+          var dict=new Local(dictType);var result=new Local(str);readPack.Body.Variables.Add(dict);readPack.Body.Variables.Add(result);
+          var noValue=Instruction.Create(OpCodes.Ldnull);
+          Emit(readPack,Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Brfalse,noValue),Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Ldfld,locRef),Instruction.Create(OpCodes.Brfalse,noValue),Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Ldfld,locRef),Instruction.Create(OpCodes.Ldstr,"pskb__probably_adult_goods"),Instruction.Create(OpCodes.Ldloca,dict),Instruction.Create(OpCodes.Callvirt,outerTry),Instruction.Create(OpCodes.Brfalse,noValue),Instruction.Create(OpCodes.Ldloc,dict),Instruction.Create(OpCodes.Brfalse,noValue),Instruction.Create(OpCodes.Ldloc,dict),Instruction.Create(OpCodes.Ldarg_1),Instruction.Create(OpCodes.Ldloca,result),Instruction.Create(OpCodes.Callvirt,innerTry),Instruction.Create(OpCodes.Brfalse,noValue),Instruction.Create(OpCodes.Ldloc,result),Instruction.Create(OpCodes.Ret),noValue,Instruction.Create(OpCodes.Ret));
+          FieldDef Cache(string n){var f=new FieldDefUser(n,new FieldSig(str),FieldAttributes.Private|FieldAttributes.Static);locale.Fields.Add(f);return f;}
+          var cachedSection=Cache("bridgePackSection");var cachedName=Cache("bridgePackName");
+          var refresh=Add(locale,"BridgeRefreshDisplay",v,loadedType);
+          var id=new Local(str);var section=new Local(str);var name=new Local(str);
+          var gameAsm=mod.GetAssemblyRefs().Single(a=>a.Name=="Assembly-CSharp");
+          var configType=new TypeRefUser(mod,"","ConfigEntry",gameAsm);
+          var typeRef=new TypeRefUser(mod,"System","Type",mod.CorLibTypes.AssemblyRef);
+          var propertyType=new TypeRefUser(mod,"System.Reflection","PropertyInfo",mod.CorLibTypes.AssemblyRef);
+          var getType=Ref("System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)");
+          var getProperty=new MemberRefUser(mod,"GetProperty",MethodSig.CreateInstance(new ClassSig(propertyType),str),typeRef);
+          var setValue=new MemberRefUser(mod,"SetValue",MethodSig.CreateInstance(v,obj,obj,new SZArraySig(obj)),propertyType);
+          var property=new Local(new ClassSig(propertyType));
+          foreach(var l in new[]{id,section,name,property})refresh.Body.Variables.Add(l);
+          var finish=Instruction.Create(OpCodes.Ret);
+          var own=Instruction.Create(OpCodes.Ldstr,"cfg_extra_section");
+          var useNative=Instruction.Create(OpCodes.Ldstr,"cfg_extra_section");
+          var setSection=Instruction.Create(OpCodes.Ldtoken,configType);
+          var manifestField=entry.Fields.Single(f=>f.Name=="Manifest");
+          var nameField=locale.Methods.Single(m=>m.Name=="ApplyManifestName").Body.Instructions.Select(i=>i.Operand).OfType<IField>().Single(f=>f.FullName=="System.String ModManifest::Name");
+          var tryStart=Instruction.Create(OpCodes.Ldarg_0);
+          var handler=Instruction.Create(OpCodes.Pop);
+          var leave=Instruction.Create(OpCodes.Leave,finish);
+          Emit(refresh,tryStart,Instruction.Create(OpCodes.Brfalse,leave),Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Ldfld,manifestRef),Instruction.Create(OpCodes.Brfalse,leave),Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Ldfld,manifestRef),Instruction.Create(OpCodes.Ldfld,idRef),Instruction.Create(OpCodes.Stloc,id),
+            Instruction.Create(OpCodes.Ldloc,id),Instruction.Create(OpCodes.Ldstr,"probably_adult_goods"),Instruction.Create(OpCodes.Call,eq),Instruction.Create(OpCodes.Brtrue,own),
+            Instruction.Create(OpCodes.Ldloc,id),Instruction.Create(OpCodes.Ldstr,"probably_stolen_korean_pack"),Instruction.Create(OpCodes.Call,eq),Instruction.Create(OpCodes.Brfalse,leave),
+            Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Ldstr,"K|cfg_extra_section"),Instruction.Create(OpCodes.Call,readPack),Instruction.Create(OpCodes.Stsfld,cachedSection),
+            Instruction.Create(OpCodes.Ldarg_0),Instruction.Create(OpCodes.Ldstr,"K|mod_name"),Instruction.Create(OpCodes.Call,readPack),Instruction.Create(OpCodes.Stsfld,cachedName),
+            own,Instruction.Create(OpCodes.Call,sectionInitial),Instruction.Create(OpCodes.Call,resolve),Instruction.Create(OpCodes.Stloc,section),
+            Instruction.Create(OpCodes.Call,currentCode),Instruction.Create(OpCodes.Ldstr,"ko"),Instruction.Create(OpCodes.Ldc_I4_5),Instruction.Create(OpCodes.Callvirt,starts),Instruction.Create(OpCodes.Brfalse,setSection),
+            Instruction.Create(OpCodes.Ldsfld,cachedSection),Instruction.Create(OpCodes.Call,isEmpty),Instruction.Create(OpCodes.Brtrue,useNative),Instruction.Create(OpCodes.Ldsfld,cachedSection),Instruction.Create(OpCodes.Stloc,section),Instruction.Create(OpCodes.Br,setSection),
+            useNative,Instruction.Create(OpCodes.Call,sectionInitial),Instruction.Create(OpCodes.Call,resolve),Instruction.Create(OpCodes.Stloc,section),
+            setSection,Instruction.Create(OpCodes.Call,getType),Instruction.Create(OpCodes.Ldstr,"Section"),Instruction.Create(OpCodes.Callvirt,getProperty),Instruction.Create(OpCodes.Stloc,property),Instruction.Create(OpCodes.Ldloc,property),Instruction.Create(OpCodes.Brfalse,leave));
+          foreach(var f in new[]{"MaxAdultCases","MaxDisplayCases","LootMultiplier","CurioLoot"}){
+            var field=entry.Fields.Single(x=>x.Name==f);
+            var next=Instruction.Create(OpCodes.Nop);
+            Emit(refresh,Instruction.Create(OpCodes.Ldsfld,field),Instruction.Create(OpCodes.Brfalse,next),Instruction.Create(OpCodes.Ldloc,property),Instruction.Create(OpCodes.Ldsfld,field),Instruction.Create(OpCodes.Ldloc,section),Instruction.Create(OpCodes.Ldnull),Instruction.Create(OpCodes.Callvirt,setValue),next);
+          }
+          var nativeName=Instruction.Create(OpCodes.Call,localName);
+          var storeName=Instruction.Create(OpCodes.Stloc,name);
+          Emit(refresh,Instruction.Create(OpCodes.Ldsfld,manifestField),Instruction.Create(OpCodes.Brfalse,leave),Instruction.Create(OpCodes.Call,currentCode),Instruction.Create(OpCodes.Ldstr,"ko"),Instruction.Create(OpCodes.Ldc_I4_5),Instruction.Create(OpCodes.Callvirt,starts),Instruction.Create(OpCodes.Brfalse,nativeName),Instruction.Create(OpCodes.Ldsfld,cachedName),Instruction.Create(OpCodes.Call,isEmpty),Instruction.Create(OpCodes.Brtrue,nativeName),Instruction.Create(OpCodes.Ldsfld,cachedName),Instruction.Create(OpCodes.Br,storeName),nativeName,storeName,Instruction.Create(OpCodes.Ldsfld,manifestField),Instruction.Create(OpCodes.Ldloc,name),Instruction.Create(OpCodes.Stfld,nameField),leave,handler,Instruction.Create(OpCodes.Leave,finish),finish);
+          var exType=new TypeRefUser(mod,"System","Exception",mod.CorLibTypes.AssemblyRef);
+          refresh.Body.ExceptionHandlers.Add(new ExceptionHandler(ExceptionHandlerType.Catch){TryStart=tryStart,TryEnd=handler,HandlerStart=handler,HandlerEnd=finish,CatchType=exType});
+          foreach(var i in onAssets.Body.Instructions.Where(i=>i.OpCode==OpCodes.Ret).ToArray()){
+            int n=onAssets.Body.Instructions.IndexOf(i);i.OpCode=OpCodes.Ldarg_0;i.Operand=null;onAssets.Body.Instructions.Insert(n+1,Instruction.Create(OpCodes.Call,refresh));onAssets.Body.Instructions.Insert(n+2,Instruction.Create(OpCodes.Ret));
+          }bodyMethods.Add(onAssets.FullName);
+          foreach(var m in mod.GetTypes().SelectMany(t=>t.Methods).Where(m=>m.HasBody&&(bodyMethods.Contains(m.FullName)||m.Name.ToString().StartsWith("Bridge")))){m.Body.SimplifyBranches();m.Body.OptimizeBranches();}
+          var rows=specs.Select(s=>new{key=s.Key,zh=s.Zh,en=s.En,ko=s.Ko}).Append(new{key="cfg_extra_section",zh="额外内容",en="Additional content",ko="추가 콘텐츠"}).ToArray();
+          foreach(var lang in new[]{"en","zh"}){
+            var resource=mod.Resources.OfType<EmbeddedResource>().Single(r=>r.Name=="ProbablyAdultGoods.Localization."+lang+".csv");
+            var old=resource.CreateReader().ToArray();
+            var text=Encoding.UTF8.GetString(old);
+            var extra=string.Join("\n",rows.Select(r=>r.key+","+(lang=="en"?r.en:r.zh)))+"\n";
+            int n=mod.Resources.IndexOf(resource);
+            mod.Resources[n]=new EmbeddedResource(resource.Name,Encoding.UTF8.GetBytes(text+(text.EndsWith("\n")?"":"\n")+extra),resource.Attributes);
+          }
+          mod.Write(args[1]);
+          using var output=ModuleDefMD.Load(args[1]);var outMethods=output.GetTypes().SelectMany(t=>t.Methods).ToDictionary(m=>m.FullName);
+          foreach(var kv in origMethods)if(!bodyMethods.Contains(kv.Key))Need(outMethods.ContainsKey(kv.Key)&&Finger(outMethods[kv.Key])==kv.Value,"unexpected IL change "+kv.Key);
+          foreach(var s in specs){var m=outMethods.Values.Single(m=>m.DeclaringType.FullName=="ProbablyAdultGoods."+s.Type&&m.Name==s.Method);var i=m.Body.Instructions.Single(i=>i.OpCode==OpCodes.Ldstr&&Equals(i.Operand,s.Key));var n=m.Body.Instructions.IndexOf(i);Need(Equals(m.Body.Instructions[n+1].Operand,s.Zh)&&m.Body.Instructions[n+2].Operand is IMethod x&&x.Name=="BridgeResolveDisplay","output site "+s.Key);}
+          var oldRes=original.Resources.OfType<EmbeddedResource>().ToDictionary(r=>r.Name.ToString(),r=>Sha(r.CreateReader().ToArray()));
+          var newRes=output.Resources.OfType<EmbeddedResource>().ToDictionary(r=>r.Name.ToString(),r=>Sha(r.CreateReader().ToArray()));
+          Need(oldRes.Count==newRes.Count&&oldRes.Keys.ToHashSet().SetEquals(newRes.Keys),"resource set");
+          Need(oldRes.Where(x=>x.Key!="ProbablyAdultGoods.Localization.en.csv"&&x.Key!="ProbablyAdultGoods.Localization.zh.csv").All(x=>newRes[x.Key]==x.Value),"nonlocale resource bytes");
+          Need(!newRes.Keys.Any(k=>k.EndsWith(".ko.csv")||k.EndsWith(".ko-KR.csv")),"no embedded Korean");
+          var jsonOpts=new JsonSerializerOptions{WriteIndented=true,Encoder=System.Text.Encodings.Web.JavaScriptEncoder.UnsafeRelaxedJsonEscaping};
+          File.WriteAllText(args[2],JsonSerializer.Serialize(new{source=Sha(File.ReadAllBytes(args[0])),patched=Sha(File.ReadAllBytes(args[1])),originalMethods=origMethods.Count,untouchedMethods=origMethods.Count-bodyMethods.Count,changedMethods=bodyMethods.OrderBy(x=>x),newMethods=outMethods.Count-origMethods.Count,sites=specs.Length,sectionSites=sections.Length,newKeys=rows.Length,rows,unchangedResources=oldRes.Count-2,noEmbeddedKorean=true},jsonOpts));
+          CS
+          BASE='probably-stolen/local-mods'
+          SRC="$BASE/TentacleMod/Probably Adult Goods 1532 v1.1.4"
+          OUT="$BASE/TentacleMod번역/Probably Adult Goods 1532 v1.1.4"
+          mkdir -p "$OUT" /tmp/agout
+          cp "$SRC/manifest.xml" "$SRC/README.txt" "$OUT/"
+          dotnet run --project /tmp/agbridge/agbridge.csproj -- "$SRC/probably_adult_goods.dll" "$OUT/probably_adult_goods.dll" /tmp/agout/audit.json
+          python3 - <<'PY'
+          import csv,hashlib,json,pathlib,zipfile
+          root=pathlib.Path('probably-stolen')
+          base=root/'local-mods'/'TentacleMod번역'
+          old=base/'3842259965'/'Localization'/'ko.csv'
+          new=base/'Probably Adult Goods 1532 v1.1.4'
+          audit=json.loads(pathlib.Path('/tmp/agout/audit.json').read_text())
+          pairs=[line.split(',',1) for line in old.read_text(encoding='utf-8-sig').splitlines() if line.strip()]
+          assert len(pairs)==181 and all(len(p)==2 for p in pairs)
+          assert len(dict(pairs))==181 and all(k and v for k,v in pairs)
+          extra=[(r['key'],r['ko']) for r in audit['rows']]
+          allrows=pairs+extra
+          assert len(dict(allrows))==len(allrows)
+          dest=root/'번역 모드'/'Localization'/'pskb__probably_adult_goods.csv'
+          assert not dest.exists(), 'Catalog already exists; refusing overwrite'
+          def quote(v):return '"'+v.replace('"','""')+'"'
+          dest.write_text('M|probably_adult_goods,1\n'+''.join('K|'+k+','+quote(v)+'\n' for k,v in allrows),encoding='utf-8')
+          with dest.open(encoding='utf-8',newline='') as f: parsed=list(csv.reader(f))
+          assert parsed==[['M|probably_adult_goods','1']]+[['K|'+k,v] for k,v in allrows]
+          audit['existingKoreanKeys']=len(pairs);audit['catalogKeys']=len(allrows)
+          audit['catalogSHA256']=hashlib.sha256(dest.read_bytes()).hexdigest()
+          audit['oldKoreanSHA256']=hashlib.sha256(old.read_bytes()).hexdigest()
+          audit['runtimeTest']=False
+          report=new/'LOCALIZATION_BRIDGE_AUDIT.json'
+          report.write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          (new/'README_ko.txt').write_text('1. 기존 1.1.1을 비활성화하고 1.1.4 수정본을 Mods에 설치합니다.\n2. Probably Translated의 Localization에 별도 pskb__probably_adult_goods.csv를 넣습니다.\n3. 이 모드에는 한국어 CSV를 넣지 않습니다.\n',encoding='utf-8')
+          archive=pathlib.Path('/tmp/agout/AdultGoods_1.1.4_ProbablyTranslated.zip')
+          with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
+              for p in new.iterdir():z.write(p,'AdultGoods_1.1.4/'+p.name)
+              z.write(dest,'ProbablyTranslated/Localization/'+dest.name)
+          with zipfile.ZipFile(archive) as z:
+              assert z.testzip() is None
+              assert z.read('AdultGoods_1.1.4/probably_adult_goods.dll')==(new/'probably_adult_goods.dll').read_bytes()
+              assert z.read('ProbablyTranslated/Localization/'+dest.name)==dest.read_bytes()
+          print(json.dumps({k:v for k,v in audit.items() if k!='rows'},ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AdultGoods_1.1.4_ProbablyTranslated
+          path: /tmp/agout/AdultGoods_1.1.4_ProbablyTranslated.zip
+      - name: Commit only patched mod and catalog
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse 'probably-stolen/local-mods/TentacleMod번역/Probably Adult Goods 1532 v1.1.4' 'probably-stolen/번역 모드/Localization/pskb__probably_adult_goods.csv'
+          git diff --cached --check
+          git commit -m 'Support Adult Goods 1.1.4 through native Korean pack keys'
+          git push origin main
