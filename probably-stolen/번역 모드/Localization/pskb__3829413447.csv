@@ -586,11 +586,11 @@ K|serverroom_hardcore_trade_receipt,실제 수령액
 K|serverroom_hardcore_trade_rounding,"현금은 주문 전체를 기준으로 정수 단위로 처리합니다. 매수는 올림, 매도는 내림. 매도 순수령액이 1C 미만이면 거부됩니다. 일반 입력은 0.0001개 단위이며, 전량 매도/최대치 입력은 마이크로 코인 잔량까지 지원합니다."
 K|serverroom_hardcore_trade_small_order,소액 주문은 주문 전체를 올림하므로 이번 지출은 {0}C입니다.
 K|serverroom_hardcore_trade_summary,<b>{0} {1}</b>\n수량: {2}개\n<b>{3}: {4}C</b>\n거래 후 잔액: {5}C
-K|serverroom_hardcore_trade_terms,"{2}일차 · 기준가: {3}C/개\n거래액: {5}C · 수수료({11}%): {6}C\n체결 평균가: {9}C/개\n수수료 및 반올림 후 실제 평균가: {10}C/개\n현금은 주문 전체 기준으로 반올림합니다. 매수는 올림, 매도는 내림.\n주문은 전량 체결되며 부분 체결되지 않습니다."
+K|serverroom_hardcore_trade_terms,"{2}일차 · 기준가: {3}C/개\n거래액: {5}C · 수수료({11}%): {6}C\n체결 평균가: {9}C/개\n수수료 및 정수 처리 후 실제 평균가: {10}C/개\n현금은 주문 전체를 기준으로 정수 단위로 처리합니다. 매수는 올림, 매도는 내림.\n주문은 전량 체결되며 부분 체결되지 않습니다."
 K|serverroom_hardcore_trade_wallet,"보유 {0}개, 기준 평가액 {1}C. 현재 최대 매수 {2}개 / 매도 {3}개. 상한은 시장 깊이, 현금, 지갑 용량을 모두 고려합니다."
 K|serverroom_hardcore_ui_accounting_scope,집계 기준
 K|serverroom_hardcore_ui_adjustment,난이도 조정
-K|serverroom_hardcore_ui_advance,계약 선지급 순현금 (C)
+K|serverroom_hardcore_ui_advance,계약 시 미리 받은 순현금 (C)
 K|serverroom_hardcore_ui_algorithm,알고리즘
 K|serverroom_hardcore_ui_attention,주의 필요
 K|serverroom_hardcore_ui_average,체결 평균가 (C/개)
@@ -630,8 +630,8 @@ K|serverroom_hardcore_ui_holdings,보유 수량
 K|serverroom_hardcore_ui_investment,활성화/확장 투자 (C)
 K|serverroom_hardcore_ui_lease_fee,해당 선불 전기료 (C)
 K|serverroom_hardcore_ui_lease_reserved,임대 장비 예약 용량 (W)
-K|serverroom_hardcore_ui_lease_rounding,계약 전체 반올림 차이 (C)
-K|serverroom_hardcore_ui_limits_rounding,제한 및 반올림
+K|serverroom_hardcore_ui_lease_rounding,계약 전체 정수 처리 차이 (C)
+K|serverroom_hardcore_ui_limits_rounding,제한 및 정수 처리
 K|serverroom_hardcore_ui_lower,허용 하한
 K|serverroom_hardcore_ui_maintenance,"정비 재료, 비용 및 조건"
 K|serverroom_hardcore_ui_maintenance_fee,정비 서비스비 (C)
@@ -680,7 +680,7 @@ K|serverroom_hardcore_ui_slippage,시장 깊이 슬리피지
 K|serverroom_hardcore_ui_sold_bought,매수 출처 매도
 K|serverroom_hardcore_ui_sold_mined,채굴 출처 매도
 K|serverroom_hardcore_ui_status,성능 및 상태
-K|serverroom_hardcore_ui_three_nights,향후 3일 확정 채굴기 예산 (C)
+K|serverroom_hardcore_ui_three_nights,앞으로 사흘 밤의 확인된 채굴기 예산 (C)
 K|serverroom_hardcore_ui_tier,등급
 K|serverroom_hardcore_ui_trade_costs,거래 및 미이행 임대료
 K|serverroom_hardcore_ui_trading_fees,거래 수수료 (C)
@@ -733,13 +733,13 @@ K|serverroom_m2_back,운영 페이지로 돌아가기
 K|serverroom_m2_body_sources,랙에 올릴 수 있는 케이스
 K|serverroom_m2_box,보관함
 K|serverroom_m2_catalog,뤄시 케이스 예약
-K|serverroom_m2_catalog_body,"현재 T{0}까지 예약 가능 · 미구매 주문 {1}/{2}. 서버실에서 예약할 때는 결제하지 않습니다.\n뤄시가 다음 게임일에 대기열 첫 주문부터 직접 배송하며, 기본 게임의 시세 가산과 흥정 가격으로 구매합니다.\n카운터가 가득 차면 다음 날 다시 가져오며, 진열됐지만 구매하지 않은 주문은 취소됩니다."
+K|serverroom_m2_catalog_body,"현재 T{0}까지 예약 가능 · 미구매 주문 {1}/{2}. 서버실에서 예약할 때는 결제하지 않습니다.\n뤄시가 다음 게임일에 대기열 맨 앞 주문을 직접 배송하며, 기본 게임의 가격 가산 및 흥정 방식으로 구매합니다.\n카운터에 놓지 못한 물품은 다음 날 다시 가져오며, 진열했으나 구매하지 않은 주문은 취소됩니다."
 K|serverroom_m2_cooling,냉각 업그레이드 구매 · {0}
 K|serverroom_m2_cpu,CPU
 K|serverroom_m2_damaged,파손
 K|serverroom_m2_delivery_counter_full,이렇게 꽉 채워 놓으면 물건 놓을 데가 없잖아.
 K|serverroom_m2_delivery_greeting,주문한 물건 가져왔어.
-K|serverroom_m2_delivery_personal,너 때문에 일부러 한 번 더 왔어.
+K|serverroom_m2_delivery_personal,너 때문에 일부러 여기까지 왔어.
 K|serverroom_m2_delivery_stock_failed,이번에는 물건을 카운터에 올리지 못했습니다. 주문을 유지하고 다시 배송합니다.
 K|serverroom_m2_disabled_body,"처음 활성화하려면 {0}이 필요하며 제어 PC, 랙 1개, 초기 전력·냉각 설비가 포함됩니다.\n활성화 후 확장할 수 있고, 서버실에서 뤄시가 다음 날 가져올 전용 케이스를 예약할 수 있습니다."
 K|serverroom_m2_empty_list,조건에 맞는 아이템이 없습니다
@@ -2112,8 +2112,8 @@ K|workroom_storage_read_handbook_in_shop,"안내서는 상점에서 읽으세요
 K|serverroom_web_funds_buy,"자금 {0} C   매수 가능 코인 {1}개"
 K|serverroom_web_funds_sell,"자금 {0} C   매도 가능 코인 {1}개"
 K|serverroom_item_array_coprocessor,"배열 보조 프로세서 카드"
-K|serverroom_item_array_coprocessor_bonus,"장착 카드당 유효 GPU 해시레이트 +25%"
-K|serverroom_item_array_coprocessor_description,"다중 GPU 채굴기용 첨단 확장 카드입니다. 내장 보조 프로세서가 연산 일부를 담당해 GPU가 더 많은 연산 능력을 채굴에 사용할 수 있게 합니다. 한 장을 장착할 때마다 채굴기 내 유효 GPU의 총 해시레이트가 <b>25%</b> 증가합니다."
+K|serverroom_item_array_coprocessor_bonus,"같은 채굴기 내 유효 GPU 총 연산력 +25%"
+K|serverroom_item_array_coprocessor_description,"다중 GPU 채굴기용 초과학 확장 카드입니다. 내장 보조 프로세서가 연산 일부를 담당해 GPU가 더 많은 연산 능력을 채굴에 사용할 수 있게 합니다. 한 장을 장착할 때마다 같은 채굴기 내 GPU의 총 연산력이 <b>25%</b> 증가합니다."
 K|serverroom_item_doctor_machine_production,"박사의 양산형 채굴기"
 K|serverroom_item_doctor_machine_production_description,"파손되지 않은 양산형 빈 본체입니다. 랙 1칸에 GPU 10개를 장착할 수 있습니다. 채굴기와 내부 GPU는 서버실 전력 및 냉각 용량 제한을 받지 않지만 실제 전기료, 마모 및 정비 비용은 그대로 발생합니다."
 K|starting_gift_claim_received,"시작 지급품이 상점의 빈 공간에 배치되었습니다."
