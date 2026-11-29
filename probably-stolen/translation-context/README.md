@@ -21,9 +21,11 @@
 | AI Emporium | ai.emporium / 3832941698 | [AI Emporium](mods/AI_Emporium.md) |
 | Dr. Jackson's Shop Stock Manager | mokap.jackson_shop_pages / 3831077199 | [Dr. Jackson](mods/Dr_Jackson.md) |
 
+| MyGO!!!!! Character Expansion | mygo_expansion_dev / 3836005870 | [MyGO](mods/MyGO.md) |
+
 ## 유지보수
 
-- 위 6종의 초기 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
+- 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
 - 새 모드의 번역이 시작될 때 해당 모드 문서를 만든다. 기존 모드 규칙에 필요한 사실만 추가한다.
 - 규칙은 장황한 전체 번역문 복제 대신 핵심 용어, 근거 키, 말투와 분기, 예외, 미검증 항목을 담는다.
 - 명칭 변경·사용자 정정은 근거와 날짜를 적고 기존 문서의 충돌하는 항목을 교체한다.
