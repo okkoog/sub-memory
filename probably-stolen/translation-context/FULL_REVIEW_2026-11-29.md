@@ -199,3 +199,16 @@ More Girls: 순수한 물과 깨끗한 물 구분, basic water 잠정 표기, �
 - PC Expansion 및 Brewing Expansion 전체 범위의 변경 건수는 작업 시작 이전 파일과 최종 파일의 키-값 직접 비교로 확정. 두 모드의 상세 문맥 기준은 각각 [PC Expansion](mods/PC_Expansion.md), [Brewing Expansion](mods/Brewing_Expansion.md). 나머지 6종과 공유 키 근거는 [체크포인트](FULL_REVIEW_BATCH14_WIP_20261129.md) 및 개별 모드 문서 참조.
 - 번역 최종 커밋 e8291ed5ed5dd934262d2b6b79df14af7754e7d4. 누적 완료 39종, 19,964/39,735개(50.24%), 잔여 19,771개. 누적 수정 2,144건, 신규 누락 보완 19건(총 변경 2,163건).
 - 변경 CSV 9개를 원래 Localization 경로로 저장한 [14차 ZIP](../deliveries/ProbablyStolen_Review_Batch14_20261129.zip), ZIP 내 원본 바이트·CRC32 일치 확인. 변경 없는 Reputation Pop은 제외. ZIP blob 2c323e153f3faa8a693f90c09453e3e5c1df237e, 649,297 bytes.
+
+
+## 15차 — 2개 모드 전체 검수 완료 (3,000개 초과 기준)
+
+| 모드 | 신규 검수 원문 키 | 기존 수정 | zh SHA | en SHA | 최종 한국어 SHA |
+|---|---:|---:|---|---|---|
+| 기업 확장 v1.3.4 (3828913695) | 1686 | 144 | 없음 | 871ed5eb23c97a18d20304ee0333e59eb0d1067b | 4ac90d0d13b29ec51fbc75864084046b84a95cfe |
+| 세력 평판 확장 v1.6.1 (3828971731) | 1657 | 142 | 3c32601ed4980089e42d26bbd79b0ff7bc6d30cf | 8063d6cea0c1374097c677c46c052540cbaa4396 | a465fe4e413f89d9bb8af61b59d55b2186be55db |
+
+- 신규 직접 문맥 검수 3,343키, 기존 번역 286개 수정, 신규/삭제 0. 이전 회차 완료 범위 중복 산입 없음. 기업 지원/구독/상환/생산·서비스 조건, 평판·예약·카르텔·신생 핵심·스토리 분기 및 저장 이전 안내 확인. 개별 기준은 [기업 확장](mods/CorpPresence.md), [세력 평판 확장](mods/Faction_Reputation_Expansion.md).
+- 최종 키 집합, 중복, 빈 번역, CSV 구조, 변수·태그·줄바꿈을 원문 기준으로 검증. {短缺}, {类别}, <槽>는 원문 치환 및 경로 표기로 보존. 15차 시작본 대비 기존 수정 286개, Faction Reputation 버전 주석 1줄 갱신.
+- 번역 최종 커밋 1032410e84c6c29127fb74250c342bbfa92856a5. 누적 41종, 23,307/39,735개(58.66%), 잔여 16,428개. 누적 기존 수정 2,430건, 신규 누락 19건(총 변경 2,449건).
+- [15차 ZIP](../deliveries/ProbablyStolen_Review_Batch15_20261129.zip): 수정 CSV 2개, 원본 Localization 경로 유지. ZIP blob c7679d1e6ecb0ebfc00fd324fb759c3a776568f1, 418019 bytes. 파일별 원본 바이트 및 CRC32 일치 확인: Localization/pskb__3828913695.csv 210655 bytes CRC32 dea981cc; Localization/pskb__3828971731.csv 207058 bytes CRC32 ee791b8e.

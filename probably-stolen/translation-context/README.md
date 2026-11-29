@@ -63,6 +63,9 @@
 | PC Expansion v1.5.5 | 3829413447 | [PC Expansion](mods/PC_Expansion.md) |
 | Brewing Expansion v3.6.8.7 | 3829730904 | [Brewing Expansion](mods/Brewing_Expansion.md) |
 
+| 기업 확장 v1.3.4 | CorpPresence / 3828913695 | [CorpPresence](mods/CorpPresence.md) |
+| 세력 평판 확장 v1.6.1 | faction_reputation_expansion / 3828971731 | [Faction Reputation Expansion](mods/Faction_Reputation_Expansion.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
