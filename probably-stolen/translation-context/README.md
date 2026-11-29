@@ -24,6 +24,11 @@
 
 | MyGO!!!!! Character Expansion | mygo_expansion_dev / 3836005870 | [MyGO](mods/MyGO.md) |
 
+| 셔터 이벤트 | 3829019153 | [Shutter Events](mods/Shutter_Events.md) |
+| 금속 주괴 냉장고 확장 | 3835275628 | [Fridge Ingot Upgrade](mods/Fridge_Ingot_Upgrade.md) |
+| 종자 보관함 | 3842724162 | [Seed Archive](mods/Seed_Archive.md) |
+| 자가학습 강화기 | 3828925546 | [Self Learning Reinforcer](mods/Self_Learning_Reinforcer.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
