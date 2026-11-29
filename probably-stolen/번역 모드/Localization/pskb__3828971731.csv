@@ -21,7 +21,7 @@ K|fre.size_85_reputation_bonuses_only_paid_on_depa_f9f4b970,<size=85%>평판 보
 K|fre.fre_side_file_write_failed_a_pending_copy_wa_14ce7645,[FRE] 보조 파일 저장 실패. 다음 불러오기에서 복구하도록 임시 사본을 저장했습니다. 원본 저장 파일에는 영향 없음: 
 K|fre.fre_side_file_is_protected_original_data_was_07d73c40,[FRE] 보조 파일이 보호 상태여서 원본 데이터를 덮어쓰지 않았습니다.
 K|fre.fre_side_file_serialization_failed_write_ski_a0155b1f,[FRE] 보조 파일 직렬화에 실패해 저장을 건너뜁니다: 
-K|fre.fre_side_file_cannot_be_persisted_native_mod_ebe5de6c,[FRE] 보조 파일을 저장할 수 없어 기본 게임의 모드 데이터를 유지합니다. 확장 데이터는 유실되지 않습니다.
+K|fre.fre_side_file_cannot_be_persisted_native_mod_ebe5de6c,[FRE] 보조 파일을 영구 저장할 수 없어 기본 게임 저장 파일의 modData 키를 삭제하지 않고 유지했습니다. 확장 데이터는 유실되지 않습니다.
 K|fre.fre_side_file_is_damaged_or_invalid_safe_mod_77487d2c,[FRE] 보조 파일 손상 또는 검증 실패. 보호 모드로 전환하고 원본 데이터를 유지했습니다.
 K|fre.fre_pending_side_file_write_failed_a5486006,[FRE] 보조 파일 임시 저장 실패: 
 K|fre.fre_pending_side_file_recovery_failed_d26d42c1,[FRE] 보조 파일 임시 사본 복구 실패: 
@@ -40,8 +40,8 @@ K|fre.fre_new_save_initialization_failed_safe_mode_4faf0b76,[FRE] 새 저장의 
 K|fre.fre_new_side_file_initialization_failed_fce1b16d,[FRE] 새 보조 파일 초기화 실패: 
 K|fre.fre_non_finite_reputation_in_new_character_s_e5785275,[FRE] 새 캐릭터의 저장된 평판이 유한수가 아닙니다. 보호 모드로 전환했습니다: 
 K|fre.fre_non_finite_reputation_in_legacy_save_saf_44d5ae6e,[FRE] 이전 저장의 평판이 유한수가 아닙니다. 보호 모드로 전환하고 원본 데이터를 유지했습니다: 
-K|fre.fre_this_legacy_save_still_contains_expansio_f215aaa5,"[FRE] 구버전 모드에서 저장한 파일로, 기본 게임 저장 파일에 확장 평판·단계 데이터가 남아 있습니다(이 모드가 없으면 기본 게임 화면에 200 및 확장 단계가 표시됩니다). 이번 불러오기에서 보조 파일로 이전했습니다. 이 모드를 적용한 상태에서 한 번 정상 저장(현재 위치 저장 또는 정산 저장)하면 기본 게임 파일에서 해당 데이터가 제거됩니다. 그 뒤 DLL을 삭제해야 기본 게임 화면이 완전히 복구됩니다."
-K|fre.fre_native_save_for_this_slot_is_missing_or_f8bc1cc7,[FRE] 이 슬롯의 기본 게임 저장 파일이 없거나 읽을 수 없습니다. 저장 파일의 동일성을 확인할 수 없어 미완료 예약·위탁 판매·납품 기록을 유지했습니다.
+K|fre.fre_this_legacy_save_still_contains_expansio_f215aaa5,"[FRE] 구버전 모드에서 저장한 파일로, 기본 게임 저장 파일에 확장 평판·단계 데이터가 남아 있습니다(이 모드가 없으면 기본 게임 화면에 200 및 확장 단계가 표시됩니다). 이번 불러오기에서 보조 파일로 이전했습니다. 이 모드를 적용한 상태에서 한 번 정상 저장(현재 위치 저장 또는 정산 저장)하면 기본 게임 파일에서 해당 데이터가 제거됩니다. 메뉴로 돌아가거나 종료하는 것만으로는 정리되지 않습니다. 그 뒤 DLL을 삭제해야 기본 게임 화면이 완전히 복구됩니다."
+K|fre.fre_native_save_for_this_slot_is_missing_or_f8bc1cc7,[FRE] 이 슬롯의 기본 게임 저장 파일을 읽을 수 없습니다(persistentDataPath/save_<槽>.es3 누락 또는 접근 불가). 이 모드 없이 다시 저장한 적이 있는지 확인할 수 없어 미완료 예약·위탁 판매·배송 대기 기록을 그대로 보존했으며 자동 복구하지 않습니다.
 K|fre.fre_side_file_could_not_be_persisted_actual_b515300c,[FRE] 이번에 보조 파일을 저장하지 못했습니다. 실제 평판은 메모리에 유지하고 다음 저장 시 재시도합니다.
 K|fre.fre_detected_55451150,[FRE] 발견한 항목: 
 K|fre.fre_a_different_character_occupies_this_slot_198f8caa,[FRE] 같은 슬롯에서 다른 캐릭터의 저장을 발견했습니다. 확장 상태를 새로 초기화하며 이전 보조 파일은 백업합니다. 이전 캐릭터의 진행도는 복원하지 않습니다.
