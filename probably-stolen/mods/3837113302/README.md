@@ -1,3 +1,8 @@
+# Snake Ranch 0.7.19.9 — 旧档繁殖修复 / Legacy breeding fix
+
+- 载入旧档时自动为仍缺少编号的自有活蛇补上原生编号。无法确认亲本的旧配对会释放预留，蛇可在下一次满足条件时重新配对。已成立的妊娠和已有蛇蛋保留。 / Loading an older save assigns native IDs to owned live snakes that lack them. Old pairings with unverifiable parents release their reservations so the snakes can pair again when eligible. Established pregnancies and existing eggs are preserved.
+- 新建赠礼蛇、拾荒蛇和其他直接创建的活蛇使用原生编号。 / Starter gifts, scavenged snakes and other directly created live snakes receive native IDs.
+
 # Snake Ranch 0.7.19.8 — 蛇骨酒基酒补全 / More snake-bone wine bases
 
 - 红啤酒、Nudka、阴光莓果酿均可整瓶加入发酵瓶，配恰好两根普通眼镜蛇骨，酿成劣质蛇骨酒。基础价 100 信用点，陈年每夜加 3。荧光莓果酿 T1–T5 继续使用原有配方。 / Brew low-quality snake-bone wine using one whole red beer, Nudka, or Gloomberry Wine and exactly two common cobra bones. It starts at 100 credits and gains 3 per night. Bloomberry Wine T1–T5 uses the existing recipes.
