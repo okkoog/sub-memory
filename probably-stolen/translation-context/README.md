@@ -81,6 +81,9 @@
 | Vanilla Overhaul - Velvet Quay Collective v0.6.4 | vanilla_overhaul_faction_velvet_quay / 3838215537 | [Vanilla Overhaul - Velvet Quay Collective](mods/Vanilla_Overhaul_Velvet_Quay_Collective.md) |
 | 물 확장 v1.2.0 | water_expansion / 3834513542 | [물 확장](mods/Water_Expanded.md) |
 
+| Vanilla Overhaul - Animals v0.6.7 | vanilla_overhaul_animals / 3838213526 | [Vanilla Overhaul - Animals](mods/Vanilla_Overhaul_Animals.md) |
+| 상층 구역 v0.9.31.6 | upper_levels / 3838944803 | [Upper Levels](mods/Upper_Levels.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.

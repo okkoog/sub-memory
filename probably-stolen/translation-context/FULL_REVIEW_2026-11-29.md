@@ -247,3 +247,15 @@ More Girls: 순수한 물과 깨끗한 물 구분, basic water 잠정 표기, �
 - 원문 키 전부 대응, 중복/누락/빈 번역(원문이 있는 경우)/변수·태그·리터럴 줄바꿈 불일치(중·영 대응 원문 기준)/미번역 한자 잔존 0. CSV 인용부호 및 K 레코드 2열 구조 정상. Gunsmith Expansion의 기존 보조 키 1개 보존, 검수량 제외. Storage의 구버전 통합판 안내 문구를 모듈형 원문으로 교체하고 원문 줄바꿈 복구. Velvet Quay의 공통 심부름 키는 Neighborhood/Bounties의 검수본과 동기화. 본 회차 범위는 파일 기반 문맥 및 기술 검수.
 - 번역 최종 커밋 834fa0fe2814a6fccc74455ec9352898049b57a6. 누적 완료 54종, 29,501/39,735개(74.24%), 잔여 10,234개. 누적 기존 수정 3,133건, 신규 누락 19건(총 변경 3,152건).
 - [17차 ZIP](../deliveries/ProbablyStolen_Review_Batch17_20261129.zip): 수정 CSV 8개, Localization 경로 유지. ZIP blob 73fe878b0e17af2c60976c8d486422f6d23aca8b, 333879 bytes. 파일별 CRC32: Localization/pskb__3832077837.csv 80830 bytes CRC32 c533a4a1; Localization/pskb__3834071305.csv 47288 bytes CRC32 74238520; Localization/pskb__3834619049.csv 54477 bytes CRC32 364f4a7f; Localization/pskb__3834694965.csv 34854 bytes CRC32 9f5c8fe7; Localization/pskb__3834908067.csv 29586 bytes CRC32 52cba9c6; Localization/pskb__3838215296.csv 32325 bytes CRC32 0ce8a417; Localization/pskb__3838215537.csv 33860 bytes CRC32 534145f3; Localization/pskb__3834513542.csv 19501 bytes CRC32 151e136f.
+
+## 18차 — 2개 모드 전체 검수 완료 (3,000개 초과 기준)
+
+| 모드 | 신규 검수 원문 키 | 기존 수정 | zh SHA | en SHA | 최종 한국어 SHA |
+|---|---:|---:|---|---|---|
+| Vanilla Overhaul - Animals v0.6.7 (3838213526) | 223 | 60 | a2410bcb821cce817d219abcba1782aacb595f66 | 4f6faa6c708add0986b56e51bc0f32cbe547de08 | 6fd10d80985de0fc6f09cb9ad6e806163c0eb51c |
+| 상층 구역 (Upper Levels) v0.9.31.6 (3838944803) | 4450 | 457 | 0481bc51a2cf5217f29c73bde73a55e2ba2bef72 | 9c385af83ae66f7b5ea5856a25064e8fd50d3dd6 | 608f34667a41d2a46082acbc14c424605f2413dd |
+
+- 신규 직접 문맥 검수 4,673키, 기존 번역 수정 517건, 신규/삭제 0. 이전 완료 범위 중복 산입 없음. 개별 모드 컨텍스트 [Animals](mods/Vanilla_Overhaul_Animals.md), [Upper Levels](mods/Upper_Levels.md). 중문 전체와 한국어 대조, 필요한 영어 교차 확인. 동물 형질·교배·양식, 상층 구역 스토리와 상점 운영·원정·용병·특성·제작 안내 검수.
+- 최종 저장 재열람 결과 원문 키 누락, 한국어 중복, 원문 대비 빈 번역, 치환 변수·태그·리터럴 줄바꿈 불일치(대응 중·영 원문 기준), 미번역 한자 잔존 모두 0. 상층 구역의 양 원문 공란 9키 보존, CSV K 레코드 2열 인용부호 정상. 메타데이터 M/W 보존. 시작 커밋 e0cc052a688488f6d9ea67f36bfc488dae8108ab 대비 키 값 비교로 수정량 확정.
+- 번역 최종 커밋 afbea8e4ae98dc844dd1fef938dcea96140e962f. 누적 완료 56종, 34,174/39,735개(86.00%), 잔여 5,561개. 누적 기존 수정 3,650건, 누락 보완 19건(총 변경 3,669건).
+- [18차 ZIP](../deliveries/ProbablyStolen_Review_Batch18_20261129.zip): 변경 CSV 2개, Localization 경로 유지. ZIP blob 8fbeff079f5ab0f08c7e24f43e1783b8d70e3221, 471109 bytes. ZIP 생성 시 각 엔트리의 원본 바이트 및 CRC32 검증: Localization/pskb__3838213526.csv 19543 bytes CRC32 ede14809; Localization/pskb__3838944803.csv 451260 bytes CRC32 30c8e821.
