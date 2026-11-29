@@ -181,5 +181,21 @@ More Girls: 순수한 물과 깨끗한 물 구분, basic water 잠정 표기, �
 - 번역 커밋 1feea19dcf1f832980f3b685bfdbbf5b305278f9, 헤더 갱신 b43ca76322d29c251b8fad78024ee7d674364961. 누적 완료 31종, 16,840/39,735개(42.38%), 잔여 22,895개. 누적 변경 1,857건(누락 19, 기존 수정 1,838). 수정 CSV 1개를 원래 Localization 경로로 ZIP 제공.
 
 
-## 14차 — 진행 중 (최소 검수량 미달)
-- [14차 진행 기록](FULL_REVIEW_BATCH14_WIP_20261129.md): 미완료 회차. 6종 268키 직접 대조, 신규/삭제 0, 64키 수정 + 기존 완료 모드 공유 키 11키 수정. 번역 및 체크포인트 저장 완료. 기존 완료 회차의 집계는 유지하며 14차를 이어서 3,000개 초과 및 진행 모드 전체 완료 후 한꺼번에 집계·ZIP 전달한다. 이미 검수한 268개는 중복 검수량으로 집계하지 않는다.
+## 14차 — 8개 모드 원문 전체 검수 완료 (3,000개 초과 기준)
+
+| 모드 | 신규 검수 원문 키 | 기존 수정 | zh SHA | en SHA | 최종 한국어 SHA |
+|---|---:|---:|---|---|---|
+| Reputation Pop v1.1.0 (3829053332) | 1 | 0 | af0bdd898ff67998871d2bbd715d32057f4df89d | 2bd0334aad572009f4a255463c8e56b48fb74793 | d9eadfbec0eeb89729dd32ff3d7aa01d70c0632c |
+| Vanilla Overhaul - Farming v0.6.3 (3838213447) | 86 | 16 | b4e9004c86b31640e354d2f338ea46f99e516f81 | 110fa3c9762700683ba5bf9ba0ded908f50fc6e8 | a32e59753462de3fb7998e460db389aba15bf451 |
+| Vanilla Overhaul - Trading v0.6.6 (3838215260) | 100 | 29 | 3c40bf01a02a3bbbdee31ea9698b2b455071fd73 | b0cd824f77e7953f1d5d6f148d2ddeb83a6f504d | 0245d35799788690cae08b558d154eb5b7e588b3 |
+| Vanilla Overhaul - Neighborhood v0.6.5 (3838215373) | 44 | 11 | 8ad669f820fbede345f26b445075dbafb07df691 | 36c314a2d78eb27a854c4c84f72fdacea0a2526a | 021ffb46cef3df0aa5533bbe79fe4613cf7bfb88 |
+| Pen Integrated Chip v0.7.0 (3838216859) | 26 | 4 | abbb56be4008bd8294fe8c723a6166507917ea4f | bcf17ac34722318b5a6ae96e4f0376fecddfd556 | 11dd209b477dff980a5b611998630206c367124d |
+| Pen Request UI v1.1.1 (3843488628) | 11 | 4 | 8e8d2bedeae95cdeca620db5979435261f29c52b | 7f872d3ff16978ca7b856c805e585a9e83e9ca45 | e91f3c7957cd41a5760799a21f34edd8f58f64b3 |
+| PC Expansion v1.5.5 (3829413447) | 2068 | 150 | 735c60e1ef791d16fde7259cafd83b7a8c58854b | e5b8315b7f15fca0d223a4d459c7b100915ad546 | 37b8c116763ccdef66d9692101dc8beb9ffdd0a4 |
+| Brewing Expansion v3.6.8.7 (3829730904) | 788 | 81 | 4b3df30b77fdaedaeb38b2da8a5174e343b4ddd8 | 900b19c99935b3a3498d81f50615cf892d6d7530 | c9c6d1e28db4574669c08b1650955d6275027039 |
+
+- 신규 검수 3,124키(앞선 체크포인트 268 + PC Expansion 2,068 + Brewing Expansion 788), 신규/삭제 0, 신규 검수 모드의 기존 번역 295건 수정. 기존 완료 Drinks 7키 및 Bounties 4키 동기화 포함 총 수정 306건. 이전 회차 완료 범위는 검수량에 중복 산입하지 않음.
+- 전체 현재 원문 키 3,124/3,124, 중복/누락/빈 번역/치환 변수·태그·줄바꿈 불일치(중·영 대응 원문 기준)/미번역 한자 잔존 0. CSV 파싱 정상. PC Expansion의 원문 외 기존 보조 55키는 보존(검수량 제외, 런타임 호출 미확인). PC/Brewing의 최종 저장 파일에서 비-K행 보존 확인. Pen Request UI의 헤더 버전 갱신은 예외.
+- PC Expansion 및 Brewing Expansion 전체 범위의 변경 건수는 작업 시작 이전 파일과 최종 파일의 키-값 직접 비교로 확정. 두 모드의 상세 문맥 기준은 각각 [PC Expansion](mods/PC_Expansion.md), [Brewing Expansion](mods/Brewing_Expansion.md). 나머지 6종과 공유 키 근거는 [체크포인트](FULL_REVIEW_BATCH14_WIP_20261129.md) 및 개별 모드 문서 참조.
+- 번역 최종 커밋 e8291ed5ed5dd934262d2b6b79df14af7754e7d4. 누적 완료 39종, 19,964/39,735개(50.24%), 잔여 19,771개. 누적 수정 2,144건, 신규 누락 보완 19건(총 변경 2,163건).
+- 변경 CSV 9개를 원래 Localization 경로로 저장한 [14차 ZIP](../deliveries/ProbablyStolen_Review_Batch14_20261129.zip), ZIP 내 원본 바이트·CRC32 일치 확인. 변경 없는 Reputation Pop은 제외. ZIP blob 2c323e153f3faa8a693f90c09453e3e5c1df237e, 649,297 bytes.

@@ -54,6 +54,15 @@
 
 | Go Fishing | ps-fishing-gameplay / 3829110153 | [Go Fishing](mods/Go_Fishing.md) |
 
+| Reputation Pop v1.1.0 | 3829053332 | [Reputation Pop](mods/Reputation_Pop.md) |
+| Vanilla Overhaul - Farming v0.6.3 | 3838213447 | [Vanilla Overhaul Farming](mods/Vanilla_Overhaul_Farming.md) |
+| Vanilla Overhaul - Trading v0.6.6 | 3838215260 | [Vanilla Overhaul Trading](mods/Vanilla_Overhaul_Trading.md) |
+| Vanilla Overhaul - Neighborhood v0.6.5 | 3838215373 | [Vanilla Overhaul Neighborhood](mods/Vanilla_Overhaul_Neighborhood.md) |
+| Pen Integrated Chip v0.7.0 | 3838216859 | [Pen Integrated Chip](mods/Pen_Integrated_Chip.md) |
+| Pen Request UI v1.1.1 | 3843488628 | [Pen Request UI](mods/Pen_Request_UI.md) |
+| PC Expansion v1.5.5 | 3829413447 | [PC Expansion](mods/PC_Expansion.md) |
+| Brewing Expansion v3.6.8.7 | 3829730904 | [Brewing Expansion](mods/Brewing_Expansion.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
