@@ -212,3 +212,19 @@ More Girls: 순수한 물과 깨끗한 물 구분, basic water 잠정 표기, �
 - 최종 키 집합, 중복, 빈 번역, CSV 구조, 변수·태그·줄바꿈을 원문 기준으로 검증. {短缺}, {类别}, <槽>는 원문 치환 및 경로 표기로 보존. 15차 시작본 대비 기존 수정 286개, Faction Reputation 버전 주석 1줄 갱신.
 - 번역 최종 커밋 1032410e84c6c29127fb74250c342bbfa92856a5. 누적 41종, 23,307/39,735개(58.66%), 잔여 16,428개. 누적 기존 수정 2,430건, 신규 누락 19건(총 변경 2,449건).
 - [15차 ZIP](../deliveries/ProbablyStolen_Review_Batch15_20261129.zip): 수정 CSV 2개, 원본 Localization 경로 유지. ZIP blob c7679d1e6ecb0ebfc00fd324fb759c3a776568f1, 418019 bytes. 파일별 원본 바이트 및 CRC32 일치 확인: Localization/pskb__3828913695.csv 210655 bytes CRC32 dea981cc; Localization/pskb__3828971731.csv 207058 bytes CRC32 ee791b8e.
+
+
+## 16차 — 5개 모드 전체 검수 완료 (3,000개 초과 기준)
+
+| 모드 | 신규 검수 원문 키 | 기존 수정 | zh SHA | en SHA | 최종 한국어 SHA |
+|---|---:|---:|---|---|---|
+| 기계핵 프로토콜: 개조체 승천 v1.0.12 (3831045337) | 980 | 137 | 894d2eeb665c0e383feede48651051f9f02edc2e | 656557bd0b9dd13daec8456b14cb8e54b0c4aecf | e52241bb70c8d358c456b5199b0010baf6039b87 |
+| 장치 업그레이드 추가 v1.9.111 (3831439549) | 738 | 63 | d2292884147265ec7dcd14c61c3787a07084b6c3 | 5dbbff39cf262a2a9b8f669f637e0e08a1365dbe | a94495a93c999c41635bec4ba4d14f2f1f15a490 |
+| 잿불 프로토콜 v2.1.10 (3829381036) | 590 | 60 | 577bb5e27493f0e66ecafbaf994f21eab2e7314d | c63922213f920dfd547e34d96df52150fa8aaadb | 252d5b7024f6de4afcc385438e94b9b621310cbb |
+| 야간 경매 v2.1.11 (3829429358) | 622 | 47 | 25b20cc35151dcaa40be97e3bcfd0358e3049211 | 23caee0ecf5af6a3bd6fb2eccaadadd8dfb886c4 | db47c0a618cc4f6a840aa8393571cfc54cb55677 |
+| Pen 편의 기능 개선 v1.2.1 (3829957165) | 145 | 21 | bed326bb723fcf1fc958167df92b771c08cac270 | 5e1fc4499ab38bbb02e0704809bd9227f3aa6112 | 68381c97b6126aac7b41033be91b4f6d2b724750 |
+
+- 신규 직접 문맥 검수 3,075키, 기존 수정 328개, 신규/삭제 0. 이전 회차 완료 범위 중복 산입 없음. 모드별 용어/조건/분기 근거는 개별 문서 참조.
+- 원문 키 3,075/3,075, 한국어 중복·누락·빈 번역·변수/태그/줄바꿈 불일치(대응 중·영 원문 기준)·미번역 한자 잔존 0. CSV 파싱 완료. Mechcore/More Device Upgrades의 원문 외 기존 보조 키 각 2개 총 4개 보존, 검수량 제외. MDU 중국어 원문 자체의 mat_filter 중복 1건(过滤器/滤水器)은 고유 키 한 건으로 산입. MDU의 가치 증가율 +300%/+200%는 상이한 원문을 임의로 통일하지 않았다. MDU 버전 헤더 1줄 변경.
+- 번역 최종 커밋 c8d8efc3aac7e3f6cb4228f2ac000c506d1d61b3. 누적 완료 46종, 26,382/39,735개(66.39%), 잔여 13,353개. 누적 기존 수정 2,758건, 신규 누락 19건(총 변경 2,777건).
+- [16차 ZIP](../deliveries/ProbablyStolen_Review_Batch16_20261129.zip): 변경 CSV 5개, Localization 경로 유지. ZIP blob 19577c7b578a2a8b6a0fba86abc54c24ee173df1, 335373 bytes. 파일별 원본 바이트 및 CRC32 기준: Localization/pskb__3831045337.csv 135919 bytes CRC32 4a3c7f4c; Localization/pskb__3831439549.csv 74830 bytes CRC32 2fe8a47b; Localization/pskb__3829381036.csv 60570 bytes CRC32 59d42b12; Localization/pskb__3829429358.csv 47112 bytes CRC32 ce7358bf; Localization/pskb__3829957165.csv 16210 bytes CRC32 b2e14319.

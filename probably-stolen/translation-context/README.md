@@ -66,6 +66,12 @@
 | 기업 확장 v1.3.4 | CorpPresence / 3828913695 | [CorpPresence](mods/CorpPresence.md) |
 | 세력 평판 확장 v1.6.1 | faction_reputation_expansion / 3828971731 | [Faction Reputation Expansion](mods/Faction_Reputation_Expansion.md) |
 
+| 기계핵 프로토콜: 개조체 승천 v1.0.12 | nicokobo.mechcore_protocol / 3831045337 | [기계핵 프로토콜: 개조체 승천](mods/Mechcore_Protocol.md) |
+| 장치 업그레이드 추가 v1.9.111 | more_device_upgrades / 3831439549 | [장치 업그레이드 추가](mods/More_Device_Upgrades.md) |
+| 잿불 프로토콜 v2.1.10 | echo_protocol / 3829381036 | [잿불 프로토콜](mods/Ember_Protocol.md) |
+| 야간 경매 v2.1.11 | xiaowo_night_auction / 3829429358 | [야간 경매](mods/Night_Auction.md) |
+| Pen 편의 기능 개선 v1.2.1 | Pen_mod_QoL_Tweaks / 3829957165 | [Pen 편의 기능 개선](mods/Pen_QoL_Tweaks.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
