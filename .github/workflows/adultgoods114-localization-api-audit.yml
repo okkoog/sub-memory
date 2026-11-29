@@ -1,0 +1,40 @@
+name: Adult Goods localization API timing audit
+on:
+  push:
+    paths: ['.github/workflows/adultgoods114-localization-api-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            probably-stolen/Managed/Assembly-CSharp.dll
+          sparse-checkout-cone-mode: false
+      - shell: bash
+        run: |
+          set -euo pipefail
+          dotnet new console --framework net8.0 -o /tmp/agapi
+          dotnet add /tmp/agapi/agapi.csproj package dnlib --version 4.5.0
+          cat >/tmp/agapi/Program.cs <<'CS'
+          using dnlib.DotNet;
+          using dnlib.DotNet.Emit;
+          using var g=ModuleDefMD.Load(args[0]);
+          foreach(var t in g.GetTypes()){
+            var config=t.Name.ToString().Contains("ConfigEntry")||t.Name=="ModConfig";
+            if(config){
+              Console.WriteLine("TYPE "+t.FullName);
+              foreach(var f in t.Fields)Console.WriteLine("FIELD "+f.FullName+" "+f.Attributes);
+              foreach(var p in t.Properties)Console.WriteLine("PROPERTY "+p.FullName);
+            }
+            foreach(var m in t.Methods.Where(m=>m.HasBody)){
+              bool show=t.Name=="ModHelper"&&m.Name=="GetLocalized" || config&&m.Name=="Define" || m.Body.Instructions.Any(i=>i.Operand is IMethod x&&(x.Name=="Invoke"&&x.DeclaringType.FullName.Contains("ModManifest")||x.Name=="Init"&&x.DeclaringType.FullName.Contains("Mod")||x.Name.ToString().Contains("OnModAssetsLoaded")));
+              if(!show)continue;
+              Console.WriteLine("METHOD "+m.FullName);
+              foreach(var i in m.Body.Instructions)Console.WriteLine(i.ToString());
+            }
+          }
+          CS
+          dotnet run --project /tmp/agapi/agapi.csproj -- probably-stolen/Managed/Assembly-CSharp.dll
