@@ -38,4 +38,5 @@
 - portrait: 등 리소스 키는 식별자이므로 한국어로 번역하지 않는다. 원문 CSV에 없는 보조 키는 실제 필요성을 확인하고 분리한다.
 - Books/more_girls_guide_book.json 및 more_girls_guide_book_en.json은 All Girls 호환 모드(3839921110) 범위. 일반 pskb 번역과 분리. 중국어판/영어판의 페이지 수 및 텍스트 요소 배치가 다르므로 단순 행 번호 대조 금지.
 - 기존 번역에 원문 행동 묘사가 빠진 사례가 있었음(dialog_milk_girl_1~3, 2026-11-29 수정). 동일 원문이라는 이유만으로 이전 번역을 검수 완료로 간주하지 않는다.
-- 여검객/여협객 등 동일 인물 표기 차이는 이후 번역 검수 시 원문과 기존 호출 문맥을 대조하여 확정한다.
+- 女侠客 / Wandering Swordswoman의 NPC 표시명은 떠돌이 여검객(name_knight)으로 통일한다. service_knight_butcher도 같은 인물로 2026-11-29 수정. 일반 협객의 지칭까지 강제 변경하지 않는다.
+- 纯水 / pure water는 '순수한 물', 일반 clean water는 '깨끗한 물'로 구별한다. 基础水 / basic water는 '일반 물'로 잠정 번역했으며 실제 게임 공식 아이템명 확인 필요.
