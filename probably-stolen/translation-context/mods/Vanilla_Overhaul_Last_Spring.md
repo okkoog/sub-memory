@@ -1,5 +1,8 @@
 # Vanilla Overhaul - Order of the Last Spring v0.6.5
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 1키 변경; 최종 한국어 blob `8afd509b4b300ca458b2e65af3a4a2785326f343`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - Workshop ID: 3838215696. 2026-11-29 20차 원문 CSV 검수.
 - 주 원문 SHA: `e1bca2ca55f4e115a120dc13787ae9eba23885ff`; 영어 원문 SHA: `e9980a72694280de011217d9418a6d45e140edc4`; 최종 한국어 SHA: `cd5880c919769060aa8c231d0b678d5ac2e2479a`.
 - 원문 121개 전체 대조, 기존 수정 20개, 신규/삭제 0. 기존 보조 키는 유지.

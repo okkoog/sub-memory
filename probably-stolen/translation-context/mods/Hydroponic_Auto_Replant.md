@@ -1,5 +1,8 @@
 # Hydroponic Auto Replant v0.2.0
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 2키 변경; 최종 한국어 blob `8df03aa8c1e8a70eec70dd6d7a2239848a8bf688`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - Workshop ID: 3831429588. 2026-11-29 20차 원문 CSV 검수.
 - 주 원문 SHA: `8d4679d90eb556ddad58def4f38ff6fb914f1e8c`; 영어 원문 SHA: `361ada51c00ad5aa53f956d3486c3010e2161dca`; 최종 한국어 SHA: `ab4260aca489f82f5d943239afc384ed7f5a7e17`.
 - 원문 2개 전체 대조, 기존 수정 1개, 신규/삭제 0. 기존 보조 키는 유지.

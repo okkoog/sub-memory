@@ -1,5 +1,8 @@
 # 기업 확장 (CorpPresence) v1.3.4
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 101키 변경; 최종 한국어 blob `918783f75abe54cf033e952c1a66e4f9c6d1f7c8`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - 워크샵 ID: 3828913695. 내부 ID: CorpPresence.
 - 원문: en.csv 1,686키 (중문 없음), 필요 시 fr/ru 교차 확인.
 - 번역 기준: 기업 담당자 도린, 이사 랭던, 마일로, 로젠, 셀린, 멘토, 오딘, 자캐오 손. Joint District Administration은 연합 구역 관리국으로 통일.

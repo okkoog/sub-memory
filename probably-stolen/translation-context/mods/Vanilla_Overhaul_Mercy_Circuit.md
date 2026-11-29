@@ -1,5 +1,8 @@
 # Vanilla Overhaul - Mercy Circuit v0.6.5
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 1키 변경; 최종 한국어 blob `fa4f4da9be5af4e6b25002dd29ffe983054a86c4`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - Workshop ID: 3838215789. 2026-11-29 20차 원문 CSV 검수.
 - 주 원문 SHA: `f814b72fc4a9259baea3a472d751abf1ace7969c`; 영어 원문 SHA: `cbd911f481f530d7cc0a11f8ea3a8f8ed724beae`; 최종 한국어 SHA: `d6254765e85606d8c3cee098dd37975f4d1e2809`.
 - 원문 121개 전체 대조, 기존 수정 19개, 신규/삭제 0. 기존 보조 키는 유지.

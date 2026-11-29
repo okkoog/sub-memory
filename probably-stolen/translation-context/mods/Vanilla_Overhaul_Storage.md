@@ -1,5 +1,8 @@
 # Vanilla Overhaul - Storage
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 4키 변경; 최종 한국어 blob `b63b776c9910b5ec05c33685ded9ed46935018a4`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - 내부 ID: `vanilla_overhaul_storage`
 - 워크샵 ID: 3838215296
 - 검수 원문 버전: 0.6.5 (2026-11-29, 17차)

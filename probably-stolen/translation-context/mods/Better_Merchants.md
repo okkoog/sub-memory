@@ -1,5 +1,8 @@
 # Better Merchants v2.0.4
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 3키 변경; 최종 한국어 blob `5733e5d007ad04aacee56f19cd5b1739c9c48881`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - Workshop ID: 3834518042. 2026-11-29 20차 원문 CSV 검수.
 - 주 원문 SHA: `caddb17e2e855a4ef491856470af0e1d6b23ce5d`; 영어 원문 SHA: `1032e1711cb95634e809c3f71e3abe897dd767cb`; 최종 한국어 SHA: `d5168b797a8e7a9a2a893c48a7ebe26333a15249`.
 - 원문 209개 전체 대조, 기존 수정 21개, 신규/삭제 0. 기존 보조 키는 유지.

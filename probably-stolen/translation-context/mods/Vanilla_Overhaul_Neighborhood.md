@@ -1,5 +1,8 @@
 # Vanilla Overhaul - Neighborhood v0.6.5
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 1키 변경; 최종 한국어 blob `393d4535fdd00bebae4acdcccc40ddef5bdd76eb`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - 워크샵 ID: 3838215373
 - 검수일: 2026-11-29, 14차 직접 검수 44키 / 기존 번역 수정 11건.
 - 원문: mods/3838215373/Localization/zh.csv 및 en.csv(대응하는 키 교차 확인).

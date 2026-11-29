@@ -1,6 +1,9 @@
 # Probably Translated — 번역 컨텍스트 인벤토리
 
-이 문서는 한국어팩 번역 작업의 시작점이다. 기준 시점: 2026-11-29, 한국어 번역 데이터 v0.9.34. 런타임에 읽는 파일이 아니라 번역 작업자가 참조하는 자료다.
+이 문서는 한국어팩 번역 작업의 시작점이다. 기준 시점: 2026-11-30. 런타임에 읽는 파일이 아니라 번역 작업자가 참조하는 자료다.
+
+## 최신 본편 용어 기준
+Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_hardcoded.tsv`를 우선 적용한다. [공통 용어집](GLOSSARY.md)의 2026-11-30 변경표 및 [전환 기록](TERMINOLOGY_MIGRATION_2026-11-30.md)을 참조한다. 아래 모드별 문서의 과거 표기·검수 기록은 역사적 기록이며 최신 공통 용어를 덮어쓸 수 없다.
 
 ## 매 작업 시작 절차 (필수)
 
@@ -67,7 +70,7 @@
 | 기업 확장 v1.3.4 | CorpPresence / 3828913695 | [CorpPresence](mods/CorpPresence.md) |
 | 세력 평판 확장 v1.6.1 | faction_reputation_expansion / 3828971731 | [Faction Reputation Expansion](mods/Faction_Reputation_Expansion.md) |
 
-| 기계핵 프로토콜: 개조체 승천 v1.0.12 | nicokobo.mechcore_protocol / 3831045337 | [기계핵 프로토콜: 개조체 승천](mods/Mechcore_Protocol.md) |
+| 기계핵 프로토콜: 오그 승천 v1.0.12 | nicokobo.mechcore_protocol / 3831045337 | [기계핵 프로토콜: 오그 승천](mods/Mechcore_Protocol.md) |
 | 장치 업그레이드 추가 v1.9.111 | more_device_upgrades / 3831439549 | [장치 업그레이드 추가](mods/More_Device_Upgrades.md) |
 | 잿불 프로토콜 v2.1.10 | echo_protocol / 3829381036 | [잿불 프로토콜](mods/Ember_Protocol.md) |
 | 야간 경매 v2.1.11 | xiaowo_night_auction / 3829429358 | [야간 경매](mods/Night_Auction.md) |

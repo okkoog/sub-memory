@@ -1,5 +1,8 @@
 # MyGO!!!!! Character Expansion — MyGO 인물 확장
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 3키 변경; 최종 한국어 blob `6b60f0a9c1e8e6fcdf7340a5b692c933dd941fe6`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 워크샵 3836005870 / 내부 ID mygo_expansion_dev / 기준 0.6.12.
 원문: ../../mods/3836005870/Localization/{zh,en}.csv
 번역: ../../번역 모드/Localization/pskb__3836005870.csv

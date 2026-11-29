@@ -1,5 +1,8 @@
 # AI Emporium — AI 상점
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 124키 변경; 최종 한국어 blob `842bdd9fed4854773b6b4d68a69d54a96cb86bee`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 내부 ID ai.emporium / 워크샵 3832941698.
 원문 ../../mods/3832941698/Localization/{zh,en}.csv
 번역 ../../번역 모드/Localization/pskb__3832941698.csv

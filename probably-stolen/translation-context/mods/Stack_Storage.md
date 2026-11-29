@@ -1,5 +1,8 @@
 # Stack Storage — 스택 수납
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 6키 변경; 최종 한국어 blob `b679114e25542a7c13bcb832172876c3f3c4f69e`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 워크샵 3829085054 / 기준 v1.7.2.
 원문 ../../mods/3829085054/Localization/{zh,en}.csv
 번역 **../../번역 모드/Localization/ko.csv** (예외 형식, 일반 pskb 파일 아님).

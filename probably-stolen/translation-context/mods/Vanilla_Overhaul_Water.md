@@ -1,5 +1,8 @@
 # Vanilla Overhaul - Water v0.6.3
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 2키 변경; 최종 한국어 blob `4fced2c524cc420bbc951f6a30d17b676bc2c53e`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - Workshop ID: 3838213636. 2026-11-29 20차 원문 CSV 검수.
 - 주 원문 SHA: `e0482e137b79cfb3fe3679b6b50ad6438a524a9f`; 영어 원문 SHA: `6d97a948b5e5fbabeb3cc2bef17ca8e526cdf153`; 최종 한국어 SHA: `63a67cbe5df0173a51155f1dcb370bc220f6e229`.
 - 원문 87개 전체 대조, 기존 수정 23개, 신규/삭제 0. 기존 보조 키는 유지.

@@ -11,6 +11,8 @@ These instructions apply to work under `probably-stolen/` and to requests about 
 4. [Localization audit rules](probably-stolen/LOCALIZATION_AUDIT_RULES.md), subject to the current completion gate and latest explicit user instructions.
 5. The relevant mod-specific context linked from the inventory. If none exists, review the source and existing translation first and create a context file when working on that mod.
 
+**Current shared terminology (2026-11-30):** use the user-selected Korean Translation workshop 3828896687 v1.0.11 (`probably-stolen/mods/3828896687/Data/ko.tsv`, `ko_hardcoded.tsv`) and the current glossary migration table. Historical mod context terminology does not override it. Preserve distinct mod-specific objects and general descriptions.
+
 Do not rely solely on conversation memory, earlier assistant output, or existing translated values. Always check the current repository sources. For a chat agent accessing GitHub via a connector rather than a checked-out repository, explicitly fetch this AGENTS.md and the linked documents before translation.
 
 The user requires direct reading of each source string and context-sensitive translation. No bulk automatic translation. Automated file comparison, key extraction and format validation are allowed. Preserve identifiers, placeholders, formatting and numeric meaning. Distinguish verified information from assumptions and do not claim in-game testing unless performed.

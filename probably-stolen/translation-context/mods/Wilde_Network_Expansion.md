@@ -1,5 +1,8 @@
 # Wilde Network Expansion v1.4.22
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 19키 변경; 최종 한국어 blob `be4f194489211e82e9bf6a07e2bd94d0e86c8a47`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - Workshop ID: 3834776998. 2026-11-29 20차 원문 CSV 검수.
 - 주 원문 SHA: `d64b797764d34ecd3198b47bc72f675193bd4a88`; 영어 원문 SHA: `3c494bafd24c221bd4d0023632caf0719cbb2eb4`; 최종 한국어 SHA: `bf60e115f30bc99cff7f93b26986741ca2e34cbb`.
 - 원문 167개 전체 대조, 기존 수정 24개, 신규/삭제 0. 기존 보조 키는 유지.

@@ -1,5 +1,8 @@
 # SarronaTheDragon — 세로나 진귀품 거래
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 12키 변경; 최종 한국어 blob `06903fe6a5872a21eb7295a05bec6f85b7eddca1`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - 원본: local-mods/TentacleMod/[SRW-STM]SarronaTheDragon, v0.9.16, 내부 ID `sarrona_the_dragon` (Nexus, 워크샵 ID 없음).
 - 통합팩: `번역 모드/Localization/pskb__sarrona_the_dragon.csv`; M|sarrona_the_dragon 및 K|키 방식. 원본 DLL/JSON을 수정하지 않는다.
 - 2026-11-29: 현행 통합팩 DLL의 Build/Apply가 내부 ID 별칭 및 ko/ko-KR의 Localization 등록을 사용하며, 원본 ModEntry.Text는 sarrona_the_dragon을 지정하여 GetLocalized를 호출하는 것을 IL에서 확인. Books의 loc는 동일 모드의 키를 참조한다.

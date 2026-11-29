@@ -1,5 +1,8 @@
 # Vanilla Overhaul - Food
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 8키 변경; 최종 한국어 blob `e9037e57a07a3f8cbdf13a89a5bfffe5521c035c`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 워크샵 3838213378, v0.6.3.
 원문 ../../mods/3838213378/Localization/{zh,en}.csv
 번역 ../../번역 모드/Localization/pskb__3838213378.csv

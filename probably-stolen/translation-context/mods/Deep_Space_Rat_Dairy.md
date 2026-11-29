@@ -1,5 +1,8 @@
 # 쥐 우유·치즈 확장 (Deep Space Rat Dairy) v1.3.0
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 5키 변경; 최종 한국어 blob `e9acec4f3743defd4ca489bb7083dc446051af3b`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 워크샵 ID 3834778779 / 내부 ID rat_milk_cheese.
 원문 ../../mods/3834778779/Localization/{en,zh}.csv.
 번역 ../../번역 모드/Localization/pskb__3834778779.csv.

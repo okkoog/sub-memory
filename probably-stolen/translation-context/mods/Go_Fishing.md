@@ -1,5 +1,8 @@
 # Go Fishing (3829110153)
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 46키 변경; 최종 한국어 blob `6e4833948a8e79b41a9d5bf41daaed1ebbda372c`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - 내부 ID: ps-fishing-gameplay. 원문 v2.6.1, 모드 자체 한국어 파일 없음. 번역 파일: `Localization/pskb__3829110153.csv`.
 - 2026-11-29 검수: 전체 3,937개 키 직접 중문 대조, 필요한 영문 교차 확인, 289개 기존 수정. [검수 기록](../GO_FISHING_FULL_REVIEW_WIP_20261129.json).
 - 원문 SHA: zh e4526ff4720e962ab88344b498ce3260e0cf20f0, en a6d639d909e6ba3288c98a9639ffb42e15de08c2; 최종 한국어 3004aaa8b6fb308faa80a55aa6404131e8f68bc3.

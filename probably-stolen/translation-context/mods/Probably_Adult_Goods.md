@@ -1,5 +1,8 @@
 # Probably Adult Goods — 아마도 성인용품
 
+> **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 1키 변경; 최종 한국어 blob `942293b13b02f2a3ad8ff8b33d9fdad00d5fe132`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
+
+
 - 원본: `local-mods/TentacleMod/Probably Adult Goods 1532 v1.1.4`, Nexus 1532, 내부 ID `probably_adult_goods`. 이전 Workshop ID 3842259965와 동일한 내부 ID이므로 동시에 활성화하지 않는다.
 - 1.1.1과 1.1.4 원본의 en/zh 내장 CSV는 바이트 단위 동일(각 181키). 1.1.4 수정본은 기존 181개 한국어 값을 이관하고 표시용 신규 키 15개를 추가한다. 총 196키. 기존 값의 전면 재번역/의미 재검수 작업이 아니라 통합팩 이관이다.
 - 통합팩: `번역 모드/Localization/pskb__probably_adult_goods.csv`, M|probably_adult_goods 및 K|키 규격. 모드 자체에 한국어 CSV 또는 한국어 내장 리소스를 넣지 않는다.
