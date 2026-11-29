@@ -108,6 +108,8 @@
 | Hydroponic Auto Replant v0.2.0 | 3831429588 | [Hydroponic Auto Replant v0.2.0](mods/Hydroponic_Auto_Replant.md) |
 | Composter v1.0.2 | 3844184685 | [Composter v1.0.2](mods/Composter.md) |
 
+| SarronaTheDragon v0.9.16 | sarrona_the_dragon / 로컬(Nexus) | [SarronaTheDragon](mods/SarronaTheDragon.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
