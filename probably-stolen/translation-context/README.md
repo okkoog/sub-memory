@@ -29,6 +29,12 @@
 | 종자 보관함 | 3842724162 | [Seed Archive](mods/Seed_Archive.md) |
 | 자가학습 강화기 | 3828925546 | [Self Learning Reinforcer](mods/Self_Learning_Reinforcer.md) |
 
+| 실험용 피펫 | 3829409725 | [Pipette](mods/Pipette.md) |
+| 폐품 수집 도구 업그레이드 | 3829922293 | [Scavenging Tool Upgrades](mods/Scavenging_Tool_Upgrades.md) |
+| 물품 상세 정보 개선 | 3830180473 | [Better Item Tooltips](mods/Better_Item_Tooltips.md) |
+| 쥐 정보 표시 개선 | 3835385518 | [Rat Lens](mods/Rat_Lens.md) |
+| 보관 구역 외형 변경 | 3837983447 | [Storage Bay Appearance](mods/Storage_Bay_Appearance.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
