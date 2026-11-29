@@ -48,6 +48,10 @@
 | Vanilla Overhaul - Food | 3838213378 | [Vanilla Overhaul Food](mods/Vanilla_Overhaul_Food.md) |
 | 가브리엘 작업장 | 3830758908 | [Gabrielle Workshop](mods/Gabrielle_Workshop.md) |
 
+| Vanilla Overhaul - Bounties | 3838215414 | [Bounties](mods/Vanilla_Overhaul_Bounties.md) |
+| 담배 확장 | 3832840208 | [Tobacco Expansion](mods/Tobacco_Expansion.md) |
+| 낚시 요리 확장 | 3830031787 | [Fishing Cuisine Expansion](mods/Fishing_Cuisine_Expansion.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
