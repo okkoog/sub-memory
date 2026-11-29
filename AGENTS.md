@@ -8,13 +8,16 @@ These instructions apply to work under `probably-stolen/` and to requests about 
 1. [Translation context inventory](probably-stolen/translation-context/README.md)
 2. [Common translation rules](probably-stolen/translation-context/COMMON_RULES.md)
 3. [Shared terminology glossary](probably-stolen/translation-context/GLOSSARY.md)
-4. The relevant mode-specific context linked from the inventory. If none exists, review the source and existing translation first and create a context file when working on that mod.
+4. [Localization audit rules](probably-stolen/LOCALIZATION_AUDIT_RULES.md), subject to the current completion gate and latest explicit user instructions.
+5. The relevant mod-specific context linked from the inventory. If none exists, review the source and existing translation first and create a context file when working on that mod.
 
 Do not rely solely on conversation memory, earlier assistant output, or existing translated values. Always check the current repository sources. For a chat agent accessing GitHub via a connector rather than a checked-out repository, explicitly fetch this AGENTS.md and the linked documents before translation.
 
 The user requires direct reading of each source string and context-sensitive translation. No bulk automatic translation. Automated file comparison, key extraction and format validation are allowed. Preserve identifiers, placeholders, formatting and numeric meaning. Distinguish verified information from assumptions and do not claim in-game testing unless performed.
 
 Use `probably-stolen/mods/` as source mirror and `probably-stolen/번역 모드/Localization/` as translation destination unless the user specifies otherwise. Stack Storage uses `ko.csv` in the translation mod. JSON guidebooks for All Girls and More Girls belong to the separate compatibility mod, not the ordinary translation pack. Respect support exclusions in the inventory.
+
+**Mandatory completion gate:** Follow the Common Rules' final acceptance checklist before marking any mod complete or delivering its CSV. Shared glossary terms are binding for the same referent; existing translations and historical mod-specific aliases cannot override them. Resolve all detected translation-standard violations in the same work cycle. Record the final source/target identifiers, reviewed ranges, actual evidence, and justified non-matches; do not label unfinished work complete. The minimum deliverable unit is one fully reviewed mod; internal batches are not final deliverables. A future QA pass is not a substitute for completing the current one.
 
 At the end of a translation task, record newly established terminology, character voice, context and technical exceptions in the corresponding context file. Do not change translation data or create deployment artifacts outside the requested scope. Explicit user instructions for the current task take precedence.
 
