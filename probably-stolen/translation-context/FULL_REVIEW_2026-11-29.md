@@ -273,3 +273,33 @@ More Girls: 순수한 물과 깨끗한 물 구분, basic water 잠정 표기, �
 - 최종 저장본 원문 키 대응 3144/3144, 한국어 중복/누락/빈 번역/대응 원문 치환 변수·태그·줄바꿈 불일치 0. K 레코드 2열 구조 정상. 기존 보조 84키 보존(검수량 제외), 제작자 원문 고유명사 3개 보존, 그 외 한자 잔존 0. portrait 리소스 매핑 27건은 번역 범위 외로 기존 값 유지; 별도 컨텍스트 기록. 자체 ko.csv가 존재하는 Hydroponic Auto Replant 및 Composter는 지원 상태 변경하지 않고 검수량에서 제외.
 - 번역 최종 커밋 820fe663b8d297d05603c1cea7c2f899a1fb3629. 누적 완료 60종, 37,318/39,735개(93.92%), 잔여 2,417개. 누적 기존 수정 3,845건, 누락 보완 19건(총 변경 3,864건).
 - [19차 ZIP](../deliveries/ProbablyStolen_Review_Batch19_20261129.zip): 수정 CSV 3개, Localization 경로 유지. ZIP blob a16db59709fd4e61b0e4552bbe9c78a31eee1aaf, 333070 bytes. 생성 후 엔트리 원본 바이트 및 CRC32 확인: Localization/pskb__3833572288.csv 14314 bytes CRC32 9edadcee; Localization/pskb__3833616855.csv 13631 bytes CRC32 d859dc50; Localization/pskb__3838352006.csv 304677 bytes CRC32 24f6b5ea. 변경 없는 Backpack Hook 제외.
+
+
+## 20차 — 남은 원문 전체 검수 완료 (최종 회차)
+
+| 모드 | 신규 검수 원문 키 | 기존 수정 | 주 원문 SHA | en SHA | 최종 한국어 SHA |
+|---|---:|---:|---|---|---|
+| Black Market Arsenal v0.3.0 (3832503109) | 271 | 8 | d4c5e86d0905953ba37bcdaac0273cfb4a3c3bbc | 별도 영문 원문 | 85ea2186e8b70c327509ecc625d879371df1c68f |
+| Better Merchants v2.0.4 (3834518042) | 209 | 21 | caddb17e2e855a4ef491856470af0e1d6b23ce5d | 1032e1711cb95634e809c3f71e3abe897dd767cb | d5168b797a8e7a9a2a893c48a7ebe26333a15249 |
+| Brewing & Winemaking v1.2.0 (3834518086) | 195 | 12 | b81b05f1c6920b16429db15035701236f57dc017 | cf4be0c26bff492985df5d7553f115ffd1da2606 | bde7b31f1491074cea244f2fd08916086b11abf0 |
+| Wilde Network Expansion v1.4.22 (3834776998) | 167 | 24 | d64b797764d34ecd3198b47bc72f675193bd4a88 | 3c494bafd24c221bd4d0023632caf0719cbb2eb4 | bf60e115f30bc99cff7f93b26986741ca2e34cbb |
+| Extended Appraisals v0.3.11 (3836549936) | 180 | 32 | 7ccee1075731c03cf266b20f9bd00a2a6bb40355 | a8f7a9c8eb9709a0d6f621bc7d474960d2c93f72 | 31cc9ae2d0e427e12d735c7b7e109d2c475f29b4 |
+| Fried Rice Girls v0.1.1 (3836614401) | 82 | 11 | 473d49be0b4a1bd831bea7665bfa28ea47ceb56a | 없음 | 815dc604e16b2820a16019fcd126fac5bd77dbed |
+| Fence Case Expansion v0.1.0 (3837619429) | 238 | 29 | 7da421e7591420c8478530be98414769b1ccabb7 | 0f7d0e1e05b9816d6158909702a126f654cb1394 | f15e148c92ba05fe24ae4b0defbe0a34772440fe |
+| Vanilla Overhaul - Advanced Chemistry v0.6.5 (3838213583) | 136 | 21 | 7a598381fb595ca892d40f4fddef5748148f088b | 0ce7a9fc3355042a963880fe51c87f16f8ccc720 | df38da00e749043c0c2f861e24eb791bd8676289 |
+| Vanilla Overhaul - Water v0.6.3 (3838213636) | 87 | 23 | e0482e137b79cfb3fe3679b6b50ad6438a524a9f | 6d97a948b5e5fbabeb3cc2bef17ca8e526cdf153 | 63a67cbe5df0173a51155f1dcb370bc220f6e229 |
+| Vanilla Overhaul - Customers v0.6.4 (3838215334) | 128 | 13 | 0597771bcfef0d5bb72183c2dde937d9858dab5c | 25f64f0a57d3717ea1054b5e0f5bfa17ebd0c076 | 07753f2cde4133b34514f31ba8abe7967b8a64c8 |
+| Vanilla Overhaul - Colossus Dock Cooperative v0.6.5 (3838215593) | 121 | 18 | 89d29030b8c151e2536cfaa26358e272a0debf61 | 97de1c572debb10cbcfcf2af84af1905aa2b3f66 | fc11586ce217ef7df5e8db38609f857bee6a5649 |
+| Vanilla Overhaul - Brinewake Free Fleet v0.6.5 (3838215637) | 98 | 22 | b1f6363e9f71c52470308c5a5ecaa8000f3d89c1 | 6800e6991cc628cc69a6cca1b9def6f833fa9f96 | 117e675bb25699b426d34bc5637f35013514cf6b |
+| Vanilla Overhaul - Order of the Last Spring v0.6.5 (3838215696) | 121 | 20 | e1bca2ca55f4e115a120dc13787ae9eba23885ff | e9980a72694280de011217d9418a6d45e140edc4 | cd5880c919769060aa8c231d0b678d5ac2e2479a |
+| Vanilla Overhaul - Valveworkers Union v0.6.5 (3838215740) | 123 | 19 | e312ae4ab4072f6008f664263b6ea9322ce78165 | 2deeec9c29fc2c35a58faa80285ff4844cd2fc50 | 05511c4e63850c0349ae049b8c635504937f474c |
+| Vanilla Overhaul - Mercy Circuit v0.6.5 (3838215789) | 121 | 19 | f814b72fc4a9259baea3a472d751abf1ace7969c | cbd911f481f530d7cc0a11f8ea3a8f8ed724beae | d6254765e85606d8c3cee098dd37975f4d1e2809 |
+| Vanilla Overhaul - Glassmarket Exchange v0.6.5 (3838215833) | 122 | 19 | 7ec173715d348a009c342783491f0531074f49d0 | eb7e001da7123a3671dbfae3aae88c594be92d8b | 01832121898d615dff846bba19c6f6cc7ec1a885 |
+| Hydroponic Auto Replant v0.2.0 (3831429588) | 2 | 1 | 8d4679d90eb556ddad58def4f38ff6fb914f1e8c | 361ada51c00ad5aa53f956d3486c3010e2161dca | ab4260aca489f82f5d943239afc384ed7f5a7e17 |
+| Composter v1.0.2 (3844184685) | 23 | 0 | 8c235ab6d9ca9576540cf92a89e7d7b7e267f894 | 00ec0b01dc9a75aad5c75aeec9d68521839d3136 | 23b52ebd4e87fc56e25ea3ba63d471352c7a6810 |
+
+- 신규 직접 문맥 검수 18종 2,424키, 기존 수정 312건, 신규/삭제 0. 19차까지 완료 60종 37,318키와 합산 78종 39,742키. 최초 39,735개 집계와 7개 차이가 발생하여 각 회차 원문 고유 키를 합산해 최종 수량 정정. Bounties의 영어 전용 7키 확인, More Device Upgrades의 mat_filter 중복은 이미 고유 키 1개로 집계한 상태. 기존 완료 모드 재검수량을 중복 산입하지 않음. 자체 한국어가 존재하지만 번역팩 카탈로그에 남아 있는 Hydroponic Auto Replant 및 Composter 25키도 현재 원문과 기존 팩을 직접 대조해 마지막 잔량에 포함하고 지원 정책은 변경하지 않음.
+- 원문 전부 대응, 한국어 K 레코드 중복/누락/공란 및 대응 중·영 원문 치환 변수·태그·리터럴 줄바꿈 불일치 0, K 레코드 2열 및 인용부호 정상. 원문 외 기존 보조 키는 유지하고 검수량에서 제외. 동일한 Vanilla Overhaul 공통 심부름/평판 키를 이전 검수 완료 번역과 일치시키고 세력별 선물/제재 효과의 줄바꿈·고유 수치 복구.
+- 수정량은 19차 최종 커밋 fc640d3c5c764ffd7d8e59ae4c716aa427542cc4 대비 키 값 비교로 집계(인용부호만 바뀐 행 제외). 번역 최종 커밋 192fab9406ad4fe46d52d6c8b26076831bfc3a83. 누적 기존 수정 4,157건, 누락 보완 19건, 총 변경 작업 4,176건(동일 키의 회차 간 재수정 포함). 수정량을 오역률로 간주하지 않음.
+- [20차 ZIP](../deliveries/ProbablyStolen_Review_Batch20_20261129.zip): 변경 CSV 17개, 기존 Localization 경로 유지. 변경 없는 Composter 제외. ZIP blob 60416d68201f97b05af857cbc9e1fd10410ea304, 245640 bytes. 생성 시 모든 엔트리 원본 바이트 및 CRC32 일치 확인.
+- 최종 완료 범위: 원문 CSV 대조 대상 78종 전량. 최초 1차 정적 검사에서 별도 분류한 원문 CSV 없는 메타데이터/이름 파일/별도 JSON/지원 종료 모드의 별도 작업 및 DLL·인게임은 이 원문 CSV 검수 범위에 포함하지 않음. 앞으로 모드 업데이트 시 신규·변경 원문에 공통 완료 게이트 적용.
