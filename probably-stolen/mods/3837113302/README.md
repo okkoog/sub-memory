@@ -1,3 +1,11 @@
+# Snake Ranch 0.7.19.8 — 蛇骨酒基酒补全 / More snake-bone wine bases
+
+- 红啤酒、Nudka、阴光莓果酿均可整瓶加入发酵瓶，配恰好两根普通眼镜蛇骨，酿成劣质蛇骨酒。基础价 100 信用点，陈年每夜加 3。荧光莓果酿 T1–T5 继续使用原有配方。 / Brew low-quality snake-bone wine using one whole red beer, Nudka, or Gloomberry Wine and exactly two common cobra bones. It starts at 100 credits and gains 3 per night. Bloomberry Wine T1–T5 uses the existing recipes.
+- 以红啤酒开酿，成功返还 1 只 `empty_beer_bottle`，先放发酵瓶所在自有库存，再找其他自有店内库存；全部满格时提示腾位，红啤酒和蛇骨原样保留。 / A successful start with red beer returns one `empty_beer_bottle`, first to the fermenting bottle's own inventory, then to another player-owned store inventory. If all are full, the start is rejected with a space prompt and the red beer and bones stay intact.
+- 发酵中的酒读档后仍是发酵状态，不再被补成成品；只有成品才补建或恢复酒质特征。空瓶落位失败时整笔开酿回滚，回滚回调不会重复开酿。 / A fermenting bottle stays fermenting after load and never receives a finished-quality feature; only finished bottles get one. If empty-bottle placement fails, the whole start rolls back and the rollback callback cannot start a second transaction.
+- 标签机可把劣质酒标成蛇骨酒 T3，估值 200；买家识破后保留原 T3 假标签、真实品质为劣质，议价界面划掉旧标签；两个换标入口永久锁定，刷新时价格已回到 100。 / The labeler can mark the wine as T3 for a 200-credit estimate. After exposure the original T3 fake label and the real low quality both remain, the haggle display strikes the old label, both relabeling entries stay locked, and the refreshed value is already 100.
+- 中英手册产物页列出三种劣质蛇骨酒基酒。 / The products page in both handbook languages lists the three low-quality wine bases.
+
 # Snake Ranch 0.7.19.6 — 旧测试箱读档修复 / Legacy test case load fix
 
 - 仅修复旧档 `snake_ranch.test_case` 的库存节点索引：把已确认旧布局的直属子物品从节点 `2` 迁移到当前节点 `1`，让原生读档重新挂接箱内物品。不改物品、实例 ID、数量、落点或箱内蛇笼自己的子库存索引。 / This hotfix only remaps the confirmed legacy `snake_ranch.test_case` direct-child inventory index from node `2` to current node `1`, so native loading can attach the test-kit contents again. Item references, instance IDs, counts, placement data and each cage's own child indices are unchanged.
