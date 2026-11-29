@@ -35,6 +35,16 @@
 | 쥐 정보 표시 개선 | 3835385518 | [Rat Lens](mods/Rat_Lens.md) |
 | 보관 구역 외형 변경 | 3837983447 | [Storage Bay Appearance](mods/Storage_Bay_Appearance.md) |
 
+| Vanilla Overhaul - Drinks | 3838213693 | [Vanilla Overhaul Drinks](mods/Vanilla_Overhaul_Drinks.md) |
+| NicoKobo Forge | 3831025262 | [NicoKobo Forge](mods/NicoKobo_Forge.md) |
+| 동방 음악 팩 | 3831752512 | [Touhou Cassette Pack](mods/Touhou_Cassette_Pack.md) |
+| 신문 자동 폐기 | 3832253334 | [Read and Recycle](mods/Read_and_Recycle.md) |
+| 투영기 전시 공간 | 3837855513 | [Projector Showcase](mods/Projector_Showcase.md) |
+| Vanilla Overhaul - Machines | 3838213739 | [Vanilla Overhaul Machines](mods/Vanilla_Overhaul_Machines.md) |
+| 자동 양어장 | 3846285252 | [Auto Fish Farm](mods/Auto_Fish_Farm.md) |
+| Probably It's MyGO!!!!! | 3838460172 | [Probably Its MyGO](mods/Probably_Its_MyGO.md) |
+| 다중 배출 호퍼 | 3839701139 | [Multi Outlet Hopper](mods/Multi_Outlet_Hopper.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
