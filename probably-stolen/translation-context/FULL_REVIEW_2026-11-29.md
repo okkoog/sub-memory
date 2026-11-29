@@ -259,3 +259,17 @@ More Girls: 순수한 물과 깨끗한 물 구분, basic water 잠정 표기, �
 - 최종 저장 재열람 결과 원문 키 누락, 한국어 중복, 원문 대비 빈 번역, 치환 변수·태그·리터럴 줄바꿈 불일치(대응 중·영 원문 기준), 미번역 한자 잔존 모두 0. 상층 구역의 양 원문 공란 9키 보존, CSV K 레코드 2열 인용부호 정상. 메타데이터 M/W 보존. 시작 커밋 e0cc052a688488f6d9ea67f36bfc488dae8108ab 대비 키 값 비교로 수정량 확정.
 - 번역 최종 커밋 afbea8e4ae98dc844dd1fef938dcea96140e962f. 누적 완료 56종, 34,174/39,735개(86.00%), 잔여 5,561개. 누적 기존 수정 3,650건, 누락 보완 19건(총 변경 3,669건).
 - [18차 ZIP](../deliveries/ProbablyStolen_Review_Batch18_20261129.zip): 변경 CSV 2개, Localization 경로 유지. ZIP blob 8fbeff079f5ab0f08c7e24f43e1783b8d70e3221, 471109 bytes. ZIP 생성 시 각 엔트리의 원본 바이트 및 CRC32 검증: Localization/pskb__3838213526.csv 19543 bytes CRC32 ede14809; Localization/pskb__3838944803.csv 451260 bytes CRC32 30c8e821.
+
+## 19차 — 4개 모드 원문 전체 검수 (3,000개 초과 기준)
+
+| 모드 | 신규 검수 원문 키 | 기존 수정 | zh SHA | en SHA | 최종 한국어 SHA |
+|---|---:|---:|---|---|---|
+| Madoka Story v0.5.2 (3833572288) | 142 | 17 | 47e08302d50427b76ceeee25ab02fd3fdc7e04aa | ec5bc125485b4c50f845f54d4918730ca7d90f5f | 3aa55d17c7486f340501475627c729b72d193112 |
+| Kessoku Band v0.2.3 (3833616855) | 116 | 30 | 664dc59b595937f463f03e89339dd3c541039ad7 | ba64859c160faee7cdaa39c08d12907c98e14747 | a5c699ef0e3cfc4b64063fe4082ca6ee68225eec |
+| Backpack Hook v1.0.3 (3837866000) | 1 | 0 | 없음 | 1c932e00f05c472e5f112e7ecd0975e0c5f1c5cc | d20c8841d404cd76bf76c35adc2740522ac3251e |
+| All Girls v0.5.0 (3838352006) | 2885 | 148 | e8df6edb120309ebbea629ee56c2d52a2c4c9bec | 232f8469d2c54236bff453218ba2b855eae81e79 | 03c95c108877c2ba923baf7fb84dc79aa5f7917c |
+
+- 신규 직접 검수 3,144키, 기존 수정 195건(각 모드 실제 시작 blob 대비 키 값 비교), 신규/삭제 0. 기존 완료 모드 중복 산입 없음. All Girls는 중국어 2,885개 전체, 영어 2,100개는 중국어 키의 부분집합. 캐릭터별 말투·대화 분기·거래·대출·감정·치안부 검문 등 문맥 교정. 모드별 컨텍스트 4종.
+- 최종 저장본 원문 키 대응 3144/3144, 한국어 중복/누락/빈 번역/대응 원문 치환 변수·태그·줄바꿈 불일치 0. K 레코드 2열 구조 정상. 기존 보조 84키 보존(검수량 제외), 제작자 원문 고유명사 3개 보존, 그 외 한자 잔존 0. portrait 리소스 매핑 27건은 번역 범위 외로 기존 값 유지; 별도 컨텍스트 기록. 자체 ko.csv가 존재하는 Hydroponic Auto Replant 및 Composter는 지원 상태 변경하지 않고 검수량에서 제외.
+- 번역 최종 커밋 820fe663b8d297d05603c1cea7c2f899a1fb3629. 누적 완료 60종, 37,318/39,735개(93.92%), 잔여 2,417개. 누적 기존 수정 3,845건, 누락 보완 19건(총 변경 3,864건).
+- [19차 ZIP](../deliveries/ProbablyStolen_Review_Batch19_20261129.zip): 수정 CSV 3개, Localization 경로 유지. ZIP blob a16db59709fd4e61b0e4552bbe9c78a31eee1aaf, 333070 bytes. 생성 후 엔트리 원본 바이트 및 CRC32 확인: Localization/pskb__3833572288.csv 14314 bytes CRC32 9edadcee; Localization/pskb__3833616855.csv 13631 bytes CRC32 d859dc50; Localization/pskb__3838352006.csv 304677 bytes CRC32 24f6b5ea. 변경 없는 Backpack Hook 제외.

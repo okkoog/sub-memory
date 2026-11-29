@@ -84,6 +84,11 @@
 | Vanilla Overhaul - Animals v0.6.7 | vanilla_overhaul_animals / 3838213526 | [Vanilla Overhaul - Animals](mods/Vanilla_Overhaul_Animals.md) |
 | 상층 구역 v0.9.31.6 | upper_levels / 3838944803 | [Upper Levels](mods/Upper_Levels.md) |
 
+| Madoka Story v0.5.2 | local.madoka_story / 3833572288 | [Madoka Story](mods/Madoka_Story.md) |
+| Kessoku Band v0.2.3 | local.kessoku_band / 3833616855 | [Kessoku Band](mods/Kessoku_Band.md) |
+| Backpack Hook v1.0.3 | 3837866000 | [Backpack Hook](mods/Backpack_Hook.md) |
+| All Girls v0.5.0 | all_girls / 3838352006 | [All Girls](mods/All_Girls.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
