@@ -42,6 +42,7 @@
 | 투영기 전시 공간 | 3837855513 | [Projector Showcase](mods/Projector_Showcase.md) |
 | Vanilla Overhaul - Machines | 3838213739 | [Vanilla Overhaul Machines](mods/Vanilla_Overhaul_Machines.md) |
 | 자동 양어장 | 3846285252 | [Auto Fish Farm](mods/Auto_Fish_Farm.md) |
+| 쥐 우유·치즈 확장 v1.3.0 | rat_milk_cheese / 3834778779 | [Deep Space Rat Dairy](mods/Deep_Space_Rat_Dairy.md) |
 | Probably It's MyGO!!!!! | 3838460172 | [Probably Its MyGO](mods/Probably_Its_MyGO.md) |
 | 다중 배출 호퍼 | 3839701139 | [Multi Outlet Hopper](mods/Multi_Outlet_Hopper.md) |
 
@@ -60,7 +61,7 @@
 | Vanilla Overhaul - Neighborhood v0.6.5 | 3838215373 | [Vanilla Overhaul Neighborhood](mods/Vanilla_Overhaul_Neighborhood.md) |
 | Pen Integrated Chip v0.7.0 | 3838216859 | [Pen Integrated Chip](mods/Pen_Integrated_Chip.md) |
 | Pen Request UI v1.1.1 | 3843488628 | [Pen Request UI](mods/Pen_Request_UI.md) |
-| PC Expansion v1.5.5 | 3829413447 | [PC Expansion](mods/PC_Expansion.md) |
+| PC Expansion v1.5.6 | 3829413447 | [PC Expansion](mods/PC_Expansion.md) |
 | Brewing Expansion v3.6.8.7 | 3829730904 | [Brewing Expansion](mods/Brewing_Expansion.md) |
 
 | 기업 확장 v1.3.4 | CorpPresence / 3828913695 | [CorpPresence](mods/CorpPresence.md) |
