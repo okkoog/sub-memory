@@ -9,6 +9,8 @@ original_cheese_desc,比合成奶酪更像奶酪一点，但还是合成的。
 finisher_cheese_option,鼠奶制酪
 config_simple_mode_label,简易鼠奶模式
 config_simple_mode_tooltip,开启后，怀孕母鼠每晚有概率产出一罐250毫升封装鼠奶，不再在体内储奶。概率为预期产仔数除以8。
+config_aging_mode_label,陈化范围
+config_aging_mode_tooltip,全部：奶酪与封装鼠奶都可陈化增值。不含合成：普通合成奶酪停止陈化。关闭：停止普通奶酪与封装鼠奶陈化，所有奶酪停止陈化增值。接种仍会成熟。
 mother_rat_production_simple,每晚产出一罐 250 毫升封装鼠奶的概率为 {0:0.##}%。
 packaged_milk_name,封装鼠奶
 packaged_milk_desc,富含蛋白质的鼠奶，已经密封装罐。
@@ -37,27 +39,34 @@ milk_sale_warning,出售蛋白质含量低于20%或含有微生物的鼠奶，�
 parmesan_name,帕玛森奶酪
 gouda_name,高达奶酪
 blue_name,蓝纹奶酪
+valencay_name,瓦朗塞奶酪
 pule_name,普乐奶酪
 parmesan_tag,帕玛森
 gouda_tag,高达
 blue_tag,蓝纹
+valencay_tag,瓦朗塞
 pule_tag,普乐
 parmesan_desc,金褐色的硬皮上留着一圈压印。
 gouda_desc,切开金黄色的轮状外皮，里面是细腻的浅黄色奶酪。
 blue_desc,一道道蓝绿色的纹路穿过松脆的乳白色切面。
+valencay_desc,一层植物灰覆盖着平顶锥形的奶酪，表面细密皱褶。
 pule_desc,象牙白的奶酪留下了篮筐的压纹，切面细碎而松软。
 parmesan_effect,帕玛森：卖给有预算的顾客后，为其补充付款前剩余预算的 10%，向下取整。每次来访限一次。
 gouda_effect,高达：每售出一块，额外获得顾客所属阵营的 3 点声望。
 blue_effect,蓝纹：售出后，本次来访的后续交易对你有利 5%。可与香水叠加，蓝纹自身不叠加。
-pule_effect,普乐：价格翻倍，并保留三种接种效果。
+valencay_effect,瓦朗塞：捕鼠夹每晚必定抓到老鼠，捕获后有 50% 概率返还诱饵。
+pule_effect,普乐：价格翻倍，并保留四种接种效果。
+legacy_pule_effect,普乐：价格翻倍，并保留三种接种效果。
 culture_progress,{0}培养中：接种后已陈化 {1}/{2} 天。
 blue_trade_bonus,蓝纹奶酪交易加成
 parmesan_starter_name,乳酸菌接种剂
 gouda_starter_name,氯化钙与硝酸钾制剂
 blue_starter_name,青霉菌接种剂
+valencay_starter_name,植物碳化粉末
 parmesan_targets,硬质奶酪
 gouda_targets,硬质或半硬质奶酪
 blue_targets,硬质或半硬质奶酪
+valencay_targets,任意奶酪
 starter_desc,选中后对自己的{0}使用。满瓶可用 10 次。
 guide_book_name,鼠奶制酪手册
 guide_book_desc,从养鼠和提奶，到制酪、封装与陈化。
@@ -100,8 +109,15 @@ guide_sale_merchants,食品卖家
 guide_sale_merchants_body,常规食物卖家每次有 60% 概率带一罐、30% 概率带两罐。店售鼠奶的估价纯度为 50% 至 80%，不含微生物。
 guide_aging_title,陈化与接种
 guide_aging_agewell,催陈器
-guide_aging_agewell_body,奶酪与封装鼠奶自然放置每晚陈化 1 天，催陈器通电后可加速。陈化每日增值可设为 +3、+5 或 +7。奶酪陈化满 10 天成为奢侈品。
+guide_aging_agewell_body,默认每晚陈化 1 天，通电的催陈器可加速。每日增值可设为 +3、+5 或 +7，陈化满 10 天的奶酪成为奢侈品。可排除合成奶酪或关闭增值，接种仍会成熟。
 guide_aging_starters,接种与成熟
 guide_aging_starters_body,硬质奶酪可接种帕玛森、高达和蓝纹，成熟分别需要 5、3、4 个陈化日。半硬质奶酪可接种高达和蓝纹。
 guide_aging_pule,交易效果与普乐
-guide_aging_pule_body,帕玛森售出后补充顾客预算，高达增加声望，蓝纹改善后续交易价格。三种都成熟便成为普乐，售价翻倍并保留三种效果。
+guide_aging_pule_body,帕玛森售出后补充顾客预算，高达增加声望，蓝纹改善后续交易价格。再加上瓦朗塞，四种都成熟便成为普乐，售价翻倍并保留接种效果。
+guide_trap_title,捕鼠夹与瓦朗塞
+guide_trap_bait,选择诱饵
+guide_trap_bait_body,所有奶酪都可放进捕鼠夹。空夹每晚有 1% 概率捕获，合成奶酪为 50%，其他奶酪为 80%。
+guide_trap_valencay,瓦朗塞奶酪
+guide_trap_valencay_body,对任意奶酪使用植物碳化粉末，接种后再陈化 2 天。成熟后放入捕鼠夹，每晚必定捕获，捕获后有 50% 概率把诱饵退回库存。
+guide_trap_sellers,购买捕鼠夹与接种剂
+guide_trap_sellers_body,退休养鼠人每次有 50% 概率带一个捕鼠夹。退休养鼠人、退休酿酒师和补给运输员每次有 30% 概率带一瓶接种剂、25% 概率带两瓶。

@@ -8,6 +8,8 @@ original_cheese_name,Semi-hard cheese
 original_cheese_desc,A little more like cheese than synthetic cheese, but still synthetic.
 finisher_cheese_option,Make cheese from rat milk
 config_simple_mode_label,Simple rat milk mode
+config_aging_mode_label,Aging scope
+config_aging_mode_tooltip,All: cheese and sealed milk age and gain value. No synthetic: plain synthetic cheese stops aging. Off: regular cheeses and sealed milk stop aging, and all cheeses stop gaining value from aging. Starters still mature in every mode.
 config_simple_mode_tooltip,When enabled, pregnant female rats may produce a sealed 250 ml can each night instead of storing milk in their bodies. Chance is expected litter size divided by 8.
 mother_rat_production_simple,Nightly chance of producing a 250 ml can: {0:0.##}%.
 packaged_milk_name,Sealed Rat Milk
@@ -37,27 +39,34 @@ milk_sale_warning,Selling rat milk with less than 20% protein or any microbes im
 parmesan_name,Parmesan
 gouda_name,Gouda
 blue_name,Blue Cheese
+valencay_name,Valençay Cheese
 pule_name,Pule Cheese
 parmesan_tag,Parmesan
 gouda_tag,Gouda
 blue_tag,Blue
+valencay_tag,Valençay
 pule_tag,Pule
 parmesan_desc,A band of small stamps runs around its golden-brown rind.
 gouda_desc,A wedge cut from the golden wheel reveals a smooth buttery interior.
 blue_desc,Blue-green veins run through the crumbly ivory paste.
+valencay_desc,A dusting of plant ash covers this flat-topped cheese and its finely wrinkled rind.
 pule_desc,The ivory rind bears the imprint of its basket. The cut face is soft and crumbly.
 parmesan_effect,Parmesan: restores 10% of the customer's remaining budget before payment (rounded down). Once per visit.
 gouda_effect,Gouda: each piece sold grants 3 extra reputation with the customer's faction.
 blue_effect,Blue cheese: after the sale you get 5% better prices for the rest of this visit. Stacks with perfume but not with another blue cheese.
-pule_effect,Pule doubles the price and retains all three starter effects.
+valencay_effect,Valençay guarantees a catch overnight in a rat trap and has a 50% chance of returning to inventory after the catch.
+pule_effect,Pule doubles the price and retains all four starter effects.
+legacy_pule_effect,Pule doubles the price and retains its three original starter effects.
 culture_progress,Ripening {0}: {1}/{2} aging days since inoculation.
 blue_trade_bonus,Blue Cheese Trade Bonus
 parmesan_starter_name,Lactic Culture
 gouda_starter_name,Calcium Chloride and Potassium Nitrate Blend
 blue_starter_name,Blue Mold Culture
+valencay_starter_name,Carbonized Plant Powder
 parmesan_targets,hard cheese
 gouda_targets,hard or semi-hard cheese
 blue_targets,hard or semi-hard cheese
+valencay_targets,cheese of any variety
 starter_desc,Select and apply to your own {0}. A full vial holds 10 doses.
 guide_book_name,Rat Milk Handbook
 guide_book_desc,From raising rats and collecting milk to making and aging cheese.
@@ -100,8 +109,15 @@ guide_sale_merchants,Food Sellers
 guide_sale_merchants_body,Regular food sellers have a 60% chance to bring one can and a 30% chance to bring two. Their milk has a purity of 50% to 80% for appraisal and contains no microbes.
 guide_aging_title,Aging and Starters
 guide_aging_agewell,AgeWell
-guide_aging_agewell_body,Cheese and sealed milk age 1 day each night. A powered AgeWell speeds that up. Set the value per aging day to +3, +5 or +7. Cheese becomes a luxury item at 10 days.
+guide_aging_agewell_body,By default cheese and sealed milk age 1 day a night. A powered AgeWell speeds that up. Choose +3, +5 or +7 per day. Cheese becomes a luxury item at 10 days. You can exclude synthetic cheese or disable value gain. Starters still mature.
 guide_aging_starters,Starters and Maturation
 guide_aging_starters_body,Hard cheese accepts Parmesan, Gouda and blue cheese starters. They take 5, 3 and 4 aging days to mature. Semi-hard cheese accepts Gouda and blue cheese starters.
 guide_aging_pule,Trade Effects and Pule
-guide_aging_pule_body,Parmesan restores customer budget, Gouda adds reputation, and blue cheese improves later prices. Once all three mature, you get Pule, which doubles the price and keeps all three effects.
+guide_aging_pule_body,Parmesan restores customer budget, Gouda adds reputation, and blue cheese improves later prices. Mature these three and Valençay to get Pule, which doubles the price and keeps the starter effects.
+guide_trap_title,Rat Traps and Valençay
+guide_trap_bait,Choosing Bait
+guide_trap_bait_body,All cheeses fit in a rat trap. The overnight catch chance is 1% for an empty trap, 50% with synthetic cheese and 80% with other cheeses.
+guide_trap_valencay,Valençay Cheese
+guide_trap_valencay_body,Apply carbonized plant powder to any cheese and age it for 2 days. As bait it guarantees a catch and has a 50% chance to return to your inventory afterward.
+guide_trap_sellers,Buying Traps and Starters
+guide_trap_sellers_body,The retired rancher has a 50% chance to bring a trap. The rancher, retired winemaker and supply runner each have a 30% chance to bring one starter vial and a 25% chance to bring two.
