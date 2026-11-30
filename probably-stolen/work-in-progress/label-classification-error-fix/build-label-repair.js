@@ -133,6 +133,8 @@ ok(shift===512&&oh===512&&u32(dirs+32)===0&&u32(pe+12)===0&&u32(cli+32)===0,"PE 
 let end=0;for(let i=0;i<ns;i++){let q=sec+i*40;end=Math.max(end,u32(q+12)+Math.max(u32(q+8),u32(q+16)))}
 let va=align(end,sa),raw=align(b.length+shift,fa),mo=align(body.length,4);
 set(tab[6].raw,22*tab[6].stride,va);
+// The new cross-type call to the existing readiness setter requires assembly visibility.
+let pendingFlags=row(6,29)[2];ok(S(row(6,29)[3])==='set_Pending'&&(pendingFlags&7)===1,'pending setter');set(tab[6].raw,28*tab[6].stride+6,(pendingFlags&~7)|3,2);
 let nt=b.slice(t,t+24);for(let i=0;i<64;i++)if(valid>>BigInt(i)&1n)nt.push(...le(rows[i]));for(let i=0;i<64;i++)if(rows[i])nt=nt.concat(tab[i].raw,tab[i].extra);while(nt.length%4)nt.push(0);
 let newSS={"#~":nt,"#Strings":strings,"#US":us,"#GUID":hp("#GUID"),"#Blob":blob},names=Object.keys(ss),off=align(rh.length+names.reduce((a,n)=>a+8+align(n.length+1,4),0),4),root=rh.slice(),ent={};
 for(let n of names){let z=newSS[n];ent[n]={offset:off,size:z.length};root.push(...le(off),...le(z.length),...Array.from(n,c=>c.charCodeAt(0)),0);while(root.length%4)root.push(0);off=align(off+z.length,4)}
