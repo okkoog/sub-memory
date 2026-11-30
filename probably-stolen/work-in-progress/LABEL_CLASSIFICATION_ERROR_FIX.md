@@ -12,7 +12,12 @@
 ## 진행 상황 (2026-11-30)
 - [x] 작업 명명 및 범위 확정.
 - [x] More Girls 제외 재현 결과 및 기존 호환 패치의 제한된 범위(액체 36종, 주괴 순도 6종) 확인.
-- [ ] 최신 호환 패치 소스/빌드 경로 및 본편 라벨 분류 전체 확인.
+- [x] 최신 호환 DLL v1.0.8 IL 분석 및 본편 라벨 분류 전체 확인. 최신 전체 C# 소스는 저장소에 없으며 과거 v1.0.4 소스 ZIP은 확보했다.
 - [ ] 기존 복구 기능을 모든 본편 라벨로 일반화.
 - [ ] 기존 기능 보존, 정상 데이터 미변경, 실제 번역 조회 및 빌드 검증.
 - [ ] 결과물 인계 및 임시 문서 삭제.
+
+## 2단계 분석 결과
+- 최신 호환 DLL SHA `137836d58c35134d2a0ef50741e94747279416f8`: `LiquidNameCompatibility.RepairReady` → `IngotPurityCompatibility.RefreshReady` → `Repair(IngotPurityHelper.ingotPurities, ...)`. 현재 복구는 주괴 6개에 한정되며, `ItemCondition.display`만 보정하고 정상값과 타 모드가 변경한 값은 보존한다. `Disable`에서 소유한 수정만 복원한다.
+- 본편 `LabelerElement.CreateOptionList`는 `ItemConditionList.conditionLookup[category]`를 열거해 각 `ItemCondition.display`와 `GetModValueFormated()`를 화면에 표시한다. `LabelerHelper.IsEditableLabelFeature`도 동일한 lookup을 검사한다. 따라서 수정할 정확한 데이터는 해당 공유 상태 목록이며 모든 물품/세이브를 순회할 필요가 없다.
+- 본편 `ItemConditionList`의 정적 생성자: 라벨기 lookup 14개 카테고리(개봉·녹·찌그러짐·유통기한·주괴·물·담배·배급표·주사기·무료·장비 상태·복제품·화학 순도·와인 품질). 별도 공유 목록인 식품 신선도와 모듈 상태도 존재하므로 같은 오류에 대한 보수적 복구 범위에 포함한다. 생성 메서드 58개 및 키는 별도 구현 문서에 기록한다.
