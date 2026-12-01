@@ -1,0 +1,68 @@
+tower.name,Water Tower Plus
+tower.desc,Put vanilla water purifiers in the work area (several can run in parallel). The number of filter slots can be set to 3-12 in the mod settings. The tower feeds the raw jug on the left through filter slots into the purifiers, and water that reaches the purity you set flows into the clean jug in the middle. Drop an empty container in the right slot and press Fill to take it out. The filter slots accept UV lamps, basic filters, advanced filters, hydroreed filters, single water purification tablets, and whole tablet bottles. The tower doses the water with at most 2 tablets per 6 L (3000 ml per tablet) when it fills a purifier container, then lets the purifier finish the job. It no longer keeps feeding tablets until the purity target is reached. A pre-filter purity can be set in the tower window (default 90%, 0% disables it); after filling, every water container in the work area is batch-filtered to that purity, and filtering stops as soon as a filter reaches it. Tablet dosing stays at 1 tablet per 3000 ml.
+tower.flavor,Water flows downhill. Clean water flows into your hands.
+tower.status,Raw: {0:0.#} / {1:0.#} L | Clean: {2:0.#} / {3:0.#} L | purity >= {4:0.0}% | feed {5} | pull {6}
+raw.name,Water Tower Plus Raw Jug
+raw.desc,Drag a filled container onto it to pour in. Every night the tower feeds empty purifier containers from this jug; the filter slots handle pre-filtering or a single pass according to the setting; single tablets or whole bottles of purification tablets in the filter slots are dosed at up to 2 tablets per 6 L when a purifier is filled.
+clean.name,Water Tower Plus Clean Jug
+clean.desc,Water that reaches your purity target is stored here. Put an empty container in the right slot and press Fill.
+jug.title,{0} ({1:0.#} L)
+jug.cap,Capacity {0:0.#} L; each metal ingot adds 20 L.
+label.zone,Work area · 20×18 · purifiers / power devices
+label.filter,Filter
+label.raw,Raw jug
+label.raw.sub,Built-in · locked
+label.clean,Clean jug
+label.clean.sub,Built-in · locked
+label.output,Fill container
+label.fill.sub,Empty container
+label.purity,Purity >=
+label.note,Manual
+label.foot,Filters: UV/basic/advanced/hydroreed, single tablets or bottles · max 2 tablets per 6 L when feeding
+note.name,Water Tower Plus Manual
+note.flavor,Feed it dirty water, sleep on it, wake up to clean water.
+note.desc,"[What this machine does]\nAutomates vanilla water purifiers: you just pour dirty water in on the left and take clean water out on the right; everything in between is automatic.\n\n[How the water flows]\n1. The raw jug (left) holds dirty water.\n2. Each night the tower fills every EMPTY purifier container in the work area; if pre-filtering is on, each water container is then batch-filtered.\n3. The purifiers (they need a battery) do their own cleaning; the tower checks the purity once per night.\n4. Once the water reaches the purity you set, the tower moves it into the clean jug in the middle; if not, it stays in the purifier and keeps cleaning - never mixed into clean water.\n5. Put an empty container in the right slot and press Fill to take the clean water out.\n\n[How to use]\n- Put vanilla water purifiers in the 20x18 work area; several can run in parallel for faster results.\n- Filters: UV lamps are recommended - they kill microbes and never wear out. Normal filters and hydroreed filters lose durability as they work.\n- Filter slots accept UV lamps, basic/advanced/hydroreed filters, single tablets, and whole tablet bottles: the tower doses up to 2 tablets per 6 L when it fills a purifier, then lets the purifier finish the job; tablets are no longer consumed without limit.\n- Set purity from 90% to 100% (0.1 steps): water only enters the clean jug at that value.\n- Pre-filter slider (default 90%): 0% disables it; when on, every water container in the work area is batch-filtered to that purity; the target is checked after each filter and filtering stops as soon as it is reached. Tablet dosing is unchanged.\n- Two toggles: auto-feed and auto-pull, each can be switched off.\n- Drag metal ingots onto either jug for +20 L capacity each, no cap.\n\n[Note]\n- Purifiers need their own battery; the tower does not power them.\n- The dirtier the water, the faster the purifier works; it slows near the target - be patient.\n- Filters stop working at zero durability; replace them.\n\n[Feedback]\n- Please leave a comment on this mod's Workshop page. Log files help track down bugs."
+btn.fill,Fill
+btn.fill.tip,Pour the clean jug into the container in this slot (stops when it is full).
+btn.minus,-0.1
+btn.minus.tip,Lower the target by 0.1%
+btn.plus,+0.1
+btn.plus.tip,Raise the target by 0.1%
+btn.prefilter.minus.tip,Lower the pre-filter target by 0.1%
+btn.prefilter.plus.tip,Raise the pre-filter target by 0.1%
+slider.tip,Water is only moved into the clean jug once it reaches this purity; otherwise it stays in the purifier.
+state.on,ON
+state.off,OFF
+toggle.fill,Auto feed
+toggle.pull,Auto pull
+tip.fill,At nightfall, refill every purifier whose container is empty from the raw jug; if pre-filtering is on, containers are batch-filtered afterwards, otherwise the fill passes through the filters once; single tablets or whole bottles of purification tablets in the filter slots are dosed at up to 2 tablets per 6 L when a purifier is filled.
+tip.pull,Move water that reached the target purity from the purifiers (and from the raw jug itself) into the clean jug.
+upgrade.title,Water Tower Plus
+upgrade.desc,A tower that runs vanilla water purifiers. 20x18 work area, 3-12 configurable filter slots (UV/basic/advanced/hydroreed filters, single tablets or bottles; tablets dosed at up to 2 per 6 L when filling), a raw jug on the left and a clean jug in the middle, plus a fill slot on the right. Purity adjustable from 90 to 100% in 0.1 steps; both jugs take metal ingots for +20 L each, no cap.
+upgrade.bought,"Already bought today, come back tomorrow"
+config.filter_slots,Filter slots
+config.filter_slots.tip,Number of filter slots on the tower (3-12). New towers use this value; existing towers are resized when the setting is applied, unless they contain more filter items than the new limit.
+label.prefilter,Pre-filter >=
+slider.prefilter.tip,After filling, batch-filter every water container in the work area until it reaches at least this purity; the target is checked after each filter and filtering stops as soon as it is reached; default 90%; 0% disables it. Pre-filtering does not change tablet dosing (still 1 tablet per 3000 ml).
+prefilter.off,Off
+health.header,"Water Tower Plus - Checks"
+health.filter,"Filter durability may be too low: about {0:0} ml capacity left, about {1:0} ml needed."
+health.tablet,"Purification tablets may be low: about {0} available, about {1} needed for all water containers."
+health.prefilter,"Prefilter target is not set: water will not be circulated through the filter slots before entering the purifiers. Water in the raw jug will pass through the filter area once from left to right before being loaded into the purifiers."
+health.nofilter,"No filter items in the filter slots. Add a UV lamp or water filter."
+health.power,"{0} purifier(s) are unpowered or low on charge."
+health.raw,"Raw jug is low: {0}% < 25%."
+health.clean,"Clean jug is high: {0}% > 75%; it may block next night's transfer."
+health.quality.header,"Water Tower Plus - Water Quality"
+health.quality.prefilter,"Current pre-filter quality: "
+health.quality.target,"Current target quality: "
+health.quality.off,"Off (0.0%)"
+health.quality.prefilter.desc,"Water in the pre-filter area is filtered to this quality before entering the purifiers. If the raw jug already meets this value, it is loaded directly without filtering."
+health.quality.target.desc,"Water in the purifiers enters the clean jug only when it reaches this quality."
+health.grade.pure,"Pure water"
+health.grade.premium,"Premium water"
+health.grade.basic,"Basic water"
+health.grade.ghost,"Ghost water"
+health.grade.rust,"Rusty water"
+health.grade.ditch,"Ditch water"
+health.quality.prefilter.off.desc,"Pre-filter is off: water passes through the filter area once from left to right during filling, but is not circulated to a target quality."
