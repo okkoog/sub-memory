@@ -1,0 +1,49 @@
+key,value
+name_liv,Liv
+name_serane,Serane
+name_viola,Viola Kay
+liv_1,Two collapses today. Cleared both.
+liv_2,The load is on the cart outside. Sold by weight, name your price.
+liv_player,Bring it in first. I want a look.
+liv_accept,Weighed. Just pay me.
+liv_repeat,Any more crates you want cracked open?
+liv_wrong,Too heavy. I am not hauling that.
+serane_1,The order says pain is practice.
+serane_2,But the medicine for practice is still medicine. Painkillers, nerve dullers, whatever you have.
+serane_player,Understand me: I do not buy on credit.
+serane_repeat,Look again. Anything else?
+serane_wrong,Not this. I need something that holds the pain down.
+viola_1,Do not ask why I come down here. Upstairs is too clean to bargain in.
+viola_2,I want something I can set in a drawing room and still not explain.
+viola_player,Then you came to the right counter.
+viola_repeat,Anything in the back worth seeing?
+viola_wrong,Not that one. I would have to explain it to my guests.
+log_set_ok,Portraits ready ({0}): loaded on demand.
+log_set_missing,No {0} textures found; customers keep their original look.
+log_set_absent,Every {0} texture is missing; fell back to the other set.
+log_set_partial,{0} is missing {1} textures; those fell back to the other set.
+log_set_gap,{0} portraits have no texture in either set; leaving them vanilla.
+cfg_replace_portraits,Enable the maiden portrait set
+cfg_replace_portraits_tip,On: every customer portrait is redrawn in the mod's xianxia style. Textures are read on demand - only the few being shown are ever decoded, so start-up is unaffected.\nOff: vanilla portraits everywhere; the rest of the mod still works.
+cfg_portrait_set,Portrait set: extreme / nsfw / sfw
+cfg_portrait_set_tip,extreme is the heavier set from the companion item 'Immortal Night Bazaar - Extreme Portrait Set'.\nnsfw is the adult set that ships with the main mod.\nFor the modest set, subscribe to the companion item 'Immortal Night Bazaar - Serene Portrait Set'.\nYou can switch at any time; the next portrait shown uses the new set, with no restart and no subscription change.
+cfg_hd_portraits,HD portraits: switch the pixel camera off
+cfg_hd_portraits_tip,On: portraits render at native resolution, the game's PixelPerfectCamera is disabled and the resolution moves to a non-pixel tier such as 1280x720 / 1600x900 / 2560x1440.\nOff: keep the game's pixel camera and resolution; the camera upscales portraits again and edges go chunky.\nTakes effect next launch.
+cfg_drop_nsfw_set,SFW only: stop loading the NSFW set
+cfg_drop_nsfw_set_tip,On: skip the NSFW textures and always use the Serene Portrait Set pack; that pack must be subscribed or this option is ignored and the NSFW set shows as usual.\nNote: this means not loaded, not deleted - the anti-cheat forbids mods from touching files outside their own folder.\nTo really free the disk: delete the png files under Mods\yg_regulars\Portraits by hand (a Workshop update restores them, so delete again then).\nTakes effect immediately.
+cfg_new_clients,Add the three regulars to the customer pool
+cfg_new_clients_tip,Off by default: a portrait pack should not change who walks in, so the pool stays vanilla.\nOn: Liv of the Artificer Sect, Serane of the Medicine Valley and Viola Kay the sect broker join the lower-level pool, each with her own trade and lines.\nTakes effect next launch.
+cfg_client_weight,How often the three regulars appear (% 0-400)
+cfg_client_weight_tip,100 is the default; 0 removes all three (portraits unaffected); 400 makes them roughly four times as common.\nBase weights are Liv 70, Serane 55, Viola 40, all scaled by this percentage.\nTakes effect next launch.
+cfg_menu_set,Menu background set: follow portraits / extreme / adult / modest
+
+cfg_menu_set_tip,follow = the title background follows the portrait set: extreme portraits give the extreme backgrounds, adult portraits the adult ones, modest portraits the modest ones.\nWith portrait replacement switched off, follow uses whichever of extreme -> adult -> modest is installed.\nextreme = always use the three extreme backgrounds (the heavier ones), whatever the portrait set is.\nnsfw = always use the three adult backgrounds, whatever the portrait set is.\nnsfw's other side, sfw = always use the three modest backgrounds (mountain gate, bamboo grove, library).\nTo keep the game's own title background, switch the Replace the title screen background toggle off; this option then does not matter.\nIf the chosen set is not installed it falls back in the order extreme -> adult -> modest; with none installed the game's own title background stays. Applies next time the menu loads.
+
+cfg_verbose_log,Diagnostic log
+cfg_verbose_log_tip,"On: write every portrait and every replacement into Player.log, to chase down a portrait that did not swap.\nOff (default): one line on the first replacement, one when something fails.\nHeavy logging slows loading, so keep it off normally."
+cfg_menu_background,Replace the title screen background
+cfg_menu_background_tip,On: the title screen uses the mod's own artwork. Which set is used is decided by the background-set option below (by default it follows the portrait set; extreme, adult and modest each ship 3 backgrounds, and that option can also be set to off).\nOff: keep the game's own title background.\nThis toggle is independent of the Enable the reworked portraits switch: with portraits off, the menu background still swaps as long as this toggle is on and the background set is not off; and you can likewise turn only the background off.\nMenu only, and the texture is read on demand, so start-up is unaffected. Applies next time the menu loads.
+
+cfg_menu_background_pick,Menu background: pin one file (0 = random each time)
+cfg_menu_background_pick_tip,0 = pick a random one from the set every time the menu loads.\n1..N = always use the Nth file (out of range falls back to random).\nEach set ships 3 backgrounds; switch a few times, then pin the one you like.
+
