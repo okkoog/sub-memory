@@ -22,7 +22,7 @@ Ever wonder why the retired traders never actually retire? In Better Merchants, 
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 2.0.4:
+### What's new in 2.0.5:
 - The Greenhouse sells the hatchet
 - Per-trader store visit settings
 - Difficulty markup on every good; Unmarked Stall now +50%

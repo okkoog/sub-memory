@@ -1,3 +1,9 @@
+# Snake Ranch 0.7.19.11 — 护蛋挑战、孵化与兼容性 / Egg-guard challenges, hatching and compatibility
+
+- 护蛋挑战成功率可在模组设置里调为 0–100%，默认 5%。次晨日报汇总偷蛋成功、登阶和反咬。 / Set the egg-guard challenge success rate to 0–100% in Mod Settings (default 5%). The morning report groups egg thefts, ascensions and bites.
+- 修复登阶鼠过夜变成问号。精简护蛋与蛇毒描述。 / Fixed ascended rats turning into question marks overnight. Shortened egg-guard and venom descriptions.
+- 蛇蛋只在自有动物笼主格自动孵化。调整净水器的蛇毒补丁，避开与 PerkPlus 旧补丁冲突的入口。 / Snake eggs hatch automatically only in the main grid of a player-owned animal cage. The venom patch avoids the purifier entry point that conflicts with an older PerkPlus patch.
+
 # Snake Ranch 0.7.19.10 — 旧档与交配存档保护 / Legacy identity and mating save safety
 
 - 防止原版重建缩小已升级的蛇笼主格。读档时按保存的等级和物品实际占格恢复容量，保持原物品和格位。 / Native grid rebuilds preserve upgraded snake-cage capacity. Loaded cages restore capacity using their saved level and the space their contents occupy, keeping the original items and positions.

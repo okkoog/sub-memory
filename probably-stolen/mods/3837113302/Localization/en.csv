@@ -189,16 +189,16 @@ debug_grant_cobra,Grant a cobra juvenile
 debug_grant_food,Restock live rats and meat
 debug_kit_meal,Meal appearance demo (normal/fed/full)
 dialog_snake_merchant_1,Two little cobras, one of each sex. That one's a bastard egg. Don't try to hatch it.
-egg_fertile_desc,A single fertile snake egg. In an owned habitat incubation starts automatically; unpurchased stock never starts on its own.
-egg_fertile_king_desc,A single fertile king cobra egg. In an owned habitat incubation starts automatically; unpurchased stock never starts on its own.
+egg_fertile_desc,A single fertile snake egg. Incubates overnight in the main grid of an animal cage you own.
+egg_fertile_king_desc,A single fertile king cobra egg. Incubates overnight in the main grid of an animal cage you own.
 egg_fertile_named,Fertile snake egg ({0})
 egg_tip_count,Snake eggs: 
 egg_tip_count_tail, (will not hatch)
 egg_tip_hatched,Hatched; waiting to be cleared.
 egg_tip_header,Fertile snake egg · single
-egg_tip_idle,Not incubating: place it in an owned habitat and incubation starts automatically. No click is needed.
+egg_tip_idle,Place in the main grid of an animal cage you own to incubate.
 egg_tip_incubating,Incubating: 
-egg_tip_incubating_tail, nights; leaving an owned habitat pauses incubation, and returning resumes it.
+egg_tip_incubating_tail, nights remaining
 egg_tip_infertile,An unfertilized egg will not hatch.
 egg_tip_parents,Parents: mother 
 egg_tip_parents_mid, / father 
@@ -230,9 +230,9 @@ handbook_cage_title,Cage upgrades and upkeep
 handbook_care_body,Illness, low health and severe injury do not block valid survival feeding. Illness and severe injury pause growth, venom and breeding.\nA Bastard egg fully heals on every use; only its first use on that snake also enhances one gene. It does not revive, extend lifespan or grant breeding reserves.\nA hunger-crazed weapon takes the snake-staff form. Feeding alone will not cure it: start isolation in a cage with no other living animal for two complete eligible nights. Rest uses the snake-ball form.\nKing snake essence grants one eligible adult rat a random effect: immunity +50–100% (cap 100), nightly hunger consumption -25–40%, female litter size +25–33%, or stud mating limit +1. Stud capacity enters the pool only with at least 4 adult females in the same inventory. Eligible effects are equally likely; an extra pregnancy each night is not guaranteed. Once per life; not inherited; no extra lifespan. Successful use saves the result; legacy enhancements remain.
 handbook_care_title,Health and isolation
 handbook_desc,The Snake Lady’s practical notes on feeding, health, breeding, cages and products. Activate to read.
-handbook_eggs_body,Sell eggs, or place them in a suitable owned space where incubation starts automatically. Common/King eggs take 8/16 base nights, or as little as 2/4 with full temperature upgrades and enough water.\nCommon cobras lay King eggs at a base 1% chance, up to 2% with cultivation and mating groups. Species is decided when laid, not rerolled on hatching. King pairs produce King eggs.\nAfter the first King hatches, the Snake Lady offers one opposite-sex juvenile for 5000 credits from the following week. No prepayment; it returns until bought, once only.\nCorn-snake eggs display the embryo coat and purity. Their fixed pattern seed persists through hatching; mouse treats improve vibrancy and collectible value after hatching without rerolling the coat.
+handbook_eggs_body,Fertile snake eggs incubate overnight in the main grid of an animal cage you own. Moving them to storage pauses incubation. Returning them to a cage resumes it. You can also sell the eggs. Common/King eggs take 8/16 base nights, or as little as 2/4 with full temperature upgrades and enough water.\nCommon cobras lay King eggs at a base 1% chance, up to 2% with cultivation and mating groups. Species is decided when laid, not rerolled on hatching. King pairs produce King eggs.\nAfter the first King hatches, the Snake Lady offers one opposite-sex juvenile for 5000 credits from the following week. No prepayment; it returns until bought, once only.\nCorn-snake eggs display the embryo coat and purity. Their fixed pattern seed persists through hatching; mouse treats improve vibrancy and collectible value after hatching without rerolling the coat.
 handbook_eggs_title,Eggs and rare Kings
-handbook_feeding_body,Unmarked live rats are the main diet. Snakes eat smallest first until the meal target is met; protected rats, dead rats and invalid stacks are excluded.\nRat meals usually digest over 2–4 nights. No new meal starts during digestion. A pending meal, absorbed reserves and hunger are separate resources.\nNative-classified meat and meat-filled feeders sustain snakes and slower growth, but cannot fund cobra or king breeding. Corn snakes grow and breed on meat; mice only improve colour vibrancy and collectible value. Loose meat credits the same real calories inside or outside a cage; a loaded feed dispenser can also sit directly in the same owned storage grid, with no cage or dedicated socket required; unmarked live rats keep their full benefit.\nPut meat in the opened cage grid or the same owned storage page; the feeder socket holds a feeder device, not loose meat. Native meat tags support added meat types beyond vanilla IDs.\nA challenger rat that survives the egg guard doubles its lifespan each ascension; at stage four it becomes a rat-snake: immortal, unable to breed or produce venom, and valued purely as a collectible with a rarity premium. A snake swallowing a rat may be bitten back, losing health but never dying.\nA normal cage allows one challenge per cage per night by default. Place Rat Challenge Incense in a cage's main grid to let each eligible rat challenge once per night in that cage, still with a 95% chance of being killed; remove it to restore the normal limit.
+handbook_feeding_body,Unmarked live rats are the main diet. Snakes eat smallest first until the meal target is met; protected rats, dead rats and invalid stacks are excluded.\nRat meals usually digest over 2–4 nights. No new meal starts during digestion. A pending meal, absorbed reserves and hunger are separate resources.\nNative-classified meat and meat-filled feeders sustain snakes and slower growth, but cannot fund cobra or king breeding. Corn snakes grow and breed on meat; mice only improve colour vibrancy and collectible value. Loose meat credits the same real calories inside or outside a cage; a loaded feed dispenser can also sit directly in the same owned storage grid, with no cage or dedicated socket required; unmarked live rats keep their full benefit.\nPut meat in the opened cage grid or the same owned storage page; the feeder socket holds a feeder device, not loose meat. Native meat tags support added meat types beyond vanilla IDs.\nA challenger rat that survives the egg guard doubles its lifespan each ascension; at stage four it becomes a rat-snake: immortal, unable to breed or produce venom, and valued purely as a collectible with a rarity premium. A snake swallowing a rat may be bitten back, losing health but never dying.\nA normal cage allows one challenge per cage per night by default. Place Rat Challenge Incense in a cage's main grid to let each eligible rat challenge once per night in that cage; the success chance is adjustable in mod settings (default 5%); remove it to restore the normal limit.
 handbook_feeding_title,Feeding and pauses
 handbook_header,THE SNAKE LADY’S FIELD NOTES
 handbook_name,Snake Handbook
@@ -457,7 +457,7 @@ panel_venom_waiting, (qualifying nights complete; awaiting delivery)
 panel_weapon,Weaponized: place it alone in an animal cage, then single- or double-click to start rest, according to your activation setting.
 product_clutch_desc,Sold by count; edible; never hatches.
 product_clutch_name,Snake egg clutch
-product_fertile_desc,One fertile snake egg. In an owned habitat incubation starts automatically; unpurchased stock never starts on its own.
+product_fertile_desc,One fertile snake egg. Incubates overnight in the main grid of an animal cage you own.
 product_fertile_name,Fertile snake egg
 product_gall_desc,Fully heals injuries and stabilizes wounds when used; consumed on use. A king cobra gallbladder is a luxury item.
 product_gall_name,Snake gallbladder
@@ -471,11 +471,7 @@ product_meat_small,Snake meat scraps
 product_meat_small_desc,100 kcal of snake meat.
 product_snake_live,A live 
 product_snake_live_tail, raised in the snake ranch. Ordinary meat sustains life but grows very slowly; live rats support normal growth. Adults keep eating rats and age naturally.
-product_venom_desc2,, mixed with settleable protein, coarse plant matter and water. Each bottle varies in dose and impurity ratio; sell it directly,
-product_venom_desc3, or use native chemistry to deproteinize, filter or finish it. The ordinary water filter threshold 22 passes 5-size active matter and unsettled protein,
-product_venom_desc4, and only removes 200-size coarse biomass within durability and residue limits; never mix another active component into one bottle.
-product_venom_from,Liquid venom drawn from a healthy adult 
-product_venom_mid,; its main active component is 
+product_venom_description,{0} venom containing {1}. Sell it as is or refine it. Standard water filters remove only coarse impurities.
 product_venom_suffix, venom
 rest_action_toggle,Place it alone in an animal cage, then single- or double-click to start rest, according to your activation setting.
 rest_block_combat,Fought today
@@ -647,21 +643,20 @@ venom_no_bottle_space,No venom storage is free. No bottle was created; productio
 venom_pending_bottle,No venom storage is free. This bottle is retained and retried next eligible night without rerolling.
 venom_tip_biomass,, coarse biomass 
 venom_tip_concentration, (concentration 
-venom_tip_mixed,This bottle holds two active sources; final processing counts only one as active and the other becomes impurity denominator.
+venom_tip_mixed,Final processing counts one source as active; the other counts as impurity.
 venom_tip_native,Native content appraisal 
 venom_tip_native_mid, (the higher value, never summed twice); container base value 
 venom_tip_native_tail, is counted separately by the game.
 venom_tip_per_bottle, / bottle 
 venom_tip_protein,Protein 
-venom_tip_protein_note,Protein must be settled with acid or base; the ordinary water filter threshold 22 passes 5-size active matter and unsettled protein and only removes 200-size coarse biomass/debris, limited by durability and minimum residue, so complete removal is not guaranteed.
 venom_tip_total,Venom liquid: total 
 venom_tip_water,, water 
 venom_tip_wine,Fixed wine-container value 
 venom_tip_wine_mid, / source premium 
 venom_tip_wine_tail, (added); once the source runs out the value returns to the fixed base.
 weapon_prefix,Starving 
-egg_guard_enclosed,An adult snake coils around these eggs. A normal cage allows at most one egg-thief challenge per night by default: the rat has a 95% chance of being killed; a survivor eats the egg and gains the Challenger boost. Snake and eggs can be dragged separately.
-egg_guard_pending,Protected by an adult snake; space or the current pose prevents gathering. A normal cage allows at most one egg-thief challenge per night by default: the rat still has a 95% chance of being killed; a survivor eats the egg and gains the Challenger boost.
+egg_guard_enclosed,An adult snake guards these eggs. Challenge success: {0}%. Failure kills the rat; success eats an egg and grants ascension. Normal cages allow one challenge per night. Snake and eggs move separately.
+egg_guard_pending,An adult snake guards these eggs but has not coiled around them. Challenge success: {0}%. Failure kills the rat; success eats an egg and grants ascension. Normal cages allow one challenge per night.
 egg_thief_rat_name,Egg Thief Rat
 egg_thief_rat_tooltip,Egg thief: gained {0} g once; base sale value +{1}.
 egg_challenger_rat_name,Challenger Egg Thief
@@ -720,7 +715,7 @@ corn_color_black,Black
 corn_color_lavender,Lavender
 corn_color_caramel,Caramel
 corn_color_,{0}
-corn_egg_desc,A fertile corn snake egg. Its shell displays the inherited colours and purity, fixed across loading and hatching.
+corn_egg_desc,A fertile corn snake egg. Incubates overnight in the main grid of an animal cage you own. The shell displays its fixed inherited colours and purity.
 corn_mouse_color_reward,The mouse treat improved coat care, raising vibrancy and collectible value. Growth speed is unchanged.
 corn_morph_pure,Pure {0}
 corn_morph_mixed,{0} / {1}
@@ -778,7 +773,7 @@ merchant_phone_hint,(Booking 8848 = tomorrow's equipment run: one catching tool,
 merchant_weekly_hint,(I stop by every Wednesday without a call: male and female cobras, gene eggs, king cobra goods and cleaning supplies, plus one cage if you own none. For catching tools or the corn spray gun, book 8848. Walk-ins never burn the phone cooldown.)
 phone_snake_lady_cooldown_suffix, (cooldown {0}d)
 item_corn_spray_gun_name,Corn Spray Gun
-item_corn_spray_gun_desc,"Spray pigment: drop pigment into the gun's content grid, then drag the gun onto an adult corn snake. Venom: drop the venom vial directly onto the gun icon to load it."
+item_corn_spray_gun_desc,"Spray pigment: drop pigment into the gun's content grid, then drag the gun onto an adult corn snake. Wash: drop your own water bottle onto the gun icon to fill clean water, then spray a painted corn; 200 mL per wash. Venom: drop the venom vial directly onto the gun icon to load it."
 item_corn_spray_gun_window_title,Corn spray gun (drop venom on gun)
 ui_corn_inspect_title,Inspect Corn
 clue_color,Colour family
@@ -797,6 +792,11 @@ inspect_submit,Submit confrontation
 inspect_public_color,Public identity: {0} ({1}% pure)
 corn_public_coat,Base colour: {0} (100% pure)
 corn_true_coat,Base colour: {0} ({1}% pure)
+corn_wash_done,Paint washed off.
+corn_wash_fail,Wash failed; no water was spent and the paint is intact.
+corn_wash_filled,Added {0} mL of clean water.
+corn_wash_no_water,Washing needs 200 mL of clean water.
+corn_wash_tip,Clean water {0} / {1} mL
 inspect_public_claim,Public label: 100% pure
 spray_fail_busy,This snake or this pigment is already in another operation.
 spray_fail_not_owned,"You may only use your own spray gun, snake and pigment."
@@ -809,7 +809,7 @@ spray_fail_target,"This corn cannot be painted: it must be owned, adult, alive a
 dialog_snake_merchant_phone_1,I brought the catching tools, cages and the corn spray gun. The rest of my stock stays for walk-in customers.
 npc_merchant_phone_stock,The booked equipment run is here: one catching tool, one snake cage and one corn spray gun. No snakes, eggs, king cobra goods or cleaning supplies this trip - those wait for my Wednesday walk-in.
 handbook_corn_id_title,Corn appraisal plate
-handbook_corn_id_body,100%: only shades of the dominant colour, no foreign patch. 95%: a few small patches, still reads pure at a glance. 80%: clear patches, dominant colour still in the majority. 50%: the two colours are close to even.\nFake: 1 colour patch, 2 spray seam, 3 edge specks, 4 dull grey patch.\nThe plate is surface evidence only; a challenge still picks one clue and the answer is never revealed in advance. Owned corn is observation-only.
+handbook_corn_id_body,100%: only shades of the dominant colour, no foreign patch. 95%: a few small patches, still reads pure at a glance. 80%: clear patches, dominant colour still in the majority. 50%: the two colours are close to even.\nFake: 1 colour patch, 2 spray seam, 3 edge specks, 4 dull grey patch.\nThe plate is surface evidence only; a challenge still picks one clue and the answer is never revealed in advance. Owned corn is observation-only. A spray gun loaded from a water bottle washes one painted corn back to its true colours, 200 mL per wash.
 inspect_view_guide,View plate
 ui_corn_guide_title,Corn appraisal plate
 corn_guide_l1,100%: only dominant shades. 95%: a few patches. 80%: clear patches. 50%: two colours near even.
@@ -865,6 +865,7 @@ exchange_kit_reason_create,Could not create the expansion kit; no materials were
 exchange_kit_reason_full,The counter is full. Clear a space first; no materials were taken.
 exchange_kit_reason_changed,Materials changed during the exchange; nothing was taken. End the dialogue and retry.
 merchant_counter_full,The counter is full. Clear a space first; nothing was taken.
+merchant_stock_counter_blocked,The Snake Lady needs more counter space. Clear some room and she will try again during this visit.
 shed_order_reason_create,Could not create the advanced water filter; no materials were taken.
 wine_snake_bone_fermenting_name,Snake-bone wine (fermenting)
 wine_snake_bone_fermenting_desc,Two bones and one complete base-wine bottle are steeping; it finishes on the next valid night.
@@ -1009,7 +1010,7 @@ test_side_g5_strip,Water test strip {0}/{1}
 test_side_g2_bone_king,King snake bone {0}/{1}
 test_side_g2_bone_normal,Normal snake bone {0}/{1}
 item_rat_challenge_incense_name,Rat Challenge Incense
-item_rat_challenge_incense_desc,Place it in the main grid of a snake cage. Each eligible rat can challenge a guarding snake once per night, with a 95% chance of dying. Remove the incense to restore the limit of one challenge per cage per night. You can just make out the words “Made by xx Laboratory.”
+item_rat_challenge_incense_desc,Place in a snake cage's main grid: each eligible rat may challenge once per night. Success defaults to 5% and is adjustable in settings; failure is fatal. Remove to restore one challenge per cage per night. Faint lettering reads “Made by xx Laboratory.”
 wine_snake_bone_low_name,Low-quality snake-bone wine
 wine_snake_bone_low_desc,Brewed from one whole drink and two common cobra bones. Its real base value is 100 credits.
 wine_snake_bone_low_fermenting_name,Low-quality snake-bone wine (fermenting)
@@ -1020,3 +1021,10 @@ wine_snake_bone_reject_space,No space to place the empty bottle. Free one slot i
 mech_condition_bone_wine_t3,Snake-bone wine T3
 mech_condition_bone_wine_low,Low-quality snake-bone wine
 item_feature_category_bone_wine_quality,Snake-bone wine quality
+cfg_guard_challenge_success,Egg-guard challenge success (%)
+cfg_guard_challenge_success_help,Chance for each eligible rat to survive an egg-guard challenge (default 5%). Success eats the egg and ascends; failure is fatal. 0% always fails and 100% always succeeds. Changes apply immediately; eligibility and nightly limits stay the same.
+night_rat_challenge_single,Egg-guard challenge succeeded!
+night_rat_challenge_count,Rats that slipped past the egg guards: {0}.
+night_rat_counterbite_count,Snakes bitten by their prey: {0}.
+night_rat_snake_count,New rat-snakes: {0}.
+night_rat_challenge_fatal_count,Rats killed by egg guards: {0}.

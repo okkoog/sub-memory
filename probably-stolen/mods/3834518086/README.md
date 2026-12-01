@@ -35,7 +35,7 @@ Brew beer and make new wines from new crops in this expansion mod. Automate your
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 1.2.0:
+### What's new in 1.2.1:
 - Wider Bottling Line, bottling all in one night
 - Reusable yeast slots, and one yeast is enough at the Winery
 - Age Well Expansion Kit and Hopper Port
