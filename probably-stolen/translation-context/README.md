@@ -114,6 +114,9 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 
 | SarronaTheDragon v0.9.16 | sarrona_the_dragon / 로컬(Nexus) | [SarronaTheDragon](mods/SarronaTheDragon.md) |
 
+| 정수탑 v0.5.4 | purify_tower / 3834509812 | [Water Tower](mods/Water_Tower.md) |
+| 택갈이 모드(임시명) v0.29.4 | cigarette_repair / 3835603083 | [Probably Forged](mods/Probably_Forged.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
