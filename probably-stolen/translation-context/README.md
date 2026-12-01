@@ -125,6 +125,8 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 정수탑 Plus v1.1.9 | water_tower_plus / 3841871915 | [정수탑 Plus](mods/Water_Tower_Plus.md) |
 | 선도야사 제어 프레임워크 v2.14.36 | yg_regulars / 3845197390 | [선도야사 제어 프레임워크](mods/Immortal_Night_Bazaar_Core.md) |
 
+| 심우주 취업 지도 v1.2.0 | starport.quartet / 3845662029 | [심우주 취업 지도](mods/Starport_Quartet.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
