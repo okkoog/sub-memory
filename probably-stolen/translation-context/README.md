@@ -117,6 +117,11 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 정수탑 v0.5.4 | purify_tower / 3834509812 | [Water Tower](mods/Water_Tower.md) |
 | 택갈이 모드(임시명) v0.29.4 | cigarette_repair / 3835603083 | [Probably Forged](mods/Probably_Forged.md) |
 
+| 자판기 자동화 v1.1.3 | vending_automation / 3834513599 | [자판기 자동화](mods/Automated_Vending.md) |
+| 수경재배 자동화 v1.2.9 | hydroponics_expansion / 3834513637 | [수경재배 자동화](mods/Grow_Rack.md) |
+| 행운의 수족관 v2.0.3 | fortune_aquarium / 3834518140 | [행운의 수족관](mods/Fortune_Aquarium.md) |
+| 통합 교통 허브 v1.0.2 | unified_transit_hub / 3836809715 | [통합 교통 허브](mods/Unified_Transit_Hub.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
