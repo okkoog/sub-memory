@@ -122,6 +122,9 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 행운의 수족관 v2.0.3 | fortune_aquarium / 3834518140 | [행운의 수족관](mods/Fortune_Aquarium.md) |
 | 통합 교통 허브 v1.0.2 | unified_transit_hub / 3836809715 | [통합 교통 허브](mods/Unified_Transit_Hub.md) |
 
+| 정수탑 Plus v1.1.9 | water_tower_plus / 3841871915 | [정수탑 Plus](mods/Water_Tower_Plus.md) |
+| 선도야사 제어 프레임워크 v2.14.36 | yg_regulars / 3845197390 | [선도야사 제어 프레임워크](mods/Immortal_Night_Bazaar_Core.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
