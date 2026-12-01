@@ -124,6 +124,7 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 
 | 정수탑 Plus v1.1.9 | water_tower_plus / 3841871915 | [정수탑 Plus](mods/Water_Tower_Plus.md) |
 | 선도야사 제어 프레임워크 v2.14.36 | yg_regulars / 3845197390 | [선도야사 제어 프레임워크](mods/Immortal_Night_Bazaar_Core.md) |
+| 특허 의약품 제작 및 인증 v2026.11.29.2 | MedicineCraftingbyKuon / 3847108241 | [특허 의약품 제작 및 인증](mods/Patent_Medicine_Crafting.md) |
 
 | 심우주 취업 지도 v1.2.0 | starport.quartet / 3845662029 | [심우주 취업 지도](mods/Starport_Quartet.md) |
 
