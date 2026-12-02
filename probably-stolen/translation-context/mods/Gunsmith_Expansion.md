@@ -1,4 +1,6 @@
-# 총기 제작 확장
+# 바닐라 오버홀 - 건스미스 (Vanilla Overhaul - Gunsmith)
+
+- 정식 모드명은 현재 원본 `mods/3834619049/manifest.xml`의 `Vanilla Overhaul - Gunsmith`이며, `gunsmith_expansion`은 내부 ID이다. 패치노트는 정식 모드명을 사용한다.
 
 > **2026-11-30 용어 기준 전환:** Korean Translation (3828896687) v1.0.11 기준 [공통 용어집](../GLOSSARY.md) 및 [전환 기록](../TERMINOLOGY_MIGRATION_2026-11-30.md)이 아래 과거 공통 표기보다 우선한다. 기존 번역 20키 변경; 최종 한국어 blob `4f6cd4c9acc414660de434c91dba408a620ae3fd`. 모드 고유 명칭 및 기존 문맥 규칙은 유지한다.
 
