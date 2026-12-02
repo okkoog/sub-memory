@@ -384,7 +384,7 @@ ch2_3,Eleanor's mother was framed. She found a way to make Nutrifruit seed again
 ch2_end,You could give it to Kai, Mira, Lord Vanderlin, or Eleanor in the Lower Levels.\nSooner or later the Council will notice the break-in. You have 7 days at most.
 # ----- Test mode -----
 test_mode_label,Test mode (unlock salon and heists immediately)
-test_mode_tooltip,When enabled, a new Upper Levels run (or a loaded Upper Levels save) immediately unlocks the Friday salon, the Vanderlin manor, the Council archive and both theft commissions, and gives security/engineering keycards, two intel files and 3000 credits. Applied once per save.\nTest hotkeys (hold Ctrl): 1 Oscar, 2 Theo, 3 Sasha, 4 Eleanor's epilogue: queue their next visit today; 5 broker or flower supplier; 6 test kit (machines, materials, cells, 5000 credits); 7 one of every mod item; 8 run all mod machines for one night instantly; 9 +10000 credits and +2000 Wild favour.\nAlt+7 gives one of each crate and a compartment, plus keycards.\nTurn off for normal play.
+test_mode_tooltip,"When enabled, a new Upper Levels run (or a loaded Upper Levels save) immediately unlocks the Friday salon, the Vanderlin manor, the Council archive and both theft commissions, and gives security/engineering keycards, two intel files and 3000 credits. Applied once per save.\nTest hotkeys (hold Ctrl): 1 Oscar, 2 Theo, 3 Sasha, 4 perfumery commission: queue their next visit today; 5 broker or flower supplier; 6 test kit (machines, materials, cells, 5000 credits); 7 one of every mod item; 8 run all mod machines for one night instantly; 9 +10000 credits and +2000 Wild favour.\nAlt+7 gives one of each crate and a compartment, plus keycards.\nTurn off for normal play."
 test_mode_applied,[Test mode] Salon and heists unlocked; keycards and intel added to your inventory
 # ===================== Panel layout (text + short buttons only) =====================
 talk_line,[{0}]\n{1}
@@ -778,7 +778,6 @@ oscar.gift.notify,A genuine piece from the founding family has appeared on your 
 oscar.arrest.c1,Wait! I'm a Vanderlin!
 oscar.arrest.s1,We know. Your grandfather is already waiting at the station.
 # ===================== Story line: Eleanor's epilogue =====================
-perfume_unlocked_notify,Unlocked: neural fragrance synthesis. The perfume desk is on your counter.
 eleanor_ep.kai.1,The court gave me a witness pass. It expires next week.
 eleanor_ep.kai.2,Kai Wild's people like to talk. I know where the original went.
 eleanor_ep.kai.3,I don't forgive you.
@@ -805,7 +804,6 @@ eleanor_ep.vanderlin.deal,The Vanderlin trust farm needs a buyer for its flowers
 eleanor_ep.eleanor.deal,We won the retrial. My mother is staying in the Upper Levels. We'll bring flowers every two weeks, at the lowest price.
 eleanor_ep.lost.deal,I'm going back to the Lower Levels. Take these. We're even.
 eleanor_ep.notes,These are my mother's perfume notes. She used to say fragrance is more honest than ledgers.
-eleanor_ep.desk,(She sets a small perfume desk on the counter.) You'll need it.
 eleanor_ep.arrest.c1,I have a court witness pass. Check it yourselves.
 eleanor_ep.arrest.s1,Papers are in order. Sorry for the trouble, miss.
 eleanor_ep.arrest.s2,(Eleanor looks at you, says nothing, and walks out.)
@@ -819,11 +817,9 @@ item_ul_true_wine_flavor,Wine from real greenhouse grapes. Unlike the synthetic 
 item_ul_seed_jar_name,'Earth Seed Jar'
 item_ul_seed_jar_flavor,The label says 'Station-founding original'. The cap is printed plastic. The jar is empty.
 item_ul_family_case_name,Locked Family Case
-item_ul_family_case_flavor,The case Oscar asked you to keep. Its biometric lock glows faintly and a 'V' is engraved on the side. It knows you're not a Vanderlin.
-item_ul_flowers_name,Natural Flowers
-item_ul_flowers_flavor,A bundle of real flowers and herbs that still smells of greenhouse soil. Perfume material, and the most expensive decoration in the Upper Levels.
+item_ul_family_case_flavor,A mysterious case entrusted to you by Oscar.
 item_ul_perfume_notes_name,Perfumer's Notes
-item_ul_perfume_notes_flavor,Eleanor's mother's perfume notebook, with pressed petals between the pages. The first page reads: 'Fragrance is more honest than ledgers.'
+item_ul_perfume_notes_flavor,"Eleanor's mother's perfume notebook, with pressed petals between the pages. The first page reads: 'Fragrance is more honest than ledgers.'"
 item_ul_crystal_precursor_name,Crystal Precursor
 item_ul_crystal_precursor_flavor,A few glowing crystal seeds floating in a sealed vial. The Helios Institute label has been half torn off.
 item_ul_condense_tab_name,Condensation Catalyst
@@ -840,8 +836,6 @@ item_ul_holo_certified_name,Certified Light-Field Work
 item_ul_holo_certified_flavor,A uniquely certified light-field piece that cannot be copied. The signature on the certificate looks fine.
 item_ul_holo_original_name,Sasha's Original
 item_ul_holo_original_flavor,Sasha's breakthrough piece. The Helios ad copied it, and now the whole station knows.
-ul_kai_greenhouse_title,Greenhouse Connection
-ul_kai_greenhouse_desc,Kai knows a gardener who tends a founding family's greenhouse. You get perfumer's notes and a starter perfume desk, unlocking neural fragrance synthesis. Flowers come through Kai's people, at the highest price.
 # ===== Story line: Sasha =====
 npc_sasha_name,Sasha
 npc_angry_collector_name,Angry Collector
@@ -1037,37 +1031,10 @@ broker.sold,Done.
 broker.bye,Pleasure doing business.
 broker.bye_none,Nothing? Next time, then. The party doesn't wait.
 # ===== New machines =====
-item_ul_perfume_desk_name,Neuro-Fragrance Bench
-item_ul_perfume_desk_desc,Blends neuro-fragrance from natural flowers. A printer can copy the molecules, not the origin.
-item_ul_perfume_desk_flavor,A blending bench of greenhouse timber, with distilling tubes as thin as hair. Every perfume on the station is printed. What comes out of this one smells of soil.
-item_ul_perfume_desk_note_name,Fragrance Bench Manual
-item_ul_perfume_desk_note_flavor,Put natural flowers in the flower tray, pick a formula, plug in a battery.\nSingle Note: 2 flowers, 1 night, one bottle of 'Single'.\nAccord: 4 flowers, 2 nights, one bottle of 'Accord', occasionally a 'Solitaire'.\nFlowers are taken when a batch starts. Switching formulas mid-batch changes nothing. A night without power pauses it; the flowers aren't lost.
-item_ul_reactor_case_name,Cold-Crystal Reactor
-item_ul_reactor_case_desc,A sealed equipment case holding a cold-crystal reactor. Contraband (High).
-item_ul_reactor_case_flavor,A silver-grey equipment case, its seal stamped with a Helios Institute write-off number. Heavier than it looks.
-item_ul_reactor_case_note_name,Reactor Manual
-item_ul_reactor_case_note_flavor,Sealed: the seal is intact. It won't open and nothing goes in. Until things with Theo are settled, it's just a box.\nUnsealed: one crystal precursor plus one condensing tab is a batch; each batch yields 2 raw crystals. Up to 4 batches a night.\nA safe load is 2 batches. Each extra batch raises the odds of an accident. An accident ruins the reagents, takes the reactor down for a night of repairs, and leaves evidence.
-item_ul_crystallizer_name,Cryo-Crystallizer
-item_ul_crystallizer_desc,Slowly sets raw crystals into ice. Higher settings take longer and give a better grade. Contraband (High).
-item_ul_crystallizer_flavor,A tall, narrow metal cabinet with frost on the door that never melts. Three setting marks, no readouts.
-item_ul_crystallizer_note_name,Crystallizer Manual
-item_ul_crystallizer_note_flavor,Put raw crystals in the tray, choose a condensing setting, plug in a battery.\nSetting I - Light: 1 night, street grade.\nSetting II - Steady: 2 nights, mostly party grade.\nSetting III - Deep: 3 nights, usually crystal grade, sometimes less.\nNights already waited still count if you change settings.\nFresh product has no purity report and buyers only pay half. Run it through the purity scanner first.
-item_ul_purity_scanner_name,Purity Scanner
-item_ul_purity_scanner_desc,Issues purity reports for ice. Without a report, it sells for half.
-item_ul_purity_scanner_flavor,A retired lab scanner with a cracked screen corner. In the Upper Levels, the report is worth more than the goods.
-item_ul_purity_scanner_note_name,Scanner Manual
-item_ul_purity_scanner_note_flavor,Put untested ice in the tray, plug in a battery and leave it overnight.\nIt tests everything in the tray in one night, marks it street, party or crystal grade, and restores full price.
-item_ul_perfume_single_name,Neuro-Fragrance 'Single'
-item_ul_perfume_single_flavor,Blended from a single real flower. A light opening, a finish that lingers. Printed perfume smells like flowers. This one is flowers.
-item_ul_perfume_accord_name,Neuro-Fragrance 'Accord'
-item_ul_perfume_accord_flavor,Several real flowers layered together. The scent changes every quarter hour. Upper Levels ladies call it 'the scent that breathes'.
-item_ul_perfume_master_name,Neuro-Fragrance 'Solitaire'
-item_ul_perfume_master_flavor,These flowers, this night's greenhouse air. Only one bottle like it exists. No formula can repeat it, and collectors queue for it.
 item_ul_ice_raw_name,Raw Crystal
 item_ul_ice_raw_flavor,A small, cold, greyish lump that hasn't set yet. Contraband (Critical). Nobody buys it like this. It goes in a crystallizer.
 item_ul_ice_unverified_name,Ice (Untested)
 item_ul_ice_unverified_flavor,Fresh out of the cabinet. You can't tell its grade. Without a purity report, buyers only pay half.
-mach_label_flowers,Flowers
 mach_label_output,Output
 mach_label_recipe,Formula
 mach_label_reagents,Reagents
@@ -1077,8 +1044,6 @@ mach_label_gear,Condensing
 mach_label_tray,Test tray
 mach_label_work,Bench
 mach_label_mode,Mode
-mach_perfume_mode_single,Single Note
-mach_perfume_mode_accord,Accord
 mach_cryst_gear_1,I - Light
 mach_cryst_gear_2,II - Steady
 mach_cryst_gear_3,III - Deep
@@ -1086,7 +1051,6 @@ mach_status_idle,Idle
 mach_status_ready,Runs tonight
 mach_status_progress,Working: night {0}/{1}
 mach_status_down,Repairs: {0} more night(s)
-mach_perfume_status_need,Flowers {0}/{1}
 mach_reactor_status_sealed,Sealed: seal intact
 mach_reactor_status_need,Needs reagents
 mach_reactor_load,Load {0} (safe {1}), accident {2}%
@@ -1096,21 +1060,10 @@ mach_scanner_status_pending,{0} to test
 mach_scanner_status_done,{0} tested
 mach_scanner_status_need,Insert ice
 mach_log_down,{0} is under repair and stays off tonight.
-mach_log_perfume,The fragrance bench finished a bottle of {0}.
 mach_log_reactor,The reactor produced {0} raw crystals.
 mach_log_accident,The reactor had an accident overnight: the reagents are ruined and it needs a night of repairs. The neighbours heard it (evidence +{0}).
 mach_log_cryst,The crystallizer set {0} bags of ice.
 mach_log_scanner,The purity scanner tested {0} bags of ice.
-npc_flower_mira_name,Co-op Gardener
-npc_flower_vanderlin_name,Trust Farm Steward
-npc_flower_network_name,Greenhouse Courier
-flower.eleanor.1,Flowers for the next two weeks. Mum picked them. She says the lavender's better than last year.
-flower.kai.1,Me again. I picked this batch at the greenhouse myself. Have a look.
-flower.mira.1,The co-op's flowers, as agreed. Mira says: don't haggle, our people are still on strike.
-flower.vanderlin.1,This week's flowers from the trust farm. Priced with your standing with the family in mind.
-flower.network.1,Mr. Wild's order. Greenhouse flowers - every stem is numbered.
-flower.accept,Deal. Same time next round.
-flower.done,I'm off. Keep the flowers somewhere cool.
 test_hotkey_queued,Test: {0} visit {1} added to today's customer queue.
 test_hotkey_none,Test: the {0} line has no more visits to queue.
 test_hotkey_kit,Test kit delivered: five machines, materials, damaged light-field works, self-charging cells, turbo boosters (basic and advanced), +5000 credits; ice and laundering unlocked.
@@ -1212,7 +1165,7 @@ perk.debt.paid,Paid {0} credits. {1} payments left.
 perk.debt.default,Couldn't make this payment. Rent goes up by {0} credits.
 perk.chatty.slip,You said the wrong thing.
 perk.ul_perfumer.name,Perfumer's Apprentice
-perk.ul_perfumer.desc,You learned from a perfumer. Start with a perfume desk and the formula notes, ready to make neuro-fragrances.
+perk.ul_perfumer.desc,"You trained under a master perfumer. Start with a Scent Extractor and Blending Kit, with full access to perfumery commissions."
 perk.ul_council_friend.name,Friend in the Authority
 perk.ul_council_friend.desc,Republic standing starts at +20.
 perk.ul_council_black.name,Authority Blacklist
@@ -1271,6 +1224,10 @@ item_ul_organ_kidney_left_name,Natural Left Kidney
 item_ul_organ_kidney_left_flavor,A natural left kidney.
 item_ul_organ_kidney_right_name,Natural Right Kidney
 item_ul_organ_kidney_right_flavor,A natural right kidney.
+item_ul_organ_spine_name,Natural Spine
+item_ul_organ_spine_flavor,"An intact human spinal column, prized by Upper Levels clinics for full-frame cybernetic grafting."
+item_ul_organ_brain_nerve_name,Natural Brain Nerve
+item_ul_organ_brain_nerve_flavor,"A cryo-sealed natural brainstem and neural bundle. Fragile outside cold storage, second only to a heart in price."
 organ_rotten_prefix,Spoiled {0}
 organ_rotted,{0} items have spoiled.
 item_ul_corpse_name,Body Bag
@@ -1305,6 +1262,7 @@ battle.luck_saved,A stray round nearly grazes you. Lucky.
 battle.spotted_police,"A police patrol saw you, and it will go on your file. Police reputation -{0}"
 battle.spotted_rev,"Someone from the Revolution saw you, and they don't like people picking through this place. Revolution reputation -{0}"
 battle.spotted_council,"A Republic inspector saw you. This block is theirs to watch. Republic reputation -{0}"
+battle.spotted_no_rep,"A patrol spotted you and filed it away, but they did not tie it to your faction standing (no reputation lost)."
 battle.fight_tonight,There's fighting in the firefight zone tonight.
 npc_clinic_name,Thorne
 clinic.intro.1,White Tower Clinic, procurement. Thorne.
@@ -1322,83 +1280,11 @@ clinic.bye_next,See you in a few days. Keep it cold.
 clinic.arrest.c1,Do you know how many people up here are waiting for a transplant?
 clinic.arrest.s1,White Tower Clinic procurement. You're coming with us.
 scenario.perfume.title,Perfumer
-scenario.perfume.desc,You spent three years learning from a perfumer. Every perfume in the Upper Levels is synthetic. Yours isn't.
-scenario.perfume.with1,Two perfume desks and the formula notes
-scenario.perfume.with2,8 natural flowers, then a weekly flower delivery
-scenario.perfume.with3,A buyer who collects every week
+scenario.perfume.desc,Distill herbs and shop stock into essences. Blend custom perfume to wear at the counter or sell to Upper Levels patrons.
+scenario.perfume.with1,"Scent Extractor, Blending Kit, Perfumer's Handbook and 3 charged batteries"
+scenario.perfume.with2,"Spice Terrarium, 4 starter seed packs and two 750ml bottles of clean water"
+scenario.perfume.with3,"Daily perfume wear buffs, custom orders, and white/dark routes"
 scenario.perfume.tag,Upper Levels mode
-npc_perfume_buyer_name,Viola
-perfume_buyer.intro.1,I'm Viola. I buy for a boutique on Amber Street.
-perfume_buyer.intro.2,I hear you use natural flowers.
-perfume_buyer.intro.3,I come once a week. I'll take whatever you have.
-perfume_buyer.visit.1,That time again.
-perfume_buyer.wanted_now,{0} sells best this week. I'll pay extra.
-perfume_buyer.ask,What do you have this time?
-perfume_buyer.more,Anything else?
-perfume_buyer.sold,Good.
-perfume_buyer.c_none,That's all.
-perfume_buyer.c_sell,{0}, {1} credits.
-perfume_buyer.c_sell_wanted,{0}, {1} credits (she wants it).
-perfume_buyer.bye,See you next week.
-ice_maker.scenario.title,Ice Maker
-ice_maker.scenario.desc,You moved into the Upper Levels with a full cold-crystal rig. A party-circle buyer comes by every week for ice. Meet the quota and you get paid. Your police file is not clean (Police reputation -10).
-ice_maker.scenario.with1,Unsealed Cold-Crystal Reactor
-ice_maker.scenario.with2,Cryo Crystallizer and Purity Scanner
-ice_maker.scenario.with3,Some reagents and three batteries
-ice_maker.scenario.with4,A buyer who collects every week
-ice_maker.scenario.tag,High risk
-ice_maker.collector_name,June
-ice_maker.supplier_name,Ruben
-ice_maker.grade.0,street grade
-ice_maker.grade.1,party grade
-ice_maker.grade.2,crystal grade
-ice_maker.intro.1,You're the new shop owner? I'm June.
-ice_maker.intro.2,I stock a few party circles up here.
-ice_maker.intro.3,Our last supplier got locked up last month.
-ice_maker.intro.4,I hear you moved in with the whole rig.
-ice_maker.intro.5,Same time next week, I'll collect {0}. {1} or better.
-ice_maker.intro.6,Nothing unscanned. The guests want a purity report.
-ice_maker.intro.7,I pay by grade, per bag, on the spot.
-ice_maker.intro.8,Someone will bring reagents every week. Sort the price with him.
-ice_maker.intro.9,Come up short once and it's a warning. But people talk.
-ice_maker.intro.10,The second time, it costs you.
-ice_maker.col.1,It's that day.
-ice_maker.col.2,This week it's {0}. {1} or better.
-ice_maker.col.3,Scanned ones. If it has no report, keep it.
-ice_maker.col.c_give,[Hand over ({0})]
-ice_maker.col.c_short,[I'm short]
-ice_maker.col.paid,Count's right. {0} credits.
-ice_maker.col.next,Next week I need {0}. {1} or better.
-ice_maker.col.again,Next week, still {0}. {1} or better.
-ice_maker.short.none,Not even one?
-ice_maker.short.some,Only {0}? I'll take them. {1} credits.
-ice_maker.short1.1,This one's a warning. Everyone in the scene will hear about it.
-ice_maker.short1.2,People in the circle are already asking.
-ice_maker.short2.1,Short again.
-ice_maker.short2.2,No party, but the venue still gets paid. That's on you. {0} credits.
-ice_maker.short2.3,One more time and it won't be about money.
-ice_maker.short3.1,I told you.
-ice_maker.short3.2,Don't look for me again.
-ice_maker.short3.3,The police will know what you do here soon enough.
-ice_maker.extra.ask,I'll take extra too. Same price.
-ice_maker.extra.more,Anything else?
-ice_maker.extra.c_none,[That's all]
-ice_maker.extra.c_0,[Sell one street grade ({0})]
-ice_maker.extra.c_1,[Sell one party grade ({0})]
-ice_maker.extra.c_2,[Sell one crystal grade ({0})]
-ice_maker.extra.sold,Fine.
-ice_maker.extra.bye,See you next week.
-ice_maker.arrest.c1,You called the police? Fine.
-ice_maker.arrest.s1,Security. We got a report of contraband dealing here.
-ice_maker.arrest.s2,You're coming with us.
-ice_maker.supply.arrest.c1,I just make deliveries!
-ice_maker.supply.first.1,I'm Ruben. June sent me.
-ice_maker.supply.first.2,Crystal precursor and condensing tabs. One run a week.
-ice_maker.supply.first.3,A bit cheaper than elsewhere. Don't ask where it's from.
-ice_maker.supply.v1,Same as usual. Precursor and tabs.
-ice_maker.supply.v2,This week's lot. Counted, nothing missing.
-ice_maker.supply.accept,Deal.
-ice_maker.supply.done,See you next week.
 luxury.scenario.title,Luxury Dealer
 luxury.scenario.desc,Everything on the station can be printed, so what can't be printed is worth the most. The Vanderlin family trust sends you genuine goods every few days. You sell them to the upper levels. Your clients spend more here.
 luxury.scenario.with1,Display case expansion
@@ -1668,7 +1554,7 @@ navy.reyes.v2.1,The fleet docks next week. The supply list is longer than last t
 navy.reyes.v2.2,Let's see your stock.
 navy.reyes.v3.1,Morning. Budget got cut again. Not for contractors, though.
 navy.reyes.v3.2,Cut contractors and you cut the sailors' rations.
-navy.reyes.menu,Got the orders?
+navy.reyes.menu,Got the orders? (Items placed on the counter are taken first.)
 navy.reyes.menu_more,Anything else?
 navy.reyes.c_done,[That's all]
 navy.reyes.c_refresh,[Recheck goods for delivery]
@@ -1816,22 +1702,11 @@ hospital.ask,And the organs?
 hospital.more,Anything else?
 hospital.sold,Good.
 hospital.c_none,That's all today.
-hospital.c_sell,{0}, {1} credits.
+hospital.c_sell,"{0}, {1} credits."
+hospital.c_next_organ,Show next organ ({0}/{1}).
 hospital.bye,See you next week.
 hospital.arrest.c1,I have a medical license!
 hospital.arrest.s1,Explain that to the judge. You're coming with us.
-ice_maker.phase2.1,Heard you bought the place.
-ice_maker.phase2.2,June wants more. From now on I bring twelve precursor and twelve tabs a week.
-ice_maker.phase2.3,Once you meet the quota, she'll take up to twelve extra.
-ice_maker.phase2.4,She had me bring this crystallizer. Don't ask where it's from.
-perfume.phase2.1,The store's yours now? Then we can do bigger business.
-perfume.phase2.2,I'll come twice a week from now on. Boutique prices.
-perfume.phase2.3,Our greenhouse has spare flowers. I'll bring some each time, at cost.
-perfume.phase2.4,Use this fragrance bench. It's in your store.
-perfume.phase2.flowers,Greenhouse flowers. I brought {0} this time, {1} total. Want them?
-perfume.phase2.c_flowers,Yes. ({0} credits)
-perfume.phase2.c_no_flowers,Not this time.
-perfume.phase2.no_room,No room in the store. Viola took the rest of the flowers back.
 crate.phase2.1,Heard the store's yours. Now I can bring the big stuff.
 crate.phase2.2,Somebody upstairs cleared out a whole noble house's warehouse.
 crate.phase2.3,From now on I bring three special crates every trip. Have the money ready.
@@ -1876,8 +1751,6 @@ kai.consign.full,No room left. Kai left only {0} consignment pieces.
 kai.consign.tip,Kai's consignment. He takes {0}% when it sells, settled on his next visit.
 phase2.no_room_gift,No room in the store. {0} will bring it tomorrow.
 luxury.no_room,No room in the store. Moreau took back what didn't fit and refunded you.
-ice_maker.phase2.direct,Ruben won't be coming back. His people dropped a second Cryo-Crystallizer at the shop.
-ice_maker.phase2.direct_sender,The courier
 ul_cn.name_lower_levels_citizen,Upper Level Resident
 ul_cn.name_lower_level_citizen,Upper Level Resident
 ul_cn.name_lower_levels_worker,Maintenance Worker
@@ -1900,20 +1773,20 @@ opt_vanilla_ui_tip,Keep the original look for windows and panels instead of the 
 ul_cn.supplier,Supplier
 readme.item_name,README.md
 readme.item_desc,A guide to the Upper Levels. Open it to read.
-readme.p1.title,Welcome to the Upper Levels
-readme.p1.body,This file stays in your bag. Open it whenever you forget something.\n\nThere's one goal: buy this shop, then save up 1,000,000 credits and retire.\n\nEverything else is optional. People will come to you on their own. Talk to them or don't.
-readme.p2.title,The first week
-readme.p2.body,· Rent is three times the Lower Levels, due every week. Keep some cash aside.\n· Upper Levels clients have more money. You can ask for more.\n· Your profession starts you with machines or a supplier, and someone visits every week. Get that running first.\n· Around day 6, Kai Wild will drop by.
-readme.p4.title,Kai Wild
-readme.p4.body,Kai is Joe's cousin. Anything you need up here goes through him.\n\nHis services are in the Wild network screen, under Upper Circle, paid with Wild's favor. Not sure what to buy? Start with the cheapest one in each column.\n\nHe'll also bring you an invitation to the Friday salon.
-readme.p5.title,Salon and factions
-readme.p5.body,"Four factions run things up here: the Republic, the Helios Consortium, the Vanderlin family and the Revolution.\n\n· On Fridays after closing, visit the salon. Talk to each faction's representative and sell intel.\n· Get on someone's good side and they'll help you, and may ask you for favors.\n· Cross someone and it will cost you.\n\nThe first item you sell a regular on each visit earns +1 with their faction, up to +60.\n· Police: Superintendent Arthur, buys smokes and drinks\n· Infiltration Bureau: the Bureau liaison, buys medicine and tins\n· Republic: the tax inspector, collects a compliance fee\n· Vanderlin family: Oscar, buys luxury goods\n· Helios Consortium: the butler buys fresh food\nSelling to one side never costs you reputation with another."
-readme.p6.title,At night
-readme.p6.body,After closing you can go out: the salon, places only your profession knows about, and a few less respectable spots.\n\nNights are risky. You can get hurt, get seen, leave evidence. Know your limits. You still have a shop to open tomorrow.
-readme.p7.title,Around the shop
-readme.p7.body,· The door: press the round button on the right glass pane to open. The green button still closes up shop.\n· The grid on the right of the desk holds things you don't want to sell.\n· Settings → Upper Levels: switch back to the vanilla UI, or use this shop in normal runs.
-readme.p8.title,One last thing
-readme.p8.body,This is a beta. A lot isn't finished yet, and there are surely problems I haven't found.\n\nIf something isn't fun, feels too hard or too easy, or you hit a bug, please tell me in the Workshop comments or Discussions (Chinese QQ group: 1132532956). I read every one.\n\nThank you for opening a shop up here. Every run you play and every bit of feedback you leave is the reason this mod keeps going.\n\n— Mr.K
+readme.p1.title,Read This First
+readme.p1.body,"Hi, I'm Mr.K, the creator of Upper Levels.\n\nQuick heads-up: this mod is built for players who have already beaten vanilla. If it's your very first run, it might feel like a whole different game.\n\n5 of the 8 planned professions are playable now (Upper Levels Newcomer, Organ Dealer, Crate Hunter, Republic Navy Contractor, and Ice Maker), with the rest still in the oven. The Friday Salon is temporarily closed for a rework.\n\nYour main goal is simple: buy out the shop, then save up 1,000,000 credits to retire. Everything else—who you side with, who you sell to, or who you turn in—is up to you."
+readme.p2.title,Surviving Week One
+readme.p2.body,"1. Rent up here is 3x the Lower Levels and due weekly. Always keep a cash cushion.\n\n2. Upper Levels customers carry much deeper pockets—don't sell yourself short.\n\n3. Start using your profession's gear and regulars right away.\n\n4. Kai Wild's card drops on your counter on Day 7, unlocking the Upper Levels network.\n\n5. On Day 10, Kesa stops by to introduce the Private Exchange: drop listed items in your trash before closing, have the shop cleaned overnight, and collect rare returns the next morning."
+readme.p4.title,Kai Wild & Dr. Miller
+readme.p4.body,"1. Kai is the Upper Levels fixer. Call him whenever you want side-hustle access (organs, crates, navy outsourcing) or damage control (cleaner, backroom wash, police donations).\n\n2. Dr. Miller replaces Dr. Jackson up here. He sells machines, batteries, modules, and profession supplies—he drops by occasionally during the day, or you can visit his studio at night for a much bigger counter."
+readme.p5.title,Factions & Regulars
+readme.p5.body,"Five powers matter up here: the Republic, the Helios Consortium, the Vanderlin family, the Infiltration Bureau, and the Police.\n\nWeekly regulars visit your shop. Each item you sell them nudges their faction rep upward (up to +60 from regular sales), and selling to one faction never hurts another:\n· Police: Superintendent Arthur buys smokes & booze\n· Infiltration Bureau: Liaison buys meds & canned food\n· Republic: Tax Inspector collects a small compliance fee\n· Vanderlin: Oscar buys luxury goods\n· Helios: The Butler buys fresh food"
+readme.p6.title,After Hours
+readme.p6.body,"Once you close up, check the night map:\n· Miller's Studio: best place for machines, bigger backpacks, writing chips, and supplies.\n· Recycling Yard: scavenge scrap and recyclable materials.\n· Combat Zone: open from Day 1 for every profession! Right-click corpses to loot them (searched bodies stay behind), or pocket unsearched bodies if you're running an organ lab.\n\nWatch your back—you still have to open shop tomorrow."
+readme.p7.title,Handy Tips
+readme.p7.body,"1. Press the round button on the right glass pane to open the door; the green button still closes up.\n\n2. The slots on the right side of the desk are safe storage—nothing placed there gets sold.\n\n3. Starting traits are split into 4 tabs (General / Organ / Crate / Navy), and many can be mixed across professions.\n\n4. Keycards marked (Crafted) can only open crates—don't toss them into the trash for Private Exchange blind crates.\n\n5. Prefer the vanilla UI, or hitting a UI glitch? Toggle vanilla UI under Settings → Upper Levels."
+readme.p8.title,One Last Note
+readme.p8.body,"This mod is a big ongoing project, so rough edges and bugs will pop up now and then.\n\nIf something feels off, unbalanced, or broken, drop a comment on the Workshop page or join QQ group 1132532956.\n\nThanks for opening a shop up here—have fun!\n\n— Mr.K"
 readme.header,UPPER LEVELS · README.md
 opt_use_vanilla_professions,Use vanilla professions
 opt_use_vanilla_professions_tip,On by default. Turn it off to show only professions from this mod when starting a new Upper Levels run.
@@ -1977,10 +1850,6 @@ pex.give.perfume4,4 neuro-perfumes
 pex.get.neural,1 Neural Core Module (Capped)
 type_ul_upper_stock,Upper Levels stock
 clinic.trade,Put the organs on the counter. I also brought a dissector and a cooler the clinic replaced, if you want them.
-ice_maker.buy.intro,I'll drop by every few days. Put whatever you have on the counter and we'll talk price. I pay more for purity-tested stuff.
-ice_maker.buy.1,Got anything? Let's see it.
-ice_maker.buy.deal,Deal.
-ice_maker.buy.bye,See you in a few days.
 uc.corporate.name,Corporate Buyer
 uc.corporate.1,Helios procurement. We're sourcing equipment and materials.
 uc.corporate.2,If it's good, price isn't the issue.
@@ -2027,10 +1896,10 @@ uc.water_resident.1,The building's purifier broke again. Maintenance says next w
 uc.water_resident.2,Got any bottled spring water? The sealed kind.
 uc.water_corp.name,Corporate Procurement Rep
 uc.water_corp.1,Our boardrooms and executive floors need water. High quality only.
-uc.water_corp.2,If the purity's right, the price isn't a problem.
+uc.water_corp.2,"If the purity's right, the price isn't a problem. I brought empty jugs—just pour straight in."
 pex.give.smuggler,"Smuggler's bay (5×5; the organ dealer's enlarged bay also works) + 3 bags of ""Blue Blood"" + 3 red-tier items (value ≥ 900)"
 pex.give.smuggler_big,"Large or small smuggler bay + 8 bags of ""Blue Blood"" (expansion kits used on it are returned)"
-pex.get.smuggler,"Modded smuggler's bay (8x8, hidden from inspections)"
+pex.get.smuggler,"Modded smuggler's bay (10x10, hidden from inspections)"
 pex.give.junk_card,10 pieces of Upper Levels junk + 1 electronic component
 pex.get.junk_card,1 random keycard
 pex.give.junk10,10 pieces of Upper Levels junk (keycard exchange takes priority)
@@ -2356,7 +2225,7 @@ net_group_organ,Organ Trade
 organ.route.unlocked,"Kai dropped off a dissector, an organ cooler, a bloodletting kit and a copy of Dissection Essentials. Thorne from the clinic will come by once a week."
 organ.route.compensated,The organ sales license you bought was missing a step: Kai threw in "Machines and Dissection Notes" for free. The dissector and cooler are in the shop.
 ul_kai_crate_route_title,Crate Route
-ul_kai_crate_route_desc,"Kai opens up crate supply and decoding for you: you get a key-card writer, and the smuggler starts visiting every 5 days with sealed crates and key cards. Dr. Miller also stocks a writer, two Upper Levels blanks, and chips for ordinary, fine, and noble crates (with rare special chips). A vanilla desequencer can write Upper Levels cards from these blanks too. The smuggler's phone line, post-deed batches, and the military buyer remain exclusive to Crate Hunter."
+ul_kai_crate_route_desc,"Kai opens up the full crate and decoding network: gives you a key-card writer, unlocks the smuggler's regular visits and phone line, the black-market fence phone, the weekly military seller, and post-deed batches. Dr. Miller also stocks writers, blanks, and chips."
 regulars.wish_feature,Regular's wish
 regulars.reserve_feature,Regular's reservation
 ul_kai_police_donation_title,Precinct Donation
@@ -2367,6 +2236,34 @@ kai.consign.paused,I'm putting the consignment on hold for a while. We'll talk a
 balance_k3_notice,Upper Levels prices were rebalanced: the shop now costs {0} to buy, customers carry a bit more money, and organs sell for less.
 item_ul_cigar_box_name,Luvister Cigars (Box)
 item_ul_cigar_box_flavor,"Luxury in a lift of the hand. A humidor of ten hand-rolled real-leaf cigars. Up here, every deal starts with offering one."
+item_ul_cig_violet_name,Violet Cloud Cigarettes
+item_ul_cig_violet_flavor,"Everyday Upper Levels smokes in a purple-and-cream hard pack. Smooth, mildly sweet, and tucked into half the security guards' pockets."
+item_ul_cig_mint_name,Azure Menthol Cigarettes
+item_ul_cig_mint_flavor,"Full-bodied menthol cigarettes in a slate-teal pack. Leaves a crisp cool finish instead of heavy tar."
+item_ul_cig_goldleaf_name,Golden Leaf Reserve
+item_ul_cig_goldleaf_flavor,"Classic gold-top burgundy pack with rich cured leaf. The polite baseline when mid-tier executives offer a smoke."
+item_ul_cig_crimson_name,Crimson Salon Blend
+item_ul_cig_crimson_flavor,"Private-club cigarettes sealed with a gilded ribbon. Smooth draw, clean finish, sold only behind salon bars."
+item_ul_cig_sovereign_name,Helios Sovereign Gold-Tip
+item_ul_cig_sovereign_flavor,"Obsidian-and-gold luxury hard pack with genuine gold-foil filter tips. One pack costs half a Lower Levels worker's rent."
+item_ul_cigar_tin_name,Dockside Tin Cigarillos
+item_ul_cigar_tin_flavor,"Five slim machine-rolled cigarillos in a weathered brass-and-olive pocket tin. Built to survive a shift on the docks."
+item_ul_cigar_tube_name,Brushed-Tube Toro
+item_ul_cigar_tube_flavor,"Twin brushed-brass and silver travel tubes keeping hand-rolled toro cigars fresh for short-haul flights."
+item_ul_cigar_cedar_name,Cedar Robusto Pack
+item_ul_cigar_cedar_flavor,"Five plump robusto cigars resting in aromatic cedar. Warm wood and dark cocoa notes made for after-dinner drinks."
+item_ul_cigar_churchill_name,Aged Churchill Humidor
+item_ul_cigar_churchill_flavor,"Obsidian piano-lacquer humidor with platinum corners and an analog hygrometer, housing a full row of five-year aged Maduro Churchills."
+item_ul_gin_name,Dry Gin
+item_ul_gin_flavor,"Double-distilled dry gin infused with hydroponic juniper berries and cedar tips. Opens with a crisp woodland aroma."
+item_ul_seasalt_mint_liqueur_name,Sea-Salt Mint Liqueur
+item_ul_seasalt_mint_liqueur_flavor,"Glacial turquoise liqueur with a clean saline edge and icy mint finish. A staple behind upscale Upper Levels bars."
+item_ul_champagne_name,Vintage Champagne
+item_ul_champagne_flavor,"Emerald bottle with a gilded foil neck. Up here, the pop of the cork says more than the toast."
+item_ul_gin_tonic_name,Gin & Tonic
+item_ul_gin_tonic_flavor,"Chilled gin and tonic over clear ice with a fresh lime wedge. Crisp, lightly bitter, and the standard salon opener."
+item_ul_tonic_water_name,Tonic Water
+item_ul_tonic_water_flavor,"Sparkling quinine mixer in a ribbed glass bottle. Refreshing on its own and essential alongside dry gin."
 item_ul_beeswax_candle_name,Scented Candle
 item_ul_beeswax_candle_flavor,"Light it and the room smells of flowers. Real beeswax, burns slow, no black smoke. It still counts against the air quota. Nobody cares."
 item_ul_perfume_earth_name,"""Earth"" Everyday Scent"
@@ -2911,6 +2808,12 @@ reg.tax.refuse,Not this time.
 reg.tax.thanks,Received. Paperwork's in order. See you next week.
 reg.tax.extra_thanks,...The Republic remembers its supporters. I'll put it in my report.
 reg.tax.refused,"""Voluntary,"" of course. I'll report it exactly as it happened."
+reg.restax.hi1,"Hello. Republic Office of Relevant Affairs — spot check."
+reg.restax.hi2,"Under the latest directive, you owe a residence tax of {0} credits."
+reg.restax.pay,Pay {0} credits.
+reg.restax.refuse,No.
+reg.restax.paid,"Good. The record is enough. Keep cooperating."
+reg.restax.refused,"Fine. I'll note you as uncooperative in your file."
 reg.oscar.hi1,Old friend! Grandfather's taking inventory again. I need to put a few decent pieces back.
 reg.oscar.hi2,"Got anything presentable? Genuine, mind you. My family have sharp eyes."
 reg.oscar.hi3,"Here I am again. I brought enough money this time, honestly."
@@ -2927,12 +2830,12 @@ reg.helios.remind,Did you set aside the {0} the young lady asked for?
 reg.helios.ask,"By the way, we have a dinner coming up. Could you save a {0} for next time?"
 reg.liaison.bye,Thanks. You never saw me today.
 rep_perk_ULF_COUNCIL_RELIEF_name,Tax Relief
-rep_perk_ULF_COUNCIL_RELIEF_desc,The weekly compliance fee drops from 1% to 0.5% of your sales.
+rep_perk_ULF_COUNCIL_RELIEF_desc,The weekly compliance fee drops from 3% to 2% of your weekly sales.
 rep_perk_ULF_COUNCIL_RELIEF_flavor,"""We know who pays on time."""
 rep_how_upper,Raise: sell to Upper Levels customers (+1 a day at most).\nLower: report Upper Levels customers.
 rep_how_police,"Raise: sell to Superintendent Arthur or Officer Dex (+1 on the first sale of each visit, up to +60); requisitions; killing augments, reporting wanted criminals; alarm transmitter module.\nLower: bringing bodies home from the firefight zone (each one costs 0.5 with the Republic, the Police or the Infiltration Bureau at random, down to -60 at most)."
 rep_how_rev,"Raise: sell medicine and tins to the Bureau liaison (+1 on the first sale of each visit, up to +60), more for filling his urgent request; selling organs to the field medic.\nLower: bringing bodies home from the firefight zone (each one costs 0.5 with the Republic, the Police or the Infiltration Bureau at random, down to -60 at most)."
-rep_how_council,"Raise: pay the compliance fee at the weekly visit (regulars raise it to +60 at most, +20 more the first time); pay 500 extra for more.\nLower: refusing the fee; bringing bodies home from the firefight zone (each one costs 0.5 with the Republic, the Police or the Infiltration Bureau at random, down to -60 at most)."
+rep_how_council,"Raise: pay the compliance fee at the weekly visit (regulars raise it to +60 at most, +20 more the first time); pay 500 extra for more; pay the spot residence tax (+2).\nLower: refusing the compliance fee; refusing the spot residence tax (-5); bringing bodies home from the firefight zone (each one costs 0.5 with the Republic, the Police or the Infiltration Bureau at random, down to -60 at most)."
 rep_how_vanderlin,"Raise: sell luxury goods to Oscar (+1 on the first sale of each visit, up to +60); more for finding the piece he asked for.\nLower: crossing the Vanderlin family."
 battle.corpse_pocket,"You brought the body in your pocket back to the shop. Nobody saw, so your reputation is unaffected."
 test_hotkey_regulars,"Test: Arthur, the Republic inspector, Oscar and the Bureau liaison all visit today."
@@ -2989,7 +2892,7 @@ crate.military.arranged,I brought what you asked for. Just one. Pick.
 crate.military.accept,Deal. Keep it out of sight.
 crate.military.done,Come back when you have good stock.
 crate.military.premium,Military trader premium
-pex.give.organ_set,"One heart, left lung, right lung, left kidney and right kidney (all five must be intact natural organs)"
+pex.give.organ_set,"One heart, left lung, right lung, left kidney, right kidney, spine and brain nerve (all seven must be intact natural organs)"
 pex.give.good_heart,1 natural heart in perfect condition
 pex.give.good_organ,Any 1 natural lung or kidney in perfect condition
 pex.get.rep_random,"+5 reputation with a random one of the Police, the Infiltration Bureau or the Republic"
@@ -3066,6 +2969,10 @@ trait.ul_residence_cert.name,Residence Certificate
 trait.ul_residence_cert.desc,"Start with a notarized temporary residence certificate. Hand it to the Republic official on day 7 to skip the ""support for the Republic"" payment, or sell it as a rare item (about 500)."
 trait.ul_neon_signs.name,Neon Signs
 trait.ul_neon_signs.desc,"Start with four neon signs: materials, household goods, food and medical. Put one in the showcase to attract sellers of that kind."
+trait.ul_iron_bones.name,Iron Bones
+trait.ul_iron_bones.desc,You cannot be injured while searching at the Recycling Station or the Firefight Zone.
+trait.ul_night_warden.name,Night Warden
+trait.ul_night_warden.desc,Whenever an action in the Firefight Zone would reduce faction reputation (spotted by patrol, looting, carrying bodies, or field bloodletting), there is a 50% chance no reputation is lost.
 trait.ascetic.name,Ascetic
 trait.ascetic.desc,Your main inventory shrinks from 24x10 to 16x10.
 trait.awful_negotiator.name,Awful Negotiator
@@ -3340,11 +3247,11 @@ ul_event_op_riot_desc,"Following recent tensions, protests along the Upper Level
 ul_event_op_worker_strike_desc,"Logistics and freight crews serving the Upper Levels have walked off the job, disrupting deliveries of Food and Water across the district."
 ul_event_evidence_locker_desc,"A bold break-in at the Station's Central Evidence Locker has left the Police scrambling. A crate of high-value confiscated contraband is missing, and Upper Levels merchants have been warned to watch for suspicious goods."
 ul_kai_navy_route_title,Outsourced Expedition Permit
-ul_kai_navy_route_desc,"Kai sets you up through a Navy shell subcontractor: grants an Outsourced Expedition Permit with a veteran starter plus common hires, capped at 1 active squad on entry salvage and smuggling routes."
+ul_kai_navy_route_desc,"Kai unlocks the full armed expedition network: grants an Outsourced Expedition Permit, an Ammo Press, the reload manual, and armory cases, opening all operatives, all 36 routes, merc companies, and high-budget arms buyers (Reyes/Katya story lines remain exclusive to Navy Contractor)."
 navy.outsource.permit_name,Outsourced Expedition Permit
-navy.outsource.permit_desc,"A subcontractor expedition permit arranged by Kai. Open to outfit your veteran's gearbox and dispatch runs."
-navy.outsource.permit_flavor,"A stamped shell-company pass. No Navy contraband immunity, but plenty enough to bring crates of salvage back to your shop."
-navy.outsource.unlocked,Outsourced Expedition Permit added to your store. Open it to outfit and dispatch your veteran.
+navy.outsource.permit_desc,"A full expedition permit arranged by Kai. Open to recruit operatives, hire merc companies, and dispatch across all routes."
+navy.outsource.permit_flavor,"A double-stamped subcontractor pass. No official Navy story immunity, but every route and merc company is open for business."
+navy.outsource.unlocked,"Outsourced Expedition Permit, Ammo Press, and Armory Case added to your store. Open the permit to launch the full expedition terminal."
 navy.box.name,Expedition Gearbox
 navy.box.member_name,{0}'s Gearbox
 navy.box.desc,"5-slot military strike-team gearbox: primary weapon, helmet, body armor, military supplies, and backpack cargo (military gear & supplies only; backpack sets loot capacity)."
@@ -3457,6 +3364,7 @@ navy.order.rebel_fleet,Offensive Contract: {0}
 navy.order.short_rebel,War Order: {0}x {1} (have {2})
 navy.order.short_rebel_fleet,Offensive: {0}x {1} (have {2})
 navy.p2.notify_rebel,Underground Rank 6 (Offensive). The Rebel liaison will bring Offensive Contracts weekly and unlocked "Cut Garrison Supply Line".
+navy.p2.notify_outsource,"Expedition rank reached 6 (Fleet Tier). All high-risk routes and the Tier 3 Armory Case are now unlocked."
 navy.reyes.audit.ask,"Hold on. Audits flagged several irregular route logs—your suspicion is at {0}. Explain yourself."
 navy.reyes.audit.c_bribe,[Slip hush money to balance the books (-{0} cr, Susp -{1})]
 navy.reyes.audit.bribed,"...The numbers barely add up. Do not test me again."
@@ -3480,7 +3388,7 @@ navy.rebel.welcome_gift_notify,"Katya left starter supplies in your warehouse: 7
 navy.rebel.v_cover,"Patrol just passed. Make it quick—anything to divert today?"
 navy.rebel.v_defected,"Katya. End of the week already. Let's check last week's tally."
 navy.rebel.v_snitched,"Reyes's gunboats beat us to that depot by ten minutes. I know who tipped him. We'll keep doing business for now, boss, just don't try that twice."
-navy.rebel.menu,"Orders, intel, or a beacon?"
+navy.rebel.menu,"Orders, intel, or a beacon? (Counter items are taken first.)"
 navy.rebel.menu_more,Anything else?
 navy.rebel.c_deliver,[Deliver: {0}]
 navy.rebel.got,"Count checks out. {0} credits wired."
@@ -3591,7 +3499,7 @@ navy.cmd.op_beacon_sub,{0} held in store
 navy.cmd.op_beacon_desc,"Encrypted coordinate chips salvaged from high-risk wrecks or armories. Spend 1 in Sector Routes to open a one-time Sealed Vault run, or trade to Reyes / the Revolution."
 navy.cmd.op_cap_title,Concurrent Squad Limit
 navy.cmd.op_cap_sub,{0} / {1} deployed
-navy.cmd.op_cap_desc,"Navy Contractors may field up to 2 own squads (1-3 operatives each) plus 1 contracted mercenary company.\nOutsourced Permit is capped at 1 squad."
+navy.cmd.op_cap_desc,"Each own squad fields 1-3 operatives. With 3+ hired operatives, you can field up to 2 own squads plus 1 contracted mercenary company."
 navy.cmd.op_rest_title,Recovery & Gear Wear
 navy.cmd.op_rest_sub,+{0} HP per night
 navy.cmd.op_rest_desc,"Operatives resting at the shop recover {0} HP each night. Runs only consume ammo, rations, and meds; primary weapons and backpacks are never destroyed, only wearing a grade in tough fights."
@@ -3678,7 +3586,7 @@ navy.term.unit_intel,{0}
 navy.term.day_n,Day {0}
 navy.term.diag_tip,"Opening a gearbox hides the terminal so you can pack items straight from your shop. Click your permit to return."
 navy.term.squad_title,Active Roster: {0}  ·  Deployed {1} / {2}
-navy.term.squad_sub,"Each own squad fields 1-3 operatives (up to 2 own squads plus 1 mercenary company for Navy Contractor; 1 squad for Outsourced Permit)."
+navy.term.squad_sub,"Each own squad fields 1-3 operatives (up to 2 own squads at 3+ hired, plus 1 mercenary company). All 5 recruit grades (A-E) are open to both Navy Contractors and Outsourced Permits."
 navy.term.btn_go_recruit,+ Recruit Crew
 navy.term.tier_starter,Veteran
 navy.term.tier_common,Common
@@ -4484,3 +4392,1109 @@ navy.trait.tuned_proc,"Precision tuning triggered: {0} is now Tuned (+10 expedit
 mach_status_output_pending,Output pending
 mach_log_output_full,{0}: Output and storage are full. Make room for the next delivery.
 crate.counter.wholesale_full,There is not enough room in storage or the showcase for the other pages. The stock is still at the counter. No payment was taken.
+
+navy.menu.c_next,[Next page]
+navy.menu.c_first,[Back to first page]
+navy.rebel.buyer.1,The outer ring's short on meds. How many have you got? I'll take weapons too.
+navy.rebel.buyer.2,Show me the guns and meds first. I've got a ship to catch.
+navy.clerk.files,Here are the files. Take your pick.
+navy.clerk.c_buy_file,"[Buy one {0} ({1}c, {2} left)]"
+navy.clerk.c_buy_all,[Buy all {0} files ({1}c)]
+navy.clerk.c_leave,[That's all]
+navy.clerk.bought,Put it away. Don't read it out by the door.
+navy.clerk.no_room,There's no room for these. Clear some space first.
+navy.order.desc_exact,{0} ×{1} boxes. Due on day {2}. Pays {3} credits.
+navy.order.short_exact,{0} ×{1} boxes ({2} on hand)
+navy.ui.btn_resupply_all,Resupply All
+navy.ui.resupply_ok,"Restocked {0} crew. Ammo +{1}, meds +{2}."
+navy.ui.resupply_some,"Restocked {0} crew. Ammo +{1}, meds +{2}. Stock or kit space ran out."
+navy.ui.resupply_short,No matching supplies or no room in the kit.
+navy.ui.resupply_none,No crew need supplies right now.
+
+# Lanze Underground Auction
+auction.loc.title,Underground Auction
+auction.loc.desc,"An illicit auction hall secretly run by House Lanze. Five tiered open-bid halls plus one sealed-bid hall open every night, featuring crates and station-wide contraband — one hall per night."
+auction.loc.status_open,"No hall entered tonight (Cash: {0}c). Step inside the lobby to inspect tonight's floors."
+auction.loc.status_in,"You are currently seated in tonight's auction floor. Re-enter to continue bidding."
+auction.loc.status_done,"You have already used tonight's admission pass. Return after closing tomorrow."
+auction.loc.btn_enter,Enter Lanze Auction Hall
+auction.loc.btn_claim,Claim Lanze Delivery Slip ({0} pending)
+auction.ui.title,LANZE UNDERGROUND AUCTION
+auction.ui.cash,Cash: {0}c
+auction.ui.btn_claim,Claim Slip ({0})
+auction.ui.btn_close,Leave Lobby
+auction.lobby.head,6 Halls Open Tonight (1 Entry Per Night)
+auction.lobby.sub,"Only a few teaser lots are revealed in the lobby. Eight faction bidders sit at every floor with reshuffled nightly strategies. Buy everything, cherry-pick, or walk away empty-handed (0 crime if nothing bought)."
+auction.lobby.entered_note,"Already entered '{0}' tonight. All other floors are sealed until tomorrow."
+auction.hall.alley.name,Hall I · Alley Salvage
+auction.hall.alley.desc,"Free entry for newcomers. Ordinary crates and lower-to-mid tier contraband."
+auction.hall.gray.name,Hall II · Gray Vault
+auction.hall.gray.desc,"30,000c capital check. Fine crates, medical crates, and higher-value contraband."
+auction.hall.vault.name,Hall III · Upper Treasury
+auction.hall.vault.desc,"68,000c capital check. Noble and specialist crates alongside high and critical contraband."
+auction.hall.obsidian.name,Hall IV · Obsidian Reserve
+auction.hall.obsidian.desc,"150,000c high-roller floor. Twelve premier lots packed with blind crates and critical contraband."
+auction.hall.lanze.name,Hall V · Lanze Inner Sanctum
+auction.hall.lanze.desc,"Unlocks after buying the shop deed (ignores cash floor, 10,000c ticket). Every crate is a Lanze Red-Loot Crate guaranteeing red-tier drops."
+auction.hall.sealed.name,Sealed Hall · Lanze Blind Bid
+auction.hall.sealed.desc,"No back-and-forth raises. Submit one sealed bid against all eight faction buyers — highest envelope takes the lot."
+auction.badge.open,Open Bid
+auction.badge.red,Red Loot
+auction.badge.sealed,Sealed Bid
+auction.badge.blind,Blind Crate
+auction.badge.crate,Sealed Crate
+auction.req.none,No Cash Min
+auction.req.cash,Cash >= {0}c
+auction.req.deed,Deed Unlocked · No Cash Min
+auction.fee.free,Free Entry
+auction.fee.cost,Ticket {0}c
+auction.lots.count,{0} Lots
+auction.teaser.title,Tonight's Teaser Lots (Partial Preview)
+auction.teaser.more,...plus {0} undisclosed lots
+auction.btn.enter_free,Enter Free
+auction.btn.enter_fee,Pay {0}c & Enter
+auction.err.unavailable,The underground auction is unavailable right now.
+auction.err.already_entered,You already entered a hall tonight. Come back tomorrow night.
+auction.err.need_deed,Purchase your shop deed first to unlock the Lanze Inner Sanctum.
+auction.err.min_cash,Need {0}c cash to qualify ({1}c short).
+auction.err.entry_fee,Not enough cash for the {0}c entry ticket.
+auction.err.no_cash_bid,Not enough cash to place a {0}c bid.
+auction.err.below_start,Sealed bid must be at least {0}c.
+auction.red_crate_name,[Lanze Red] {0}
+auction.faction.vanderlin,House Vanderlin Rep
+auction.faction.helios,Helios Corp Buyer
+auction.faction.lanze,House Lanze Insider
+auction.faction.police,Undercover Officer
+auction.faction.union,Syndicate Union Rep
+auction.faction.midbroker,Mid-Deck Broker
+auction.faction.socialite,Upper Socialite
+auction.faction.syndicate,Black-Market Arms Buyer
+auction.pers.fox,Bargain Fox
+auction.pers.sniper,Silent Sniper
+auction.pers.bluffer,Bluffer
+auction.pers.obsessive,Obsessive
+auction.pers.gambler,Blind Gambler
+auction.pers.shill,Lanze Shill
+auction.pers.whale,High Roller
+auction.pers.bandwagon,Bandwagoner
+auction.seats.title,8 Faction Seats (Shared Floor Budgets)
+auction.seat.cash,Left {0}c · Won {1}
+auction.seat.watch,Watching
+auction.seat.ready,Eyeing Lot
+auction.seat.lead,Lead {0}c
+auction.seat.active,In Play
+auction.seat.silent,Holding Back
+auction.seat.fold,Folded
+auction.seat.scared,Intimidated
+auction.seat.broke,Out of Cash
+auction.seat.won,Won {0}c
+auction.seat.no_bid,No Envelope
+auction.seat.sealed_bid,Bid {0}c
+auction.floor.progress,{0}  ·  Lot {1} / {2}
+auction.floor.haul,Won {0} · Spent {1}c
+auction.btn.leave_early,Leave Early
+auction.contra.lv1,Contraband · Low
+auction.contra.lv2,Contraband · Mid
+auction.contra.lv3,Contraband · High
+auction.contra.lv4,Contraband · Critical
+auction.lot.ref_val,Est. Value: {0}c
+auction.lot.start_bid,Opening Bid: {0}c
+auction.lot.no_leader,No bids yet (open for bargain)
+auction.lot.current_bid,Current High: {0}c ({1})
+auction.lot.unsold,Unsold
+auction.player_label,You (Shopkeeper)
+auction.btn.bid_normal,Raise +10% ({0}c)
+auction.btn.bid_strong,Power Raise +25% ({0}c)
+auction.btn.pass,Pass / Skip Lot
+auction.open.hint,"Tip: Power Raise often intimidates Bluffers, Lanze Shills, and Bargain Foxes into folding. Watch the 8 seats' remaining cash on the left to snipe bargains once rivals burn out."
+auction.sealed.draft,Your Sealed Bid: {0}c
+auction.btn.submit_sealed,Submit Sealed Bid ({0}c)
+auction.sealed.hint,"Tip: One shot only — highest bid wins (ties favor you). Read the 8 rivals' factions and personalities on the left before sealing your envelope."
+auction.sealed.reveal_title,All Sealed Envelopes Revealed:
+auction.res.player_won,"Sold! You won this lot for {0}c. Dispatched to Lanze secure courier."
+auction.res.ai_won,"Sold to '{0}' for {1}c (deducted from their floor budget)."
+auction.res.unsold,"No bidders stepped up. Lot withdrawn unsold."
+auction.btn.next_lot,Next Lot
+auction.btn.finish_hall,View Floor Summary
+auction.finish.title,{0} · Floor Closed
+auction.finish.stats,"Won {0} lots tonight for {1}c total. Underground contraband evidence +{2}."
+auction.finish.delivered,"All won lots were discreetly delivered to your shop storage."
+auction.finish.pending,"Storage is full: {0} lot(s) remain safely held on your Lanze Delivery Slip. Clear space and claim anytime or wait for morning courier."
+auction.btn.close_floor,Leave Hall
+auction.btn.back_door,Back to Entrance
+auction.btn.exit_now,Return to Store
+auction.feed.title,Auctioneer Feed
+auction.log.enter,"Entered '{0}' — {1} lots on the block, 8 faction bidders seated."
+auction.log.lot_open,"Lot {0}/{1} on stage: '{2}', opening at {3}c."
+auction.log.ai_open,"'{0}' opens the bidding at {1}c!"
+auction.log.quiet_open,"Silence across the floor — nobody opened! Chance for a bargain grab."
+auction.log.sealed_prompt,"Sealed box open. Roughly {0} rivals look interested — set your bid."
+auction.log.player_bid,"You raise steadily to {0}c."
+auction.log.player_strong,"You slam down a Power Raise to {0}c to shake the room!"
+auction.log.ai_scared,"'{0}' flinches at your Power Raise and folds immediately!"
+auction.log.ai_raise,"'{0}' fires back, raising to {1}c!"
+auction.log.ai_snipe,"Silent '{0}' ambushes from the shadows with {1}c!"
+auction.log.ai_whale,"Deep-pocketed '{0}' jumps the price to {1}c!"
+auction.log.player_won,"Going once, twice — SOLD! You claim '{0}' for {1}c!"
+auction.log.ai_won,"Sold! '{0}' claims '{1}' for {2}c."
+auction.log.unsold,"Everyone passed — '{0}' leaves the stage unsold."
+auction.log.sealed_lose,"Outbid: '{0}' sealed {1}c, beating your {2}c."
+auction.log.finish,"Floor closed: won {0} lots for {1}c."
+auction.deliver.ok,"Lanze courier delivered {0} auction lot(s) into your shop."
+auction.deliver.partial,"Lanze courier delivered {0} lot(s); storage full, {1} safely kept on your delivery slip."
+auction.deliver.full,"Shop storage full: {0} lot(s) remain safely held on your Lanze Delivery Slip."
+auction.auc.name,House Lanze · Chief Auctioneer
+auction.auc.lobby_line,"Welcome to the vault. All six floors are open and eight factions are seated — present your capital for tonight's single pass. Take everything or walk away empty-handed."
+auction.red_crate_desc,"Lanze Inner Sanctum special crate. Guaranteed 1–2 red-tier valuables inside with at least 1.85x total value."
+auction.lot.size,{0}x{1} Grid
+auction.lot.delta_deal,-{0}% Below Value · Bargain
+auction.lot.delta_over,+{0}% Above Value · Premium
+auction.lot.delta_fair,Near Market Value
+auction.ammo_crate.default_name,Lanze Military Ammo Crate
+auction.ammo_crate.desc,Heavy steel underground arms crate holding dozens of matching ammo packs.
+auction.ammo_crate.flavor,Stamped with a House Lanze vault serial number.
+auction.ammo_crate.lot_name,Bulk Ammo Crate: {0} (x{1})
+auction.ammo_crate.lot_desc,Lanze bulk arms shipment containing {0} packs of {1} ({2}c each). Delivered sealed to store storage.
+auction.badge.ammo_bulk,Bulk x{0}
+wanted.lafleur.escape_1,Security? Please. They'll never put cuffs on me.
+wanted.lafleur.escape_2,Infiltration will remember you pressing that button, shopkeeper.
+wanted.lafleur.escape_notify,Lafleur slipped away! Infiltration reputation -10 (floor -60).
+wanted.odin.reported_notify,You reported Odin! Revolution & Infiltration have blacklisted your shop, and stolen goods evidence is now +100%!
+wanted.lou.rep_1,Shopkeeper, Security just flagged your report — Lou is a Republic classified target.
+wanted.lou.rep_2,Under the Upper Levels Classified Bounty Act, {0} Credits of the payout must be reclaimed by the Republic Treasury, leaving you {1} Credits as a citizen stipend.
+wanted.lou.rep_3,Funds transferred. Thank you for your cooperation.
+wanted.lou.rep_notify,Republic staff confiscated {0} Credits from Lou's bounty, leaving {1} Credits.
+wanted.leroy.extra_rep,Extra +{0} Police reputation earned for reporting imposter Leroy!
+item_ul_chem_solvent_name,Sealed Crystal Solvent
+item_ul_chem_solvent_flavor,The separator pulls a standard core from this.
+item_ul_chem_coolant_name,Cryo-Loop Coolant
+item_ul_chem_coolant_flavor,The separator pulls a condensing tab from this.
+item_ul_chem_catalyst_raw_name,Spiked Lattice Feed
+item_ul_chem_catalyst_raw_flavor,Yields a standard core and may contain a refined one.
+item_ul_chem_stabilizer_name,Lattice Hold Fluid
+item_ul_chem_stabilizer_flavor,Yields a condensing tab and may contain a refined core.
+item_ul_condense_catalyst_name,Condensing Tab
+item_ul_condense_catalyst_flavor,Like the older tab. Pair it with a core in the reactor.
+item_ul_pure_precursor_name,Refined Crystal Core
+item_ul_pure_precursor_flavor,Use it for refined raw crystals or a deep rerun.
+item_ul_carbon_filter_name,Carbon Filter
+item_ul_carbon_filter_flavor,One cartridge lasts five powered nights.
+trait_tabs.ice,Ice Maker
+
+# ===================== Perfumer (Universal Extraction & Blending Table) =====================
+trait_tabs.perfume,Perfumer
+ul_kai_perfume_route_title,Perfumery Permit
+ul_kai_perfume_route_desc,"Kai supplies a Spice Terrarium, Scent Extractor, Blending Kit, Perfumer's Handbook and starter seeds. Unlocks seed suppliers and custom orders."
+perfume.route.unlocked,"Perfumery Permit active. Includes a Spice Terrarium, Scent Extractor, Blending Kit, Perfumer's Handbook and seeds."
+trait.ul_trait_perfume_p01.name,Sickle Distill
+trait.ul_trait_perfume_p01.desc,"Bending the condenser tube into a sickle is your own strange trick. Essence extraction gains +10% purity."
+trait.ul_trait_perfume_p02.name,Rapid Cold-Press
+trait.ul_trait_perfume_p02.desc,Scent Extractor and Rapid Extractor use 2 less power per run.
+trait.ul_trait_perfume_p03.name,Long Fixative
+trait.ul_trait_perfume_p03.desc,Custom blended perfumes gain +1 extra spray charge.
+trait.ul_trait_perfume_p04.name,Scent Savant
+trait.ul_trait_perfume_p04.desc,"You read people as well as you read perfume. +25% payout on perfume commissions and gift boxes; double brand fame gain."
+trait.ul_trait_perfume_p05.name,Rare Cuttings
+trait.ul_trait_perfume_p05.desc,"Start with bonus Tuberose, Myrrh, and Oud spice seed packs."
+trait.ul_trait_perfume_n01.name,Pickier Nose
+trait.ul_trait_perfume_n01.desc,Spent extra sourcing raw aromatics before opening: start with 200 fewer credits.
+trait.ul_trait_perfume_p06.name,Adele's Old Friend
+trait.ul_trait_perfume_p06.desc,"You've known that gentle botanist for years. Adele visits 1 day earlier, and all her seeds plus the Rapid Extractor are 20% off."
+trait.ul_trait_perfume_p07.name,Friendly Kristin
+trait.ul_trait_perfume_p07.desc,"She actually likes your blends—maybe you have taste. Kristin brings 1 guaranteed rare seed each visit; buying out all her stock grants +2 bonus Fame."
+trait.ul_trait_perfume_p08.name,Signature Obsession
+trait.ul_trait_perfume_p08.desc,"You're nearly mad for completing every signature formula. All signature perfumes gain +30% base value and +1 extra Fame each time you sell one."
+trait.ul_trait_perfume_p09.name,Alluring Contraband
+trait.ul_trait_perfume_p09.desc,"You prefer the forbidden scents people truly crave. Dark perfumes generate 40% less crime evidence, and addict fallout chance is cut in half."
+trait.ul_trait_perfume_p10.name,Stop and Smell the Roses
+trait.ul_trait_perfume_p10.desc,"'Take it slow,' you always say—and live by it. Perfume commissions settle at no less than x2.00 even on partial matches."
+trait.ul_trait_perfume_u01.name,Breaking Bad
+trait.ul_trait_perfume_u01.desc,"You know what the pampered Upper Levels really want. Luxury Gift Box buyers stop visiting, but repeat addicts cap at 6 and dark perfume orders pay +35%."
+trait.ul_trait_perfume_u02.name,Heavy Extrait
+trait.ul_trait_perfume_u02.desc,"You hate watered-down junk. Extrait blending uses double essence (20ml per slot), but grants +3 extra sprays and +35% value multiplier."
+trait.ul_trait_perfume_u03.name,Scent of a Lady
+trait.ul_trait_perfume_u03.desc,"You know exactly what wins their hearts. Each perfume blended after closing adds +5% chance (up to 30%) for a Perfume Socialite to visit next morning and buy all your perfumes at +20% markup. Refuse to sell her even one, and she won't return for a week."
+item_ul_scent_extractor_name,Universal Scent Extractor
+item_ul_scent_extractor_desc,"8x8 intake, overnight distillation only (10P, up to 100% purity). Needs at least 5ml base yield; empty or spent items are refused. Re-distill matching essences. Supports Universal, Hydroponic, and Chem modules."
+item_ul_scent_extractor_flavor,A copper-coiled vacuum alembic that can wring clean scent notes out of rusted wrenches and old pipes.
+item_ul_scent_extractor_note_name,Scent Extractor Operating Note
+item_ul_scent_extractor_note_flavor,"8x8 intake, overnight distillation only (10P, up to 100% purity). Raw batches need at least 5ml; empty bottles and spent items are refused.\nOutput MUST hold an empty cylinder/bottle to collect essence (no free vessels spawned). Essences are native liquids (solute % = purity); pour freely, scan with Chem Scanner, or concentrate in an Evaporator.\nModules (Universal/Hydroponic/Chem, 2-stage expandable): Efficiency cuts power; Performance +1ml per +15% on raw inputs; Quality adds up to +25% purity. From Day 25, Adele sells a daytime Rapid Extractor."
+mach_scent_mode_quick,Quick Extract
+mach_scent_mode_night,Night Extract
+mach_scent_btn_quick,Quick Extract (6P)
+mach_scent_label_in,Intake
+mach_scent_label_out,Essence Out
+mach_scent_label_ctrl,Distill Ctrl
+mach_scent_empty,Intake is empty. Load extractable items first.
+mach_scent_no_power,Not enough battery power for Quick Extract.
+mach_scent_out_full,Output and store inventory are full. Clear some space first.
+mach_scent_quick_done,Quick extract complete: {0}
+mach_log_scent,Scent Extractor finished overnight: {0}.
+mach_scent_status_empty,Awaiting Input
+mach_scent_status_preview,{0} · {1}ml · Est. {2}% ({3} items)
+item_ul_perfume_kit_name,Portable Blending Kit
+item_ul_perfume_kit_desc,Click to open the real-time Blending Table and 17-recipe Codex. Combine store essences into Top/Heart/Base notes and bottle on the spot.
+item_ul_perfume_kit_flavor,"A black-and-gold velvet case holding miniature pipettes, blotter strips, and a tri-note mixing rack."
+perfume.note.citrus,Citrus
+perfume.note.gourmand,Gourmand
+perfume.note.metallic,Metallic
+perfume.note.smoke,Smoke
+perfume.note.ozone,Ozone
+perfume.note.clean,Clean
+perfume.note.clinical,Clinical
+perfume.note.addictive,Addictive
+perfume.note.hallucinogen,Hallucinogen
+perfume.note.floral,Floral
+perfume.note.wood,Wood
+perfume.note.resin,Resin
+perfume.note.spice,Spice
+perfume.effect.citrus,"Improves haggling odds. With a Resin base, it can prevent minor wounds on night outings and heals one extra point overnight."
+perfume.effect.gourmand,"Wear: Boosts buyer budgets and food/household sell prices"
+perfume.effect.metallic,Wear: Rebate when buying goods from sellers
+perfume.effect.smoke,"Wear: Luxury/booze sell bonus and hides stolen items from buyers"
+perfume.effect.ozone,"Wear: Luxury sell bonus and masks shop during police inspections"
+perfume.effect.clean,Wear: Extra Upper Levels & police rep on clean sales
+perfume.effect.clinical,"Raises medical and chemical sale prices. Calms one risky inspection per day. With a Resin base, it can lessen major wounds on night outings."
+perfume.effect.addictive,"[Dark] Wear: Purchase rebate; sold dark bottles hook repeat addicts"
+perfume.effect.hallucinogen,"This dark note raises sale prices, makes stolen stock harder to spot and broadens what regular buyers will consider. It may arouse suspicion during an inspection."
+perfume.effect.floral,Wear: Strong sell-price bonus across all goods
+perfume.effect.wood,Wear: Raises buyer budgets and lasts all day
+perfume.effect.resin,"Wear: Lasts overnight, +2 sprays, and decays crime evidence"
+perfume.effect.spice,Lets regular buyers consider more categories and can earn a bonus on a sale.
+perfume.seed.desc,Spice Terrarium seed ({0}) · {1} nights · yields {2}.
+perfume.herb.desc,Spice Terrarium harvest ({0}). Yields essence of the same note.
+perfume.essence.name_fmt,{0} Essence ({1}/{2}ml · {3}%)
+perfume.essence.desc_fmt,"{0} · {1}/{2}ml left · {3}% purity\nPer slot: 5ml for EDT or 10ml for Extrait.\n{4}\nDrag onto another same-note essence to pour and merge, or re-distill in the Scent Extractor to purify."
+perfume.essence.flavor,A graduated borosilicate reagent bottle holding freshly condensed aromatic essence.
+perfume.custom.default_name,Custom Perfume
+perfume.custom.default_dark,Contraband Perfume
+perfume.custom.auto_name,{0} & {1} Blend
+perfume.custom.desc_fmt,"Purity: {0}% · Harmony: {1}\nSprays: {2}/{3}\nActivate to wear today's scent, sell at the counter, or fill orders."
+perfume.custom.flavor,A hand-blended tri-note fragrance with your handwritten batch number.
+perfume.harmony.perfect,Perfect
+perfume.harmony.good,Balanced
+perfume.harmony.clash,Clashing
+item_ul_seed_rose_name,Damask Rose Seeds
+item_ul_seed_rose_flavor,Reliable starter rose seeds from Upper Levels greenhouses.
+item_ul_herb_rose_name,Fresh Rose Petals
+item_ul_herb_rose_flavor,Dewy crimson petals rich in natural floral oils.
+item_ul_seed_cedar_name,Arctic Cedar Seeds
+item_ul_seed_cedar_flavor,Dwarf hydroponic cedar seeds grown for aromatic heartwood.
+item_ul_herb_cedar_name,Arctic Cedarwood
+item_ul_herb_cedar_flavor,"Crisp, dry wood shavings ideal for a grounding base note."
+item_ul_seed_bergamot_name,Bergamot Seeds
+item_ul_seed_bergamot_flavor,Citrus-spice seeds prized for their fragrant peel.
+item_ul_herb_bergamot_name,Fresh Bergamot Peel
+item_ul_herb_bergamot_flavor,"Freshly zested peel with a bright, peppery snap."
+item_ul_seed_patchouli_name,Patchouli Seeds
+item_ul_seed_patchouli_flavor,Thick-leaved herb favored by old-money Upper Levels patrons.
+item_ul_herb_patchouli_name,Dried Patchouli Leaf
+item_ul_herb_patchouli_flavor,"Earthy, woody leaves that anchor heavy blends."
+item_ul_seed_tuberose_name,Tuberose Bulbs
+item_ul_seed_tuberose_flavor,Night-blooming bulbs with an intoxicating white-floral punch.
+item_ul_herb_tuberose_name,Tuberose Blossoms
+item_ul_herb_tuberose_flavor,"Creamy white blooms with a heady, opulent scent."
+item_ul_seed_myrrh_name,Myrrh Shrub Seeds
+item_ul_seed_myrrh_flavor,Demanding resinous shrub requiring steady water and power.
+item_ul_herb_myrrh_name,Myrrh Resin Tears
+item_ul_herb_myrrh_flavor,"Amber-red resin tears with a dry, smoky warmth."
+item_ul_seed_benzoin_name,Benzoin Seeds
+item_ul_seed_benzoin_flavor,"Produces a sweet, vanilla-toned fixative resin."
+item_ul_herb_benzoin_name,Benzoin Resin
+item_ul_herb_benzoin_flavor,"Warm, sweet resin that locks fragrances in place."
+item_ul_seed_iris_name,Silver Iris Rhizomes
+item_ul_seed_iris_flavor,Slow-growing rhizomes prized for powdery haute perfumery.
+item_ul_herb_iris_name,Orris Root
+item_ul_herb_iris_flavor,"Cool, silky floral root used in high-fashion salons."
+item_ul_seed_oud_name,Black Oud Sapling Seeds
+item_ul_seed_oud_flavor,Rare resinous wood stock; a single gram outvalues crates of common herbs.
+item_ul_herb_oud_name,Black Oud Wood
+item_ul_herb_oud_flavor,"Dense, dark heartwood glistening with aromatic oil."
+item_ul_seed_saffron_name,Saffron Corms
+item_ul_seed_saffron_flavor,Only three crimson stigmas per bloom—worth every credit.
+item_ul_herb_saffron_name,Saffron Threads
+item_ul_herb_saffron_flavor,"Deep red threads with a spicy, honeyed metallic edge."
+item_ul_seed_datura_name,Blue Datura Seeds
+item_ul_seed_datura_flavor,[Contraband] Hallucinogenic nightshade strictly banned by Security.
+item_ul_herb_datura_name,Blue Datura Buds
+item_ul_herb_datura_flavor,[Contraband] Dark violet buds that blur vision if inhaled raw.
+item_ul_seed_ghost_orchid_name,Ghost Orchid Spores
+item_ul_seed_ghost_orchid_flavor,[Contraband] Black-market botanical that triggers chemical scent dependency.
+item_ul_herb_ghost_orchid_name,Ghost Orchid Blooms
+item_ul_herb_ghost_orchid_flavor,"[Contraband] Pale translucent blooms with a cold, addictive sweetness."
+perfume.recipe.rust_rose.name,Rust Rose
+perfume.recipe.rust_rose.flavor,"The floor is all bloodstained ash-white. There's no road ahead. Sorry."
+perfume.recipe.upper_morning.name,Upper Levels Morning
+perfume.recipe.upper_morning.flavor,"Citrus that isn't sweet. Ever been to the Vanderlin Estate? That's the smell."
+perfume.recipe.smoke_jazz.name,Smoky Jazz
+perfume.recipe.smoke_jazz.flavor,"Cigar smoke wrapped in caramel and cedar. Come on, let's drink at the old place tonight."
+perfume.recipe.sterile_tower.name,Post-Op Dawn
+perfume.recipe.sterile_tower.flavor,"That morning feeling when you're signing your discharge papers, and the sky is clear."
+perfume.recipe.crimson_mass.name,Crimson Mass
+perfume.recipe.crimson_mass.flavor,"[Dark Classic] Everybody out. You stay—yes, you."
+perfume.recipe.gilded_honey.name,Gilded Honey
+perfume.recipe.gilded_honey.flavor,"There's a plantation down south with a famous young lady. Heard her husband's in the Navy—always buys this bottle."
+perfume.recipe.rain_ruins.name,Lower Ruins
+perfume.recipe.rain_ruins.flavor,"Starting today, a young man's memories of the Lower Levels will grow endlessly for having saved them."
+perfume.recipe.blood_nun.name,Ironthorn Locust
+perfume.recipe.blood_nun.flavor,"Kids climb the fence and trees to pick mulberries and locust blossoms. I buy that joy cheap, and sell it with reverence to your grace."
+perfume.recipe.midnight_cigar.name,Cyber Scorched Earth
+perfume.recipe.midnight_cigar.flavor,"""We've got a city to burn."""
+perfume.recipe.daydream.name,Daydream
+perfume.recipe.daydream.flavor,"Helios execs hire me, Council senators respect me, the whole station adores me, and the distant stars watch over me."
+perfume.recipe.cold_front.name,Grand Combined Fleet
+perfume.recipe.cold_front.flavor,"Salamander, Ultramarines, Fists of the Republic—unite."
+perfume.recipe.paradise_lost.name,Paradise Lost
+perfume.recipe.paradise_lost.flavor,"[Dark Classic] ""They used to call me Lucifer. Now they call me Satan."""
+perfume.recipe.velvet_funeral.name,Tuberose Funeral
+perfume.recipe.velvet_funeral.flavor,"The scent of saying goodbye to an old love. Never again."
+perfume.recipe.gold_coast.name,Gold Coast
+perfume.recipe.gold_coast.flavor,"There's an ocean on another planet. Want to see it ahead of time?"
+perfume.recipe.blue_corridor.name,Melancholy Blues
+perfume.recipe.blue_corridor.flavor,"[Dark Classic] Take me back to the start, I don't mind. Take me back to the start, and I'll have all the time. Take me back to the start, let me begin again."
+perfume.recipe.siren_kiss.name,Siren's Kiss
+perfume.recipe.siren_kiss.flavor,"[Dark Classic] Perhaps it cannot best the Muse—or perhaps only the Muse can best it."
+perfume.recipe.nightmare_stage.name,Eternal Nightmare
+perfume.recipe.nightmare_stage.flavor,"[Dark Classic] ""Darkness is closing in..."""
+perfume.ui.title,Blending Table · Real-Time Perfumery
+perfume.ui.fame,Fame {0} (Lv.{1})
+perfume.ui.tab_blend,Blending Table
+perfume.ui.tab_codex,Codex ({0}/{1})
+perfume.ui.btn_close,Close
+perfume.ui.stock_title,Essence Stock
+perfume.ui.stock_empty,No essences in store.\nExtract items in the Universal Scent Extractor first.
+perfume.ui.ess_row,{0} · {1}/{2}ml · {3}%{4}
+perfume.ui.slots_title,Tri-Note Slots
+perfume.ui.slots_hint,"Top boosts openers (+20%) · Heart boosts core sale/rebate (x1.20, highest purity weight) · Base sets duration & night buffs. Bottling uses 1 Empty Perfume Bottle."
+perfume.ui.slot_top,Top
+perfume.ui.slot_heart,Heart
+perfume.ui.slot_base,Base
+perfume.ui.slot_active,Selecting
+perfume.ui.slot_pick,Select
+perfume.ui.slot_empty,Empty
+perfume.ui.btn_clear,Clear Slots
+perfume.ui.preview_title,Live Blend Preview
+perfume.ui.preview_wait,"Load Top, Heart, and Base essences to preview harmony, value, recipe match, and wear effects."
+perfume.ui.recipe_hit,Famous Recipe: {0}
+perfume.ui.recipe_new,New Signature Recipe Discovered!
+perfume.ui.dark_warn,Contains Contraband Note · Illegal Product
+perfume.ui.preview_stats,Harmony: {0}  |  Purity: {1}%\nEst. Value: {2}c  |  Sprays: {3}
+perfume.ui.btn_bottle,Bottle Perfume
+perfume.ui.store_full,Store inventory is full. Make room first.
+perfume.ui.codex_unlock,Unlocked Famous Recipe: {0}!
+perfume.ui.bottled_ok,Bottled: {0}
+perfume.ui.btn_spray_quick,Quick Wear: {0}
+perfume.ui.codex_locked,??? Locked Recipe
+perfume.ui.codex_hint,Hint: Heart note seems to use {0}
+perfume.wear.sprayed,Wearing today: {0} ({1})
+perfume.wear.none,Wearing today: None (activate any custom perfume to spray)
+perfume.wear.status,Wearing: {0} · {1}% · {2}
+perfume.wear.dur_night,Lasts overnight
+perfume.wear.dur_day,All day
+perfume.wear.dur_clients,{0} customers left
+perfume.wear.faded,Your perfume has faded.
+perfume.wear.spice_crit,Spice crit! The customer left an extra tip.
+perfume.order.guest,Fragrance Patron
+perfume.order.dark_guest,Masked Patron
+perfume.order.ask,I'll take a sealed bottle. You can blend it here.
+perfume.order.match_perfect,Perfect Match
+perfume.order.match_ok,Close Enough
+perfume.order.match_miss,Off-Brief
+perfume.order.c_deliver,Deliver {0} ({1} · ~{2}c)
+perfume.order.c_blend_now,Open Blending Table now
+perfume.order.c_pass,"Short on stock today, maybe next time"
+perfume.order.perfect,That's the one. Here's your money.
+perfume.order.ok,Close enough. I'll take it.
+perfume.order.miss,It's a ways off. Here's something for the work.
+perfume.order.bye,Alright. I'll try again in a few days.
+perfume.order.bonus_seed,Delighted patron slipped you a bonus seed pack: {0}
+perfume.order.funeral.1,My old boss's funeral is tomorrow.
+perfume.order.funeral.2,Keep it quiet. Cold iron and a little resin.
+perfume.order.rain.1,I've been stuck in my cabin all week.
+perfume.order.rain.2,Something with citrus and a bit of clean soap.
+perfume.order.cigar.1,I've got a deal at the Old Club tonight.
+perfume.order.cigar.2,Cigar smoke and wood. Leave out the sweet stuff.
+perfume.order.tower.1,I consult at the White Tower.
+perfume.order.tower.2,"Something like cool antiseptic, with white flowers."
+perfume.order.salon.1,Lady Vanderlin's having us over for tea.
+perfume.order.salon.2,Like a cream pastry with fresh flowers.
+perfume.order.cyber.1,I'm used to the smell of the relay room.
+perfume.order.cyber.2,"Give me that smell after a spark, with cold iron."
+perfume.order.spice.1,I used to buy old-school spice on the outer routes.
+perfume.order.spice.2,Make the spice strong. A resin base should hold it.
+perfume.order.velvet.1,A friend said you blend the stuff they sell downstairs.
+perfume.order.velvet.2,A bloody note under the flowers. That's what I want.
+perfume.order.dream.1,I haven't slept much these past few nights.
+perfume.order.dream.2,"That hazy stuff, with a hit of ozone."
+perfume.supplier.name,Greenhouse Horticulturist Adele
+perfume.supplier.1,"Hello, boss, want to look at some seeds?"
+perfume.supplier.2,"These little ones grew in the greenhouse. Take a look."
+perfume.supplier.ask,I marked the bags. Take your pick.
+perfume.supplier.c_buy,Buy {0} ({1}c)
+perfume.supplier.c_bye,That's all for now
+perfume.supplier.bought,"Keep them safe, and don't forget to water them."
+perfume.supplier.bye,"Bye boss, I'll come back in a few days."
+perfume.addict.hooked,That customer looks hooked on the dark blend. They'll probably be back...
+perfume.addict.name,Twitchy Regular
+perfume.addict.intro_1,"Boss, that scent's still on my mind."
+perfume.addict.heavy_1,Money's here. One more of the dark bottles.
+perfume.addict.intro_2,My family's asking where the money went.
+perfume.addict.ask,Do you have any left?
+perfume.addict.c_supply,Supply as usual: {0} ({1}c)
+perfume.addict.c_gouge,Gouge them: raise price to {0}c
+perfume.addict.c_rehab,"Offer the soap-scented {0} ({1}c, +2 reputation)"
+perfume.addict.c_refuse,No more. Leave.
+perfume.addict.supplied,Thank goodness... I'll be back when it runs out.
+perfume.addict.gouged,"You're bleeding me dry... fine, take it!"
+perfume.addict.gouge_lost,"After getting gouged, that regular vanished for good."
+perfume.addict.rehab_done,The soap scent helps. Take the money.
+perfume.addict.bye,Fine... I'll find someone else...
+mach_scent_status_mod, · Mod +{0}%
+perfume.wear.hud,Wearing: {0} · {1}% · {2}
+perfume.wear.clinical_calm,"Your crisp clinical scent calmed the inspector—he pocketed his pad and left."
+perfume.wear.ozone_mask,"Sterile ozone masked the shop's air. The officer glanced around and cleared you."
+perfume.wear.halluc_suspicion,"The inspector caught a whiff of hallucinogenic perfume and noted it down (+8 evidence)."
+perfume.wear.wound_saved,"Your crisp scent kept your head clear, letting you dodge a minor wound."
+perfume.wear.wound_downgraded,"Clinical notes steadied your nerves—what should've been a major wound stayed minor."
+perfume.recipe.rust_rose.passive,"Signature Passive: +12% luxury wear bonus; +18% Upper sale bonus & +1 Vanderlin rep"
+perfume.recipe.upper_morning.passive,"Signature Passive: +8% all-goods wear bonus; higher rep gain on clean sales"
+perfume.recipe.smoke_jazz.passive,"Signature Passive: +14% luxury/booze wear bonus; +20% Black Market/Police sale bonus"
+perfume.recipe.sterile_tower.passive,"Signature Passive: +16% med/chem wear bonus; +18% Upper sale bonus"
+perfume.recipe.crimson_mass.passive,"Signature Passive: +15% wear bonus; guaranteed addict hook & +24% Black Market sale bonus"
+perfume.recipe.gilded_honey.passive,"Signature Passive: +12% extra buyer budget & +10% luxury wear bonus"
+perfume.recipe.rain_ruins.passive,"Signature Passive: +15% materials/tools wear bonus & +6% purchase rebate"
+perfume.recipe.blood_nun.passive,"Signature Passive: +12% wear bonus & extra -6 crime evidence overnight"
+perfume.recipe.midnight_cigar.passive,"Signature Passive: +14% luxury/police wear bonus; +18% Police/Upper sale bonus"
+perfume.recipe.daydream.passive,Signature wear adds +8% to all sale prices and +6 percentage points to haggling odds.
+perfume.recipe.cold_front.passive,"Signature wear adds +8% to all sale prices, +20 percentage points to inspection calm and masking, and +6 to haggling odds."
+perfume.recipe.paradise_lost.passive,"Signature Passive: +20% high-risk wear bonus; guaranteed repeat addict hook"
+perfume.recipe.velvet_funeral.passive,"Signature Passive: +14% luxury wear bonus; +18% Upper sale bonus & +1 Vanderlin rep"
+perfume.recipe.gold_coast.passive,"Signature Passive: +14% wear bonus; +18% Tourist/Upper sale bonus"
+perfume.recipe.blue_corridor.passive,"Signature Passive: 100% stolen-item blindness while worn & +18% sell bonus"
+perfume.recipe.siren_kiss.passive,"Signature Passive: +16% wear bonus; guaranteed heavy addict hook & +24% Black Market bonus"
+perfume.recipe.nightmare_stage.passive,"Signature Passive: +24% extreme wear bonus & +30% Black Market legendary bonus"
+perfume.order.wait_blend,"Take your time. Call me once it's bottled."
+perfume.order.c_blend_ready,"All blended—take a look"
+perfume.order.c_blend_reopen,Wait—let me open the Blending Table again
+perfume.addict.c_barter,Trade {0} plus {1}c for a sealed bottle
+perfume.addict.bartered,Here. I'll take the dark bottle.
+perfume.addict.heavy_heat,"That heavy addict is spiraling out of control—their family and the police are starting to notice..."
+perfume.family.name,Anxious Relative
+perfume.family.1,My brother pawned the watches from home.
+perfume.family.2,Sell him another dark bottle and I'm going to the police.
+perfume.family.ask,"Give me a straight answer. How are we settling this?"
+perfume.family.c_hush,"Pay {0}c hush money and cut him off for good"
+perfume.family.hushed,"I'll take the credits. Catch him stepping through your door again and we're done talking."
+perfume.family.c_rehab,Give them {0} with a clean soap note (+2 reputation)
+perfume.family.rehabed,I'll take it home. Please stop selling him those dark bottles.
+perfume.family.c_refuse,"He bought it himself. Not my problem—get out."
+perfume.family.refused,"Real tough, huh? Have fun explaining that to the precinct!"
+perfume.family.reported,"They stormed straight to the police—inspection heat just spiked!"
+perfume.salon.name,Luxury Box Buyer
+perfume.salon.lv3_1,I need a three-bottle Luxury Gift Box for the weekend.
+perfume.salon.paid_1,You bought the shop? Put a Luxury Gift Box aside for me.
+perfume.salon.intro_2,"All three sealed, please. I'll pay extra for signatures."
+perfume.salon.ask,Are all three ready? I can wait.
+perfume.salon.c_deliver,Deliver 3 sealed bottles ({0} signatures · ~{1}c)
+perfume.salon.c_blend_now,"Hold on, I'll finish blending them right now"
+perfume.salon.c_pass,"Short on essences today, maybe next time"
+perfume.salon.done,Exquisite. I'll be back for the next Luxury Gift Box.
+perfume.salon.done_notify,"Luxury Gift Box delivered! Earned {0}c; Fame and Vanderlin rep increased."
+perfume.salon.bye,"Alright. Call me when your stock's ready."
+perfume.dark_supplier.friendly_fame,Bought out all of Kristin's stock! Brand Fame +2!
+perfume.socialite.name,Perfume Socialite
+perfume.socialite.1,"Passed by last night—the scent drifting under your door nearly pulled me in."
+perfume.socialite.2,"How many bottles do you have? I'll take the lot at 20% over market."
+perfume.socialite.ask,"Show me what you have. Budget isn't an issue."
+perfume.socialite.c_sell_all,Sell all perfumes ({0} bottles · +20% total {1}c)
+perfume.socialite.c_sell_counter,Sell counter perfumes only ({0} bottles · +20% total {1}c)
+perfume.socialite.c_refuse,Not selling a single bottle today
+perfume.socialite.done,"Splendid. Every bottle is mine—call me when you blend something new."
+perfume.socialite.refused,"Not even one? Fine—don't expect to see me for a week."
+perfume.socialite.sold_notify,Perfume Socialite bought {0} bottles at +20% markup for {1}c!
+perfume.socialite.refused_notify,You sold nothing to the Perfume Socialite; she won't return for 7 days.
+perfume.syndicate.name,Underground Club Broker
+perfume.syndicate.lv3_1,A few clubs downstairs asked me for three bottles.
+perfume.syndicate.paid_1,The shop's yours now? Set aside three dark bottles.
+perfume.syndicate.intro_2,Keep the seals intact. I'll pay extra for your signatures.
+perfume.syndicate.ask,"Got the three dark bottles packed? The credits are right here. (Counter bottles are taken first; pinned bottles are skipped.)"
+perfume.syndicate.c_deliver,Deliver 3 sealed dark bottles ({0} signatures · ~{1}c)
+perfume.syndicate.c_blend_now,"Wait—I'll blend the missing bottles on the spot"
+perfume.syndicate.c_pass,"Too much heat right now, I'll pass"
+perfume.syndicate.done,Count the credits. I'll take the bottles.
+perfume.syndicate.done_notify,"Underground monopoly batch sold! Earned {0}c; Black Market rep up (police heat rose)."
+perfume.syndicate.bye,Alright. Find me when the batch is ready.
+item_ul_spice_terrarium_name,Thermostatic Spice Terrarium
+item_ul_spice_terrarium_desc,Grows 4 spice plants at once using 12 power and 100ml of clean water per night. Drag a clean water bottle onto it or use the Water button. Supports Universal and Hydroponic modules.
+item_ul_spice_terrarium_flavor,"A glass dome terrarium lit by violet grow bars—four fragrant beds blooming side by side."
+item_ul_spice_terrarium_note_name,Terrarium Operating Note
+item_ul_spice_terrarium_note_flavor,"Grows up to 4 perfumery seeds (8x8 harvest bay) using 12 power and 100ml clean water per night.\nDrag a clean water bottle or press Water (skips pinned items, bottles in machines, and lab vessels). Ripe plants stay in the bed if storage is full.\nModules (Universal/Hydroponic, 2-stage expandable): Efficiency reduces power (min 1P); Performance >= +50% cuts growth by 1 night (min 1); Quality grants a chance for +1 bonus harvest."
+mach_terr_label_seeds,Seed Bed (4)
+mach_terr_label_out,Harvest Out
+mach_terr_label_ctrl,Water & Growth
+mach_terr_btn_water,Water Manually
+mach_terr_status_empty,Awaiting Seeds
+mach_terr_status_empty_water,Water {0}/{1}ml\nPlant spice seeds in the 2x2 bed
+mach_terr_water_ok,Water {0}/{1}ml (OK)
+mach_terr_water_low,Water {0}/{1}ml (Dry!)
+mach_terr_watered,Manually watered Terrarium +{0}ml ({1}/{2}ml)
+mach_terr_water_full,Terrarium water reservoir is already full.
+mach_terr_no_water_src,No usable clean water in stock. You can drag a clean water bottle onto the terrarium.
+mach_log_terr_dry,Spice Terrarium ran dry (needs 100ml water); seeds did not grow overnight.
+mach_log_terr_harvest,Spice Terrarium harvested: {0} x{1}.
+item_ul_extrait_blender_name,Haute Extrait Blender
+item_ul_extrait_blender_desc,"Blends Extrait at 10ml per note. Adds 10 percentage points of purity, 2 sprays and x1.40 value. Wear adds an extra 8% sale bonus and one visit to customer-limited scents."
+item_ul_extrait_blender_flavor,"Three crystal mixing cylinders bound in brushed brass—only elite Upper Levels houses can afford to feed it."
+perfume.extrait.prefix,Extrait · {0}
+perfume.extrait.tag,★ Extrait · +10% Purity · +{0} Sprays · x{1} Value
+perfume.ui.mode_edt,EDT (5ml)
+perfume.ui.mode_extrait,Extrait ({0}ml)
+perfume.ui.mode_extrait_lock,Extrait (Need Blender)
+perfume.ui.extrait_need_machine,"Requires the Haute Extrait Blender (sold by Dr. Miller from Fame Lv.2 or after buying the store)."
+perfume.ui.slots_hint_extrait,"Extrait Mode: {0}ml per slot ({1}ml total), +10% Purity, +{2} Sprays, x{3} Value; uses 1 empty bottle."
+perfume.ui.btn_bottle_extrait,Bottle Extrait ({0}ml + 1 bottle)
+perfume.ui.need_ml, (Need ≥{0}ml)
+perfume.ui.need_ml_tip,"Each slot needs at least {0}ml of essence in this mode. Use 10ml/25ml bottles or switch to EDT."
+mach_scent_multi_name,{0} Essence ({1}ml across {2} bottles)
+perfguide.item_name,Perfumer's Handbook
+perfguide.item_desc,"Illustrated manual covering the 4x4 Spice Terrarium, extraction ml tables, 5/10/25ml bottles, 12 spices, wear buffs, and Haute Extrait."
+perfguide.header,UPPER LEVELS PERFUMERY MANUAL
+perfguide.p1.title,The Four-Step Loop
+perfguide.p1.cap1,1. Grow (x4)
+perfguide.p1.cap2,2. Extract
+perfguide.p1.cap3,3. Blend
+perfguide.p1.cap4,4. Wear & Sell
+perfguide.p1.body,"Almost anything brought into your shop holds a scent worth distilling.\n\n1. Grow: Plant up to 4 spice seeds at once in your 4x4 Spice Terrarium. Water manually and power with 12P overnight.\n2. Extract: Feed junk, food, metal, meds, or fresh herbs into the Scent Extractor to bottle 5/10/25ml essences.\n3. Blend: Open your Blending Kit (or Haute Extrait Blender) to mix Top, Heart, and Base notes on the spot.\n4. Profit: Spray blends on yourself for live buffs, fill custom orders, or supply endgame bulk contracts."
+perfguide.p2.title,Four Core Devices
+perfguide.eq.terrarium,4x4 · Grows 4 plants. Uses 12 power and 100ml clean water each night. Drag a bottle or press Water. Supports Universal and Hydroponic modules.
+perfguide.eq.extractor,"3x3 · 8x8 intake, overnight only (10P, up to 100%). Supports modules. From Day 25, buy the Rapid Extractor from Adele (6P instant full-purity extract)."
+perfguide.eq.kit,3x2 · Opens the Blending Table and Codex in the shop. EDT uses 5ml per note (15ml total).
+perfguide.eq.extrait,"3x3 · Sold at Fame Lv.2 or after buying the shop. Extrait uses 10ml per note. +10% purity, +2 sprays, x1.40 value."
+perfguide.p3.title,Reagent Bottles & ml Yield
+perfguide.p3.b5,"5ml (1x2, 1x)"
+perfguide.p3.b10,"10ml (1x3, 2x)"
+perfguide.p3.b25,"25ml (2x3, 5x)"
+perfguide.p3.body,"Bottles keep the actual yield, up to 25ml each. EDT uses 5ml per note and Extrait uses 10ml.\nMatching raw notes count in full. Off-notes yield a quarter. Raw batches need at least 5ml.\nRe-distill matching essences to purify them at the same volume.\n\nCommon yields\n• Starter herbs 5ml, rarer herbs 8ml\n• Small, medium and large blood bags 3, 5 and 10ml\n• Intact organs 10ml, damaged organs 5ml\n• Regular juice 3ml, cigar boxes 8ml\n\nPurity by condition\n• Chilled +15%, fresh +4%, spoiled −14%\n• Full uses +18%, half −12%, low −16%\n• New tools +10%, poor condition −26%"
+perfguide.p4.title,Terrarium Crop Atlas (I)
+perfguide.crop.rose,Floral · 2N x3\n5ml each\nCore heart note
+perfguide.crop.cedar,Wood · 2N x3\n5ml each\nAll-day base
+perfguide.crop.bergamot,Spice · 2N x3\n5ml each\nClears stock
+perfguide.crop.patchouli,Wood · 3N x3\n5ml each\nDeep wood base
+perfguide.crop.tuberose,Floral · 3N x2\n8ml each\nRich floral
+perfguide.crop.myrrh,Resin · 3N x2\n8ml each\nOvernight decay
+perfguide.p4.foot,"Seeds come from your starter kit, Adele, Miller and order rewards.\nAdele visits every 5 days."
+perfguide.p5.title,Terrarium Crop Atlas (II)
+perfguide.crop.benzoin,Resin · 3N x2\n8ml each\n+2 sprays base
+perfguide.crop.iris,Floral · 4N x2\n8ml each\nHaute floral
+perfguide.crop.oud,Wood · 4N x2\n8ml each\nElite base note
+perfguide.crop.saffron,Spice · 4N x2\n8ml each\nRare exotic
+perfguide.crop.datura,Halluc. · 3N x2\n8ml · Illegal\nDark trance
+perfguide.crop.ghost_orchid,Addict. · 4N x2\n8ml · Illegal\nDark hook core
+perfguide.p5.foot,Blue Datura and Ghost Orchid are contraband.\nPerformance can cut 1 night. Quality can add 1 yield.
+perfguide.p6.title,Daily Wear & 13 Note Buffs
+perfguide.p6.rule,Wear appears on the HUD. Extrait adds 1 visit to limits.\nBasic 3 / Dark 4 / Floral or Spice 5 clients\nWood all day. Resin through the night.
+perfguide.p6.body,"• Citrus improves haggling odds. With Resin, it can prevent minor wounds and aid overnight recovery.\n• Gourmand boosts buyer budgets and food or household sales.\n• Metallic gives purchase rebates. Floral boosts all sales.\n• Smoke boosts luxury and drink sales and can hide stolen stock.\n• Ozone boosts luxury sales and can mask stolen stock.\n• Clean can earn Upper Levels or police reputation.\n• Clinical boosts medical sales and can calm one risky inspection. A Resin base can lessen major night wounds.\n• Wood raises budgets. Resin adds 2 sprays and reduces evidence at bedtime.\n• Spice broadens regular buyers' tastes and can earn a sale bonus.\n• Dark blends can raise income and attract police attention."
+perfguide.p7.title,"Recipes, Orders & Endgame"
+perfguide.p7.cap1,White Salon Box
+perfguide.p7.cap2,Extrait Upgrade
+perfguide.p7.cap3,Dark Monopoly
+perfguide.p7.body,"The Codex lists 17 signatures: 12 legal and 5 dark. Matching a recipe raises its value. Fame Lv.2 starts at 35, Lv.3 at 80.\n\nCustom orders come up every 2–3 days. Hand over a sealed bottle or blend one on the spot.\n\nFrom day 25, Fame Lv.3 or owning the shop opens three-bottle orders. The salon takes legal perfume and the club takes dark perfume. Both need sealed bottles and pay more after you buy the shop.\n\nDark sales may bring repeat visits and complaints from relatives."
+perfume.route.pending_delivery,Any supplies that didn't fit will arrive on a later morning when there's room.
+mach_scent_low_yield,Less than 5ml of base yield. Add another matching ingredient.
+mach_scent_mix_essence,Use essences of the same note to re-distill a batch.
+mach_scent_need_two_essence,"Re-distillation needs at least 2 matching essences, or extra raw ingredients."
+mach_terr_clean_water_only,The terrarium takes clean water only.
+perfume.ui.effect_line,• {0}: {1}
+perfume.ui.btn_next_spray,Next {0}/{1}
+perfume.order.other,What else have you got?
+perfume.order.c_other,Try another bottle or blend one
+perfume.order.c_back,Back
+perfume.order.bottle_unavailable,I can't take that bottle. Check what you've got left.
+perfume.supplier.more,One more seed pack and empty perfume bottles here. Then I'm packing up.
+perfume.supplier.c_more,See other seeds & empty bottles
+perfume.supplier.no_room,You're out of room. I'll hold on to this pack.
+perfume.addict.trade,Name your price.
+perfume.addict.c_trade,Talk price for a dark bottle
+perfume.addict.c_barter_options,See what they can trade
+perfume.addict.barter_ask,I've got one thing left at home. Will it cover a bottle?
+perfume.addict.c_barter_even,Trade {0} for a sealed bottle
+perfume.addict.barter_failed,This trade won't go through. Let's talk again.
+item_ul_empty_perfume_bottle_name,Empty Perfume Bottle
+item_ul_empty_perfume_bottle_desc,"Consumed (1) when bottling custom perfume. Print on a Bottle Printer for 8 power, or buy from Adele (junk perfume bottles also work)."
+item_ul_empty_perfume_bottle_flavor,A heavy clear glass atomizer bottle ready for a fresh custom blend.
+mach_bottle_printer_btn_perfume,Print Perfume Bottle ({0}P)
+mach_bottle_printer_no_power,"Not enough power—printing an empty perfume bottle costs {0}P."
+mach_bottle_printer_out_full,Bottle Printer output is full. Clear a 1x2 space first.
+mach_bottle_printer_tooltip_perfume,Print Empty Perfume Bottle: {0} Power (needed for blending)
+perfume.essence.poured,Poured +{0}ml {1} Essence ({2}/{3}ml · {4}% mixed purity)
+perfume.ui.slot_top_role,Top · Opener +20%
+perfume.ui.slot_heart_role,Heart · Core x1.20
+perfume.ui.slot_base_role,Base · Duration & Night
+perfume.ui.empty_bottle_ok,Empty Perfume Bottles: {0} (uses 1 per blend)
+perfume.ui.empty_bottle_none,No Empty Perfume Bottles (0 · print on Bottle Printer or buy from Adele)
+perfume.ui.need_empty_bottle,"No empty perfume bottle! Print one on a Bottle Printer (8P) or buy from Adele."
+perfume.supplier.c_buy_bottles,Buy 3 Empty Perfume Bottles ({0}c)
+perfume.tip.duration,[Duration] {0}
+perfume.tip.slot_top,Top
+perfume.tip.slot_heart,Heart
+perfume.tip.slot_base,Base
+perfume.tip.note.citrus,Haggle success +{0}%
+perfume.tip.note.citrus_night,"Haggle +{0}%; chance to avoid minor night injury & heals +1 overnight"
+perfume.tip.note.gourmand,"Buyer budget +{0}%; food & daily goods +{1}%"
+perfume.tip.note.metallic,Refunds {0}% of what you pay when buying items
+perfume.tip.note.smoke,"Luxury & drinks +{0}%; stolen item detection -{1}%"
+perfume.tip.note.ozone,"Luxury +{0}%; softens police raid & {1}% chance to mask scent"
+perfume.tip.note.clean,{0}% chance for +1 Upper/Police rep on legal deals
+perfume.tip.note.clinical,"Medical & chem +{0}%; once/day {1}% chance to calm a police raid"
+perfume.tip.note.clinical_night,"Medical & chem +{0}%; {1}% calm raid; protects against minor night wounds & downgrades heavy ones"
+perfume.tip.note.addictive,"[Dark] Refunds {0}% on purchases; buyers get hooked and return to reorder"
+perfume.tip.note.hallucinogen,"[Dark] All sales +{0}%; buyers ignore item category; stolen detection -{1}%"
+perfume.tip.note.floral,All item sale prices +{0}%
+perfume.tip.note.wood,Buyer budget +{0}%
+perfume.tip.note.wood_base,"Buyer budget +{0}%, lasts all day"
+perfume.tip.note.resin,"Use as Base note: lasts overnight, +2 sprays, -12 crime evidence at sleep"
+perfume.tip.note.resin_base,"Lasts overnight with injury guard, +2 sprays, -12 evidence at sleep"
+perfume.tip.note.spice,"Regular buyers accept off-category items; {0}% chance for +25% tip"
+perfume.liquid.citrus,Citrus Essence
+perfume.liquid.gourmand,Gourmand Essence
+perfume.liquid.metallic,Metallic Essence
+perfume.liquid.smoke,Smoke Essence
+perfume.liquid.ozone,Ozone Essence
+perfume.liquid.clean,Clean Essence
+perfume.liquid.clinical,Clinical Essence
+perfume.liquid.addictive,Addictive Essence
+perfume.liquid.hallucinogen,Hallucinogen Essence
+perfume.liquid.floral,Floral Essence
+perfume.liquid.wood,Wood Essence
+perfume.liquid.resin,Resin Essence
+perfume.liquid.spice,Spice Essence
+perfume.order.tablet_title,Custom Perfume Order
+perfume.order.tablet_title_dark,Dark Perfume Order
+perfume.order.req_sealed,Sealed custom perfume
+perfume.order.req_sealed_dark,Sealed dark perfume
+perfume.order.err_opened,Opened
+perfume.order.err_need_dark,Needs dark
+perfume.order.err_need_legal,Needs legal
+perfume.order.req_avoid,Avoid {0}
+perfume.order.err_has_avoid,Has avoided note
+perfume.order.req_note,Note: {0}
+perfume.order.tier_perfect,Match: Perfect (x2.40)
+perfume.order.tier_ok,Match: Close enough (x1.50)
+perfume.order.tier_miss,Match: Off-brief (x0.80)
+perfume.order.place_hint,Place a sealed custom perfume on the counter
+item_ul_quick_extractor_name,Rapid Scent Extractor
+item_ul_quick_extractor_desc,"8x8 intake, instant daytime extraction only (6P, full 100% purity standard matching overnight distillation). Sealed unit—no module slots."
+item_ul_quick_extractor_flavor,A high-pressure centrifugal extractor Adele sourced from an Upper Levels lab. Press once for instant essence; its casing has no module bays.
+item_ul_quick_extractor_note_name,Rapid Extractor Operating Note
+item_ul_quick_extractor_note_flavor,"8x8 intake built for instant daytime extraction: uses 6P per run and matches overnight distillation's full 100% purity ceiling with no quick-extract impurity penalty.\nOutput MUST hold an empty cylinder/bottle to collect essence (no free vessels spawned).\nSealed chassis: cannot install modules and does not run overnight."
+mach_scent_need_vessel,Place an empty cylinder in Essence Out first.
+mach_scent_vessel_small,"Not enough space in output cylinders (need {0}ml, only {1}ml free)."
+mach_log_scent_no_vessel,Scent Extractor had no usable cylinder in Output; inputs were kept.
+mach_log_scent_vessel_small,"Scent Extractor output cylinders lacked space (need {0}ml, {1}ml free); inputs were kept."
+mach_scent_status_no_vessel,Place an empty cylinder in Output
+mach_scent_status_vessel_small,Need {0}ml free ({1}ml left)
+perfume.feature.floral,Worn: Floral
+perfume.dark_supplier.name,Kristin
+perfume.dark_supplier.first.1,"Didn't even reach the door before smelling something terribly vulgar."
+perfume.dark_supplier.first.2,Maybe most people like your perfumes.
+perfume.dark_supplier.first.3,People with real taste might not.
+perfume.dark_supplier.first.4,"I'm Kristin. I've got seeds ordinary people can't get."
+perfume.dark_supplier.first.5,"Have a look. These are the ones with real mood."
+perfume.dark_supplier.1,"Kristin. Cut the small talk."
+perfume.dark_supplier.2,"Short on funding lately. Brought a few things you might like."
+perfume.dark_supplier.3,"This batch didn't grade well. It was slated for disposal."
+perfume.dark_supplier.4,"Keep your voice down. Pick what you want fast."
+perfume.dark_supplier.alt.1,"Kristin. Didn't forget me, did you?"
+perfume.dark_supplier.alt.2,"Can't stand it—overtime again until now. Look quick, take what you like."
+perfume.dark_supplier.bought,"Drag your feet again next time, and I'm not coming back."
+perfume.dark_supplier.bye,"So slow...... I'll drop by again next time."
+
+# ===================== Act 2 Late & Act 3 Opening (Day 12 + Days 23-31) =====================
+item_ul_guild_cert_name,Guild Trade Certificate
+item_ul_guild_cert_flavor,"Commercial certificate issued by the Merchants' Guild. Display it in your showcase to receive a Tuesday Guild trader selling luxury goods and buying any non-contraband at +10%."
+act2.name.katya,Katya
+act2.name.guild,Guild Clerk
+act2.name.reyes,Reyes
+act2.name.seraphina,Seraphina
+act2.guild.merchant.name,Guild Merchant
+act2.guild.merchant.markup,Guild Markup +10%
+act2.guild.merchant.1,"Saw your Guild Certificate in the window, boss. Brought a few luxury pieces, and I'll buy any clean goods at +10%."
+act2.bruce12.1,"Little boss, how's business lately?"
+act2.bruce12.2,"Heard at the recycling yard that the underground auction house shut down by the rebels is reopening."
+act2.bruce12.p1,An auction house?
+act2.bruce12.3,"Yeah, run by the Lanze family—one of the last remaining Seven Families."
+act2.bruce12.4,The other one is Vanderlin.
+act2.bruce12.5,Those old Vanderlin folks like messing with luxury goods.
+act2.bruce12.6,"The Lanze people like loan-sharking and running casinos."
+act2.bruce12.7,"So naturally, pretty much anyone can walk into their auction."
+act2.bruce12.8,"Go hunt for bargains, and don't forget me when you strike it rich."
+act2.katya1.1,"Hi, I'm Katya from the Revolutionary Front."
+act2.katya1.2,"Heard Lafleur stopped by recently and said you sell supplies we need."
+act2.katya1.3,Got anything restricted by the Republic?
+act2.katya1.4,We'll take all of it.
+act2.katya1.bought,Thanks.
+act2.jace3.1,"Boss, it's me. Got the food ready from last time?"
+act2.jace3.c_give,It's all here (hand over 1000c of food)
+act2.jace3.c_not_yet,Not enough yet.
+act2.jace3.a1,"I don't know how to thank you. Food means everything to us right now."
+act2.jace3.a2,I'll tell the old man when I get back.
+act2.jace3.a3,"Thank you, boss."
+act2.jace3.b1,"I'll have to figure something else out. I'll come back in a week."
+act2.jace3.offer1,You gave us so much food this time.
+act2.jace3.offer2,I brought some good stuff too.
+act2.jace3.offer3,"Take the lot, 30% off."
+act2.guild1.1,"Hello boss, the Guild sent me."
+act2.guild1.2,Chairman W said you might have some supplies and asked me to find you.
+act2.guild1.p1,Didn't Righteous Path say he was leaving the station?
+act2.guild1.3,His ship was intercepted by the Republic Navy.
+act2.guild1.4,"The Chairman is laying low in the Lower Levels, and we have no idea what happened to his warehouse stock."
+act2.guild1.5,"Too much is tied up in that cargo. We really need you to help look into it."
+act2.guild1.6,"Here's a Guild Trade Certificate. Put it in your showcase and our people will bring luxury goods every week."
+act2.guild1.7,They'll also buy any non-contraband you own at a 10% markup.
+act2.guild1.8,"We have no other choice. Chairman W was our only pillar in the Upper Levels."
+act2.guild1.9,Please help us investigate.
+act2.guild1.10,Stay safe.
+act2.reyes1.1,"Quartermaster General of the Republic Navy, Reyes."
+act2.reyes1.2,We need new contractors to fill some gaps.
+act2.reyes1.3,I heard you have ties to Weight.
+act2.reyes1.4,I'm the one who halted the investigation on you.
+act2.reyes1.5,If you're willing to pay 5000 credits...
+act2.reyes1.6,"We can work together. I'll bring a requisition list every week, and you deliver the goods."
+act2.reyes1.7,I'll reward you accordingly.
+act2.reyes1.c_coop,Accept partnership (Pay 5000c)
+act2.reyes1.c_consider,Let me think about it
+act2.reyes1.c_refuse,Decline
+act2.reyes1.coop_ok,Smart choice. I'll bring the first list in a few days.
+act2.reyes1.consider_ok,I'll ask you once more in a few days.
+act2.reyes1.refuse_ok,"Fine. Hope you don't regret it."
+act2.oscar4.1,"My good pal, I've really missed you!"
+act2.oscar4.2,Took me forever to take over a shipment from another station.
+act2.oscar4.3,Nothing too fancy this time though.
+act2.oscar4.4,Next time I'll try pulling some of our family's stuff out of that raided warehouse.
+act2.oscar4.5,"Mind holding onto this for me, pal? I still have to deal with the Lanze people!"
+act2.oscar4.6,"I'll come back for it later—don't you dare sell it!"
+act2.seraphina1.1,"I'm Seraphina, Director at Helios. Aurora recommended you."
+act2.seraphina1.2,I'm her mother.
+act2.seraphina1.3,"I need to see what you're capable of. Up here, patronage matters."
+act2.seraphina1.4,I'll have staff drop off some perfume for you.
+act2.seraphina1.5,"Sell it all within three days, and I might consider you."
+act2.seraphina1.p1,Is this perfume from Weight's warehouse?
+act2.seraphina1.6,"Do your job first. Next time I'll tell you what you want to know."
+act2.seraphina1.7,Until next time.
+act2.arthur4.1,"Boss, how's it going?"
+act2.arthur4.2,"Losing my mind lately—fighting a war and still hunting for guns."
+act2.arthur4.3,Got any decent weapons? No contraband.
+act2.arthur4.4,The brass shut down the investigation into Weight too.
+act2.arthur4.5,"Great. If we could just get that weapon cache out, the Upper Levels would calm down."
+act2.arthur4.c_tell,Seems a Navy officer ordered the investigation stopped.
+act2.arthur4.c_hide,Keep it from Superintendent Arthur.
+act2.arthur4.a1,Quartermaster General? You mean Reyes?
+act2.arthur4.a2,Damn it—why is the Republic Navy meddling here?
+act2.arthur4.a3,"They don't care about the station, only budgets and ships..."
+act2.arthur4.a4,Treating us Upper Levels police like cannon fodder!
+act2.arthur4.a5,The Navy has cannons and armor while we go into the crossfire with cobbled-together guns?
+act2.arthur4.a6,Now I get it—the Navy definitely seized our department's gear.
+act2.arthur4.a7,I'm going to get to the bottom of this.
+act2.arthur4.ap1,Did the police have contraband in Weight's warehouse too?
+act2.arthur4.a8,"Another time, boss. Either way, watch yourself lately."
+act2.arthur4.bp1,I'm not sure either.
+act2.arthur4.b1,"Pretty strange. You don't have connections up here, do you?"
+act2.arthur4.b2,Someone definitely should have come to investigate you.
+act2.arthur4.b3,Yet nothing happened to you at all...
+act2.arthur4.b4,"Damn it, I feel like someone's been using you."
+act2.arthur4.b5,Be careful who you trust.
+act2.arthur4.b6,Not everyone is as kind-hearted as Weight.
+act2.arthur4.b7,"I'll come back for smokes next time. Later."
+act2.bruce28.1,"Hey little boss, how's business?"
+act2.bruce28.2,"Heard old Weight's warehouse got raided. Tough luck."
+act2.bruce28.3,"So many people deal contraband, and it had to be him."
+act2.bruce28.4,Have you been to the Lanze underground auction yet?
+act2.bruce28.5,I pawned a personal item to them.
+act2.bruce28.6,If you can buy it back for me...
+act2.bruce28.7,I'll make it worth your while.
+act2.bruce28.8,"See you around, little boss."
+act2.reyes2.paid.1,"Quartermaster General of the Republic Navy, Reyes."
+act2.reyes2.paid.2,"Here's what we need. I'll collect it in a few days."
+act2.reyes2.paid.3,Someone's been quietly investigating me lately.
+act2.reyes2.paid.4,"Someone you know well—Arthur from the police."
+act2.reyes2.paid.5,You two are pretty close?
+act2.reyes2.paid.6,Even after I broke his arm he didn't sell you out.
+act2.reyes2.paid.7,My informants saw him buying smokes from you a few days ago.
+act2.reyes2.paid.8,"I won't hold it against you. However."
+act2.reyes2.paid.9,"Everything I tell you stays buried in your gut."
+act2.reyes2.paid.10,"Good. Until next time."
+act2.reyes2.unpaid.1,"Quartermaster General of the Republic Navy, Reyes."
+act2.reyes2.unpaid.2,Made up your mind about becoming a private Navy contractor?
+act2.reyes2.warn.1,Someone's been quietly investigating me lately.
+act2.reyes2.warn.2,"Someone you know well—Arthur from the police."
+act2.reyes2.warn.3,You two are pretty close?
+act2.reyes2.warn.4,Even after I broke his arm he didn't sell you out.
+act2.reyes2.warn.5,My informants told me he came by for smokes a few days ago.
+act2.reyes2.warn.6,"I won't hold it against you. However."
+act2.reyes2.warn.7,"Everything I tell you stays buried in your gut."
+act2.reyes2.warn.8,"Good. Until next time."
+act2.reyes2.navy.1,"Reyes."
+act2.reyes2.navy.2,Business has been good lately?
+act2.reyes2.navy.3,Even rubbing shoulders with the police now?
+act2.reyes2.navy.p1,Anyone who walks in is a customer.
+act2.reyes2.navy.4,"Sure. Though a Superintendent investigating me—that was your idea, wasn't it?"
+act2.reyes2.navy.5,"I caught him already. A mere Superintendent is an ant to me."
+act2.reyes2.navy.6,Did you send Arthur to investigate me?
+act2.reyes2.navy.c_yes,That's right
+act2.reyes2.navy.c_no,I don't know him
+act2.reyes2.navy.a1,"Shame—Arthur didn't rat you out even with a broken arm."
+act2.reyes2.navy.a2,"Your loyalty almost makes him look cold-hearted."
+act2.reyes2.navy.a3,"Relax, I'll let him go, and I won't hold a grudge."
+act2.reyes2.navy.a4,"Next order pays nothing, and overdue orders carry double penalty."
+act2.reyes2.navy.a5,"Remember: what I tell you rots in your gut."
+act2.reyes2.navy.b1,Guess people from the Lower Levels really are scum.
+act2.reyes2.navy.b2,You won't be seeing Arthur again.
+act2.reyes2.navy.b3,"Remember—don't try lying to me. I know everything."
+act2.jace4.1,"Boss, it's me. The old man sent me again."
+act2.jace4.2,"Our people pulled out of the Upper Levels—heat's been heavy."
+act2.jace4.p1,Then why are you still risking it?
+act2.jace4.3,"No worries, I can handle myself. Small fry in the black market, but I know a few folks."
+act2.jace4.4,I came to ask about the warehouse.
+act2.jace4.5,Do you know who took over old Weight's warehouse?
+act2.jace4.c_rep,The Republic
+act2.jace4.c_pol,The Police
+act2.jace4.c_idk,Not sure yet
+act2.jace4.ab1,"Really? The old man said that's unlikely..."
+act2.jace4.ab2,"Keep digging for us, boss. Here's something for you."
+act2.jace4.ab3,Stay safe.
+act2.jace4.c1,"That's fine—that whole block is locked down like the Third Revolution started."
+act2.jace4.c2,"Cordons, heavy firepower, augmented infantry..."
+act2.jace4.c3,"Stay safe boss, I'll find you if I get new intel."
+act2.jace4.c4,"Brought this for you, take it."
+act2.katya2.1,"Hi, good to see you again. Katya from the Revolutionary Front."
+act2.katya2.2,Heard Reyes has been hounding you? That guy's got reach.
+act2.katya2.p1,...I
+act2.katya2.3,"Relax, his informants aren't that sharp."
+act2.katya2.4,Don't worry about us being watched.
+act2.katya2.5,"A huge batch of Penetration Dept weapons and ammo got impounded in W's warehouse."
+act2.katya2.6,"Heard you know W. If you can help smuggle that lot out for us..."
+act2.katya2.7,I'd be very grateful.
+act2.katya2.8,"See you. Waiting on your good news."
+act2.seraphina2.1,Seraphina.
+act2.seraphina2.2,"Well done. Looks like the girl was right about you."
+act2.seraphina2.3,The Consortium does need a bold yet careful merchant.
+act2.seraphina2.4,"W has grown old and timid—nothing like the man I used to know."
+act2.seraphina2.5,"I'll allow you one question as your reward."
+act2.seraphina2.opt_a,Who took over Weight's warehouse?
+act2.seraphina2.opt_b,What happened to the goods inside the raided warehouse?
+act2.seraphina2.opt_c,Was the Samurai essence you gave me from Weight's warehouse?
+act2.seraphina2.a1,"Police weapons are in there, rebels too—the Navy's probably scrambling right now."
+act2.seraphina2.a2,"Our Consortium goods are already out, though we aren't the ones who took it over."
+act2.seraphina2.a3,"Guessed it already? Only the Lanze family pulls dirty work like that."
+act2.seraphina2.a4,"That's classified intel. You owe me a favor."
+act2.seraphina2.b1,You mean W's contraband warehouse.
+act2.seraphina2.b2,"Fenced? Destroyed? Handed to the Republic?"
+act2.seraphina2.b3,"Hahaha, look at your face."
+act2.seraphina2.b4,The cargo is intact for now.
+act2.seraphina2.b5,At least it was a few days ago when I checked.
+act2.seraphina2.c_ask,That's top-secret Consortium business. Sure you want to ask?
+act2.seraphina2.c_back,Let me think.
+act2.seraphina2.c_confirm,Yes
+act2.seraphina2.c1,"Nice—you've got that Lower Levels recklessness."
+act2.seraphina2.c2,Or call it courage.
+act2.seraphina2.c3,"Samurai essence comes from Consortium labs, though we can't sell it openly."
+act2.seraphina2.c4,"Weight was our best contractor—from the Lower Levels, and Chairman of the Guild."
+act2.seraphina2.c5,His word was law among Upper Levels merchants.
+act2.seraphina2.c6,We worked with him for years.
+act2.seraphina2.c7,"No great loss though—warehouse raided, Weight gone, we can still pull our goods out."
+act2.seraphina2.c8,Just need a new contractor.
+act2.seraphina2.end1,"Alright, little merchant. I'll report your performance to the company."
+act2.seraphina2.end2,Until next time.
+act2.aurora3.p1,"Well, business is booming."
+act2.aurora3.p2,Even a Helios Director made a special trip to your shop?
+act2.aurora3.p3,"Don't get the wrong idea, I was just passing by."
+act2.aurora3.p4,Sold everything Mother gave you?
+act2.aurora3.pp1,All sold.
+act2.aurora3.p5,Hmph...
+act2.aurora3.p6,(Turns her face away)
+act2.aurora3.p7,"By the way, what did Mother have you sell?"
+act2.aurora3.c_tell,Some Samurai perfume.
+act2.aurora3.c_hide,Don't tell her.
+act2.aurora3.a1,"Impossible—the Consortium runs clean businesses: water, power, agriculture. Why contraband?"
+act2.aurora3.ap1,It really was Samurai perfume.
+act2.aurora3.a2,No wonder another batch of Samurai hit the market two days ago.
+act2.aurora3.a3,Maybe Mother got it through some other channel?
+act2.aurora3.a4,"Anyway, stay away from contraband."
+act2.aurora3.a5,Otherwise I'll have nowhere left to buy perfume.
+act2.aurora3.a6,Still... you Lower Levels folks sure know how to do business.
+act2.aurora3.ap2,(Laughs)
+act2.aurora3.a7,What's so funny? Weirdo...
+act2.aurora3.a8,(Leaves quickly)
+act2.aurora3.b1,"Tch, I didn't want to know anyway."
+act2.aurora3.b2,"I'm in a good mood today, so I'll tell you:"
+act2.aurora3.b3,If the board approves Mother's proposal she'll come back to offer you a Consortium contract.
+act2.aurora3.b4,Don't say I didn't warn you.
+act2.aurora3.b5,"I'm leaving, Lower-Leveler."
+act2.aurora3.bp1,"Goodbye, Upper Levels lady."
+act2.aurora3.b6,Hmph.
+act2.aurora3.f1,What did she give you that you couldn't sell in three days?
+act2.aurora3.f2,Even without studying math I know it's not that hard.
+act2.aurora3.f3,"What did Mother give you? Bring it out."
+act2.aurora3.fp1,Several bottles of Samurai perfume...
+act2.aurora3.f4,"Should've known. Lower-Levelers can't catch an opportunity even when handed one..."
+act2.aurora3.f5,What?
+act2.aurora3.f6,"Impossible—the Consortium runs clean businesses: water, power, agriculture. Why contraband?"
+act2.aurora3.fp2,It really was Samurai perfume.
+act2.aurora3.f7,No wonder another batch of Samurai hit the market two days ago.
+act2.aurora3.f8,"Still, contraband isn't easy to move."
+act2.aurora3.f9,Nobody dares touch something like Samurai.
+act2.aurora3.f10,I'm not defending you.
+act2.aurora3.f11,Bring out the rest.
+act2.aurora3.f12,"Half price for the lot, I'll buy them all."
+act2.aurora3.f13,Hmph... just cleaning up Mother's mess.
+act2.aurora3.f14,"Don't tell anyone, understand?"
+act2.aurora3.fp3,Why help me?
+act2.aurora3.f15,"Who's helping you? It's embarrassing."
+act2.aurora3.f16,"I'll tell Mother when I get back. She might drop by again in a few days."
+act2.aurora3.f17,Don't you dare slip up.
+act2.aurora3.f18,(Leaves quickly)
+mach_scent_status_premium, · Premium +12%
+item_ul_perfume_sample_name,Mystery Scent Sample
+item_ul_perfume_sample_desc,A client's leftover bottle. Use the Chem Scanner to read two of its notes.
+item_ul_perfume_sample_flavor,Only a few drops left at the bottom.
+perfume.slot.0,Top
+perfume.slot.1,Heart
+perfume.slot.2,Base
+perfume.sample.scan_header,Scent Residue Analysis
+perfume.sample.scan_purity,Min Purity: >= {0}%
+perfume.sample.scan_line,{0}: {1}
+perfume.sample.scan_hidden,Evaporated (Unreadable)
+perfume.sample.scan_hint,"Deduce the missing note from the client's memory, then blend."
+perfume.order.vip_guest,VIP Custom Client
+perfume.order.tablet_title_vip,VIP Custom Perfume
+perfume.order.req_slot,{0} must be: {1}
+perfume.order.err_slot,Now {0}
+perfume.order.req_purity,Purity >= {0}%
+perfume.order.err_purity,Now {0}%
+perfume.order.bonus_harm2,Perfect Harmony
+perfume.order.bonus_extrait,Extrait Concentration
+perfume.order.bonus_wear,Wearing today: {0}
+perfume.order.bonus_vip,Replica Streak VIP Bonus
+perfume.order.bonus_dark,Contraband Risk Premium
+perfume.order.critic_up,Salon Praise (Order +{0}%)
+perfume.order.critic_down,Salon Bad Review (Order {0}%)
+perfume.replica.guest,Replica Seeker
+perfume.replica.vip_guest,VIP Replica Seeker
+perfume.replica.tablet_title,Scent Replica Test
+perfume.replica.intro,"Brought half an old bottle. It's on the counter—remake it for me."
+perfume.replica.intro_vip,"Heard you have a sharp nose. Remake this old scent and I'll pay extra."
+perfume.replica.need_scan,Scan the sample bottle on the counter with a Chem Scanner first
+perfume.replica.hidden_row,"Hidden ({0}) match: revealed on delivery (+{1}c hit, 0.85x miss)"
+perfume.replica.hit,"...Spot on! Even that hidden note matches. Take the credits, and these seeds."
+perfume.replica.hit_notify,"Perfect replica! Paid {0}c—next custom client upgraded to VIP!"
+perfume.replica.miss,"Close enough, just missing that little spark. Paying a bit less."
+perfume.replica.clue.citrus,"There's a bright, fresh-peeled citrus kick in there."
+perfume.replica.clue.gourmand,"Up close it's sweet and creamy, like a bakery."
+perfume.replica.clue.metallic,"Cold rusty iron mixed in, like an old bulkhead."
+perfume.replica.clue.smoke,"Smoky finish, like an old cigar and charred wood."
+perfume.replica.clue.ozone,"Crisp and electric, like the air before a storm."
+perfume.replica.clue.clean,"Super clean, like fresh soap on dried linen."
+perfume.replica.clue.clinical,"Sharp antiseptic chill, straight out of White Tower clinic."
+perfume.replica.clue.floral,"A soft bloom of fresh flowers tucked inside."
+perfume.replica.clue.wood,"Grounded with old timber and dry cedar."
+perfume.replica.clue.resin,"Thick and warm, like incense and tree resin."
+perfume.replica.clue.spice,"Sharp bite to it, like crushed pepper and warm spice."
+perfume.col.first.1,"Relax, I'm not dumping lab write-offs today."
+perfume.col.first.2,"Hydroponics wants an archive of the twelve legal signature scents."
+perfume.col.first.3,"Sell me sealed bottles I'm missing. Cash plus good lab seeds."
+perfume.col.intro.1,Still got empty slots in the archive. Any signature scents I'm missing?
+perfume.col.ask,"Archive is at {0}/{1}. I pay extra for Extrait."
+perfume.col.c_deliver,Deliver "{0}" ({1}c + rare seed)
+perfume.col.c_blend,Hold on—let me blend one now
+perfume.col.c_pass,"Nothing new today, next time"
+perfume.col.done,"Logged. Here's your cash and a seed pack."
+perfume.col.bye,"Alright, bring me a new one next visit."
+perfume.col.codex_done,✓ Archived by Kristin
+perfume.col.milestone_notify,Kristin's archive reached {0}/{1}! Lab bonus: {2}c!
+perfume.salon.announce.1,Hosting a private salon in six days. I want your scents.
+perfume.salon.announce.2,"Next theme ""{0}"": include {1} or {2}, no {3}. Prep ahead."
+perfume.salon.single_1,Let me test one bottle of yours before the big salon.
+perfume.salon.theme_remind_single,"Theme ""{0}"": put 1 sealed bottle with {1} or {2} on the counter, no {3}."
+perfume.salon.theme_remind_box,"Theme ""{0}"": put 3 sealed legal bottles on the counter (at least 1 with {1} or {2}, no {3})."
+perfume.salon.tablet_title_single,Salon Tasting (1 Bottle)
+perfume.salon.tablet_title_box,Salon Gift Box (3 Bottles)
+perfume.salon.req_1,Sealed legal perfume: {0}/{1}
+perfume.salon.req_3,Sealed legal perfumes: {0}/{1}
+perfume.salon.req_theme,Theme note ({0} or {1})
+perfume.salon.bonus_famous,Distinct signatures: {0}
+perfume.salon.bonus_all_theme,All 3 on-theme bonus ({0}/3)
+perfume.salon.place_hint_3,Drag 3 sealed legal custom perfumes onto the back counter
+perfume.salon.done_next,"Classy. Next theme ""{0}"": want {1} or {2}, no {3}."
+perfume.salon.done_notify_v41,"Salon deal paid {0}c! Custom orders +15% next week. Next theme: {1}."
+perfume.salon.bad_review,"Salon host left displeased: Fame -5, custom orders -15% next week (Next theme: {0})."
+perfume.salon.theme.cold,Cold Steel
+perfume.salon.theme.classic,Classic Salon
+perfume.salon.theme.botanical,Spiced Woods
+perfume.salon.theme.pure,Daylight Breeze
+perfume.family.reported_raid,"The family called Security! Targeted raid incoming—Clinical calm disabled, Ozone halved!"
+perfume.wear.raid_no_calm,The raid inspector saw right through your clinical scent!
+navy.term.immortal_pill,Immortal
+navy.custom.btn_open,Customize (Once)
+navy.custom.title,Customize Starter Operative (Once Per Save)
+navy.custom.name_label,Callsign / Name (max 16 chars)
+navy.custom.name_placeholder,Enter custom name...
+navy.custom.immortal_note,This operative cannot die (defeat only injures them). Name and portrait lock permanently after saving.
+navy.custom.filter_all,All Passersby ({0})
+navy.custom.filter_male,Male ({0})
+navy.custom.filter_female,Female ({0})
+navy.custom.footer_warn,Note: One-time customization per save. Double-check before saving.
+navy.custom.btn_cancel,Cancel
+navy.custom.btn_save,Confirm Save (Once)
+navy.custom.ok,"Starter operative profile finalized as ""{0}""!"
+navy.custom.err_no_store,Store not active; cannot customize profile.
+navy.custom.err_done,One-time starter customization has already been used.
+navy.custom.err_empty,Please enter a name (at least 1 character).
+navy.term.recruit_title_v2,5-Tier Recruitment Market · Cash {0}c · Hired {1}/{2}
+navy.term.recruit_sub_v2,"Refreshes 4 candidates per grade (A/B/C/D/E) each morning. Same grade shares hire cost, wage, and exact stat total with random double-digit spreads. Hired operatives can be injured or killed in action (starter operative is immortal)."
+navy.term.rec_filter_all,All ({0})
+navy.term.rec_filter_grade,Grade {0} ({1})
+navy.term.tier_starter_sec,Starter Operative Recall (Immortal)
+navy.term.tier_grade_sec,Grade {0} · {1} (Hire {2}c · Wage {3}c · Total {4} · Range {5}–{6})
+navy.term.grade_A,Ace Mercenary
+navy.term.grade_B,Elite Specialist
+navy.term.grade_C,Veteran Operative
+navy.term.grade_D,Field Operator
+navy.term.grade_E,Rookie Hand
+navy.term.tier_grade_pill,Grade {0}
+navy.term.stat_total_pill,Total {0}
+navy.term.bonus_loot_pill,Loot +{0}
+navy.term.rec_empty_tier,All candidates in this grade have been hired today. 4 new recruits arrive tomorrow morning.
+navy.hire.need_navy,Only Navy Contractors can hire Grades A/B/C (Outsource License is limited to Grades D/E).
+navy.hire.err_cap,Active hired roster is full ({0} max). Dismiss someone first.
+navy.rec.role_fp,Firepower specialist: excels at direct firefights and suppressing high-threat targets.
+navy.rec.role_def,Defense specialist: excels at cover and survivability on dangerous routes.
+navy.rec.role_tool,"Tech & salvage specialist: excels at breaching locks, salvage, and tactical utility."
+navy.rec.role_bal,"Balanced all-rounder: evenly spread firepower, defense, and utility for flexible squads."
+navy.rec.names_m,"Jack,Vic,Barton,Luke,Roy,Darren,Hawke,Cole,Ryan,Leo,Grant,Owen,Brett,Tucker,Sean,Flynn,Cane,Nolan,Dean,Wade,Seth,Harvey,Morris,Rex,Carter,Gavin,Dirk,Bruno,Logan,Eric,Martin,Simon,Otto,Hugo,Vincent,Alex"
+navy.rec.names_f,"Nora,Irene,Sophie,Chloe,Maya,Eve,Vera,Linda,Claire,Amy,Laura,Tess,Nina,Phoebe,Grace,Anna,Lucy,Lily,Sara,Kara,Diane,Monica,Erika,Jenna,Helen,Ruby,Ava,Rachel,Hannah,Leah,Kate,Zoe,Freya,Iris,Tara,Mina"
+navy.log.immortal_saved,[Immortal] {0} survived a lethal blow and pulled back critically wounded at 10 HP!
+navy.log.kia,"[KIA] {0} (Grade {1}) was killed in action during ""{2}""."
+navy.log.kia_gear_saved,Surviving squadmates recovered {0}'s gear ({1} item(s) returned to storage).
+navy.log.kia_gear_lost,Total wipe: {0}'s standard gear was lost in the field.
+navy.kia.notify,"[KIA] Operative {0} was killed in action on ""{1}""!"
+navy.nlog.return_wipe,"Expedition tragedy: {0} wiped out on ""{1}"" — no survivors!"
+nova.name,Dr. Nova (White Tower)
+nova.a.1,Um... is this the shop that buys special specimens?
+nova.a.2,"I'm Nova, from White Tower Hospital."
+nova.a.3,"It was my shift today, so I brought {0} organs marked for disposal."
+nova.a.4,"Oh, I didn't steal them! I just... forgot the release slip."
+nova.a.5,"Take the whole lot at 30% off, okay? I can't do the math piece by piece."
+nova.a.bought,"Whoa, you took all of them? I'll skip the incinerator then—I'll bring more next time!"
+nova.a.reject,"Oh... okay. I'll hurry and put them back in the freezer before the head nurse notices..."
+nova.b.1,Phew—almost bumped into hallway security.
+nova.b.2,"Look, boss, {0} pieces of... uh, mislabeled ""hospital scrap."""
+nova.b.3,"They still look pretty good, right? Burning them wastes so much power."
+nova.b.4,"I can't tell which ones are pricey, so how about 30% off for the whole batch?"
+nova.b.5,"Hurry though, I only slipped out on a twenty-minute break."
+nova.b.bought,"Yay! I'm grabbing a hot cocoa on the way back to my shift—don't tell Dr. Weber!"
+nova.b.reject,"Mmm... not today? I'll tuck them in the back of the cold room and ask again in a few days."
+item_ul_ceramic_plate_new_name,New Ceramic Armor Plate
+item_ul_ceramic_plate_new_flavor,"Factory-fresh boron carbide ballistic plate straight from an armory crate—flawless finish, never seen combat."
+organ_tip_fresh_full,Freshness: {0}/{1}d (100% value)
+organ_tip_fresh_decay,Freshness: {0}/{1}d ({2}% freshness value)
+organ_tip_fresh_rotten,Freshness: Rotten (5% value)
