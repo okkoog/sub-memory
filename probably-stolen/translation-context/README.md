@@ -19,7 +19,7 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 모드 | 내부 ID / 워크샵 ID | 문서 |
 |---|---|---|
 | More Girls | more_girls / 3847467464 | [More Girls](mods/More_Girls.md) |
-| Snake Ranch | snake_ranch / 3837113302 | [Snake Ranch](mods/Snake_Ranch.md) |
+| Snake Ranch v0.8.0 | snake_ranch / 3837113302 | [Snake Ranch](mods/Snake_Ranch.md) |
 | Proficiency System | prof.system / 3828910575 | [Proficiency System](mods/Proficiency_System.md) |
 | Stack Storage | 3829085054 | [Stack Storage](mods/Stack_Storage.md) |
 | AI Emporium | ai.emporium / 3832941698 | [AI Emporium](mods/AI_Emporium.md) |
@@ -68,7 +68,7 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | Brewing Expansion v3.6.8.7 | 3829730904 | [Brewing Expansion](mods/Brewing_Expansion.md) |
 
 | 기업 확장 v1.3.4 | CorpPresence / 3828913695 | [CorpPresence](mods/CorpPresence.md) |
-| 세력 평판 확장 v1.6.1 | faction_reputation_expansion / 3828971731 | [Faction Reputation Expansion](mods/Faction_Reputation_Expansion.md) |
+| 세력 평판 확장 v1.6.2 | faction_reputation_expansion / 3828971731 | [Faction Reputation Expansion](mods/Faction_Reputation_Expansion.md) |
 
 | 기계핵 프로토콜: 오그 승천 v1.0.12 | nicokobo.mechcore_protocol / 3831045337 | [기계핵 프로토콜: 오그 승천](mods/Mechcore_Protocol.md) |
 | 장치 업그레이드 추가 v1.9.111 | more_device_upgrades / 3831439549 | [장치 업그레이드 추가](mods/More_Device_Upgrades.md) |
@@ -129,6 +129,8 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 특허 의약품 제작 및 인증 v2026.11.29.2 | MedicineCraftingbyKuon / 3847108241 | [특허 의약품 제작 및 인증](mods/Patent_Medicine_Crafting.md) |
 
 | 심우주 취업 지도 v1.2.0 | starport.quartet / 3845662029 | [심우주 취업 지도](mods/Starport_Quartet.md) |
+
+| 비탈레에 오신 것을 환영합니다: 아마도 상층 구역 v0.10.13 | deep_space_story / 3843037096 | [DeepSpaceStory](mods/DeepSpaceStory.md) |
 
 ## 유지보수
 
