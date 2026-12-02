@@ -78,7 +78,7 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 
 | 화학 확장 v1.11.1 | vanilla_chem_ext / 3832077837 | [화학 확장](mods/Vanilla_Chemistry_Expansion.md) |
 | 사이버 볶음밥 v0.5.25 | cyber_fried_rice / 3834071305 | [사이버 볶음밥](mods/Cyber_Fried_Rice.md) |
-| 총기 제작 확장 v2.1.1 | gunsmith_expansion / 3834619049 | [총기 제작 확장](mods/Gunsmith_Expansion.md) |
+| 바닐라 오버홀 - 건스미스 (Vanilla Overhaul - Gunsmith) v3.0.1 | gunsmith_expansion / 3834619049 | [바닐라 오버홀 - 건스미스](mods/Gunsmith_Expansion.md) |
 | 감정 확장 v0.9.3 | ryohto.appraisal-buyout / 3834694965 | [감정 확장](mods/Appraisal_Buyout.md) |
 | 와이프 바 v1.0.1 | egirl_bar / 3834908067 | [와이프 바](mods/Waifu_Bar.md) |
 | Vanilla Overhaul - Storage v0.6.5 | vanilla_overhaul_storage / 3838215296 | [Vanilla Overhaul - Storage](mods/Vanilla_Overhaul_Storage.md) |
@@ -86,7 +86,7 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 물 확장 v1.2.0 | water_expansion / 3834513542 | [물 확장](mods/Water_Expanded.md) |
 
 | Vanilla Overhaul - Animals v0.6.7 | vanilla_overhaul_animals / 3838213526 | [Vanilla Overhaul - Animals](mods/Vanilla_Overhaul_Animals.md) |
-| 상층 구역 v0.9.31.6 | upper_levels / 3838944803 | [Upper Levels](mods/Upper_Levels.md) |
+| 상층 구역 v0.9.34.1 | upper_levels / 3838944803 | [Upper Levels](mods/Upper_Levels.md) |
 
 | Madoka Story v0.5.2 | local.madoka_story / 3833572288 | [Madoka Story](mods/Madoka_Story.md) |
 | Kessoku Band v0.2.3 | local.kessoku_band / 3833616855 | [Kessoku Band](mods/Kessoku_Band.md) |
