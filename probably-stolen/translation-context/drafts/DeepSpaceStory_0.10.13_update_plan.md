@@ -4,8 +4,8 @@ Scope: commit 4bf2fc185b249c36848ded8d906086a08a5491c7.
 Title: 비탈레에 오신 것을 환영합니다: 아마도 상층 구역 (欢迎来到 Vitale：可能是上层区).
 Internal ID deep_space_story / workshop 3843037096.
 
-Source: Localization/{en,zh}.csv 12 unique keys; TranslatorKit/zh.csv 1904 unique keys, distinct from settings. The DLL contains DeepSpaceStory.VitaleText, LocaleChain, EnabledTranslationMods and vitale.* identifiers. Actual external translation lookup route remains to be verified before choosing deployment format; no foreign DLL hook will be added to the general pack.
-Working draft DeepSpaceStory_0.10.13_working.csv includes 95 story keys. Draft is not deployable or a claim of final dialogue context review.
+Source: Localization/{en,zh}.csv 12 unique keys; TranslatorKit/zh.csv 1904 unique keys, distinct from settings. The DLL contains DeepSpaceStory.VitaleText, LocaleChain, EnabledTranslationMods and vitale.* identifiers. The DLL also includes ReadModFileBytes and ReadModDataFileText identifiers. Actual external translation lookup route remains to be verified before choosing deployment format; no foreign DLL hook will be added to the general pack.
+Working draft DeepSpaceStory_0.10.13_working.csv includes 195 story keys. Draft is not deployable or a claim of final dialogue context review.
 
 ## Settings drafts (12)
 ```csv
@@ -39,4 +39,4 @@ compat_known_overlap,기능 중복이 알려진 모드를 감지했습니다: {0
 panel_gestation_eggs,이번 산란에서 아직 낳지 않은 알 {0}개
 ```
 
-These drafts are not release data. Existing pack untouched. Remaining story keys: 1809. Full context/format QA, integration, packaging and batch delivery remain open.
+These drafts are not release data. Existing pack untouched. Remaining story keys: 1709. Full context/format QA, integration, packaging and batch delivery remain open.
