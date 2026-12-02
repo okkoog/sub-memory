@@ -23,6 +23,8 @@ Use `probably-stolen/mods/` as source mirror and `probably-stolen/번역 모드/
 
 **Mandatory completion gate:** Follow the Common Rules' final acceptance checklist before marking any mod complete or delivering its CSV. Shared glossary terms are binding for the same referent; existing translations and historical mod-specific aliases cannot override them. Resolve all detected translation-standard violations in the same work cycle. Record the final source/target identifiers, reviewed ranges, actual evidence, and justified non-matches; do not label unfinished work complete. The minimum deliverable unit is one fully reviewed mod; internal batches are not final deliverables. A future QA pass is not a substitute for completing the current one.
 
+**Batch delivery gate (2026-12-02, explicit user correction):** For a workshop mirror update, complete every mod in the agreed update scope before delivering any ZIP, Steam update log, or final completion report. Individual mods may be finished and validated internally, but do not provide a partial batch or require the user to combine packages. Deliver one consolidated ZIP and one consolidated update log after all scoped mods are complete. An explicit user request for a smaller delivery is the only exception. The one-completed-mod minimum does not override this batch delivery gate.
+
 At the end of a translation task, record newly established terminology, character voice, context and technical exceptions in the corresponding context file. Do not change translation data or create deployment artifacts outside the requested scope. Explicit user instructions for the current task take precedence.
 
 These instructions are scoped to Probably Stolen; they do not impose translation rules on unrelated projects in this repository.
