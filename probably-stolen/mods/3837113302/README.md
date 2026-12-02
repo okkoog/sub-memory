@@ -1,3 +1,13 @@
+# Snake Ranch 0.8.0 — Auto Rat 兼容提示 / Auto Rat overlap notice
+
+- 已知重叠检测现在识别 Auto Rat Ranch 的实际 ID `deep_space.auto_rat_ranch`，并与 `ratlin` 共用标签去重；两个都装时只提示一次。仍然只提示，不自动禁用对方。 / Known-overlap detection now recognizes Auto Rat Ranch's actual ID `deep_space.auto_rat_ranch`, shares and deduplicates the label with `ratlin`, and warns once when both are installed. It still only warns and never disables the other mod.
+
+# Snake Ranch 0.7.19.12 — 蛇夫人按日到访与收购活蛇 / Day-gated visits and live-snake buying
+
+- 蛇夫人改由原版“生成顾客”钩子按日判定：解锁后次日来一次，之后固定每周三来，同一天最多一位。不再用未来客队列和到达回执，玩家把她请走、没叫到柜台或当天重开店都不会让她第二天再来。电话 8848 仍是次日到访，落在周三时合并成一次。 / The Snake Lady is now injected by the native customer-generation hook: one intro visit the day after unlocking, then every Wednesday, at most one per day. The future-client queue and arrival receipt are gone, so dismissing her, never serving her, or reopening the shop the same day cannot bring her back the next day. The 8848 booking still arrives the next day and merges into a Wednesday when they coincide.
+- 她开始收购活蛇和四种蛋：普通眼镜蛇、玉米蛇、王蛇，以及 `bastard_egg`、`rat_snake_egg`。死蛇和柜台上的样品不收。 / She now buys live snakes (common cobra, corn snake, king cobra) and two more eggs (`bastard_egg`, `rat_snake_egg`). Dead snakes and her own display stock are refused.
+- 收购额度下限提高到 6000，仍按每次到访的钱包递减，不限制玩家卖多少件；单价不变。满变异 8 kg 王蛇约 5065，也在额度内。 / Her wallet floor rises to 6000. It is still a per-visit wallet that spends down, with no limit on how many items the player sells, and unit prices are unchanged. An 8 kg full-mutation king at ~5065 fits.
+
 # Snake Ranch 0.7.19.11 — 护蛋挑战、孵化与兼容性 / Egg-guard challenges, hatching and compatibility
 
 - 护蛋挑战成功率可在模组设置里调为 0–100%，默认 5%。次晨日报汇总偷蛋成功、登阶和反咬。 / Set the egg-guard challenge success rate to 0–100% in Mod Settings (default 5%). The morning report groups egg thefts, ascensions and bites.
@@ -61,6 +71,30 @@
 1. 关闭游戏。
 2. 保留现装版本备份，将包内的 `snake_ranch` 整个目录放到 `Probably Stolen/Mods/snake_ranch`。
 3. 只使用专门的测试档；不要在真实存档上第一次试这个包。
+
+## 备份与回滚 / Backup and rollback
+
+- 更新前把整个 `Probably Stolen/Mods/snake_ranch` 目录复制到 `snake_ranch.backup-<版本>`，不要只备份 DLL。
+- 同时备份游戏存档目录（通常在系统的 `LocalLow\Questing Goose Studio\Probably Stolen`）；回滚时把 Mod 目录和存档一起恢复，避免新档被旧版读取。
+- 回滚只替换整个 `snake_ranch` 目录，不要在旧目录里混放新旧两版文件。 / Copy the whole mod folder and the save folder before updating; restore both together when rolling back.
+
+## 卸载 / Uninstall
+
+1. 关闭游戏。
+2. 删除 `Probably Stolen/Mods/snake_ranch` 整个目录；不要删除游戏本体或 `Mods` 下的其他 Mod。
+3. 卸载后读旧档前先复制一份存档测试。本 Mod 的蛇、蛋和自定义物品在移除后可能变成未知物品；这是卸载预期，不是存档损坏。 / Remove the whole mod folder while the game is closed. Test a copy of the save first: custom snakes, eggs and items may become unknown without the mod.
+
+## 已知问题 / Known issues
+
+- 蛇的妊娠/孵化进度与原版孕期标签的镜像仍在分阶段接入；界面上的孕期提示以当前版本实际显示为准。 / Snake pregnancy and hatching still bridge into the native pregnancy tags in stages; trust the tooltip shown by the installed build.
+- 活体 Unity 场景中的交配球显示、检查员弹窗、多蛇共笼夜结、柜台实收和近战命中仍以离线测试为主，实际表现可能因存档和笼位布局不同。 / Live Unity visuals and payout edge cases are still primarily covered offline and can vary by save and cage layout.
+- 若更新后出现异常，先按上面的“备份与回滚”整目录回滚，再附上 `Player.log` 和 `mod-audit.log` 反馈。 / If an update misbehaves, roll back the whole folder first, then report with `Player.log` and `mod-audit.log`.
+
+## 兼容版本 / Compatibility
+
+- 本包对应 Mod 版本见 `manifest.xml` 的 `ModVersion`；当前发布线为 `0.8.x`。
+- 需要已安装的 ModLoader 加载；本包不附带 `0Harmony.dll`、游戏程序集或任何原生/反射权限声明。
+- `manifest.xml` 的 `GameVersions` 为空表示没有额外锁死游戏小版本；游戏大更新后先跑 F8 `mod-scan`，确认补丁目标仍存在再长期使用。 / The package ships no game assemblies, Harmony DLL or native/reflection permissions. An empty `GameVersions` means no extra patch-version lock; run F8 mod-scan after a game update.
 
 ## 范围 / Scope
 
