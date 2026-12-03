@@ -1239,13 +1239,13 @@ item_ul_dissector_name,Dissection Machine
 item_ul_dissector_desc,Put a body in, take out intact organs after one night.
 item_ul_dissector_flavor,Second-hand medical equipment. The previous owner never wants to see it again.
 item_ul_dissector_note_name,Dissection Machine Notes
-item_ul_dissector_note_flavor,Put a body in the body slot. It's dissected on a night with power.\nA body usually yields one or two usable organs, three or four if you're lucky. Which ones is luck; older bodies yield less.\nOrgans outside the cooler get worse every day and spoil on day 4. Bodies keep for 2 days.\nEach organ has a condition: intact (full price), damaged (-50%), ruined (-99%). Older bodies give more damaged organs.\n[Module Impact]:\n  Efficiency: Power Consumption\n  Performance: Organs Extracted (each 1% = +1% chance of one extra organ; above 100% rolls a second)\n  Quality: Organ Condition (factor: 0.5)
+item_ul_dissector_note_flavor,"Put a body in the body slot. It's dissected on a night with power.\nA body usually yields one or two usable organs, three or four if you're lucky. Which ones is luck; older bodies yield less.\nBodies keep for 3 days at room temp. Natural organs (7 types, including rare spines and brain nerves) lose freshness daily outside the cooler and spoil after 4 days.\nEach organ has a condition: intact (full price), damaged (-50%), ruined (-99%). Older bodies give more damaged organs.\n[Module Impact]:\n  Efficiency: Power Consumption\n  Performance: Organs Extracted (each 1% = +1% chance of one extra organ; above 100% rolls a second)\n  Quality: Organ Condition (factor: 0.5)"
 dissector_label_body,Body
 dissector_label_status,Status
 dissector_status_empty,Empty
 dissector_status_ready,Freshness {0}%
 dissector_status_rotten,Spoiled
-dissector_log_done,The dissection machine recovered {0} intact organs.
+dissector_log_done,The dissection machine recovered {0} organs.
 dissector_log_rotten,The body had spoiled. The dissection machine recovered nothing.
 battle.title,Firefight Zone
 battle.panel_quiet,The Revolution and Security fought here a few days ago. Tonight it's quiet.
@@ -1340,7 +1340,7 @@ crate.writer.daily_limit,This writer has already made a card today. Come back to
 crate.writer.log_nopower,Keycard Writer lacked power tonight; encoding paused.
 crate.writer.log_output_full,Keycard Writer output slot is full; remove the finished card to continue.
 crate.blank.name,Upper Levels Blank Keycard
-crate.blank.desc,A blank for the Keycard Writer. Insert a writing module and a battery; takes 2-3 nights to make one keycard.
+crate.blank.desc,A blank for the Keycard Writer or Code Desequencer. Insert a writing module and a battery; takes 2-3 nights to make one keycard.
 crate.blank.flavor,No serial. No emblem. Whatever the writer makes of it, it becomes.
 crate.scenario.tag,Upper Levels mode
 crate.scan.report,Scan: {0} | Theme: {1} | {2}
@@ -1367,12 +1367,16 @@ crate.bench.missing_key,The crates on the bench need their matching keycards.
 crate.open.empty,The crate was empty.
 crate.open.button,Open with keycard
 crate.open.failed,This crate can't be opened right now. You still have the keycard.
+crate.open.outside,Return to your shop before opening sealed crates.
+crate.open.need_write_blank,Missing {0} (blank keycards must first be written in a Keycard Writer or Desequencer with a chip).
+crate.open.wrong_card,Keycard tier mismatch: requires {0} or a Universal Keycard.
+crate.open.vanilla_card,Vanilla keycards cannot open Upper Levels crates: requires {0} or a Universal Keycard.
 crate.item.label_format,{0} (labeled)
 crate.item.blind_format,{0} (blind)
 crate.item.compartment.name,Locked Compartment
 crate.item.compartment.flavor,A small lockbox pulled from the bottom of a crate.
-crate.lock.outer,Requires {0} or a Universal Keycard.
-crate.lock.compartment,Requires a Compartment Keycard.
+crate.lock.outer,Requires {0} or a Universal Keycard (right-click 'Open with keycard' or drag the card onto the crate).
+crate.lock.compartment,Requires a Compartment Keycard or Universal Keycard (right-click 'Open with keycard' or drag the card onto it).
 crate.manifest.label,Mostly {0}
 crate.manifest.medical,medical supplies
 crate.manifest.weapons,weapons and ammunition
@@ -1389,12 +1393,12 @@ crate.card.weapons.name,Ordnance Keycard
 crate.card.weapons.desc,Opens one Republic Special Weapons Crate. Single use.
 crate.card.luxury.name,Conglomerate Keycard
 crate.card.luxury.desc,Opens one conglomerate luxury crate. Single use.
-crate.card.medical.name,Medical Keycard
-crate.card.medical.desc,Opens one Republic Special Medical Crate. Single use.
+crate.card.medical.name,Special Medical Crate Keycard
+crate.card.medical.desc,Opens one Republic Special Medical Crate (Upper Levels crates only). Single use.
 crate.card.compartment.name,Compartment Keycard
 crate.card.compartment.desc,Opens one locked compartment. Single use.
 crate.card.universal.name,Universal Keycard
-crate.card.universal.desc,Opens any one Upper Levels labeled or blind crate. Single use.
+crate.card.universal.desc,"Opens any one Upper Levels labeled crate, blind crate, or Noble inner compartment. Single use."
 crate.card.crafted_name,{0} (Crafted)
 crate.card.crafted_note,[Crafted Card] For opening crates only; cannot be traded for blind crates at the Private Exchange.
 crate.open.window_title,Opening crate
@@ -1416,11 +1420,11 @@ crate.smuggler.first.3,I'll come by every few days. Here's today's stock.
 crate.smuggler.v1.1,This week's stock. Just cleared the checkpoint.
 crate.smuggler.v2.1,Same as always. Take your pick.
 crate.smuggler.v3.1,Rough trip this time. Crates got knocked around. Not my problem what's inside.
-crate.smuggler.noble,One special crate today. Don't ask where it came from.
+crate.smuggler.noble,Brought something special today. Don't ask where it came from.
 crate.smuggler.plain,Regular stock. Don't overthink it.
 crate.smuggler.accept,Deal. Whatever's inside is your luck.
 crate.smuggler.done,See you next week.
-crate.smuggler.level1,I know your face now. Five percent off and better odds I'll bring the cards.
+crate.smuggler.level1,"I know your face now. Five percent off next time, and I'll bring an extra keycard."
 crate.smuggler.level2,You've been good to me. From now on I'll bring a card for every crate and an extra blind crate.
 crate.smuggler.level3,You're one of us now. I'll save you an extra special crate next time.
 crate.smuggler.order_arrive,Got what you ordered. Crates and cards are all here.
@@ -1515,11 +1519,11 @@ appraiser.visit.collector.2,I want to hear from someone who isn't on commission.
 appraiser.visit.done,I'll take the slip. See you next week.
 navy.scenario.title,Navy Contractor
 navy.scenario.desc,"You hold a Republic Navy supply permit. The quartermaster drops off weekly requisitions, and you can gear up your crew to salvage outer-sector wrecks. Who ends up with the haul is entirely up to you."
-navy.scenario.with1,Contractor Permit for requisitions and squad dispatches
+navy.scenario.with1,Navy Terminal (Contractor Permit) for requisitions and squad dispatches
 navy.scenario.with2,"A stun baton, a small backpack, and starter supplies"
 navy.scenario.with3,A retired sergeant and a quartermaster who calls every week
 navy.scenario.tag,Upper Levels
-navy.license.name,Navy Terminal
+navy.license.name,Navy Terminal (Permit)
 navy.license.flavor,"Military-grade encrypted command terminal issued by the Navy Requisitions Office. Open to manage requisitions, outfit squad gearboxes, answer frontline radio alerts, and dispatch expeditions. While loyal, weapons and ammo inside gearboxes are exempt from routine Police checks."
 navy.status.title,Contractor File
 navy.status.level,Contractor rank {0}. {1} requisitions delivered, {2} more to the next rank.
@@ -1573,7 +1577,7 @@ navy.reyes.close,Good.
 navy.reyes.close_due,Good. Anything past due comes out of your bond, per contract.
 navy.reyes.no_new,You still have open orders. Nothing new this week.
 navy.reyes.new_intro,{0} orders this week.
-navy.reyes.new_outro,They're all in your permit file.
+navy.reyes.new_outro,Sent the requisition to your Navy Terminal. Check it there.
 navy.reyes.bye,See you next week.
 navy.intel.dock.name,Intel: Dock Smuggling List
 navy.intel.dock.flavor,Ship names and berths. Sell it to Naval Intelligence when Reyes visits.
@@ -1981,31 +1985,32 @@ item_ul_organ_printer_name,3D Organ Printer
 item_ul_organ_printer_desc,Prints organs from bio-ink and cell samples. Works only on nights with power.
 item_ul_organ_printer_flavor,What comes out works. Everyone can tell it was printed.
 item_ul_organ_printer_note_name,Printer Notes
-item_ul_organ_printer_note_flavor,Put bio-ink and cell samples in the ink / sample slot, pick what to print, and it works on nights with power. A heart takes 2 ink and 2 nights; a lung or kidney takes 1 ink and 1 night; every print also takes 1 cell sample. Prints come out in random condition (60% intact, 30% damaged, 10% ruined).\nYou have to take cell samples yourself: put a real organ (not rotten) in the sample organ slot and it is sampled on a night with power. The organ is used up. Intact gives 8 samples, damaged 6, ruined 3. With an organ in the slot it samples first, then prints.\nPrinted organs are worth 50% of real ones, never spoil and need no cooler. Without a sales permit they are mid-level contraband; only the shady doctor takes them, one per visit.\nBuy the Organ Sales License from Kai to make them legal: an organ bank coordinator visits every 3 days with an order, paying double plus Upper Levels reputation for on-time delivery; a private hospital comes every 7 days with a big order for 3 intact ones, paying 2.5x each. Put the sign in the showcase for an order every 2 days, and a cosmetic clinic buyer comes for lungs and kidneys.\n[Module Impact]:\n  Efficiency: Power Consumption\n  Performance: Print Speed (each 1% = +1% chance to advance an extra night)\n  Quality: Print Condition (factor: 0.5)
+item_ul_organ_printer_note_flavor,Put bio-ink and cell samples in the ink / sample slot, pick what to print, and it works on nights with power. A heart takes 2 ink and 2 nights; a lung or kidney takes 1 ink and 1 night; every print also takes 1 cell sample. Prints come out in random condition (60% intact, 30% damaged, 10% ruined).\nYou have to take cell samples yourself: put a real organ (not rotten) in the sample organ slot and it is sampled on a night with power. The organ is used up. Intact gives 8 samples, damaged 6, ruined 3. With an organ in the slot it samples first, then prints.\nPrinted organs are worth 50% of real ones, never spoil and need no cooler. Without a sales permit they are mid-level contraband; only the shady doctor takes them, one per visit.\nBuy the Organ Sales License from Kai to make them legal: an organ bank coordinator visits every 3 days with an order, paying double plus Upper Levels reputation for on-time delivery; a private hospital comes every 7 days with a big order for 3 intact ones, paying 2.5x each. Put the sign in the showcase for an order every 2 days, and a cosmetic clinic buyer comes for lungs and kidneys.\n[Module Impact]:\n  Efficiency: Power Consumption\n  Performance: Print Speed (Heart: each 1% = +1% chance to advance an extra night; Lung/Kidney: each 1% = +1% chance to print a 2nd one the same night when extra ink & sample are loaded)\n  Quality: Print Condition (factor: 0.5)
 item_ul_bioink_name,Bio-ink
 item_ul_bioink_desc,Consumable for the 3D organ printer.
 item_ul_organ_license_name,Organ Sales Permit
 item_ul_organ_license_desc,With this, printed organs are legal goods.
 item_ul_sign_organ_name,Organ Bank Neon Sign
-item_ul_sign_organ_desc,A neon sign. Placed in the showcase, the organ bank coordinator comes more often and a cosmetic clinic buyer comes for printed lungs and kidneys.
+item_ul_sign_organ_desc,"A neon sign. Placed in the showcase, the organ bank coordinator comes more often and a cosmetic clinic buyer comes for compliant printed organs."
 item_ul_printed_heart_name,Printed Heart
 item_ul_printed_heart_flavor,A bit pale. It beats.
 item_ul_printed_lung_name,Printed Lung
 item_ul_printed_lung_flavor,Lighter than a real one.
 item_ul_printed_kidney_name,Printed Kidney
 item_ul_printed_kidney_flavor,Faint print lines around the edge.
-printer_mode_heart,Heart (2 ink + 1 sample, 2 nights)
+printer_mode_heart,"Heart ({0} ink + {1} sample, {2} nights)"
 printer_mode_lung,Lung (1 ink + 1 sample, 1 night)
 printer_mode_kidney,Kidney (1 ink + 1 sample, 1 night)
 printer_label_ink,Ink / Samples
 printer_label_mode,Print
 printer_status_need,Ink {0}/{1}
 printer_log_done,The 3D organ printer finished a {0}.
+printer_log_done_multi,The 3D organ printer finished {1} {0}s overnight.
 obank.name,Cosmetic Clinic Buyer
 obank.1,Saw your sign.
-obank.2,Any compliant printed lungs or kidneys? We have no use for hearts.
+obank.2,"Any compliant printed organs? Hearts, lungs, kidneys—we take them all."
 ul_kai_organ_license_title,Organ Sales License
-ul_kai_organ_license_desc,Kai sorts out the paperwork. Printed organs become legal goods (not contraband), and Dr. Miller starts selling the 3D organ printer. An organ bank coordinator visits with orders (double pay plus Upper Levels reputation for on-time delivery), and a private hospital comes every 7 days with a big order. You also get a sales permit and an organ bank neon sign: in the showcase, orders come more often and a cosmetic clinic buyer comes for lungs and kidneys.
+ul_kai_organ_license_desc,"Kai sorts out the paperwork. Printed organs become legal goods and regular medical buyers will take them too. An organ bank coordinator visits with double-pay orders (plus Upper Levels and Police reputation on time), and a private hospital comes every 7 days with a big order (paying Republic and Police reputation). You also get a sales permit and an organ bank neon sign: in the showcase, orders come more often and a cosmetic clinic buyer comes for compliant printed organs."
 printer_label_organ,Sample Organ
 printer_status_organ,Sampling
 ocoord.name,Organ Bank Coordinator
@@ -2018,9 +2023,10 @@ porder.want_intact,an intact {0}
 porder.want_any,a {0} (damaged is fine)
 porder.slip_name,Organ bank order: {0}
 porder.slip_done,Organ bank order (void)
-porder.slip_desc,Deliver when the coordinator next visits. On time: {0} credits, Upper Levels reputation +1.
+porder.slip_desc,"Deliver when the coordinator next visits. On time: {0} credits, Upper Levels reputation +1, Police +1."
 porder.new,New order: {0}, due on the coordinator next visit, pays {1} credits.
 porder.delivered,Order delivered: {0} extra credits, Upper Levels reputation +{1}.
+porder.delivered_police,"Order delivered: {0} extra credits, Upper Levels reputation +{1}, Police +{2}."
 porder.missed,Order missed. The next one pays 20% less.
 porder.skipped,Two orders missed in a row. The organ bank skips this one.
 battle.heat,Heat is on: chance of being spotted doubled ({0} nights left)
@@ -2044,10 +2050,12 @@ phosp.part,{0} {1}/{2}
 phosp.sep, / 
 phosp.slip_name,Private Hospital Order
 phosp.slip_done,Private Hospital Order (void)
-phosp.slip_desc,Deliver when the private hospital next visits: {0}. Intact only. The full order pays {1} credits plus Upper Levels reputation +{2}.
+phosp.slip_desc,"Deliver when the private hospital next visits: {0}. Intact only. Each item pays Republic +1; the full order pays {1} credits, Upper Levels reputation +{2}, plus Police +2 and Republic +1."
 phosp.new,Private hospital order: {0}, collected next week, {1} credits in total.
-phosp.delivered,One item of the big order delivered: {0} extra credits.
-phosp.complete,Big order complete: {0} extra credits, Upper Levels reputation +{1}.
+phosp.delivered,One item of the big order delivered: {0} extra credits
+phosp.complete,"Big order complete: {0} extra credits, Upper Levels reputation +{1}"
+phosp.rep_police,", Police +{0}"
+phosp.rep_council,", The Republic +{0}"
 item_ul_printed_heart_desc,A 3D printed heart, worth 50% of a real one. Never spoils, needs no cooler.
 item_ul_printed_lung_desc,A 3D printed lung, worth 50% of a real one. Never spoils, needs no cooler.
 item_ul_printed_kidney_desc,A 3D printed kidney, worth 50% of a real one. Never spoils, needs no cooler.
@@ -2120,9 +2128,9 @@ ogguide.header,Dissection Essentials
 ogguide.p1.title,Before You Start
 ogguide.p1.body,The Upper Levels have plenty of printed organs. Cheap and legal. But the rich want natural ones, and natural ones only come from the dead.\n\nThis book covers two paths.\n\nThe black path: pick up bodies at the battlefield at night, take out natural organs, sell them to black market buyers. Fast money, real risk.\n\nThe white path: print organs with a 3D printer. With a license it's legal. Less money, better sleep.\n\nYou can walk both.
 ogguide.p2.title,Black Path: Supply
-ogguide.k.corpse,"Search the firefight zone at night. Rough nights turn up more bodies, and fresher ones; on quiet nights they have usually been lying around. You can get hurt searching, but once patched up you can keep going. Put the bodies you want in a pocket (not a backpack), two a night at most; each one costs 0.5 reputation with the Republic, the Police or the Infiltration Bureau at random."
+ogguide.k.corpse,"Search the firefight zone at night. Rough nights turn up more bodies, and fresher ones; on quiet nights they have usually been lying around. You can get hurt searching, but once patched up you can keep going. Put the bodies you want in a pocket (not a backpack), two a night at most. If patrol doesn't spot you, your reputation stays clean; getting spotted adds crime, costs reputation, and puts heat on for two more nights."
 ogguide.k.dissector,Put a body in; it works on a night with power. A body usually gives one or two organs, three or four with luck. Fresher bodies give cleaner organs. Bodies don't keep long.
-ogguide.k.cooler,Organs outside get worse every day and rot by day 4. Inside the cooler they keep.
+ogguide.k.cooler,Organs outside get worse every day and rot after 4 days. Inside the cooler they keep.
 ogguide.p3.title,Natural Organs
 ogguide.n.heart,Heart
 ogguide.n.lung,Lungs (left and right)
@@ -2131,16 +2139,16 @@ ogguide.k.heart,The most valuable. Every buyer wants one. Intact sells at full p
 ogguide.k.lung,Mid-priced. The cosmetic clinic buys lungs too (see the white path).
 ogguide.k.kidney,The easiest to sell. Everyone wants one.
 ogguide.p4.title,Black Path: Buyers
-ogguide.p4.body,Natural organs are high-risk contraband. Sell to:\n\n- Thorne from the clinic: comes weekly, biggest budget.\n- The shady doctor: put the black lamp in the display case and double-click it to him (it glows red). He may come the next day. Pays 85% only.\n- The revolution field medic: drops by sometimes from day 8.\n- The rich patient: drops by sometimes from day 15, pays 50% more.\n- Black market customers buy too, at so-so prices.\n\nSelling to them adds crime. Hire Kai's fixers at night to clean it up, or the police will come.
+ogguide.p4.body,"Natural organs (heart, left/right lungs and kidneys, plus rare spines and brain nerves) are high-risk contraband. Sell to:\n\n- Thorne from the clinic: comes every 5 days, biggest budget.\n- The shady doctor: put the black lamp in the display case and double-click it to him (it glows red). He may come the next day. Pays 85% only.\n- The revolution field medic: drops by sometimes from day 8.\n- The rich patient: drops by sometimes from day 15, pays 50% more.\n- Nurse Nova: from day 10, sometimes sneaks in with 'hospital scrap' batches at 30% off.\n- Black market customers buy too, at so-so prices.\n\nSelling to them adds crime. Hire Kai's fixers at night to clean it up, or the police will come."
 ogguide.p5.title,White Path: Printing
 ogguide.k.printer,Buy it from Dr. Miller. Load ink and samples, pick what to print, and it works on nights with power. A heart takes two nights, a lung or kidney one.
 ogguide.k.ink,Also from Dr. Miller. A heart needs 2, a lung or kidney 1.
 ogguide.k.sample,You take them yourself: put a natural organ in the printer's sampling slot. One night with power and the organ is used up. Intact gives 8, damaged 6, ruined 3. Each print uses 1.
 ogguide.p6.title,White Path: Buyers
 ogguide.n.order,Orders
-ogguide.k.license,Buy it from Kai for 1400. Without it, printed organs are mid-level contraband and only the shady doctor buys them, one at a time.
-ogguide.k.order,With the license, the organ bank coordinator brings an order every 3 days. Deliver on time for double pay and Upper Levels reputation. The private hospital places a big order every 7 days: 3 intact organs.
-ogguide.k.sign,Comes with the license. In the display case, orders come every 2 days, and the cosmetic clinic sends someone to buy lungs and kidneys.
+ogguide.k.license,"Buy it from Kai for 1400. Without it, printed organs are mid-level contraband—both the shady doctor and black market customers buy them, with crime attached."
+ogguide.k.order,"With the license, printed organs become legal medical goods that regular medical buyers accept too. The organ bank coordinator brings an order every 3 days (double pay plus Upper Levels and Police reputation). The private hospital places a big order every 7 days for 3 intact organs, paying Republic and Police reputation too."
+ogguide.k.sign,"Comes with the license. In the display case, orders come every 2 days, and the cosmetic clinic sends someone to buy all compliant printed organs (hearts, lungs, and kidneys)."
 ogguide.p7.title,A Few Warnings
 ogguide.p7.body,- Printed organs are worth half as much as natural ones, but they don't rot and need no cooler.\n\n- The dissector and the printer both need power at night.\n\n- Contraband in a smuggler's compartment isn't searched.\n\n- Don't hoard natural organs. They rot, and getting caught is worse.\n\n- Clear your crime every day. Once the police are at the door, it's too late.
 ogguide.reissued,There's a copy of Dissection Essentials in the shop: an organ dealer's starter handbook.
@@ -2220,7 +2228,7 @@ regulars.story.15.3,Ms. Ji is a clerk at the Council. Tight-lipped; she only say
 regulars.story.15.5,The Council is about to audit a few shops, she says. Yours isn't on the list.
 ncguide.reissued,There's a copy of Shopkeeping Rules in the shop: a new shopkeeper's starter handbook.
 ul_kai_organ_route_title,Machines and Dissection Notes
-ul_kai_organ_route_desc,"Anyone can go to the Firefight Zone, but a body is no use without the machines. Kai sends over two machines (a dissector and an organ cooler), a bloodletting kit and a copy of Dissection Essentials, and introduces you to Thorne from the clinic, who comes by once a week to buy organs (his card and phone number are sold separately). Organ dealers start with this."
+ul_kai_organ_route_desc,"Anyone can go to the Firefight Zone, but a body is no use without the machines. Kai sends over two machines (a dissector and an organ cooler), a bloodletting kit and a copy of Dissection Essentials, and introduces you to Thorne from the clinic, who comes by every 5 days to buy organs (his card and phone number are sold separately). Organ dealers start with this."
 net_group_organ,Organ Trade
 organ.route.unlocked,"Kai dropped off a dissector, an organ cooler, a bloodletting kit and a copy of Dissection Essentials. Thorne from the clinic will come by once a week."
 organ.route.compensated,The organ sales license you bought was missing a step: Kai threw in "Machines and Dissection Notes" for free. The dissector and cooler are in the shop.
@@ -3182,7 +3190,7 @@ item_ul_hollowpoint_rounds_name,"Hollow-Point Rounds (9x19mm, Box)"
 item_ul_hollowpoint_rounds_flavor,9mm hollow-points. Open up ugly on soft targets. Police hate seeing these.
 item_ul_incendiary_rounds_name,"Incendiary Rounds (7.62x39mm, Box)"
 item_ul_incendiary_rounds_flavor,Red-tipped 7.62 rounds. Box feels slightly warm. Good for flushing cover.
-item_ul_he_rounds_name,"High-Explosive Rounds (12.7x99mm, Box)"
+item_ul_he_rounds_name,"High-Explosive Rounds (7.62x51mm, Box)"
 item_ul_he_rounds_flavor,7.62 explosive rounds. Tiny fuse in every tip—do not drop the box.
 item_ul_ap_rounds_name,"Armour-Piercing Rounds (7.62x51mm, Box)"
 item_ul_ap_rounds_flavor,Heavy 7.62 tungsten-core rounds. Punches straight through plate rigs.
@@ -3199,7 +3207,7 @@ item_ul_titanium_billet_flavor,A blank that walked out of an arms factory.
 item_ul_mil_powercell_name,Military High-Energy Power Cell
 item_ul_mil_powercell_flavor,One of these runs a whole household power station.
 ul_item_bottle_hot_sauce_flavor,A small bottle of hot sauce. It can save almost any dish.
-blood.battle_rep,"Someone from {0} saw you draining a body in the firefight zone: -1"
+blood.battle_rep,"Someone from {0} saw you draining a body in the firefight zone: -0.5"
 crate.counter.prev,◀ Prev
 crate.counter.next,Next ▶
 crate.counter.page,Page {0}/{1}
@@ -3277,19 +3285,19 @@ navy.route.off_scrap.desc,"Low-risk official salvage: electronics, materials, ba
 navy.route.off_buffer.name,Outer Firefight Buffer
 navy.route.off_buffer.desc,"Mid-risk official run: military rations, IFAKs, ammo, armor plates, circuits, and intel."
 navy.route.off_frigate.name,Decommissioned Frigate Wreck
-navy.route.off_frigate.desc,"High-risk wreck: high-tier modules, firearms, thermal scopes, crates/keycards, and beacons."
+navy.route.off_frigate.desc,"High-risk wreck: high-tier modules, firearms, thermal scopes, crate keycards, and beacons."
 navy.route.off_supply.name,Lost Fleet Supply Ship
-navy.route.off_supply.desc,"Extreme Phase-2 route: rail rifles, military power cells, hypertech parts, and Noble/Arms crates."
+navy.route.off_supply.desc,"Extreme Phase-2 route: rail rifles, military power cells, hypertech parts, and Noble/Arms keycards."
 navy.route.reb_smuggle.name,Lower-Levels Pipe Smuggling
 navy.route.reb_smuggle.desc,"Low-risk Common run: move parts, ammo, and electronics through lower service pipes (Lower/Neutral/Rebel)."
 navy.route.reb_intercept.name,Intercept Outer Transport
 navy.route.reb_intercept.desc,"Mid-risk raid: spoof a Navy inspection to seize military gear and confiscated valuables."
 navy.route.reb_armory.name,Raid Sealed Armory
-navy.route.reb_armory.desc,"High-risk raid: hit a Navy depot for SMGs, shotguns, Arms crates, special ammo, and beacons."
+navy.route.reb_armory.desc,"High-risk raid: hit a Navy depot for SMGs, shotguns, Arms keycards, special ammo, and beacons."
 navy.route.reb_blockade.name,Cut Garrison Supply Line
 navy.route.reb_blockade.desc,"Extreme overthrow raid: cripple garrison logistics for top red-tier gear and major readiness."
 navy.route.beacon_vault.name,Encrypted Beacon: Sealed Vault
-navy.route.beacon_vault.desc,"One-time hidden cache (consumes 1 beacon, zero suspicion): guaranteed red-tier loot, rare modules, and crates."
+navy.route.beacon_vault.desc,"One-time hidden cache (consumes 1 beacon, zero suspicion): guaranteed red-tier loot, rare modules, and crate keycards."
 navy.ui.title_rebel,Underground War-Readiness Hub
 navy.ui.title_outsource,Outsourced Expedition Hub
 navy.ui.tab_orders,File & Orders
@@ -3488,7 +3496,7 @@ navy.cmd.op_log_sub,{0}
 navy.cmd.op_log_empty,"{0} has not run an expedition yet. After their first run, consumption, wear, and haul logs appear here."
 navy.cmd.op_gear_title,Open Operative Gearbox
 navy.cmd.op_gear_sub,{0}'s Gearbox
-navy.cmd.op_gear_desc,"Close this terminal and open {0}'s 4-panel gearbox over your shop to pack weapons, armor, supplies, and a backpack.\n\nBackpack size sets loot capacity. Click your permit again when ready."
+navy.cmd.op_gear_desc,"Close this terminal and open {0}'s 4-panel gearbox over your shop to pack weapons, armor, supplies, and a backpack.\n\nBackpack size sets loot capacity. Click your Navy Terminal again when ready."
 navy.cmd.op_exempt_title,Licensed Gearbox Immunity
 navy.cmd.op_exempt_sub_on,Active under permit
 navy.cmd.op_exempt_sub_off,Not active
@@ -3584,7 +3592,7 @@ navy.term.diag_visit,Next Visit
 navy.term.unit_beacon,{0}
 navy.term.unit_intel,{0}
 navy.term.day_n,Day {0}
-navy.term.diag_tip,"Opening a gearbox hides the terminal so you can pack items straight from your shop. Click your permit to return."
+navy.term.diag_tip,Opening a gearbox keeps the terminal docked on top so you can drag gear straight from your warehouse with live stat updates.
 navy.term.squad_title,Active Roster: {0}  ·  Deployed {1} / {2}
 navy.term.squad_sub,"Each own squad fields 1-3 operatives (up to 2 own squads at 3+ hired, plus 1 mercenary company). All 5 recruit grades (A-E) are open to both Navy Contractors and Outsourced Permits."
 navy.term.btn_go_recruit,+ Recruit Crew
@@ -3881,7 +3889,7 @@ item_ul_ammo_press_name,Military Ammo Reloading Press
 item_ul_ammo_press_desc,"Reloads 4-caliber military ammo overnight. Supports vanilla performance, quality, and eco modules plus Turbo Booster."
 item_ul_ammo_press_flavor,Benchtop hydraulic turret press with a cyan readout. Stop selling brass casings—turn them back into fresh ammo.
 item_ul_ammo_press_note_name,Ammo Press Manual
-item_ul_ammo_press_note_flavor,"[Ammo Reloading Press] Presses all 12 new 4-caliber rounds (legacy mod ammo still works in combat, not pressed here):\n- Blue Standard (1 night): 1x metal base (brass casings/lead cores/metal ingot) -> 2x 9mm/12G or 1x 7.62 (Rail needs 2x metal base over 2 nights -> 1x purple).\n- Purple Special (1 night): propellant/primers/circuit + metal base -> 1x purple (9mm/12G), 2x 7.62 Ball, or 1x purple Rail (+2x metal base).\n- Gold AP (1 night): tungsten core + metal base -> 1x Gold 7.62 AP or 2x top Purple 9mm/12G AP (+1 extra box with titanium billet or ceramic plate). Gold Rail needs 2x gold core + base (or 1x rail coil + base).\n- Red Standard (2 nights, 7.62/Rail only): rail coil (380c) + gold core + metal base -> 1x Red ammo.\n- Overcharge Bulk Press (1 night, 7.62/Rail only): Military Power Cell (2400c) + gold core + metal base -> 4x 7.62 DU or 3x Hyper-Rail in 1 night (or Power Cell + metal base in Rail mode -> 6x Tungsten Rail)!\nPerformance modules speed up batches; Quality modules roll bonus boxes!"
+item_ul_ammo_press_note_flavor,"[Ammo Reloading Press] Presses all 12 new 4-caliber rounds (legacy mod ammo still works in combat, not pressed here):\n- Blue Standard (1 night): 1x metal base (brass casings/lead cores/metal ingot) -> 2x 9mm/12G or 1x 7.62 (Rail needs 2x metal base over 2 nights -> 1x purple).\n- Purple Special (1 night): propellant/primers/circuit + metal base -> 1x purple (9mm/12G), 2x 7.62 Ball, or 1x purple Rail (+2x metal base).\n- Gold AP (1 night): tungsten core + metal base -> 1x Gold 7.62 AP or 2x top Purple 9mm/12G AP (+1 extra box with titanium billet or ceramic plate). Gold Rail needs 2x gold core + base (or 1x rail coil + base).\n- Red Standard (2 nights, 7.62/Rail only): rail coil (380c) + gold core + metal base -> 1x Red ammo.\n- Overcharge Bulk Press (1 night, 7.62/Rail only): Military Power Cell (2000c) + gold core + metal base -> 4x 7.62 DU or 3x Hyper-Rail in 1 night (or Power Cell + metal base in Rail mode -> 6x Tungsten Rail)!\nPerformance modules speed up batches; Quality modules roll bonus boxes!"
 ammo_press_mode_9mm,9mm Light
 ammo_press_mode_12g,12G Shotgun
 ammo_press_mode_762,7.62 Rifle
@@ -4278,7 +4286,7 @@ trait.ul_trait_organ_n06.desc,"Thorn's purchasing budget is reduced by 25% per v
 trait.ul_trait_organ_n07.name,Printer Power Leak
 trait.ul_trait_organ_n07.desc,"The organ printer consumes 25% more power on both printing and sampling nights."
 trait.ul_trait_organ_u01.name,Quality over Quantity
-trait.ul_trait_organ_u01.desc,"Dissection yields at most two natural organs, but pristine quality is 20 percentage points more likely."
+trait.ul_trait_organ_u01.desc,"Base dissection yields at most two natural organs (before module bonuses), but pristine quality is 20 percentage points more likely."
 trait.ul_trait_organ_u02.name,Printer Specialist
 trait.ul_trait_organ_u02.desc,"Printed lungs and kidneys are 15 percentage points more likely to be pristine, but printed hearts take one extra night."
 trait.ul_trait_organ_u03.name,Hospital Supplier
@@ -4316,7 +4324,7 @@ trait.ul_trait_navy_n09.desc,"An armed expedition member must carry ammunition t
 trait.ul_trait_navy_u04.name,Pay in Loot
 trait.ul_trait_navy_u04.desc,"Mercenary retainers are reduced, but companies take one extra loot item after a successful expedition."
 trait.ul_trait_navy_u05.name,High-Risk Route Gambler
-trait.ul_trait_navy_u05.desc,"The four daily routes are all high or extreme danger. Standard route unlock requirements still apply."
+trait.ul_trait_navy_u05.desc,"All four daily regular routes roll High or Extreme danger, bypassing daily regular route rank gates."
 trait.ul_trait_crate_p03.name,Second Swipe
 trait.ul_trait_crate_p03.desc,"If the loot is worth less than the crate's standard purchase price, recover a worn card good for one more crate of that type."
 trait.ul_trait_crate_p08.name,Thermal Scanner
@@ -4344,7 +4352,7 @@ trait.ul_trait_navy_p05.desc,"Up to two of your own operatives can run a separat
 trait.ul_trait_navy_p10.name,Precision Tuner
 trait.ul_trait_navy_p10.desc,"Fully repairing a weapon or armor has a 35% chance to tune it. Tuned gear improves expedition firepower or defense and earns higher offers from the dedicated arms buyers."
 trait.ul_trait_navy_p18.name,Expanded Armory Clearance
-trait.ul_trait_navy_p18.desc,"Navy contractors start with the 70-cell case, with upgrades issued at levels 2 and 4. With expedition access, cases can also hold military ammunition, power cells, and tactical accessories."
+trait.ul_trait_navy_p18.desc,"Navy contractors start with the 70-cell case, with upgrades issued at levels 2 and 4. With expedition access, cases can also hold military ammo, power cells, and tactical gear (non-ammo munitions excluded)."
 trait.ul_trait_navy_n01.name,No Outsourcing
 trait.ul_trait_navy_n01.desc,"Mercenary dispatch is disabled. Only your own operatives can run expeditions."
 trait.ul_trait_navy_n07.name,Veteran's Medical Discharge
@@ -4380,7 +4388,7 @@ crate.trait.commission_done,"We have a deal."
 navy.trait.outsourcing_disabled,"Your contract prohibits mercenary dispatch."
 navy.trait.refresh_used,"Today's refresh has been used"
 navy.trait.exclusive_only,"Your exclusive contract prevents other companies from deploying."
-navy.trait.deadline_penalty,"No deliveries in 14 days. Command collects a financial penalty and adds 20 suspicion."
+navy.trait.deadline_penalty,No deliveries in 14 days. Command docks {0} cr from your deposit and adds 20 suspicion.
 navy.trait.buyout_button,"Sign {0} exclusively ({1} credits, permanently locks other companies)"
 navy.trait.buyout_confirm,"Click again to permanently buy out {0} ({1} credits, locks all other companies)"
 navy.trait.buyout_done,"Exclusive buyout signed with {0} ({1} credits): 0 upfront fee and 0% loot cut!"
@@ -4558,8 +4566,12 @@ auction.ammo_crate.lot_desc,Lanze bulk arms shipment containing {0} packs of {1}
 auction.badge.ammo_bulk,Bulk x{0}
 wanted.lafleur.escape_1,Security? Please. They'll never put cuffs on me.
 wanted.lafleur.escape_2,Infiltration will remember you pressing that button, shopkeeper.
-wanted.lafleur.escape_notify,Lafleur slipped away! Infiltration reputation -10 (floor -60).
-wanted.odin.reported_notify,You reported Odin! Revolution & Infiltration have blacklisted your shop, and stolen goods evidence is now +100%!
+wanted.lafleur.escape_notify,Lafleur slipped away! Infiltration reputation -30 (floor -60), and he will not return.
+wanted.odin.reported_notify,You reported Odin! For the next 30 days, stolen goods evidence is +100%!
+wanted.odin.rep_1,Shopkeeper, Police just flagged your report — Odin, whom you turned in yesterday, is a Republic priority classified target.
+wanted.odin.rep_2,Under the Upper Levels Classified Bounty Act, {0} Credits of the bounty must be reclaimed by the Republic Treasury, leaving you {1} Credits.
+wanted.odin.rep_3,Funds transferred. Thank you for your cooperation.
+wanted.odin.rep_notify,Republic staff confiscated {0} Credits from Odin's bounty, leaving you {1} Credits.
 wanted.lou.rep_1,Shopkeeper, Security just flagged your report — Lou is a Republic classified target.
 wanted.lou.rep_2,Under the Upper Levels Classified Bounty Act, {0} Credits of the payout must be reclaimed by the Republic Treasury, leaving you {1} Credits as a citizen stipend.
 wanted.lou.rep_3,Funds transferred. Thank you for your cooperation.
@@ -4607,7 +4619,7 @@ trait.ul_trait_perfume_p08.desc,"You're nearly mad for completing every signatur
 trait.ul_trait_perfume_p09.name,Alluring Contraband
 trait.ul_trait_perfume_p09.desc,"You prefer the forbidden scents people truly crave. Dark perfumes generate 40% less crime evidence, and addict fallout chance is cut in half."
 trait.ul_trait_perfume_p10.name,Stop and Smell the Roses
-trait.ul_trait_perfume_p10.desc,"'Take it slow,' you always say—and live by it. Perfume commissions settle at no less than x2.00 even on partial matches."
+trait.ul_trait_perfume_p10.desc,"'Take it slow,' you always say—and live by it. Replica commissions waive the 0.85x miss penalty, and standard commissions grant a +120c floor when missing the optional note."
 trait.ul_trait_perfume_u01.name,Breaking Bad
 trait.ul_trait_perfume_u01.desc,"You know what the pampered Upper Levels really want. Luxury Gift Box buyers stop visiting, but repeat addicts cap at 6 and dark perfume orders pay +35%."
 trait.ul_trait_perfume_u02.name,Heavy Extrait
@@ -4618,7 +4630,7 @@ item_ul_scent_extractor_name,Universal Scent Extractor
 item_ul_scent_extractor_desc,"8x8 intake, overnight distillation only (10P, up to 100% purity). Needs at least 5ml base yield; empty or spent items are refused. Re-distill matching essences. Supports Universal, Hydroponic, and Chem modules."
 item_ul_scent_extractor_flavor,A copper-coiled vacuum alembic that can wring clean scent notes out of rusted wrenches and old pipes.
 item_ul_scent_extractor_note_name,Scent Extractor Operating Note
-item_ul_scent_extractor_note_flavor,"8x8 intake, overnight distillation only (10P, up to 100% purity). Raw batches need at least 5ml; empty bottles and spent items are refused.\nOutput MUST hold an empty cylinder/bottle to collect essence (no free vessels spawned). Essences are native liquids (solute % = purity); pour freely, scan with Chem Scanner, or concentrate in an Evaporator.\nModules (Universal/Hydroponic/Chem, 2-stage expandable): Efficiency cuts power; Performance +1ml per +15% on raw inputs; Quality adds up to +25% purity. From Day 25, Adele sells a daytime Rapid Extractor."
+item_ul_scent_extractor_note_flavor,"8x8 intake, overnight distillation only (10P, up to 100% purity). Raw batches need at least 5ml; empty bottles and spent items are refused.\nOutput MUST hold an empty cylinder/bottle to collect essence (no free vessels spawned). Essences are native liquids (solute % = purity); pour freely, scan with Chem Scanner, or concentrate in an Evaporator.\nModules (Universal/Hydroponic/Chem, 2-stage expandable): Efficiency cuts power; Performance scales all raw input yields by percentage; Quality adds up to +25% purity. From Day 25, Adele sells a daytime Rapid Extractor."
 mach_scent_mode_quick,Quick Extract
 mach_scent_mode_night,Night Extract
 mach_scent_btn_quick,Quick Extract (6P)
@@ -4849,7 +4861,9 @@ perfume.addict.gouged,"You're bleeding me dry... fine, take it!"
 perfume.addict.gouge_lost,"After getting gouged, that regular vanished for good."
 perfume.addict.rehab_done,The soap scent helps. Take the money.
 perfume.addict.bye,Fine... I'll find someone else...
-mach_scent_status_mod, · Mod +{0}%
+mach_scent_status_mod, · Mod Q+{0}%
+mach_scent_status_mod_perf, · Mod P+{0}%
+mach_scent_status_mod_both, · Mod P+{0}%/Q+{1}%
 perfume.wear.hud,Wearing: {0} · {1}% · {2}
 perfume.wear.clinical_calm,"Your crisp clinical scent calmed the inspector—he pocketed his pad and left."
 perfume.wear.ozone_mask,"Sterile ozone masked the shop's air. The officer glanced around and cleared you."
@@ -4957,14 +4971,14 @@ perfume.ui.need_ml, (Need ≥{0}ml)
 perfume.ui.need_ml_tip,"Each slot needs at least {0}ml of essence in this mode. Use 10ml/25ml bottles or switch to EDT."
 mach_scent_multi_name,{0} Essence ({1}ml across {2} bottles)
 perfguide.item_name,Perfumer's Handbook
-perfguide.item_desc,"Illustrated manual covering the 4x4 Spice Terrarium, extraction ml tables, 5/10/25ml bottles, 12 spices, wear buffs, and Haute Extrait."
+perfguide.item_desc,"Illustrated manual covering the 4x4 Spice Terrarium, extraction ml tables, 13-note item extraction guide, 12 spices, wear buffs, and Haute Extrait."
 perfguide.header,UPPER LEVELS PERFUMERY MANUAL
 perfguide.p1.title,The Four-Step Loop
 perfguide.p1.cap1,1. Grow (x4)
 perfguide.p1.cap2,2. Extract
 perfguide.p1.cap3,3. Blend
 perfguide.p1.cap4,4. Wear & Sell
-perfguide.p1.body,"Almost anything brought into your shop holds a scent worth distilling.\n\n1. Grow: Plant up to 4 spice seeds at once in your 4x4 Spice Terrarium. Water manually and power with 12P overnight.\n2. Extract: Feed junk, food, metal, meds, or fresh herbs into the Scent Extractor to bottle 5/10/25ml essences.\n3. Blend: Open your Blending Kit (or Haute Extrait Blender) to mix Top, Heart, and Base notes on the spot.\n4. Profit: Spray blends on yourself for live buffs, fill custom orders, or supply endgame bulk contracts."
+perfguide.p1.body,"Almost anything brought into your shop holds a scent worth distilling.\n\n1. Grow: Plant up to 4 spice seeds at once in your 4x4 Spice Terrarium. Water manually and power with 12P overnight.\n2. Extract: Place empty cylinders or bottles in the output slot, then feed junk, food, metal, meds, or fresh herbs into the Scent Extractor.\n3. Blend: Open your Blending Kit (or Haute Extrait Blender) to mix Top, Heart, and Base notes on the spot.\n4. Profit: Spray blends on yourself for live buffs, fill custom orders, or supply endgame bulk contracts."
 perfguide.p2.title,Four Core Devices
 perfguide.eq.terrarium,4x4 · Grows 4 plants. Uses 12 power and 100ml clean water each night. Drag a bottle or press Water. Supports Universal and Hydroponic modules.
 perfguide.eq.extractor,"3x3 · 8x8 intake, overnight only (10P, up to 100%). Supports modules. From Day 25, buy the Rapid Extractor from Adele (6P instant full-purity extract)."
@@ -4974,7 +4988,7 @@ perfguide.p3.title,Reagent Bottles & ml Yield
 perfguide.p3.b5,"5ml (1x2, 1x)"
 perfguide.p3.b10,"10ml (1x3, 2x)"
 perfguide.p3.b25,"25ml (2x3, 5x)"
-perfguide.p3.body,"Bottles keep the actual yield, up to 25ml each. EDT uses 5ml per note and Extrait uses 10ml.\nMatching raw notes count in full. Off-notes yield a quarter. Raw batches need at least 5ml.\nRe-distill matching essences to purify them at the same volume.\n\nCommon yields\n• Starter herbs 5ml, rarer herbs 8ml\n• Small, medium and large blood bags 3, 5 and 10ml\n• Intact organs 10ml, damaged organs 5ml\n• Regular juice 3ml, cigar boxes 8ml\n\nPurity by condition\n• Chilled +15%, fresh +4%, spoiled −14%\n• Full uses +18%, half −12%, low −16%\n• New tools +10%, poor condition −26%"
+perfguide.p3.body,"Essences pour straight into cylinders, bottles, or droppers placed in the output slot. EDT uses 5ml per note and Extrait uses 10ml.\nMatching raw notes count in full. Off-notes yield a quarter. Raw batches need at least 5ml.\nRe-distilling matching essences concentrates them with ~10% volume loss while conserving solute.\n\nCommon yields\n• Starter herbs 5ml, rarer herbs 8ml\n• Small, medium and large blood bags 3, 5 and 10ml\n• Regular juice 3ml, cigar boxes 8ml\n\nPurity by condition\n• Chilled +15%, fresh +4%, spoiled −14%\n• Full uses +18%, half −12%, low −16%\n• New tools +10%, poor condition −26%"
 perfguide.p4.title,Terrarium Crop Atlas (I)
 perfguide.crop.rose,Floral · 2N x3\n5ml each\nCore heart note
 perfguide.crop.cedar,Wood · 2N x3\n5ml each\nAll-day base
@@ -4992,13 +5006,17 @@ perfguide.crop.datura,Halluc. · 3N x2\n8ml · Illegal\nDark trance
 perfguide.crop.ghost_orchid,Addict. · 4N x2\n8ml · Illegal\nDark hook core
 perfguide.p5.foot,Blue Datura and Ghost Orchid are contraband.\nPerformance can cut 1 night. Quality can add 1 yield.
 perfguide.p6.title,Daily Wear & 13 Note Buffs
-perfguide.p6.rule,Wear appears on the HUD. Extrait adds 1 visit to limits.\nBasic 3 / Dark 4 / Floral or Spice 5 clients\nWood all day. Resin through the night.
+perfguide.p6.rule,Wear appears on the HUD; duration follows the Base note. Extrait adds 1 visit to limits.\nBasic 3 / Dark base 4 / Floral or Spice 5 clients\nWood all day. Resin through the night.
 perfguide.p6.body,"• Citrus improves haggling odds. With Resin, it can prevent minor wounds and aid overnight recovery.\n• Gourmand boosts buyer budgets and food or household sales.\n• Metallic gives purchase rebates. Floral boosts all sales.\n• Smoke boosts luxury and drink sales and can hide stolen stock.\n• Ozone boosts luxury sales and can mask stolen stock.\n• Clean can earn Upper Levels or police reputation.\n• Clinical boosts medical sales and can calm one risky inspection. A Resin base can lessen major night wounds.\n• Wood raises budgets. Resin adds 2 sprays and reduces evidence at bedtime.\n• Spice broadens regular buyers' tastes and can earn a sale bonus.\n• Dark blends can raise income and attract police attention."
 perfguide.p7.title,"Recipes, Orders & Endgame"
 perfguide.p7.cap1,White Salon Box
 perfguide.p7.cap2,Extrait Upgrade
 perfguide.p7.cap3,Dark Monopoly
 perfguide.p7.body,"The Codex lists 17 signatures: 12 legal and 5 dark. Matching a recipe raises its value. Fame Lv.2 starts at 35, Lv.3 at 80.\n\nCustom orders come up every 2–3 days. Hand over a sealed bottle or blend one on the spot.\n\nFrom day 25, Fame Lv.3 or owning the shop opens three-bottle orders. The salon takes legal perfume and the club takes dark perfume. Both need sealed bottles and pay more after you buy the shop.\n\nDark sales may bring repeat visits and complaints from relatives."
+perfguide.p8.title,Item-to-Note Extraction Guide (I)
+perfguide.p8.body,"Drop whitelisted items into the extractor to distill their matching note:\n\n• Floral: Terrarium herbs only (Rose, Tuberose, Iris).\n• Wood: Terrarium herbs (Cedar, Patchouli, Oud) and Gin.\n• Resin: Terrarium herbs only (Myrrh, Benzoin).\n• Spice: Terrarium herbs only (Bergamot, Saffron).\n• Citrus: Nutrifruit, Processed Juice, Orange Juice, Salad Bowl, Gift Melon.\n• Gourmand: Foods & drinks (bread, pasta, beef stew, chicken pie/sandwich, coffee beans, cake, ice cream, honey, chocolate, MRE, biscuits, sausage, noodles, cheese, milk, hot sauce, red beer, soda, energy drink, etc.).\n• Smoke: Cigarettes & cigars (Violet, Mint, Goldleaf, Crimson, Sovereign, cigar tubes, tins, cedar/Churchill cigars, cigar boxes)."
+perfguide.p9.title,Item-to-Note Extraction Guide (II)
+perfguide.p9.body,"• Ozone: High-quality or purer water (≥50ml, e.g. filtered/spring/pure water), Sea-Salt Mint Liqueur, Gin & Tonic, Champagne, Tonic Water.\n• Metallic: Aluminum/copper/magnet mats, brass casings, titanium billet, storm lighter, gilded compass, metal nuts, crowbar, hatchet, kitchen/combat knife, pipe weapon, gambler's coin.\n• Clean: Shampoo, dry shampoo, toothpaste, mouthwash, petal soap, laundry liquid, cotton pads/wipes, beeswax candle/wrap, Earth/Romance perfumes.\n• Clinical: Disinfectant spray/wipes, hemostatic gel, gauze, pain patch, rubbing alcohol, salve, smelling salts, topical bandage.\n• Addictive (Dark · Illegal): Ghost Orchid, blood bags (small/medium/large/standard), Samurai perfume.\n• Hallucinogen (Dark · Illegal): Blue Datura, Dream/Nightmare caps & dust, Neuroactive perfume.\n\nNote: Guns, ammo, machines, containers, seeds, empty items, and low-purity water cannot be extracted. Matching essences can be re-distilled to concentrate."
 perfume.route.pending_delivery,Any supplies that didn't fit will arrive on a later morning when there's room.
 mach_scent_low_yield,Less than 5ml of base yield. Add another matching ingredient.
 mach_scent_mix_essence,Use essences of the same note to re-distill a batch.
@@ -5106,7 +5124,7 @@ perfume.dark_supplier.3,"This batch didn't grade well. It was slated for disposa
 perfume.dark_supplier.4,"Keep your voice down. Pick what you want fast."
 perfume.dark_supplier.alt.1,"Kristin. Didn't forget me, did you?"
 perfume.dark_supplier.alt.2,"Can't stand it—overtime again until now. Look quick, take what you like."
-perfume.dark_supplier.bought,"Drag your feet again next time, and I'm not coming back."
+perfume.dark_supplier.bought,Slowpoke.
 perfume.dark_supplier.bye,"So slow...... I'll drop by again next time."
 
 # ===================== Act 2 Late & Act 3 Opening (Day 12 + Days 23-31) =====================
@@ -5209,9 +5227,9 @@ act2.bruce28.1,"Hey little boss, how's business?"
 act2.bruce28.2,"Heard old Weight's warehouse got raided. Tough luck."
 act2.bruce28.3,"So many people deal contraband, and it had to be him."
 act2.bruce28.4,Have you been to the Lanze underground auction yet?
-act2.bruce28.5,I pawned a personal item to them.
-act2.bruce28.6,If you can buy it back for me...
-act2.bruce28.7,I'll make it worth your while.
+act2.bruce28.5,"I pawned a personal item to them years back, still haven't heard when it goes up."
+act2.bruce28.6,"Once I find out what lot it's under and which hall, I'll come ask you."
+act2.bruce28.7,"If you can buy it back for me then, I'll make it worth your while."
 act2.bruce28.8,"See you around, little boss."
 act2.reyes2.paid.1,"Quartermaster General of the Republic Navy, Reyes."
 act2.reyes2.paid.2,"Here's what we need. I'll collect it in a few days."
@@ -5411,7 +5429,7 @@ perfume.col.done,"Logged. Here's your cash and a seed pack."
 perfume.col.bye,"Alright, bring me a new one next visit."
 perfume.col.codex_done,✓ Archived by Kristin
 perfume.col.milestone_notify,Kristin's archive reached {0}/{1}! Lab bonus: {2}c!
-perfume.salon.announce.1,Hosting a private salon in six days. I want your scents.
+perfume.salon.announce.1,Hosting a private salon in {0} days. I want your scents.
 perfume.salon.announce.2,"Next theme ""{0}"": include {1} or {2}, no {3}. Prep ahead."
 perfume.salon.single_1,Let me test one bottle of yours before the big salon.
 perfume.salon.theme_remind_single,"Theme ""{0}"": put 1 sealed bottle with {1} or {2} on the counter, no {3}."
@@ -5498,3 +5516,669 @@ item_ul_ceramic_plate_new_flavor,"Factory-fresh boron carbide ballistic plate st
 organ_tip_fresh_full,Freshness: {0}/{1}d (100% value)
 organ_tip_fresh_decay,Freshness: {0}/{1}d ({2}% freshness value)
 organ_tip_fresh_rotten,Freshness: Rotten (5% value)
+luxury.vit.reserve_3,"The {0}, {1}, and {2} are reserved. Next time I'll buy them back at {3}% of their value."
+organ.route.pending_delivery,Store's too full to unload all of Kai's dissection gear. Clear some space and they'll deliver the rest tomorrow morning.
+blood.no_room,No room on you or on the floor for a blood bag. Clear a slot first.
+crate.route.writer_pending,Store's full—no room to unload the Keycard Writer. Clear some space and it'll arrive tomorrow morning.
+navy.outsource.pending_delivery,Store's too full for the Navy outsourcing gear. Clear some space and the rest will arrive tomorrow morning.
+navy.term.busy_visitor,A Navy visitor is at the counter—finish dealing with them before using the ledger or Navy Terminal.
+navy.nlog.return_defected_evac,"Expedition discharged: {0} returned from ""{1}"" and left your roster; {2} piece(s) of gear and loot were returned to your warehouse."
+navy.rebel.sabotaged_clean,"We'll pull it out tonight and file it as an outer-ring raid loss. {0} cr stipend, Readiness +{1}. Clean job—no loose ends."
+ammo_press_status_ready_nights,Ready: {0} x{1} ({2} nights)
+navy.armory_case.expanded_tip,"Expedition access active: also stores military ammo, power cells, and tactical gear"
+perfume.replica.hidden_row_rose,"Hidden ({0}) match: revealed on delivery (+{1}c hit, no miss penalty via Sniff the Rose)"
+scenario.challenger.title,Challenger
+scenario.challenger.desc,"You need nothing else to prove yourself, for you are the Sovereign—one and only."
+scenario.challenger.with1,None.
+scenario.challenger.tag,Extreme Challenge Mode
+challenger.perk_instruction,Select Negative Perks
+diff.challenger_qu.title,Tier I
+diff.challenger_qu.sub,Challenger · Trial I
+diff.challenger_ren.title,Tier II
+diff.challenger_ren.sub,Challenger · Trial II
+diff.challenger_shen.title,Tier III
+diff.challenger_shen.sub,Challenger · Trial III
+diff_note_challenger_start,"Rent x{0}, starting cash 0"
+trait.ul_trait_challenger_c01.name,Mr.K
+trait.ul_trait_challenger_c01.desc,You receive ALL 35 other Challenger negative traits at once.
+trait.ul_trait_challenger_c02.name,Phasmophobia
+trait.ul_trait_challenger_c02.desc,You can only go outside at night once per week.
+trait.ul_trait_challenger_c03.name,Bold as a Tiger
+trait.ul_trait_challenger_c03.desc,"Crime evidence +50%, and Kai Wild's record-cleaning service is disabled."
+trait.ul_trait_challenger_c04.name,Public Enemy
+trait.ul_trait_challenger_c04.desc,All faction reputations start at -50.
+trait.ul_trait_challenger_c05.name,9-Slot Safe
+trait.ul_trait_challenger_c05.desc,"All container storage grids (bays, smuggler bays, coolers, etc.) shrink to 3x3 (9 slots). Main shop grid unchanged."
+trait.ul_trait_challenger_c06.name,Blind
+trait.ul_trait_challenger_c06.desc,"Permanent 12% trading penalty (-12% selling, +12% buying)."
+trait.ul_trait_challenger_c07.name,Addict Enthusiast
+trait.ul_trait_challenger_c07.desc,"Start with Sentinel Collapse Syndrome, nicotine addiction, and alcohol addiction—all permanently incurable (a roving black-market medic visits with Immunivax after 4 days without a dose)."
+trait.ul_trait_challenger_c08.name,Lone Wolf
+trait.ul_trait_challenger_c08.desc,"All safety-net and fixer services in the Wild/Kai Network are banned (grace periods, informants, fixers, record cleaning); all other network upgrades cost x1.5."
+trait.ul_trait_challenger_c09.name,High Watch
+trait.ul_trait_challenger_c09.desc,"Smuggler bays and hiding behind posters no longer work; inspections happen twice as often and seize 2 extra items."
+trait.ul_trait_challenger_c10.name,No Automation
+trait.ul_trait_challenger_c10.desc,"Machines gain no module bonuses, and Turbo Boosters are disabled."
+trait.ul_trait_challenger_c11.name,Falling Leaves
+trait.ul_trait_challenger_c11.desc,Daily customer cap is locked at 5.
+trait.ul_trait_challenger_c12.name,Space Manager
+trait.ul_trait_challenger_c12.desc,Your main shop storage grid is reduced to 8x8.
+trait.ul_trait_challenger_c13.name,Electro Kid
+trait.ul_trait_challenger_c13.desc,"Base power bill is tripled (x3), and Current Converters are disabled."
+trait.ul_trait_challenger_c14.name,Backstabber
+trait.ul_trait_challenger_c14.desc,Black Market customers will never visit your shop.
+trait.ul_trait_challenger_c15.name,Crippled Limbs
+trait.ul_trait_challenger_c15.desc,"Wound chance and severity are doubled, and wounds cannot be medically treated—only sleep heals them."
+trait.ul_trait_challenger_c16.name,Marked Shop
+trait.ul_trait_challenger_c16.desc,"Every 3 nights, you randomly lose 1 normal item (prefers lower-value items; 35% chance to block if insured)."
+trait.ul_trait_challenger_c17.name,Stinky Shop!
+trait.ul_trait_challenger_c17.desc,Selling customers bring 2 fewer items (minimum 1).
+trait.ul_trait_challenger_c18.name,Slacker
+trait.ul_trait_challenger_c18.desc,"Shop is forced closed 2 days every week (weekends), while rent and decay continue."
+trait.ul_trait_challenger_c19.name,Despised Tenant
+trait.ul_trait_challenger_c19.desc,Weekly rent increase rate is doubled.
+trait.ul_trait_challenger_c20.name,Spendthrift
+trait.ul_trait_challenger_c20.desc,"Every morning, 3% of cash above 2,000c vanishes (capped at 400c/day)."
+trait.ul_trait_challenger_c21.name,Debt Collector
+trait.ul_trait_challenger_c21.desc,"Every rent cycle charges scaling debt interest (200c + 150c/week, up to 1,000c; unpaid remainder rolls into rent debt until you buy the shop)."
+trait.ul_trait_challenger_c22.name,Broke Magnet
+trait.ul_trait_challenger_c22.desc,All buying customers arrive with -30% budget.
+trait.ul_trait_challenger_c23.name,Machine Killer
+trait.ul_trait_challenger_c23.desc,Each machine has a 20% chance every night to jam for 1 night.
+trait.ul_trait_challenger_c24.name,Iron Rooster
+trait.ul_trait_challenger_c24.desc,"Suppliers, doctors, and fixed sellers charge +25% more."
+trait.ul_trait_challenger_c25.name,Unlucky Egg
+trait.ul_trait_challenger_c25.desc,"Rare loot rates from crates and scavenging drop sharply (Luck -5)."
+trait.ul_trait_challenger_c26.name,Phone Disconnected
+trait.ul_trait_challenger_c26.desc,Your phone is permanently cut off—you can never make outgoing calls.
+trait.ul_trait_challenger_c27.name,Flyer-Plastered Window
+trait.ul_trait_challenger_c27.desc,Display showcase attraction and markup bonuses are completely disabled.
+trait.ul_trait_challenger_c28.name,Take It or Leave It
+trait.ul_trait_challenger_c28.desc,"Bargaining is disabled—accept the initial offer or dismiss."
+trait.ul_trait_challenger_c29.name,Insomnia
+trait.ul_trait_challenger_c29.desc,Sleep only restores partial stamina; fatigue sets in much faster.
+trait.ul_trait_challenger_c30.name,Heavy Tax
+trait.ul_trait_challenger_c30.desc,"Each morning, a 15% business tax is levied on yesterday's positive cash gain."
+trait.ul_trait_challenger_c31.name,Butterfingers
+trait.ul_trait_challenger_c31.desc,"15% chance on every purchase to drop the item, permanently cutting its value by 30%."
+trait.ul_trait_challenger_c32.name,Fast Decay
+trait.ul_trait_challenger_c32.desc,"Food, organs, and corpses decay twice as fast."
+trait.ul_trait_challenger_c33.name,Blind Appraisal
+trait.ul_trait_challenger_c33.desc,Item tooltips hide Estimated Value and Base Value—rely on memory alone.
+trait.ul_trait_challenger_c34.name,High Priority Target
+trait.ul_trait_challenger_c34.desc,"The Augment crisis begins early on Day 4 with doubled presence (shotgun issued, no ID guide)."
+trait.ul_trait_challenger_c35.name,Antisocial
+trait.ul_trait_challenger_c35.desc,"Barred from Upper Levels salons, galas, and the Underground Auction."
+trait.ul_trait_challenger_c36.name,Thief Magnet
+trait.ul_trait_challenger_c36.desc,An extra thief slips into your customer queue every day.
+challenger.log.heavy_tax,Heavy Tax: 15% business tax deducted (-{0}c).
+challenger.log.moonlight,Spendthrift: {0}c of excess cash vanished overnight.
+challenger.log.marked_shop,"Marked Shop: ""{0}"" went missing from your store overnight."
+challenger.log.marked_insured,Marked Shop: Someone tried to break in last night—store insurance stopped them.
+challenger.log.machine_jam,"Machine Killer: ""{0}"" jammed overnight."
+challenger.log.high_wanted,High Priority Target: Augment crisis erupted early with doubled presence—shotgun issued (no ID guide)!
+challenger.notify.slacker,Slacker: Closed for the weekend—no regular customers today.
+challenger.notify.ghost_phobia,Phasmophobia: Weekly night-outing limit reached—too terrified to step out again.
+challenger.notify.lone_wolf,Lone Wolf: Safety-net and fixer network services are banned for you.
+challenger.notify.bold_as_tiger,Bold as a Tiger: Evidence removal service is permanently disabled.
+challenger.notify.crippled_no_cure,Crippled Limbs: Wounds cannot be medically treated—only sleep heals them.
+challenger.notify.debt_interest,Debt Collector: -{0}c debt interest deducted!
+challenger.notify.debt_interest_defer,"Debt Collector: -{0}c debt interest paid, {1}c added to rent debt!"
+challenger.sentinel_vendor.name,Roving Black-Market Medic
+challenger.notify.phone_dead,Phone Disconnected: Outgoing calls are disabled.
+challenger.notify.butter_fingers,"Butterfingers: Dropped ""{0}""—value permanently -30%!"
+challenger.notify.antisocial,Antisocial: You are barred from Upper Levels society and the auction.
+challenger.blind_box_val,"Est. Value: ???, Base Value: ???"
+perfume.wear.sale_bonus_notify,Perfume wear bonus +{0}c
+perfume.wear.spice_crit_amount,Spice crit! Perfume wear bonus +{0}c
+perfume.wear.rebate_notify,Perfume rebate +{0}c
+scenario.auctioneer.title,Private Auctioneer
+scenario.auctioneer.desc,"Scout loose pieces from daytime walk-ins, frame or bundle Set Lots overnight at the Curation Bench, and host private evening auctions for Upper Levels collectors."
+scenario.auctioneer.with1,Curation Workbench + 4-Pedestal Showcase + Ivory Gavel
+scenario.auctioneer.with2,Energy Credit + 2 Velvet Boxes + 2 Warm-up Lots + Handbook
+scenario.auctioneer.with3,Private Salon night venue (no next-day client penalty) +5 Vanderlin
+scenario.auctioneer.tag,Upper Levels · Private Salon
+trait_tabs.auctioneer,Auctioneer
+ul_kai_auctioneer_route_title,Private Consignment Access
+ul_kai_auctioneer_route_desc,Grants the Private Consignment Letter: consign up to 2 items (>=500c) per week for 135%-155% hammer value minus 15% fee (55% crime on contraband).
+trait.ul_trait_auctioneer_p01.name,Poker-Face Shills
+trait.ul_trait_auctioneer_p01.desc,"Marco's shill bids add 30% less suspicion, and your first shill per auction costs 0 Energy."
+trait.ul_trait_auctioneer_p02.name,Master Framer
+trait.ul_trait_auctioneer_p02.desc,35% independent chance to save Velvet Box or Set Case at the Curation Bench; curated lots grant +1 extra Rep on sale.
+trait.ul_trait_auctioneer_p03.name,Set Hunter
+trait.ul_trait_auctioneer_p03.desc,Set Lots gain +8% additive bonus before global hard cap.
+trait.ul_trait_auctioneer_p04.name,Salon Insider
+trait.ul_trait_auctioneer_p04.desc,Marco grants 3 free guest probes per auction (up from 2) and paid probe drops from 250c to 150c.
+trait.ul_trait_auctioneer_p05.name,Rival Matchmaker
+trait.ul_trait_auctioneer_p05.desc,"Provoke jump rises from +15% to +20% (capped), and misjudging a broke rival no longer drops Heat."
+trait.ul_trait_auctioneer_p06.name,Old Money Endorsement
+trait.ul_trait_auctioneer_p06.desc,Permanent +5% consignment commission; Old Money Butler may offer a scarce Set Lot component at 85% value.
+trait.ul_trait_auctioneer_p07.name,Rapid Curation
+trait.ul_trait_auctioneer_p07.desc,Normal Private Salon cooldown reduced from 3 days to 2 days.
+trait.ul_trait_auctioneer_u01.name,White-Glove House
+trait.ul_trait_auctioneer_u01.desc,"Permanently bans Shady Forging and Black Hall. Legal auctions gain +8% pre-cap, -20% venue fee, and 195% hard cap."
+trait.ul_trait_auctioneer_u02.name,Sealed-Bid Salon
+trait.ul_trait_auctioneer_u02.desc,Fast single-round sealed-bid mode (disables Shill & Provoke). Setting reserve within 90%-100% of top bid triggers +10% Sniper Bonus.
+trait.ul_trait_auctioneer_u03.name,Buyout Tycoon
+trait.ul_trait_auctioneer_u03.desc,Buy out 1 Lv.1-4 consigned lot per cycle at 75% cash (no Set Lots) and unlock 195% Black Hall cap; +25% base venue fee.
+item_ul_curation_bench_name,Curation Workbench
+item_ul_curation_bench_desc,"10P/night curation bench: White Framing, 2-3 piece Set Lots, or Shady Forging. Not turbo-eligible."
+item_ul_curation_bench_flavor,"Walnut slab, emerald velvet pad, and brass loupe lamp. Turns loose store finds into auction headliners."
+item_ul_curation_bench_note_name,Curation Bench Note
+item_ul_curation_bench_note_flavor,"Put lots in Input, boxes/cases/kits in Supply. White Framing is box-free for consigned items. Set Lots require self-owned pieces only."
+item_ul_auction_showcase_name,4-Pedestal Auction Showcase
+item_ul_auction_showcase_desc,2x2 four-pedestal showcase holding up to 4 lots in stage order. Police still inspect contraband inside.
+item_ul_auction_showcase_flavor,Four emerald velvet pedestals—order your warm-up lot and finale with care.
+item_ul_auction_gavel_name,Ivory Auction Gavel
+item_ul_auction_gavel_desc,"Click to open the daytime Prep Desk: check pedestals, pick themes, probe guests with Marco, buy supplies, and browse Set Lots."
+item_ul_auction_gavel_flavor,The bidding war is won in daylight before the gavel ever falls.
+item_ul_auction_set_lot_name,Curated Set Lot Chest
+item_ul_auction_set_lot_desc,Sealed 2-3 piece collector Set Lot. Right-click to unbox all pieces back into your store.
+item_ul_auction_set_lot_flavor,Emerald ribbon and brass wax seal—collectors pay dearly for a complete story.
+item_ul_curation_box_name,Velvet Framing Box
+item_ul_curation_box_desc,"Curation Bench supply (80c) for White Framing: +12% salon bonus, neutralizes condition penalty, +1 Rep."
+item_ul_curation_box_flavor,"On emerald velvet, even a dusty heirloom reads like museum provenance."
+item_ul_set_case_name,Custom Set Lot Case
+item_ul_set_case_desc,Curation Bench supply (120c) to seal 2-3 self-owned pieces into a high-premium Set Lot.
+item_ul_set_case_flavor,Custom-milled walnut tray lined in velvet.
+item_ul_forge_kit_name,Shady Forging Kit
+item_ul_forge_kit_desc,"Low-tier contraband (120c, Lv.2+). Shady Forging adds +20% (+28% vs vain buyers) with detection risk."
+item_ul_forge_kit_flavor,"Aging acid, counterfeit wax stamps, and half a forged Vanderlin invitation."
+item_ul_side_consign_letter_name,Private Consignment Letter
+item_ul_side_consign_letter_desc,Click to consign up to 2 items (>=500c) per week. Settles next morning at 135%-155% minus 15% fee.
+item_ul_side_consign_letter_flavor,Kai Wilde's private consignment pass—clears bulky high-value stock without haggling.
+aucguide.item_name,Private Auction Handbook
+aucguide.item_desc,"4-page plain-English Auctioneer guide: how to run a salon, frame & bundle lots, work the bidding floor, and handle VIPs & House Lanze."
+aucguide.header,PRIVATE AUCTIONEER · QUICK GUIDE
+aucguide.p1.title,1. How to Run an Auction
+aucguide.p1.body,"Your main income comes from hosting private evening auctions every few days:\n\n1. Stock & Consign: Buy good pieces by day. Every 2-3 days, consignors drop off items for 7 days at zero cash cost (you take commission on sale).\n2. Prep Overnight: Put items and boxes into the Curation Workbench (10 power) overnight to frame or bundle into high-value sets.\n3. Plan with the Gavel: Click the Ivory Gavel to pick a theme, seat guests, have Marco scout their cash, and buy supplies.\n4. Stage & Open: Put 1-4 lots into the 4-Pedestal Showcase, then visit [Private Salon] on the night map—hosting here never reduces next-day customers!"
+aucguide.p2.title,2. Making Lots Worth More
+aucguide.p2.body,"Put items on the left, boxes in the middle, pick a mode, add power, and sleep:\n\n• White Framing (Safest): 1 legal item + 1 Velvet Box (free for consigned items). +12% price, ignores worn condition, +1 Rep.\n• Set Lot (Highest Profit): 2-3 self-owned items + 1 Set Case for +25%-35%! Works best when pieces have similar values. Right-click anytime to unbox safely.\n• Shady Forging (Lv.2+, Risky): 1 self-owned item + Forge Kit for +20%-28%, but sharp-eyed guests can bust you on stage.\n\nModules help: Efficiency saves power, Quality lowers flaw risk, Performance can save your box."
+aucguide.p3.title,3. Working the Bidding Floor
+aucguide.p3.body,Lots go up in pedestal order 1 to 4. Put an easy warm-up piece in Slot 1 to heat up the room for your big headliners!\n\nYou share 4 Energy across the night (5 Patience per lot):\n• Hype (1E): Heats up the room and nudges vain buyers to bid higher.\n• Shill (1E): Marco fakes a bid to push real buyers up. Watch Suspicion—at 100 you get busted!\n• Provoke (1E): Pit rival circles against each other for a huge jump; backfires if they are broke.\n• Hammer (0E): Lock in the sale! Lv.3+ finales can trigger a high-bid Hotline call.
+aucguide.p4.title,4. VIP Regulars & House Lanze
+aucguide.p4.body,"[VIP Regulars]\nSatisfied buyers gain Trust (up to 3 stars).\n3-star VIPs permanently reveal their cash & tastes, can be guaranteed seats, and send lucrative Set Lot requests!\n\n[House Lanze (Day 15 or Lv.2)]\nLanze's steward offers two paths:\n• Join Sub-House: Pay 15% net cut for weekly vault exclusives, safer Black Halls, and zero hostility.\n• Go Independent: Keep 100% profit! High hostility brings ticket markups, targeted bids, and salon sabotage. Buy your shop and beat 3 sabotages to force a Truce and unlock Century Autumn!"
+mach_curation_mode_white,White Framing
+mach_curation_mode_set,Set Lot Bundle
+mach_curation_mode_forge,Shady Forging (Lv.2+)
+mach_curation_label_in,Lots Input
+mach_curation_label_sup,Supplies
+mach_curation_label_ctrl,Curation Mode
+mach_curation_empty,Place lot(s) in input
+mach_curation_one_only,Place only 1 item for this mode
+mach_curation_err_contraband,White Framing rejects contraband
+mach_curation_err_conflict,Already has conflicting curation
+mach_curation_already,Already white-framed
+mach_curation_need_box,Need Velvet Framing Box
+mach_curation_ready_white,Ready: White Frame overnight
+mach_curation_ready_white_free,Ready: Free Consignment Framing
+mach_curation_err_set_consign,Set Lots forbid consigned/buyout items
+mach_curation_need_case,Need Custom Set Lot Case
+mach_curation_ready_set,"Ready: {0} (+{1}%, V0 {2}c)"
+mach_curation_err_u01,White-Glove House bans forging
+mach_curation_err_lv2,Unlocks at Rep Lv.2
+mach_curation_err_forge_consign,Cannot forge consigned items
+mach_curation_need_forge,Need Shady Forging Kit
+mach_curation_ready_forge,Ready: Forge overnight (flaw {0})
+mach_curation_log_white,Curation Bench finished White Framing [{0}].
+mach_curation_log_white_saved,Curation Bench framed [{0}] and saved the Velvet Box!
+mach_curation_log_set,Curation Bench sealed Set Lot [{0}] (+{1}%).
+mach_curation_log_set_saved,Curation Bench sealed [{0}] (+{1}%) and saved the Set Case!
+mach_curation_log_forge,Curation Bench forged [{0}] (hidden flaw {1}).
+auc.showcase.slot_0,Pedestal 1 · Opener
+auc.showcase.slot_1,Pedestal 2 · Midpiece
+auc.showcase.slot_2,Pedestal 3 · Headliner
+auc.showcase.slot_3,Pedestal 4 · Lv.4 Encore
+auc.theme.0,White Curio Salon
+auc.theme.1,Old Money Gala
+auc.theme.2,Arms & Tech Expo (Lv.2)
+auc.theme.3,Forbidden Salon (Lv.3 Black)
+auc.theme.4,Century Autumn Crown (Lv.5)
+auc.patron.none,No Patron
+auc.patron.vanderlin,Vanderlin (+3)
+auc.patron.helios,Helios (+3)
+auc.patron.police,Security Gala (+3)
+auc.patron.rev,Rebel Benefit (+3)
+auc.set.naval_relic.name,Old Fleet Officer Relic Box
+auc.set.naval_relic.rule,"3 pcs: Weapon + Ammo/Tool/Armor + Alcohol/Tobacco (Arms, Noble, Vanderlin)"
+auc.set.vanity_case.name,High-Society Vanity Case
+auc.set.vanity_case.rule,"2 pcs: Perfume/Household + Luxury/Rare/2nd Perfume (Socialite, Vanderlin, Nouveau)"
+auc.set.gala_cellar.name,Gala Cellar Collection
+auc.set.gala_cellar.rule,"3 pcs: Alcohol + Tobacco/Cigar + Food/Luxury (Noble, Vanderlin, Socialite)"
+auc.set.field_surgery.name,Field Surgery Kit
+auc.set.field_surgery.rule,"3 pcs: 2x Medical + Medical/Chem/Blood (Rebel, Clinic)"
+auc.set.proto_eng.name,Prototype Engineering Crate
+auc.set.proto_eng.rule,"3 pcs: 3x Modules / Refined Materials / Tech Components (Helios, Arms)"
+auc.set.era_specimen.name,Time-Capsule Specimen
+auc.set.era_specimen.rule,"3 pcs: 3x Luxury / Rare / Art pieces (Appraiser, Vanderlin, Noble)"
+auc.set.black_banquet.name,Forbidden Black Banquet
+auc.set.black_banquet.rule,"3 pcs (Lv.3+): 3 cross-category contraband items (Black Hall only, 55% crime)"
+auc.set.century_crown.name,Century Crown Masterpiece
+auc.set.century_crown.rule,"3 pcs (Lv.5+): 3 distinct categories, total >=2400c and each >=500c"
+auc.set.box_title,[Set] {0}
+auc.set.box_desc,{0} · Base V0 {1}c · Set Bonus +{2}% (Right-click to unbox)
+auc.set.panel_contents,Sealed Set Contents
+auc.set.unbox_ok,Unboxed Set Lot—all pieces returned to store.
+auc.set.unbox_full,Not enough store space to unbox this Set Lot.
+auc.set.crippled_disassembled,A damaged Set Lot auto-disassembled; remaining items returned to store.
+auc.set.err_count,Set Lots require 2-3 pieces
+auc.set.err_aux_min,Each component must be >= {0}c
+auc.set.err_total_min,Set total must be >= {0}c
+auc.set.err_mismatch,Items do not match any Set Lot recipe
+auc.circle.vanderlin,Vanderlin
+auc.circle.helios,Helios
+auc.circle.socialite,Socialite
+auc.circle.noble,Old Noble
+auc.circle.arms,Arms
+auc.circle.rebel,Rebel
+auc.circle.clinic,Clinic
+auc.circle.nouveau,Nouveau
+auc.circle.appraiser,Appraiser
+auc.pref.weapon,Weapons
+auc.pref.arms_gear,Tactical/Ammo
+auc.pref.medical,Medical
+auc.pref.tech,Tech/Modules
+auc.pref.perfume,Perfume
+auc.pref.luxury,Luxury/Rare
+auc.pref.alcohol,Alcohol
+auc.pref.tobacco,Cigars/Tobacco
+auc.pref.food,Fine Food
+auc.pref.chem,Chemicals
+auc.pref.misc,Curios
+auc.guest.g_van_henri.name,Henri Vanderlin
+auc.guest.g_van_claire.name,Lady Claire
+auc.guest.g_van_julian.name,Sir Julian
+auc.guest.g_hel_vance.name,Director Vance
+auc.guest.g_hel_lin.name,Dr. Lin
+auc.guest.g_hel_serena.name,Serena Zhou
+auc.guest.g_soc_celeste.name,Miss Celeste
+auc.guest.g_soc_vivian.name,Vivian
+auc.guest.g_soc_margot.name,Madame Margot
+auc.guest.g_nob_arthur.name,Lord Arthur
+auc.guest.g_nob_edmund.name,Baron Edmund
+auc.guest.g_nob_beatrix.name,Duchess Beatrix
+auc.guest.g_arm_kane.name,Col. Kane
+auc.guest.g_arm_voss.name,Dealer Voss
+auc.guest.g_arm_rik.name,Sgt. Rik
+auc.guest.g_reb_vera.name,Vera
+auc.guest.g_reb_tomas.name,Tomas
+auc.guest.g_reb_nadia.name,Nadia
+auc.guest.g_cli_mira.name,Director Mira
+auc.guest.g_cli_gideon.name,Patron Gideon
+auc.guest.g_nou_bruno.name,Bruno
+auc.guest.g_nou_dante.name,Dante
+auc.guest.g_app_silas.name,Appraiser Silas
+auc.guest.g_app_elena.name,Expert Elena
+auc.tip.consign,Consigned Lot (No retail/use/networth · {0}d left)
+auc.tip.buyout,Bought-Out Lot (Excluded from Set Lots)
+auc.tip.curated,White Framed (+12% Private Salon · No condition penalty · +1 Rep)
+auc.tip.forged,Shady Forged (+20% / +28% vs Vain · Flaw {0})
+auc.tip.set_lot,Set Lot: {0} (+{1}% effective · Right-click to unbox)
+auc.tip.unsold,Unsold Mark (-15% cap next run; clears after run or re-framing)
+auc.tip.blind_bag,Blind Bag Mode (+60c fee; 80%-135% of own V0)
+auc.badge.consign,Consigned
+auc.badge.self,Self-Owned
+auc.badge.curated,Framed +12%
+auc.badge.set,Set +{0}%
+auc.badge.forged,Forged({0})
+auc.badge.unsold,Unsold -15%
+auc.badge.blind,Blind Bag
+auc.badge.plain,Uncurated (frame or bundle overnight)
+auc.ui.prep_title,Private Salon · Daytime Prep Desk
+auc.ui.lv_rep,Lv.{0} · Rep {1}/100
+auc.ui.cash_pill,Cash {0}c
+auc.ui.cd_wait,Cooldown: {0}d
+auc.ui.cd_ready,Ready Tonight
+auc.ui.btn_close,Close
+auc.ui.tab_lots,Lots & Theme
+auc.ui.tab_guests,Guests & Intel
+auc.ui.tab_marco,Marco & Lanze
+auc.ui.tab_codex,Set Lot Codex
+auc.ui.theme_pick,Select Tonight's Theme (Venue Fee {0}c · Up to {1} Pedestals):
+auc.ui.patron_ready,"Lv.4 Patron Naming (+3 Faction Rep on sale, +20% cash for matching guests):"
+auc.ui.patron_lock,Reach Lv.4 (75 Rep) to unlock Pedestal 4 and Faction Patron Naming.
+auc.ui.slot_lv4_lock,(Lv.4 Lock)
+auc.ui.slot_empty,Empty. Place a lot into the 4-Pedestal Showcase in your shop.
+auc.ui.lot_val,Base V0: {0}c
+auc.ui.btn_blind_on,Enable Blind Bag (+{0}c)
+auc.ui.btn_blind_off,Disable Blind Bag
+auc.ui.go_night_ready,"All set! After closing, visit [Private Salon] on the night map to open bidding (no next-day client penalty)."
+auc.ui.go_night_block,Not ready: {0} (Live auctions open exclusively at [Private Salon] on the night map)
+auc.ui.marco_probe_bar,Seated: {0}/{1} · Marco Probes Left: {2} Free / {3} Paid ({4}c)
+auc.ui.guest_probed,Cash: {0}c · Prefs: {1} / {2}\nRival: {3} · Vanity {4} · Eye {5}
+auc.ui.guest_hidden,Public Pref: {0} · Vanity {1} · Eye {2}\n(Cash & hidden pref unknown—probe with Marco or raise Trust to 3)
+auc.ui.btn_seat,Seat Guest
+auc.ui.btn_unseat,Seated ✓
+auc.ui.btn_probe_free,Free Probe
+auc.ui.btn_probe_paid,Probe {0}c
+auc.marco.title,Floor Assistant · Marco
+auc.marco.greeting,"""Boss, we line up the lots, guests, and boxes by day—tonight at the Private Salon, just give me the nod and I'll light up the floor!"""
+auc.shop.box_desc,"Used for White Framing (+12%, no condition drop, +1 Rep). Free for consigned items."
+auc.shop.case_desc,Used to bundle 2-3 self-owned pieces into a Set Lot (up to +35% bonus).
+auc.shop.forge_desc,"Low-tier contraband. Shady Forging adds +20% (+28% vs vain buyers), with bust risk."
+auc.shop.forge_locked,Unlocks at Lv.2 (permanently banned by White-Glove House).
+auc.shop.btn_buy,Buy ({0}c)
+auc.shop.bought,Bought [{0}] from Marco (-{1}c).
+auc.shop.full,Store inventory is full—clear space first.
+auc.ui.lance_title,House Lanze Standing
+auc.ui.lance_none,No contact yet. House Lanze's steward will visit around Day {0} or Rep Lv.2.
+auc.ui.lance_sub,"[Lanze Sub-House · Rank {0}]\nPay {1}% net cut for Lance Vault exclusives, -60% raids, and zero hostility."
+auc.ui.lance_indep,[Independent Crown] 0% cut!\nHostility: {0}/100 (>=60 triggers Lanze retaliation)\nSabotages beaten: {1}/{2} (3 wins + shop deed forces Truce)
+auc.ui.lance_truce,[Truce Achieved]\nHouse Lanze respects your Crown status. Retaliation lifted; Century Autumn open!
+auc.ui.vip_title,VIP Collectors (Trust Lv.3)
+auc.ui.vip_none,None yet (sell authentic lots to build Trust to 3)
+auc.ui.vip_list,Current VIPs: {0}
+auc.ui.vip_wanted_none,Active VIP Wanted: None
+auc.ui.vip_wanted_active,"VIP Wanted: {0} seeks [{1}] (+12% bonus, +2 Rep on sale)!"
+auc.ui.codex_intro,8 Universal Set Lots (smooth barrel rule rewards balanced component values):
+auc.loc.title,Private Auction Salon
+auc.loc.desc,Walnut paneling and emerald drapes lit warm.\nRank: Lv.{0} (Rep {1}/100) · Exempt from next-day client penalty.
+auc.loc.ready,Tonight: {0} (Venue Fee {1}c) · Collectors are taking their seats.
+auc.loc.btn_open_floor,Open the Auction Floor
+auc.loc.btn_resume,Resume Active Auction
+auc.live.progress,Lot {0}/{1}
+auc.live.heat,Heat {0} (+{1}%)
+auc.live.susp,Suspicion {0}/100
+auc.live.energy,Energy {0}/{1}
+auc.live.patience,Patience {0}/{1}
+auc.live.btn_done,Leave Salon
+auc.live.btn_abort,End Early
+auc.live.lot_tag,Lot #{0} · {1}
+auc.live.lot_meta,Base V0: {0}c · Pre-Cap {1}% · Live Cap {2}% (Hard Cap {3}%)
+auc.live.cur_bid,Current Bid: {0}c
+auc.live.holder_guest,Leading: {0}
+auc.live.holder_marco,Leading: Marco (Shill—Hammer now = Unsold!)
+auc.live.holder_none,No bids yet
+auc.live.seats_title,Seated Collectors
+auc.live.cash_known,Cash Left: {0}c
+auc.live.cash_unknown,Cash Left: ???
+auc.live.act_hype,Hype (1E · Heat +15)
+auc.live.act_shill,Shill ({0} · Cap +15%)
+auc.live.act_provoke,Provoke (1E · Rival +{0}%)
+auc.live.act_hammer,Hammer! (0E · Sell Now)
+auc.live.act_unsold,Pass Unsold (0E)
+auc.live.free,Free
+auc.live.sealed_reserve,Sealed Reserve: {0}% ({1}c)
+auc.live.btn_sealed_go,Unseal Bids Now
+auc.bark.bid,"""{0}c!"""
+auc.bark.provoked,"""Don't test me—{0}c!"""
+auc.ev.inspector.title,Alert: Undercover Inspector!
+auc.ev.inspector.desc,Marco whispers: an undercover Security agent slipped into the back row eyeing tonight's contraband.
+auc.ev.tipoff.title,Lanze Sabotage: Tip-Off Raid!
+auc.ev.tipoff.desc,House Lanze tipped off Security—plainclothes scouts are outside. Handle it cleanly for a Sabotage Win!
+auc.ev.mole.title,Lanze Sabotage: Runaway Mole!
+auc.ev.mole.desc,Marco spots a Lanze plant ready to bid wildly and default to ruin your reputation!
+auc.ev.assassin.title,Lanze Sabotage: Appraiser Assassin!
+auc.ev.assassin.desc,House Lanze hired a hawk-eyed appraiser (1.5x forge bust rate). Sell authentic goods cleanly to score a +3 Rep counter-win!
+auc.ev.opt_pay,Pay {0}c Security Escort
+auc.ev.opt_pull,Pull Priciest Contraband
+auc.ev.opt_push,Push Through (+200 Crime)
+auc.ev.mole_opt_verify,Verify Funds & Eject Mole (+3 Rep)
+auc.ev.mole_opt_ignore,Ignore (-10 Heat)
+auc.ev.assassin_opt_ok,Bring It On—Start Bidding!
+auc.ev.inspector_paid,Security smoothly escorted the agent out for {0}c.
+auc.ev.inspector_pulled,Pulled [{0}] back to store; the inspector found nothing.
+auc.ev.inspector_push,You ran the Black Hall anyway (+200 crime evidence).
+auc.ev.mole_caught,Funds check exposed the Lanze mole—ejected from the salon!
+auc.ev.mole_ignored,The mole heckled the crowd (-10 Heat).
+auc.ev.assassin_warn,"Lanze's appraiser sits front row, eyes sharp for fakes."
+auc.ev.assassin_beaten,Spotless authentic lots humiliated Lanze's appraiser!
+auc.ev.sabotage_win,Lanze sabotage defeated! (+3 Rep · Wins {0}/{1})
+auc.hotline.title,Finale Ring: Encrypted Hotline Bid!
+auc.hotline.desc,"An off-floor whale calls in for [{0}] at {1}c (beating {2}c)!\nAccept for extra profit ({3} Trust -1), or decline ({3} Trust +1)."
+auc.hotline.opt_accept,Accept Hotline ({0}c)
+auc.hotline.opt_decline,Honor Seated Guest {0} (+1 Trust)
+auc.hotline.buyer,Encrypted Hotline Buyer
+auc.summary.title,Private Salon Settlement
+auc.summary.lot_sold,✓ [{0}] -> {1} · Hammer {2}c · Payout {3}c
+auc.summary.lot_unsold,x [{0}] Unsold (returned to store with -15% mark)
+auc.summary.lot_busted,! [{0}] Forgery busted on stage (-6 Rep)
+auc.summary.totals,Gross: {0}c · Venue: -{1}c · Lanze Cut: -{2}c\nNet Profit: {3}c · Rep Change: {4:+#;-#;0} (Now {5}/100)
+auc.summary.btn_close,Collect & Close
+auc.log.open,[{0}] opened with {1} lots (fee {2}c).
+auc.log.lot_start,Lot #{0} [{1}] up (V0 {2}c · Pre-cap {3}%).
+auc.log.forged_bust,"Busted! [{0}] forgery exposed ({1}% roll)—pulled, -6 Rep!"
+auc.log.blind_bag,Blind Bag [{0}] sparked curiosity: {1}% -> {2}c!
+auc.log.hype_ok,Hype pushed Heat to {0}—crowd jumped to {1}c!
+auc.log.hype_flat,"Heat rose to {0}, but pragmatic guests held steady."
+auc.log.shill_countered,Marco shilled and a real buyer beat him to {0}c! (Susp {1}/100)
+auc.log.shill_hanging,Marco holds at {0}c with no takers yet... (Susp {1}/100)
+auc.log.shill_bust,"Suspicion hit 100! Marco exposed—[{0}] pulled, -6 Rep, Marco lays low 2 runs!"
+auc.log.provoke_ok,Provoked! {0} fired back at {1}c!
+auc.log.provoke_miss,Rival was out of cash—awkward chill (Heat {0}).
+auc.log.provoke_miss_safe,"Rival passed, smoothly recovered with zero Heat loss."
+auc.log.sealed_snipe,Sniper Hit! Reserve nailed the top band for +10% -> {0}c!
+auc.log.sealed_fail,Reserve {0}c exceeded top sealed bid {1}c—Unsold.
+auc.log.hotline_ring,Ring! Encrypted Hotline calls in at {0}c!
+auc.log.hotline_decline,Declined hotline—seated collector nods appreciatively (+1 Trust).
+auc.log.sold,Sold! [{0}] to {1} for {2}c (payout {3}c).
+auc.log.unsold,[{0}] went unsold (-1 Rep).
+auc.log.shill_default,Marco stuck holding [{0}]! Unsold + {1}c default fee.
+auc.log.vip_wanted_done,Fulfilled VIP Wanted request! +2 Rep & +1 Trust!
+auc.log.finish,"Auction complete: +{0}c credited, Rep {1:+#;-#;0}."
+auc.err.inactive,Private Auctioneer mode is not active.
+auc.err.cooldown,Salon is on cooldown ({0}d left).
+auc.err.no_cash,Not enough cash (need {0}c).
+auc.err.no_lots,4-Pedestal Showcase is empty—place 1-4 lots first.
+auc.err.lot_too_cheap,[{0}] is below this tier's minimum ({1}c).
+auc.err.need_black_hall,[{0}] is contraband/forged—switch to Lv.3 Forbidden Salon.
+auc.probe.already,Marco already probed this guest.
+auc.probe.done_free,Marco probed [{0}] for free!
+auc.probe.done_paid,Paid {1}c to uncover [{0}]'s cash & hidden pref.
+auc.probe.limit,No Marco probes left for this auction.
+auc.deliver.returned,Safely returned {0} lot(s) from salon storage.
+auc.vip.wanted_notify,VIP Wanted: {0} is looking for [{1}]!
+auc.side.unlocked,Private Consignment unlocked! Letter delivered to store.
+auc.side.title,Kai Wilde · Private Consignment
+auc.side.quota,Weekly Quota: {0}/{1}
+auc.side.desc,Consign self-owned items >= {0}c: settles next morning at 135%-155% minus {1}% fee (55% crime on contraband).
+auc.side.empty,No eligible self-owned items >= {0}c in store.
+auc.side.btn_submit,Consign Item
+auc.side.err_locked,Private Consignment route not unlocked.
+auc.side.err_limit,Weekly limit ({0}) reached—try again next week.
+auc.side.err_item,Only self-owned non-container items >= {0}c allowed.
+auc.side.submitted,Consigned [{0}] (V0 {1}c)—settles tomorrow morning.
+auc.side.settled,Private Consignment settled: {0} item(s) sold for +{1}c net!
+auc.npc.butler.name,Old Money Butler
+auc.npc.estate.name,Estate Liquidator
+auc.npc.gray.name,Gray-Zone Broker
+auc.npc.lance.name,Lanze Steward
+auc.consign.received,"Accepted {0} consigned lot(s) (7-day term, zero cash outlay)."
+auc.consign.received_gray,Accepted {0} gray-zone contraband lot(s) (Lv.3 Black Hall only).
+auc.consign.expired,{0} consigned lot(s) expired after 7 days (-{1} Rep).
+auc.consign.buyout_done,Bought out item for {0}c—now self-owned!
+auc.consign.p06_bought,Picked up [{0}] at 85% via Old Money backing (-{1}c).
+auc.butler.intro,"Heard you opened a private salon. My master has {0}—about {1}c total. Seven-day consignment, standard commission."
+auc.butler.greet,"Brought another batch: {0}, around {1}c. Usual seven-day term—want them on your catalog?"
+auc.butler.opt_accept,Leave them with me. I'll get them framed and sold.
+auc.butler.accepted,Good. Sell them within seven days—don't embarrass the estate.
+auc.butler.opt_buyout,[Buyout] I'll pay {1}c cash outright for [{0}] and consign the rest.
+auc.butler.buyout_ok,Cash on the barrel—suits me just fine.
+auc.butler.opt_p06_buy,[Endorsed] Deal—and I'll take that [{0}] off you for {1}c.
+auc.butler.p06_ok,"For an old-money friend, 85% is yours."
+auc.butler.opt_decline,Catalog's full this week. Next time.
+auc.butler.declined,Fair enough. I'll check elsewhere.
+auc.estate.greet,Fresh estate liquidation: {0} (~{1}c). Seven days to hammer them out.
+auc.estate.opt_accept,I'll take the lot. Send them to the back.
+auc.estate.accepted,Manifest signed. Don't keep the heirs waiting.
+auc.estate.buyout_ok,Cash buyout makes my ledger cleaner. Rest is consigned.
+auc.estate.declined,"Another day, then."
+auc.gray.greet,Word is you run a Forbidden Salon. Got {0} (~{1}c)—hot contraband. Police sniff hard. Interested?
+auc.gray.opt_accept,Drop them here. I'll move them in the Black Hall.
+auc.gray.accepted,Bold. Just keep the plainclothes out.
+auc.gray.declined,Too hot for me right now.
+auc.lance.fork_1,Your little private salon has been eating into House Lanze's regulars.
+auc.lance.fork_2,Two choices: fly Lanze's sub-house banner—15% net cut for vault exclusives and police cover—or go independent and face us head-on.
+auc.lance.opt_join,[Join Sub-House] 15% cut is fair. Open the Lanze Vault.
+auc.lance.join_ok,Smart. Your first vault consignment is already in back.
+auc.lance.joined_notify,Joined Lanze Sub-House (Rank 1)! Weekly vault lots & raid cover active.
+auc.lance.opt_indep,[Independent Crown] My gavel answers to no one. Keep your cut.
+auc.lance.indep_ok,Brave. Let's see how you hold up when Lanze pushes back.
+auc.lance.indep_notify,Independent Crown chosen! 0% cut; Lanze Hostility is now 35.
+auc.lance.sub_greet,"Sub-House Rank {0} drop: brought a vault consignment, plus a spare [{1}] ({2}c) if you want it for a Set Lot."
+auc.lance.opt_sub_take,I'll take the vault consignment.
+auc.lance.sub_take_ok,Pleasure as always. See you next week.
+auc.lance.sub_received,Received Lanze Vault consignment (Sub-House Rank {0}).
+auc.lance.opt_sub_buy,Take consignment + buy [{0}] for {1}c.
+auc.lance.sub_buy_ok,Sub-house rate only. Makes a killer Set Lot.
+auc.lance.sub_bought,Bought Lanze exclusive [{0}] (-{1}c).
+auc.lance.opt_break,[Break Contract] Pay {0}c penalty and go Independent! (Irreversible)
+auc.lance.break_ok,Penalty paid. House Lanze is done playing nice.
+auc.lance.broken_notify,Contract broken—now Independent! Lanze Hostility set to 50.
+auc.lance.hostile_greet,Still standing tall? Hostility {0}/100 (Sabotages beaten {1}/{2}). Want to cool things down or keep fighting?
+auc.lance.opt_cool,Take {0}c for tea (-20 Hostility).
+auc.lance.cool_ok,Sensible. We'll ease off for a bit.
+auc.lance.cooled,House Lanze hostility dropped by 20.
+auc.lance.opt_defy,Save it. Send whatever you've got.
+auc.lance.defy_ok,Very well. See you on the floor.
+auc.lance.truce_1,"You bought the deed and beat back every move we made... Boss, House Lanze yields."
+auc.lance.truce_2,"Truce starts today. Underground retaliation is lifted. From now on, we share the Upper Levels crown."
+auc.lance.truce_notify,"House Lanze Truce achieved! Hostility 0, +5 Rep, Century Autumn clear!"
+auc.lance.peace_greet,Good to see an equal. Lanze Vault has a century-grade lot for your autumn headliner—interested?
+auc.lance.opt_peace_take,Always room for a headliner. Hand it over.
+auc.lance.peace_ok,Here's to a record hammer.
+auc.estate.opt_decline,"Pass on this batch, maybe next time."
+auc.gray.opt_decline,"Too hot for me. Hard pass."
+item_ul_seeded_nutrifruit_name,Giant Seeded Nutrifruit
+item_ul_seeded_nutrifruit_flavor,"A giant seeded nutrifruit entrusted to you by Helena. Cannot be sold or discarded."
+act2.name.helena,Helena
+act3.name.mira,Mira
+act2.helena24.1,"Hello, boss. Do you have any daily supplies and food?"
+act2.helena24.2,I might have to leave home for a few days.
+act2.helena24.3,"I'm worried about my daughter—she likes sweet things."
+act2.helena24.4,"I've never shortchanged her, but times aren't what they used to be......"
+act2.helena24.5,"This is all the budget I have left. Anything cheaper?"
+act2.helena24.c_cash,"Give her 300 credits and tell her to buy elsewhere."
+act2.helena24.c_goods,"Put out some food and daily supplies for free."
+act2.helena24.a1,"How can I ever thank you? I won't worry about her as much now."
+act2.helena24.a2,"Thank you, boss. Hope we meet again."
+act2.helena24.b1,(sobbing softly)
+act2.helena24.b2,"Sigh... it's hard."
+act2.helena24.b3,"Meeting a good person like you in the Upper Levels is so rare."
+act2.helena24.b4,"Well, you're the second one. Heard of W? He's a good soul too—a good old man."
+act2.helena24.b5,"Sigh... I love our station, but who's there to love me?"
+act3.mira32.1,"H-hello... have you seen a batch of ceramic plates?"
+act3.mira32.2,"The intact kind... not the cracked ones on the market."
+act3.mira32.c1_show,Are these what you're looking for?
+act3.mira32.c1_deny,Never seen them.
+act3.mira32.b1,"Okay... I understand. Sorry to bother you."
+act3.mira32.b2,Goodbye.
+act3.mira32.a1,"Yes, those are them!"
+act3.mira32.ap1,Why are you looking for these armor supplies?
+act3.mira32.a2,"Because they were ours to begin with!"
+act3.mira32.ap2,"A friend asked me to hold onto them. How are they yours—who are you?"
+act3.mira32.a3,......
+act3.mira32.a4,"I've been looking for days! Please give them back—they're critical!"
+act3.mira32.ap3,"You don't dress like Upper Levels. Are you from the Lower Levels?"
+act3.mira32.a5,(nods)
+act3.mira32.ap4,"Actually, you're with the Revolution, aren't you?"
+act3.mira32.a6,"Please don't hit the alarm! I'm begging you!"
+act3.mira32.a7,"We spent a fortune shipping these supplies from another station."
+act3.mira32.a8,"Then, for whatever reason, the whole batch got impounded."
+act3.mira32.a9,"Our people arrived a step too late—nobody knew where the cargo went."
+act3.mira32.a10,"Without these, everyone going out on the op......"
+act3.mira32.a11,It'll be a suicide run.
+act3.mira32.a12,Please......
+act3.mira32.c2_give,"Alright, take them."
+act3.mira32.c2_wait,"Let me think. Come back in two days."
+act3.mira32.give1,"Thank you so much! I'll come back to repay you!"
+act3.mira32.give2,Thank you again!
+act3.mira32.wait1,"I understand. Please think it over."
+act3.mira32.wait2,"Two days—it's a promise. I'll be back."
+act3.mira32.arrest.1,"It's okay, it's okay."
+act3.mira32.arrest.2,I was ready for this.
+act3.katya33.a1,"Hey, boss."
+act3.katya33.a2,Came here specifically to see you today.
+act3.katya33.a3,Mira made it back safe.
+act3.katya33.a4,"She hauled them a few plates at a time, day and night, until all thirty armor plates were back."
+act3.katya33.ap1,"That's intense. She's way stronger than she looks—I didn't think she could carry all that."
+act3.katya33.a5,(smiles briefly, then sobers)
+act3.katya33.a6,"She's got a homemade Revolutionary implant, so she can manage."
+act3.katya33.a7,Her back is swollen raw though.
+act3.katya33.a8,"When I went to check on her, she insisted on coming with me to see you."
+act3.katya33.a9,Lafleur ordered her to rest anyway.
+act3.katya33.ap2,Glad she's okay.
+act3.katya33.a10,"Since I defected from the Navy, I've been with Infiltration for three years."
+act3.katya33.a11,"I've seen people donate cash or meds—just buying insurance for their own skins."
+act3.katya33.a12,"Never seen anyone just hand over tens of thousands of credits for free."
+act3.katya33.a13,"Short on time today. Take this 5,000c for now—I'll make it up to you later."
+act3.katya33.a14,"See you around, boss."
+act3.katya33.b1,"Hey, boss."
+act3.katya33.b2,Me again.
+act3.katya33.b3,"Mira told us the plate deal didn't pan out."
+act3.katya33.b4,I asked if she couldn't find them or if you wouldn't hand them over.
+act3.katya33.b5,"She thought for ages and just said she didn't know."
+act3.katya33.b6,"So here I am asking you myself."
+act3.katya33.b7,"Lucky break—the shipment really is with you."
+act3.katya33.b8,She said a friend asked you to hold onto it.
+act3.katya33.b9,"But those really are ours. Mira wasn't lying, and we desperately need those plates."
+act3.katya33.b10,How about we do business?
+act3.katya33.b11,"18,000 credits. I can pay you right now."
+act3.katya33.c_deal,Deal
+act3.katya33.c_refuse,Refuse
+act3.katya33.deal,"Good. See you next time, boss—finally some peace of mind."
+act3.katya33.ref1,"Alright, think it over a bit more."
+act3.katya33.ref2,I'll send Mira by again tomorrow.
+act3.katya33.ref3,"Please, boss."
+act3.oscar33.1,Old buddy!!!!!!
+act3.oscar33.2,I'm back! Miss me?
+act3.oscar33.3,"Had a nightmare of a week—Lance's goons were cornering me every day like they wanted me dead."
+act3.oscar33.4,Good thing I'm fast on my feet.
+act3.oscar33.5,"Anyway, where's that shipment I left with you?"
+act3.oscar33.6,"Thirty plates, nice and white—I remember them clearly."
+act3.oscar33.c_other,Gave them away.
+act3.oscar33.c_sold,Sold them.
+act3.oscar33.c_keep,All right here.
+act3.oscar33.a1,......Huh?
+act3.oscar33.a2,What did you say?
+act3.oscar33.a3,"Old buddy, that's not funny."
+act3.oscar33.a4,You actually gave them away?
+act3.oscar33.a5,Those were thirty intact ceramic armor plates!
+act3.oscar33.a6,Do you know what I had to pull to get my hands on impounded stock like that?
+act3.oscar33.a7,"My debt to House Lance—I was counting on those plates to cover it."
+act3.oscar33.a8,I'm done.
+act3.oscar33.a9,I'm really done.
+act3.oscar33.b1,Sold them?
+act3.oscar33.b2,......For how much?
+act3.oscar33.b3,"That lot cost me 30,000 credits—how much did you sell it for?"
+act3.oscar33.b4,Where's the money?
+act3.oscar33.b5,"Old buddy, stop looking at me like that."
+act3.oscar33.b6,I really need cash right now.
+act3.oscar33.b7,Old buddy.
+act3.oscar33.b8,Say something.
+act3.oscar33.b9,"You're scaring me when you don't talk."
+act3.oscar33.bp1,......
+act3.oscar33.b10,"Anyway, if you still call me a friend......"
+act3.oscar33.b11,"When Lance's collectors come knocking, you've gotta help me."
+act3.oscar33.c1,"Here—good, they're here."
+act3.oscar33.c2,"I knew you were reliable the moment I met you."
+act3.oscar33.c3,"Here's 3,000c for safekeeping."
+act3.oscar33.c4,"See? I play by the rules."
+act3.oscar33.c5,"You didn't touch the box last time, so I trusted you with the plates too."
+act3.oscar33.c6,"Honestly, old buddy..."
+act3.oscar33.c7,"I was gonna use these plates to pay down my tab with House Lance."
+act3.oscar33.c8,I owe them way too much.
+act3.oscar33.c9,"Sometimes I really wish I were you, old buddy."
+act3.oscar33.c10,"Running a little shop, not owing a soul."
+act3.mira34.1,"S-sorry."
+act3.mira34.2,I came before dawn.
+act3.mira34.3,Hello.
+act3.mira34.4,A squad goes out on a mission the day after tomorrow.
+act3.mira34.5,"Without the plates, they'll have to fight in shattered armor."
+act3.mira34.6,Shattered plates don't stop bullets.
+act3.mira34.7,"I've seen it—leaves a huge red hole right through the chest."
+act3.mira34.c_give,"Take them. Don't tell anyone they came from me."
+act3.mira34.c_no,No.
+act3.mira34.a1,What did you say?
+act3.mira34.ap1,"Take them. Don't tell anyone they came from me."
+act3.mira34.a2,"I... I won't tell."
+act3.mira34.ap2,"(She grabs the bag straps and pulls—it doesn't budge)"
+act3.mira34.ap3,"(She heaves again and hoists it onto her back)"
+act3.mira34.a3,(her knees are shaking)
+act3.mira34.a4,"Thank you. Goodbye, boss—I'll be back."
+act3.mira34.b1,Okay.
+act3.mira34.b2,I understand.
+act3.mira34.b3,"Sorry for bothering you so long, boss... damn it, still no?"
+act3.mira34.b4,(sobbing)
+act3.mira34.b5,"Still... I truly hope you never become an accomplice."
+act3.mira34.b6,"Goodbye, boss."
