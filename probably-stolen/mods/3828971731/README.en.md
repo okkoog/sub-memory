@@ -1,8 +1,8 @@
-# Faction Reputation Expansion v1.6.3
+# Faction Reputation Expansion v1.6.3.1
 
 ## Edition
 
-This is the 1.6.3 release. The main Workshop item is the capability-free edition. The legacy migration edition uses a separate mod ID (faction_reputation_expansion_old), requires the file capability, and is only for converting existing saves.
+This is the 1.6.3.1 release. The main Workshop item is the capability-free edition. The legacy migration edition uses a separate mod ID (faction_reputation_expansion_old), requires the file capability, and is only for converting existing saves.
 
 ## Installation
 
