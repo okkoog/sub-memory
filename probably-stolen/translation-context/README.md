@@ -77,7 +77,7 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | Pen 편의 기능 개선 v1.2.1 | Pen_mod_QoL_Tweaks / 3829957165 | [Pen 편의 기능 개선](mods/Pen_QoL_Tweaks.md) |
 
 | 화학 확장 v1.11.1 | vanilla_chem_ext / 3832077837 | [화학 확장](mods/Vanilla_Chemistry_Expansion.md) |
-| 요리 확장 (Probably Delicious) v0.11.36 | snack_lab.sausage_grill / 3848647497 | [Probably Delicious](mods/Probably_Delicious.md) |
+| 요리 확장 (Probably Delicious) v0.11.39 | snack_lab.sausage_grill / 3848647497 | [Probably Delicious](mods/Probably_Delicious.md) |
 | 새벽: 바닐라 확장 (Dawn: Vanilla Expansion) v0.2.79 | basic_brewing_expansion / 3846699585 | [Dawn: Vanilla Expansion](mods/Dawn_Vanilla_Expansion.md) |
 | 사이버 볶음밥 v0.5.25 | cyber_fried_rice / 3834071305 | [사이버 볶음밥](mods/Cyber_Fried_Rice.md) |
 | 바닐라 오버홀 - 건스미스 (Vanilla Overhaul - Gunsmith) v3.0.1 | gunsmith_expansion / 3834619049 | [바닐라 오버홀 - 건스미스](mods/Gunsmith_Expansion.md) |
@@ -131,6 +131,9 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 심우주 취업 지도 v1.2.0 | starport.quartet / 3845662029 | [심우주 취업 지도](mods/Starport_Quartet.md) |
 
 | 비탈레에 오신 것을 환영합니다: 아마도 상층 구역 v0.10.13 | deep_space_story / 3843037096 | [DeepSpaceStory](mods/DeepSpaceStory.md) |
+
+| 대형 항온 와인 저장고 v1.6.7 | everglint_thermo_cellar / 3842724410 | [Thermo Cellar](mods/Thermo_Cellar.md) |
+| 무기 조립대 v1.0.0 | weapon_assembly_station / 3849027929 | [Weapon Assembly Station](mods/Weapon_Assembly_Station.md) |
 
 ## 유지보수
 
