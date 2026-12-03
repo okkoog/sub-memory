@@ -135,6 +135,9 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 대형 항온 와인 저장고 v1.6.7 | everglint_thermo_cellar / 3842724410 | [Thermo Cellar](mods/Thermo_Cellar.md) |
 | 무기 조립대 v1.0.0 | weapon_assembly_station / 3849027929 | [Weapon Assembly Station](mods/Weapon_Assembly_Station.md) |
 
+| 인력 파견 (Probably Hired) v1.0.0 | wilde_human_mod / 로컬(Nexus) | [인력 파견 (Probably Hired)](mods/Probably_Hired.md) |
+| 성매매 사업 (Probably a Pimp) v1.0.0 | probably_pimp / 로컬(Nexus) | [성매매 사업 (Probably a Pimp)](mods/Probably_Pimp.md) |
+
 ## 유지보수
 
 - 초기 및 추가 컨텍스트는 현재 저장소 한국어 CSV에서 직접 확인한 표기와 예시를 기반으로 작성했다. 모든 문구의 의미 검수를 완료했다는 의미는 아니다.
