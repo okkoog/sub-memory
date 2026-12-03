@@ -57,7 +57,7 @@ parmesan_effect,帕玛森：卖给有预算的顾客后，为其补充付款前�
 gouda_effect,高达：每售出一块，额外获得顾客所属阵营的 3 点声望。
 blue_effect,蓝纹：售出后，本次来访的后续交易对你有利 5%。可与香水叠加，蓝纹自身不叠加。
 valencay_effect,瓦朗塞：捕鼠夹每晚必定抓到老鼠，捕获后有 50% 概率返还诱饵。
-pule_effect,普乐：价格翻倍，并保留四种接种效果。
+pule_effect,普乐：售价翻倍，保留所有已成熟的接种效果。
 legacy_pule_effect,普乐：价格翻倍，并保留三种接种效果。
 culture_progress,{0}培养中：接种后已陈化 {1}/{2} 天。
 blue_trade_bonus,蓝纹奶酪交易加成
@@ -109,7 +109,7 @@ guide_sale_safety,售卖安全
 guide_sale_safety_body,出售蛋白质低于 20% 或含有微生物的鼠奶，会按成交额计入「危害消费者安全」。
 guide_sale_merchants,食品卖家
 guide_sale_merchants_body,常规食物卖家每次有 60% 概率带一罐、30% 概率带两罐。店售鼠奶的估价纯度为 50% 至 80%，不含微生物。
-guide_culture_title,奶酪接种与普乐
+guide_culture_title,接种与成熟
 guide_culture_parmesan,帕玛森奶酪
 guide_culture_parmesan_body,对硬质奶酪使用乳酸菌接种剂，再陈化 5 天。售出时返还顾客付款前剩余预算的 10%，每次来访限一次。
 guide_culture_gouda,高达奶酪
@@ -120,10 +120,28 @@ guide_aging_title,陈化、捕鼠与售卖
 guide_aging_agewell,催陈器
 guide_aging_agewell_body,默认每晚陈化 1 天，通电的催陈器可加速。每日增值可设为 +3、+5 或 +7，陈化满 10 天的奶酪成为奢侈品。可排除合成奶酪或关闭增值，接种仍会成熟。
 guide_aging_pule,普乐奶酪
-guide_aging_pule_body,在同一块硬质奶酪上接种乳酸菌、氯化钙与硝酸钾制剂、青霉菌和植物碳化粉末。四种均成熟后变成普乐，售价翻倍并保留全部接种效果。
+guide_aging_pule_body,在同一块硬质奶酪上接种五种接种剂。全部成熟后变成普乐，售价翻倍并保留全部效果。已有普乐可以补种。
 guide_trap_bait,选择诱饵
-guide_trap_bait_body,所有奶酪都可放进捕鼠夹。空夹每晚有 1% 概率捕获，合成奶酪为 50%，其他奶酪为 80%。
+guide_trap_bait_body,所有奶酪都能作诱饵。空夹每晚有 1% 概率捕获，未接种的合成奶酪为 50%，其他奶酪通常为 80%。
 guide_trap_valencay,瓦朗塞奶酪
 guide_trap_valencay_body,对任意奶酪使用植物碳化粉末，接种后再陈化 2 天。成熟后放入捕鼠夹，每晚必定捕获，捕获后有 50% 概率把诱饵退回库存。
 guide_trap_sellers,购买捕鼠夹与接种剂
-guide_trap_sellers_body,退休养鼠人每次有 50% 概率带一个捕鼠夹。退休养鼠人、退休酿酒师和补给运输员每次有 30% 概率带一瓶接种剂、25% 概率带两瓶。
+guide_trap_sellers_body,退休养鼠人有 50% 概率带捕鼠夹。接种剂卖家有 30% 概率带一份、25% 带两份。每买走一份，有 50% 概率随机补一份。
+milk_curds_name,奶疙瘩
+milk_curds_tag,奶疙瘩
+milk_curds_desc,晒干的奶块呈淡黄色，掰开时露出细碎的乳白色断面。
+milk_curds_effect,奶疙瘩：捕获的鼠有四个不同的等位基因得到改善。捕获后有 50% 概率返还诱饵，与瓦朗塞叠加时必定返还。
+milk_curds_starter_name,旧奶疙瘩
+milk_curds_targets,任意奶酪
+milk_curds_refill,用一块成熟奶疙瘩补满次数，补充时消耗奶疙瘩。
+prion_protein,朊病毒蛋白质
+prion_sale_warning,含朊病毒蛋白质。小鼠食用后会感染，售出会计入危害消费者安全。
+guide_milk_curds,奶疙瘩
+guide_milk_curds_body,任意奶酪用旧奶疙瘩接种，3 天成熟。捕获的鼠有四个等位基因改善，一项 50%、三项 20%。捕获后 50% 返还，与瓦朗塞叠加必定返还。
+guide_prion_title,普乐、补种与朊病毒
+guide_starter_refill,补充接种剂
+guide_starter_refill_body,所有接种剂用空后保留。对旧奶疙瘩使用一块成熟奶疙瘩可补满 10 次，并消耗这块奶疙瘩。
+guide_prion_milk,朊病毒蛋白质
+guide_prion_milk_body,感染的母鼠新产的奶含朊病毒蛋白质。它计入总蛋白质，并随倒液和制酪转移。紫外线和巴氏消毒无法清除。
+guide_prion_feed,感染与销售
+guide_prion_feed_body,小鼠吃到含朊病毒蛋白质的食物或分配器饲料会感染。卖出含该成分的制品，按实收金额计入危害消费者安全。
