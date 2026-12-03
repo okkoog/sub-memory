@@ -17,7 +17,7 @@ hotdog_name,Hot Dog
 chicken_mushroom_name,Chicken and Mushroom Stew
 hotdog_desc,"A grilled sausage in bread. Add your favourite sauces, cheese or greens."
 ketchup_name,Ketchup
-sauce_desc,"Squeeze onto a hot dog, a Pocket Potato or a Pocket sweet potato. Each different sauce adds {0} value, once."
+sauce_desc,"Goes on hot dogs and pocket potatoes. One squeeze of each sauce, and all three is worth more. Select a row and click the bottle to sauce them all at once."
 uses_left,Portions remaining: {0}/{1}
 ingredient_line,Ingredients: {0}
 sauce_line,Sauces: {0}
@@ -225,7 +225,6 @@ potato_filling_line,Filling: {0} x1 ({1})
 potato_filling_raw,raw
 potato_filling_cooked,cooked
 octopus_legacy_items,Legacy items to retrieve
-mortar_pound_phase,Pound {0}/{1} · Step {2}/{3}
 mortar_circle_phase,Turn {0} circles · Step {1}/{2}
 mortar_wheat_phase,One portion per three turns
 research_gene_a_name,Superior I
@@ -263,8 +262,7 @@ breeder_news_body_no_announcement,Rice researcher Simon Vale has died. The rice 
 mortar_wheat_hint,Grind the wheat into flour.
 mortar_berry_hint,Crush the berries and catch the juice in a bottle.
 mortar_potato_hint,Mash the soft roasted flesh.
-mortar_meat_hint,Pound the meat into small portions of filling.
-mortar_current_pound,Pound: {0}/{1}
+mortar_meat_hint,Grind the meat into small portions of filling.
 mortar_current_circle,Grind in circles: {0}%
 mortar_current_round,Round {0}/{1}
 mortar_portion_progress,Portion progress: {0}%
@@ -312,8 +310,8 @@ kit_section_night_market,12 Food Shop ingredients and plates
 boiled_name,Boiled Sausage
 boiled_desc,A sausage cooked in broth.
 plate_pack_name,Stack of Plates (5)
-plate_pack_desc,Five serving plates in a stack. Double-click to unpack them.
-plate_pack_no_room,Not enough room for five plates. Make space first; the pack is still intact.
+plate_pack_desc,Double-click to unpack. Each plate needs a free 2×2 space.
+plate_pack_no_room,Clear a 2×2 space in the main warehouse and double-click again.
 culinary_faction,Culinary Circle
 culinary_record_name,Culinary sales record
 culinary_record_desc,"Culinary trades earn reputation on the amount paid. Preparation, combinations and cookware may add a sale bonus."
@@ -561,6 +559,7 @@ plate_empty_input,Put one egg on the plate first.
 plate_wrong_input,This baking recipe requires one egg.
 plate_already_baked,This egg is already baked and does not need baking again.
 machine_output_blocked,Output area cannot fit this batch. Please collect the finished food.
+oven_separate_batch,This batch could not be cooked. Try placing this ingredient in the appliance by itself.
 native_baking_done,Preparation: baked.
 plate_storage_food,Food (2×4)
 plate_stack_split,Hold Left Alt and drag one plate to a free space before adding food.
@@ -1146,7 +1145,7 @@ processor_dough_invalid_liquid,Use your own water or raw beaten egg. A water bot
 fixed_stove_store_power_short,Shop power
 fixed_stove_store_power,Using shop power. Ready when the next customer arrives or overnight.
 fixed_stove_save_failed,The stove inventory could not be verified. Your current progress is still unsaved.
-fixed_stove_retry_prompt,"{0} Keep the game open and choose Retry save. To try again later, return to the counter and press the shutter button."
+fixed_stove_retry_prompt,"{0} Retry saving or return to the counter. If retries fail, you can still open for business."
 fixed_stove_retry_button,Retry save
 fixed_stove_inspect_button,Return to counter
 processor_wet_start,Wet-mix one portion of mince
@@ -1187,7 +1186,7 @@ cage_hen_fertile,She is carrying fertile eggs. Leave room for the clutch.
 cage_hen_space,Her cage is full. Clear a square for her egg.
 cage_hen_feed,Leave some food in her cage. She needs a full belly to lay at night.
 cage_hen_lay,She can lay a kitchen egg tonight if she stays at least three-quarters full.
-cage_chicken_meat_desc,Pound the chicken for filling or pair it with a meal cap.
+cage_chicken_meat_desc,Grind the chicken for filling or pair it with a meal cap.
 cage_dead_chicken_desc,This chicken is dead.
 cage_adult_chicken_desc,"Fully feathered, and heavy in your arms."
 fixed_stove_desc,"The fitted stove runs on shop power and can use a battery during an outage. Put sweet potatoes or nutrifruit on the rack. They're ready when the next customer arrives or after a night."
@@ -1653,7 +1652,7 @@ handbook_9_3_body,"Retrieve belongings from display containers before leaving. S
 handbook_10_title,The hand mortar
 handbook_10_intro,The input is 2×2. Solids go to the product area; liquids go into the receiving bottle.
 handbook_10_1_title,Work one batch
-handbook_10_1_body,"Pound and turn by hand, or select Auto-grind to finish the current load. Press again for new input. Three turns mill one portion of wheat into flour."
+handbook_10_1_body,"Hold the pestle and turn in circles, or select Auto-grind to finish the current load. Press again for new input. Three turns mill one portion of wheat into flour."
 handbook_10_2_title,Yield
 handbook_10_2_body,Every 100 g of meat makes one portion of mince. A smaller piece still makes one small portion. A 200 g standard farm cut makes two. One BloomBerry yields 225 mL of juice.
 handbook_10_3_title,If it stops
@@ -1782,8 +1781,6 @@ handbook_26_title,The food processor
 handbook_26_intro,"Buy the machine first. It mills flour, minces meat, kneads dough, juices fruit and pulps mushrooms. Its panel lists the power needed for each batch."
 handbook_26_1_title,Input order
 handbook_26_1_body,"It starts with the front item. If it cannot use that item, take it out before starting. Liquids go to the receiving vessel and solids to the output. A full destination stops the batch."
-handbook_26_2_title,Wet-mix one filling
-handbook_26_2_body,"Put raw meat, fish or octopus first. Insert a bottle in the receiving slot, select wet mixing and choose how many mL to use, up to the amount in the bottle."
 handbook_26_3_title,Expand the input
 handbook_26_3_body,One scrap metal adds one input ring. The processor can handle cooked meat cuts or giant roasted nutrifruit too big for the mortar.
 handbook_27_title,Visiting suppliers
@@ -2031,7 +2028,7 @@ octopus_arm_gone,Arm {0}: no meat left
 cut_no_space,Not enough room for the cut food.
 ground_caffeine_name,Ground caffeine
 ground_caffeine_desc,Add to one dish for a pick-me-up. Adds 10 value once per dish.
-mortar_pill_hint,Pound the caffeine pill three times.
+mortar_pill_hint,Grind the caffeine pill with one full turn.
 energizing_meal_hint,Energizing meal: +10 value. Patrol officers pay 5 extra.
 shared_night_charge_warning,These machines may run short tonight (before recharging)
 farm_feed_receipt,"Received 1 [red_beer] and 2 eggs. Feed in stock: {0} nights."
@@ -2058,6 +2055,10 @@ mantou_name,Mantou
 mantou_desc,A plain steamed wheat bun.
 raw_chicken_mushroom_name,Chicken and mushrooms (uncooked)
 raw_chicken_mushroom_desc,Simmer in a pot with water or broth.
+option_delayed_unlock,Delay culinary unlocks
+guide_delayed_unlock_on,Delay culinary unlocks: On
+guide_delayed_unlock_off,Delay culinary unlocks: Off
+guide_delayed_unlock_help,"Culinary visitors, the food shop and Jackson's cookware unlock after Wild introduces the industry network. Existing bookings are kept."
 option_ferment_in_rack,Ferment wine in the Age-Well
 guide_ferment_in_rack_on,Age wine after fermentation: on
 guide_ferment_in_rack_off,Age wine after fermentation: off
@@ -2079,3 +2080,9 @@ aquatic_roe_wrong_tank,"This is edible roe for sushi. It cannot hatch."
 aquatic_egg_wrong_tank,"Alfonsino eggs hatch only in a pressure tank. Use “Living egg input”, then “Transfer a fertilized egg”."
 msg_drop_on_broth,Drop the seasoning onto the broth bottle.
 msg_bottle_full,Leave at least 1 mL of space in the bottle.
+oden_dumpling_water,"Use unseasoned drinking water of standard quality or better for dumplings."
+oden_dumpling_power,"Fit a charged standard or large battery to boil dumplings."
+plate_pack_partial,{0} plates remain. Clear another 2×2 space to unpack more.
+plate_pack_left,Plate pack ({0} left)
+equipment_incomplete_load,Some kitchen equipment could not be loaded. The previous save is protected. Exit and reload a complete save.
+merchant_owned_no_room,Your item is in a machine on sale. Take it out or make room in your main inventory.
