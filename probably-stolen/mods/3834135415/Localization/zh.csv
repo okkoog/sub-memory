@@ -45,9 +45,6 @@ gunmod_repair,翻新
 gunmod_repair_welder_tip,用等离子切割机翻新，不消耗枪械零件。
 gun_refurbish_menu,翻新
 powder_pour_menu,倒出
-powder_hint_liquid,容器里还有液体，倒空才能装火药。
-powder_hint_mixed,里面是另一种火药，不能混装。
-powder_hint_full,已经装满了。
 powder_hint_no_room,没有空位，火药没动。
 gunmod_repair_tip,翻新品相，成功率{0}%
 tooltip_quality,打印品质：{0}%
@@ -65,9 +62,9 @@ vge_sec_surplus_extra_1,这批是军械库退役的枪械，你已获准采购�
 upgrade_rev_gunsmith_title,革命军枪匠
 upgrade_rev_gunsmith_desc,王尔德会将你引荐给一位革命军枪匠。他会在第二天上门，此后每周到访一次，出售框架芯片、改装件芯片和军火物资。（解锁革命军枪匠内容。）
 cfg_ingot_recipes,原版配方改用金属锭
-cfg_ingot_recipes_tip,消音器、红点、激光、10毫米弹匣和“铁铸10”框架等原版芯片改用金属锭打印（需要金属打印模组），已有芯片同步生效。卸载本mod前，务必先关掉此项并读档保存一次，否则存档里的芯片配方不会还原。
+cfg_ingot_recipes_tip,消音器、红点、激光、10毫米弹匣和“铁铸10”框架等原版芯片改用金属锭打印（需要金属打印模组），已有芯片同步生效。关闭后恢复原版配方。
 cfg_deep_content,深度内容
-cfg_deep_content_tip,总开关，涵盖街头冲突、口碑、名枪、涂装贴纸、暗伤鉴定、上层区枪匠和地下靶场。关闭后这些都不再产出新内容，升级卡隐藏、靶场停业；枪械、配件、弹药和制造照旧，公司枪和专用配件的芯片也照常有卖。已有物品与进度仍保留在存档里。本节其余开关和下方三组“深度”设置也随之停用。修改后需重启游戏。
+cfg_deep_content_tip,总开关，涵盖街头冲突、口碑、名枪、涂装贴纸、暗伤鉴定、上层区枪匠和地下靶场。关闭后这些全部停下，进行到一半的也不再继续：租出去的枪要等重新打开才回来，正在打的冲突不再结算。升级卡隐藏、靶场停业；枪械、配件、弹药和制造照旧，公司枪和专用配件的芯片也照常有卖。已有物品与进度仍保留在存档里。本节其余开关和下方三组“深度”设置也随之停用。修改后需重启游戏。
 cfg_deep_clashes,街头冲突
 cfg_deep_clashes_tip,控制革命军与治安部的街头冲突。关闭后不再触发新冲突，正在打的照常打完。
 cfg_gun_buyer_rep,买枪客口碑
@@ -143,7 +140,7 @@ cfg_disassembly_condition_tip,拆枪得到的枪械零件按品相折算，品�
 cfg_story_line,隐秘行动剧情线
 cfg_story_line_tip,关闭后这条剧情线不再触发，已开始的照常推进。
 cfg_chip_pity,框架芯片保底
-cfg_chip_pity_tip,革命军枪匠连续几次没刷出核心框架芯片或弹壳压制模组时，下次会优先摆出。关闭后完全按原概率刷新。
+cfg_chip_pity_tip,革命军枪匠连续几次没刷出核心框架芯片、弹壳压制模组或芯片库扩建套件时，下次会优先摆出。关闭后完全按原概率刷新。
 op_qm_name,军需官雷诺
 op_note_title,行动通知
 op_note_body,三天后有大动作。把武器和药备好，到时会有同志上门。
@@ -302,9 +299,9 @@ vge_module_nitration_desc,种植韧棉时直接将韧棉纤维硝化为散装火
 vge_module_nitration_effect,产出散装火药，而非韧棉纤维
 vge_ammo_chip_bulk_name,高级{0}
 upgrade_auto_feed_title,自动供料
-upgrade_auto_feed_desc,每晚开工前，装好芯片的3D打印机会自动从枪械师储藏区补齐所需材料。
+upgrade_auto_feed_desc,每晚开工前，装好芯片的3D打印机会自动从枪械师储藏区补齐所需材料；熔炉也会补足一炉所需的金属矿石或废金属（优先矿石），若炉内无助熔剂且仍可提纯，再放一份（优先高级助熔剂）；若材料不够一炉但装有垃圾处理模组，则改为补足6份垃圾（炉内已有6份待回收时不补）。
 upgrade_auto_store_title,自动入库
-upgrade_auto_store_desc,3D打印机完工后，成品会自动送入有空位的枪械师储藏区，并优先放到已有同类物品的位置。
+upgrade_auto_store_desc,3D打印机完工、熔炉产出后，成品会自动送入有空位的枪械师储藏区，并优先放到已有同类物品的位置。
 log_manual,奥丁留下一本《原版枪械拓展·上手说明》，就放在店里。
 rev_manual_1,你好，是我。今天不做买卖。
 rev_manual_2,我让人给你整理了本说明。
@@ -331,7 +328,7 @@ manual_range_title,靶场与联赛
 manual_range_body,<color=#9E1F1A>第1步：租下靶场</color>\n- 持有II级武器许可证后，可在王尔德网络租下地下靶场，后续可加租或买断扩建\n\n<color=#9E1F1A>第2步：摆枪备弹</color>\n- 在店里右键枪械或弹药即可送往靶场，也可夜里自带过去\n- 靶位上的枪越好，上门客人越多；没配枪的靶位只接待自带枪的客人\n\n<color=#9E1F1A>第3步：营业收账</color>\n- 客人按靶位、租枪和用弹分别付费；枪越贵租枪费越高，开火也会磨损\n- 买断靶场后，客人打完留下的弹壳可在营业终端领回
 manual_range_body2,<color=#9E1F1A>周六联赛</color>\n- 买断后周六可付费自行主办，当晚保持营业，客人越多赞助金越丰厚\n- 联赛夜用弹不扣库存，场租和电费由赞助方承担\n- 付报名费即可亲自下场打鸭子，前三名有奖金\n\n<color=#9E1F1A>能量武器与电池柜</color>\n- 蓝盾和梯队的四把能量枪也能送往靶场，客人改付充电费\n- 王尔德网络的“靶场电池柜”可存电池并给没电的靶位枪自动换电\n- 柜里的可充电电池每晚自动回电，解锁“商用级供电单元”后充得更快
 manual_company_title,公司枪
-manual_company_body,<color=#9E1F1A>四家厂商的八把枪</color>\n- 子午线兵工出了“线卫”和“岗楼”两把10毫米枪械\n- 边境军工出了“折枝”和“驮兽”两把转轮枪\n- 蓝盾的“傍身”“收束”与梯队的“止鸣”“定界”都靠能量电池供能\n\n<color=#9E1F1A>门路与材料</color>\n- 革命军枪匠出售框架芯片，“岗楼”“驮兽”“定界”带得少一些\n- 上层区枪匠、后勤官和上层区访客偶尔会带成枪，战损枪里也可能混着\n- 打印“止鸣”和“定界”各需1个电子元件（稀有），上层区枪匠时常会带\n- 拆解这两把线圈枪必定退回1个电子元件（稀有），不看品相
+manual_company_body,<color=#9E1F1A>四家厂商的八把枪</color>\n- 子午线兵工出了“线卫”和“岗楼”两把10毫米枪械\n- 边境军工出了“折枝”和“驮兽”两把转轮枪\n- 蓝盾的“傍身”“收束”与梯队的“止鸣”“界限”都靠能量电池供能\n\n<color=#9E1F1A>门路与材料</color>\n- 革命军枪匠出售框架芯片，“岗楼”“驮兽”“界限”带得少一些\n- 上层区枪匠、后勤官和上层区访客偶尔会带成枪，战损枪里也可能混着\n- 打印“止鸣”和“界限”各需1个电子元件（稀有），上层区枪匠时常会带\n- 拆解这两把线圈枪必定退回1个电子元件（稀有），不看品相
 manual_flaws_title,暗伤
 manual_flaws_body,<color=#9E1F1A>哪些枪会带</color>\n- 品相一般或较差的旧枪进店时可能藏着暗伤，战损枪里最常见\n- 在靶场开过火或租出去还回来的旧枪，也可能添上新暗伤\n\n<color=#9E1F1A>影响</color>\n- 每处暗伤会拉低一项属性，并让品相上限降一档，修好即恢复\n- 查出暗伤后估价才会下降；没查出来就卖掉，行家验货时可能当场拆穿
 manual_flaws_body2,<color=#9E1F1A>第1步：检查</color>\n- 选中放大镜或手电筒再点枪，即可打开检查窗口\n- 放大镜看机身、握把枪托和触点；手电筒照锈蚀，以及火药枪的枪管和供弹\n- 看出痕迹就勾上对应问题，可以多选\n- 痕迹怎么认可翻“暗伤鉴定指南”，革命军枪匠和杰克逊博士有售\n\n<color=#9E1F1A>第2步：对质</color>\n- 只要勾错一项，当次对质便不算数；诬陷卖家还会扣声望\n- 对质成功就能把进价压下来\n\n<color=#9E1F1A>第3步：修理</color>\n- 只有查出来的暗伤才能修，把对应材料拖到枪上即可修复\n- 在改枪窗口点“修理”也能直接处理
@@ -378,12 +375,13 @@ op_core_fault_progress,核心故障：每晚损失性能与质量。用电子元
 op_col_give_4,这枚受限版你留着，算同志们的一点心意。
 op_log_officer_blame,治安部把警官的死算到了革命军头上，但你的店也进了他们的名单：治安部声望-10。
 feature_print_quality,打印品质：{0}%
-toggle_auto_feed_tip,允许这台打印机从枪械师储藏区补料（需先开启王尔德网络的“自动供料”）。
-toggle_auto_store_tip,允许这台打印机将成品送入枪械师储藏区（需先开启王尔德网络的“自动入库”）。
+toggle_auto_feed_tip,允许这台机器从枪械师储藏区补料（需先开启王尔德网络的“自动供料”）。
+toggle_auto_store_tip,允许这台机器将成品送入枪械师储藏区（需先开启王尔德网络的“自动入库”）。
 toggle_state_on,开
 toggle_state_off,关
 print_keep_label,库存
 chip_stock,库存 {0}
+printer_material_stock,（库存：{0}）
 print_keep_tip,店内这种成品达到设定数量后，打印机暂停开工，自动供料也会跳过。打印框架时，用它装成的枪也算在内。设为0即不限制。
 upgrade_switch_enable,开启
 upgrade_switch_disable,关闭
@@ -425,6 +423,8 @@ feature_famous_faded,名枪（疏于保养）
 feature_war,战损
 order_req_famous,名枪
 vge_gun_oil_name,枪油
+vge_anomaly_data_name,原版枪械拓展数据异常瓶
+vge_anomaly_data_desc,储存着未知或损坏数据的瓶子，或许某一天更新后可以还原？内含：{0}
 vge_gun_oil_desc,用来保养名枪，保住它的附加价值。品相达到良好及以上的战损枪上一次油，就能洗去战损标记。革命军枪匠和上层区枪匠每次来都带两瓶。
 skin_desert,沙漠
 skin_urban,都市灰
@@ -919,9 +919,9 @@ cfg_ammo_box_tooltip_tip,在弹药盒提示框中按口径列出件数。关闭�
 cfg_printer_chip_title,打印机标题显示当前芯片
 cfg_printer_chip_title_tip,3D打印机的标题与提示框会显示当前芯片及所需材料。关闭后只显示打印机名称。
 cfg_gun_bay_storage,枪械师储藏区收纳工坊物品
-cfg_gun_bay_storage_tip,允许枪械师储藏区额外收纳枪柜、框架、芯片、弹药、近战武器、金属与电子材料及本mod物品。关闭后恢复原版限制，已放入的仍可取出。
+cfg_gun_bay_storage_tip,允许枪械师储藏区额外收纳枪柜、框架、芯片、弹药、近战武器、金属与电子材料、助熔剂、垃圾及本mod物品。关闭后恢复原版限制，已放入的仍可取出。
 cfg_ammo_vendor_stock,原版商人加卖弹药和原料
-cfg_ammo_vendor_stock_tip,让原版商人追加出售弹药盒、.45 AFP弹药、12号霰弹（需III级许可证）和弹药盒分发器，革命军军需官和游击队还会带随员出售军火原料。关闭后不再追加，原有货源不变。
+cfg_ammo_vendor_stock_tip,让原版商人追加出售弹药盒、.45 AFP弹药、12号霰弹（需III级许可证）和弹药盒分发器。有3D打印机后，杰克逊博士也会卖弹壳压制模组。革命军军需官和游击队还会带随员出售军火原料。关闭后不再追加，原有货源不变。
 cfg_attachment_vendor_stock,商人加卖改装件
 cfg_attachment_vendor_stock_tip,让各路卖枪客与商人有几率携带本mod的新改装件（其中多数需开启深度内容）。关闭后不再出售。
 cfg_manual_delivery,奥丁送来上手说明
@@ -949,8 +949,7 @@ gunmod_stock_location,位置：{0}
 gunmod_stock_count,{0} ×{1}
 gunmod_strip,全部卸下
 gunmod_strip_full,无法放下所有改装件
-gunmod_remove,卸下
-gunmod_remove_tip,卸下这件改装件。
+gunmod_remove_tip,点击卸下这件改装件。
 gunmod_remove_no_room,店里没有空间。
 gunmod_remove_no_room_away,这里没有空间。
 sticker_large,{0}（大号）
@@ -981,7 +980,7 @@ vge_air_launcher_desc,下挂压缩气瓶的加长发射管，专配“收束”�
 vge_long_coil_name,长线圈组
 vge_long_coil_desc,给“止鸣”线圈短枪换上的加长激发线圈，装在枪管槽。光束更强，代价是响声变大（消音降一档），整枪也更沉。
 vge_truss_sleeve_name,镂空套筒
-vge_truss_sleeve_desc,“定界”线圈步枪的枪管槽改装件，一体铣削的镂空套筒。换掉原厂陶瓷护套后散热更顺、故障更少，只是前段轻了，端着更容易晃。
+vge_truss_sleeve_desc,“界限”线圈步枪的枪管槽改装件，一体铣削的镂空套筒。换掉原厂陶瓷护套后散热更顺、故障更少，只是前段轻了，端着更容易晃。
 vge_ammo_12_name,12号霰弹
 vge_ammo_45_name,.45 AFP弹药
 vge_ammo_45_p_name,.45 AFP穿甲弹
@@ -1063,6 +1062,7 @@ compat_chip_rack,打印机芯片库
 compat_reason_mod,与模组“{0}”冲突
 compat_reason_shape,另一个模组已经改过打印机的芯片栏
 compat_rack_moved,芯片库里原有的{0}张芯片已退回打印机输出栏，放不下的已转到柜台或店内库存。
+printer_layout_rejected,打印机的栏位变了，放不回原处的物品已移到输出栏。
 vge_lineguard_name,“线卫”卡宾枪
 vge_lineguard_desc,子午线兵工配发给治安部巡逻队的10毫米卡宾枪，与哨兵3型共用弹匣。支持全自动连发，打得又稳又准，只是分量沉手，换弹也慢了半拍。
 vge_frame_lineguard_name,“线卫”卡宾枪框架
@@ -1084,22 +1084,28 @@ vge_frame_cordon_name,“收束”捕网发射器框架
 vge_hush_name,“止鸣”线圈短枪
 vge_hush_desc,梯队出品的激光短枪，靠能量电池供能。指挥层官员常贴身带着，上层区不少人花大价钱买回去，多半只摆在柜子里看。
 vge_frame_hush_name,“止鸣”线圈短枪框架
-vge_boundary_name,“定界”线圈步枪
+vge_boundary_name,“界限”线圈步枪
 vge_boundary_desc,梯队的招牌激光步枪，一开火就是一道刺眼的光束，平日多见于指挥层和上层区权贵手里。
-vge_frame_boundary_name,“定界”线圈步枪框架
+vge_frame_boundary_name,“界限”线圈步枪框架
 vge_caliber_energy,电池供能
 vge_bay_rows_desc,“{0}”：全部页签解锁后，还能再安装{1}个。
 vge_bay_rows_done,储藏区扩建套件已装到上限。
 upgrade_overclock_title,超频制造
-upgrade_overclock_desc,为3D打印机新增“超频”按钮：按一次消耗剩余工作量四倍的电量，立刻完成当前打印；闲置时只要芯片和材料齐备，也能直接打完一件。每台打印机每天限用3次。
+upgrade_overclock_desc,为3D打印机新增“超频”按钮：按一次消耗剩余工作量四倍的电量，立刻完成当前打印；闲置时只要芯片和材料齐备，也能直接打完一件。熔炉也有这个按钮，按一次消耗四倍电量立刻炼一炉。每台机器每天限用3次。
 upgrade_overclock_ii_title,超频稳压
-upgrade_overclock_ii_desc,将打印机超频的耗电倍率从四倍降至两倍。
+upgrade_overclock_ii_desc,将打印机和熔炉超频的耗电倍率从四倍降至两倍。
 overclock_button,超频
 overclock_tip,消耗{0}电量立刻完成本次打印。这台打印机今天还可超频{1}次。
 overclock_done,超频完成，成品已送入{0}。
 overclock_no_job,当前未在打印，也凑不齐开工所需的芯片或材料。
 overclock_no_power,电量不足，本次超频需要{0}电量。
-overclock_no_uses,这台打印机今天的超频次数已用完。
+overclock_no_uses,这台机器今天的超频次数已用完。
+furnace_overclock_tip,消耗{0}电量立刻炼一炉。这台熔炉今天还可超频{1}次。
+vge_furnace_module_arc_name,电弧熔炉模块
+vge_furnace_module_arc_desc,一种改造熔炉的特殊模组，电弧熔炼损耗更少：每炼出一块金属锭，有一半几率再多出一块同样纯度的。不可叠加。
+vge_furnace_module_arc_effect,金属锭产量平均+50%
+furnace_overclock_no_job,凑不齐一炉材料：需要金属矿石或废金属（装了垃圾处理模组时也可以是6份垃圾）。
+furnace_overclock_full,输出栏放满了，这次什么也没炼成。
 vge_ul_echelon_seller_1,买来防身的，一枪没开过。手册上写着每周都得校准，我哪有那闲工夫伺候它。你收不收？
 vge_ul_echelon_seller_deal,总算不用再为这铁疙瘩交保养费了。
 vge_ul_echelon_seller_no,行，那我去问问别家。
@@ -1182,11 +1188,11 @@ gunmod_sealed_vge_hush_stock,原厂枪托
 gunmod_sealed_vge_boundary_stock,原厂枪托
 gunmod_sealed_vge_boundary_underbarrel,线圈下方无下挂位
 cfg_range,地下靶场与联赛
-cfg_range_tip,地下靶场的经营、练习和每周六的射击联赛。关闭后靶场停业，入口和升级卡都会隐藏，也不再收租；已经开打的一轮照常打完。场里的东西原样留着，重新打开就能接着用。
+cfg_range_tip,地下靶场的经营、练习和每周六的射击联赛。关闭后靶场停业，入口和升级卡都会隐藏，也不再收租。场里的东西原样留着，重新打开就能接着用。修改后需重启游戏。
 cfg_paint,涂装与贴纸
-cfg_paint_tip,喷漆、涂装箱和贴纸。关闭后商人、小偷和上锁箱都不再出这些东西，也不会再有新的收藏家订单。枪上已有的涂装和贴纸照旧，手里剩下的也还能用。
+cfg_paint_tip,喷漆、涂装箱和贴纸。关闭后商人、小偷和上锁箱都不再出这些东西，也不会再有新的收藏家订单。枪上已有的涂装和贴纸照旧，手里剩下的也还能用。修改后需重启游戏。
 cfg_hidden_damage,暗伤与鉴定
-cfg_hidden_damage_tip,品相一般或较差的旧枪可能带着暗伤，会拉低属性、限制品相上限。用放大镜查外观、手电筒查内部；卖家的枪查出暗伤可以压价，自己的枪可以用材料修好。佣兵和上层区买家交货时会验枪。关闭后不再出现新暗伤，鉴定也会关掉，已有的暗伤不再影响属性和品相上限；重新打开会恢复。
+cfg_hidden_damage_tip,品相一般或较差的旧枪可能带着暗伤，会拉低属性、限制品相上限。用放大镜查外观、手电筒查内部；卖家的枪查出暗伤可以压价，自己的枪可以用材料修好。佣兵和上层区买家交货时会验枪。关闭后不再出现新暗伤，鉴定也会关掉，已有的暗伤不再影响属性和品相上限；重新打开会恢复。修改后需重启游戏。
 hidden_damage_feature_frame,暗伤：机身裂纹
 hidden_damage_feature_grip,暗伤：握把枪托开裂
 hidden_damage_feature_barrel,暗伤：枪管凹痕
@@ -1246,7 +1252,8 @@ hidden_damage_confront_wrong_1,你再仔细看看呢，这绝对没问题。
 hidden_damage_confront_wrong_2,哪儿来的伤？你眼花了吧。
 hidden_damage_confront_wrong_3,好端端一把枪，别瞎挑毛病。
 hidden_damage_confront_wrong_4,想压价也得讲点道理吧。
-vge_bay_tip_expand,储藏区扩建：页签{0}/{1}，加行套件{2}/{3}（每个为所有页签增3行）
+vge_bay_tip_expand,扩建套件：{0}/{1}（每个为所有页签增3行）
+vge_bay_print_needs,打印需求：
 vge_box_dispenser_name,弹药盒分发器
 vge_box_dispenser_flavor,一台结构简单的老机器，插上电就能稳稳吐出空弹药盒。
 vge_box_dispenser_button,出盒
@@ -2694,3 +2701,19 @@ fp_ret_k_r9_2,{0}随身枪
 fp_ret_k_r9_3,{0}惯用枪
 fp_ret_k_r9_4,{0}的佩枪
 # famous_1126_names end
+liquid_vge_nc_slurry,火药浆
+liquid_vge_propellant_adv,高能发射药基
+powder_chem_failed,有效成分不足，未能制出高级火药。
+vge_powder_recipe_name,高级火药土法配方
+vge_powder_recipe_desc,革命军枪匠留下的便条，记着怎么用化学设备精制高级火药。
+powder_recipe_title,高级火药土法配方
+powder_recipe_sub,化学精制流程
+powder_recipe_step1,1. 溶浆：瓶里先倒酒精（至少是火药的2倍体积），再把普通火药或散装火药丢进搅拌机打成火药浆。
+powder_recipe_step2,2. 控温硝化：按1:1加酸，再补一点还原剂能多出药基。放到加热板上控温在55-75℃反应，千万别超80℃，酒精会烧干，药基也会热分解。
+powder_recipe_step3,3. 碱洗过滤：反应完滴加碱中和残酸，再用过滤器把大颗粒残渣滤掉。
+powder_recipe_step4,4. 烘干成型：进蒸发器过夜蒸干水分和酒精，最后进化学制剂成型机压成散装高级火药。纯度越高，出的克数越足。
+dialog_rev_gunsmith_chem_1,革命军的同志们认为你值得信赖。
+dialog_rev_gunsmith_chem_2,我给你带了一份高级火药的配方，你看看如何？
+dialog_rev_gunsmith_chem_3,配方放柜台了，收好。
+dialog_rev_gunsmith_chem_4,现在来看看我的货物吧。
+log_powder_recipe,革命军枪匠留下一张《高级火药土法配方》，放在柜台上。

@@ -1,4 +1,4 @@
-# Vanilla Gun Expansion English
+# 原版枪械拓展 简体中文
 powder_amount,Powder: {0}/{1} g
 shell_desc,Reusable cases. Drag onto gunpowder to load. Box-select multiple cases to load them together.
 shell_case_count,Cases: {0}/{1}
@@ -45,9 +45,6 @@ gunmod_repair,Refurbish
 gunmod_repair_welder_tip,"Refurbish with the Plasma Cutter. Uses no Gun Parts."
 gun_refurbish_menu,Refurbish
 powder_pour_menu,Pour Out
-powder_hint_liquid,There's still liquid inside. Empty it before adding powder.
-powder_hint_mixed,It holds a different powder. The two can't be mixed.
-powder_hint_full,It's already full.
 powder_hint_no_room,No free space. The powder wasn't touched.
 gunmod_repair_tip,Restore condition: {0}% chance
 tooltip_quality,Print quality: {0}%
@@ -65,9 +62,9 @@ vge_sec_surplus_extra_1,Decommissioned firearms from the Armory. You're cleared 
 upgrade_rev_gunsmith_title,Revolution Gunsmith
 upgrade_rev_gunsmith_desc,"Wild will refer you to a Revolution Gunsmith. He will visit the next day and once a week after that, selling frame chips, gun mod chips, and arms supplies. (Unlocks Revolution Gunsmith content.)"
 cfg_ingot_recipes,Vanilla recipes use metal ingots
-cfg_ingot_recipes_tip,"Vanilla chips such as the silencer, red dot sight, laser sight, 10mm magazines, and Ironcraft 10 frame use metal ingots instead (requires the Metal Printing Module). Applies to existing chips too. Before uninstalling this mod, be sure to turn this off and load and save once, or the chip recipes in your save won't revert."
+cfg_ingot_recipes_tip,"Vanilla chips such as the silencer, red dot sight, laser sight, 10mm magazines, and Ironcraft 10 frame use metal ingots instead (requires the Metal Printing Module). Applies to existing chips too. Turning this off restores the vanilla recipes."
 cfg_deep_content,Deep content
-cfg_deep_content_tip,"Master switch for street clashes, reputation, famous guns, paint and stickers, hidden damage, the Upper-Level Gunsmith and the underground range. When off, none of these generate new content, upgrade cards are hidden and the range closes. Guns, gun mods, ammo and crafting are unaffected, and chips for company guns and their gun mods are still on sale. Existing items and progress stay in your save. The other switches in this section and the three Deep groups below are disabled too. Requires a game restart."
+cfg_deep_content_tip,"Master switch for street clashes, reputation, famous guns, paint and stickers, hidden damage, the Upper-Level Gunsmith and the underground range. When off, all of these stop and anything in progress pauses: rented guns wait until you turn this back on to return, and active clashes do not settle. Upgrade cards are hidden and the range closes. Guns, gun mods, ammo and crafting are unaffected, and chips for company guns and their gun mods are still on sale. Existing items and progress stay in your save. The other switches in this section and the three Deep groups below are disabled too. Requires a game restart."
 cfg_deep_clashes,Street clashes
 cfg_deep_clashes_tip,"Controls street clashes between the Revolution and Security. When off, no new clashes trigger, while one already underway plays out."
 cfg_gun_buyer_rep,Gun buyer reputation
@@ -143,7 +140,7 @@ cfg_disassembly_condition_tip,"Gun Parts from disassembly scale with condition: 
 cfg_story_line,Covert operation story
 cfg_story_line_tip,"When off, this storyline won't trigger, while one already started plays out."
 cfg_chip_pity,Frame chip pity
-cfg_chip_pity_tip,"If the Revolution Gunsmith goes several visits without offering core frame chips or the Case Press Module, he prioritizes stocking them next time. When off, normal odds apply."
+cfg_chip_pity_tip,"If the Revolution Gunsmith goes several visits without offering core frame chips, the Case Press Module, or a Chip Rack Expansion Kit, he prioritizes stocking them next time. When off, normal odds apply."
 op_qm_name,Quartermaster Reno
 op_note_title,Operation notice
 op_note_body,Big move in three days. Have weapons and meds ready. A comrade will come by then.
@@ -302,9 +299,9 @@ vge_module_nitration_desc,"A module that nitrates Kotton Fiber straight into loo
 vge_module_nitration_effect,Produce Loose Gunpowder instead of Kotton Fiber
 vge_ammo_chip_bulk_name,Advanced {0}
 upgrade_auto_feed_title,Auto Feed
-upgrade_auto_feed_desc,"Every night before work starts, 3D printers with a chip loaded automatically restock the materials they need from your Gunsmith Storage Bays."
+upgrade_auto_feed_desc,"Every night before work starts, 3D printers with a chip loaded automatically restock the materials they need from your Gunsmith Storage Bays. Furnaces also top up to one smelt of Metal Ore or Scrap Metal (ore first), adding a flux if none is inside and it still lifts purity (Advanced first), or topping up to 6 Junk if short on ore/scrap with a Junk Processing module fitted (skipped when 6 Junk are already waiting)."
 upgrade_auto_store_title,Auto Stock
-upgrade_auto_store_desc,"When a 3D printer finishes, products are automatically moved to a Gunsmith Storage Bay with room, stacking with matching items first."
+upgrade_auto_store_desc,"When a 3D printer finishes or a furnace completes a cycle, products are automatically moved to a Gunsmith Storage Bay with room, stacking with matching items first."
 log_manual,Odin left a Vanilla Gun Expansion Manual right in the shop.
 rev_manual_1,"Hello, it's me. No business today."
 rev_manual_2,I had my people put together a manual for you.
@@ -378,12 +375,13 @@ op_core_fault_progress,Core fault: loses Performance and Quality each night. Rep
 op_col_give_4,"Keep this capped one as a token of thanks from our comrades."
 op_log_officer_blame,"Security blamed the officer's death on the Revolution, but your shop still made their list: Security Reputation -10."
 feature_print_quality,Print quality: {0}%
-toggle_auto_feed_tip,Allow this printer to pull missing materials from your Gunsmith Storage Bays (requires Auto Feed on in Wild's Network).
-toggle_auto_store_tip,Allow this printer to send finished items to your Gunsmith Storage Bays (requires Auto Stock on in Wild's Network).
+toggle_auto_feed_tip,Allow this machine to pull missing materials from your Gunsmith Storage Bays (requires Auto Feed on in Wild's Network).
+toggle_auto_store_tip,Allow this machine to send finished items to your Gunsmith Storage Bays (requires Auto Stock on in Wild's Network).
 toggle_state_on,On
 toggle_state_off,Off
 print_keep_label,Stock
 chip_stock,In stock: {0}
+printer_material_stock,(In stock: {0})
 print_keep_tip,"Once the shop holds this many of this product, the printer stops starting new jobs and Auto Feed skips it. When printing frames, guns built from them count too. Set to 0 for no limit."
 upgrade_switch_enable,Turn on
 upgrade_switch_disable,Turn off
@@ -425,6 +423,8 @@ feature_famous_faded,Famous gun (neglected)
 feature_war,War-damaged
 order_req_famous,Famous gun
 vge_gun_oil_name,Gun Oil
+vge_anomaly_data_name,Vanilla Gun Expansion Anomaly Data Bottle
+vge_anomaly_data_desc,A bottle storing unknown or corrupted data. Maybe a future update can restore it? Contains: {0}
 vge_gun_oil_desc,Used to maintain famous guns and preserve their bonus value. One coat clears the war-damaged mark from a gun in Good condition or better. The Revolution Gunsmith and the Upper-Level Gunsmith bring two bottles every visit.
 skin_desert,Desert
 skin_urban,Urban Grey
@@ -919,9 +919,9 @@ cfg_ammo_box_tooltip_tip,"Lists the item count by caliber in the ammo box toolti
 cfg_printer_chip_title,Show the loaded chip in the printer title
 cfg_printer_chip_title_tip,"Shows the loaded chip and required materials in the 3D printer's title and tooltip. When off, only the printer's name is shown."
 cfg_gun_bay_storage,Gunsmith Storage Bay takes workshop goods
-cfg_gun_bay_storage_tip,"Allows the Gunsmith Storage Bay to also store gun cabinets, frames, chips, ammo, melee weapons, metal and electronic materials, and this mod's items. Reverts to vanilla limits when off; items already inside can still be removed."
+cfg_gun_bay_storage_tip,"Allows the Gunsmith Storage Bay to also store gun cabinets, frames, chips, ammo, melee weapons, metal and electronic materials, flux, junk, and this mod's items. Reverts to vanilla limits when off; items already inside can still be removed."
 cfg_ammo_vendor_stock,Vanilla vendors stock ammo and materials
-cfg_ammo_vendor_stock_tip,"Adds ammo boxes, .45 AFP rounds, 12-gauge shells (requires Permit III), and the Box Dispenser to vanilla vendors, and has Revolution Quartermasters and Raiders bring companions selling arms materials. When off, these extras stop appearing while standard stock stays unchanged."
+cfg_ammo_vendor_stock_tip,"Adds ammo boxes, .45 AFP rounds, 12-gauge shells (requires Permit III), and the Box Dispenser to vanilla vendors. Once you own a 3D Printer, Dr. Jackson also sells the Case Press Module. Revolution Quartermasters and Raiders bring companions selling arms materials too. When off, these extras stop appearing while standard stock stays unchanged."
 cfg_attachment_vendor_stock,Sellers stock extra gun mods
 cfg_attachment_vendor_stock_tip,"Gives gun sellers and vendors a chance to carry this mod's new gun mods (most require Deep content). When off, they aren't sold."
 cfg_manual_delivery,Odin brings the manual
@@ -949,8 +949,7 @@ gunmod_stock_location,Location: {0}
 gunmod_stock_count,{0} ×{1}
 gunmod_strip,Remove All
 gunmod_strip_full,Not enough room for all the mods
-gunmod_remove,Remove
-gunmod_remove_tip,Remove this gun mod.
+gunmod_remove_tip,Click to remove this gun mod.
 gunmod_remove_no_room,No room in the shop.
 gunmod_remove_no_room_away,No room here.
 sticker_large,{0} (large)
@@ -1063,6 +1062,7 @@ compat_chip_rack,printer chip rack
 compat_reason_mod,it conflicts with the mod {0}
 compat_reason_shape,another mod has already rebuilt the printer's chip panel
 compat_rack_moved,"The {0} chip(s) from the rack have been returned to the printer's output, with any overflow moved to the counter or shop storage."
+printer_layout_rejected,The printer's layout changed; items that no longer fit their original slot were moved to its output tray.
 vge_lineguard_name,Lineguard Carbine
 vge_lineguard_desc,A 10mm carbine issued by Meridian to Security patrols, sharing magazines with the Sentinel Mk. III. Capable of steady, accurate full-auto fire, though it feels heavy in the hands and reloads a beat slow.
 vge_frame_lineguard_name,Lineguard Carbine Frame
@@ -1091,15 +1091,21 @@ vge_caliber_energy,Energy cell
 vge_bay_rows_desc,"""{0}"": after all tabs are unlocked, you can install {1} more."
 vge_bay_rows_done,No more Storage Bay Expansion Kits can be fitted.
 upgrade_overclock_title,Overclocked Printing
-upgrade_overclock_desc,"Adds an Overclock button to 3D printers: spends four times the power required for the remaining work to finish the current print instantly, or immediately prints one item when idle if the chip and materials are ready. Limited to 3 uses per printer per day."
+upgrade_overclock_desc,"Adds an Overclock button to 3D printers: spends four times the power required for the remaining work to finish the current print immediately, or prints one item at once when idle if the chip and materials are ready. Furnaces get this button too, spending four times the power to smelt a batch right away. Limited to 3 uses per machine per day."
 upgrade_overclock_ii_title,Overclock Regulator
-upgrade_overclock_ii_desc,Cuts 3D printer overclock power consumption from four times to twice.
+upgrade_overclock_ii_desc,Cuts printer and furnace overclock power consumption from four times to twice.
 overclock_button,Overclock
 overclock_tip,Spend {0} power to finish this print immediately. Overclocks left on this printer today: {1}.
 overclock_done,Overclock complete. Product sent to {0}.
 overclock_no_job,"Not currently printing, and missing the chip or materials needed to start."
 overclock_no_power,Not enough power. This overclock requires {0} power.
-overclock_no_uses,This printer has used all its overclocks for today.
+overclock_no_uses,This machine has used all its overclocks for today.
+furnace_overclock_tip,Spend {0} power to smelt one batch immediately. Overclocks left on this furnace today: {1}.
+vge_furnace_module_arc_name,Arc Furnace Module
+vge_furnace_module_arc_desc,A special Module that modifies the Furnace with lower arc-smelting loss: each Metal Ingot produced has a 50% chance to yield a bonus ingot of the same purity. Does not stack.
+vge_furnace_module_arc_effect,Average Metal Ingot output +50%
+furnace_overclock_no_job,Not enough for a batch: needs Metal Ore or Scrap Metal (or 6 Junk with a Junk Processing module fitted).
+furnace_overclock_full,The output tray is full; nothing was smelted this time.
 vge_ul_echelon_seller_1,"Bought it for self-defense and never fired a shot. The manual says it needs calibrating every week. Who has time to baby a gun like that? Want to buy it?"
 vge_ul_echelon_seller_deal,Finally done paying service fees on this hunk of metal.
 vge_ul_echelon_seller_no,Alright, I'll check another shop then.
@@ -1182,11 +1188,11 @@ gunmod_sealed_vge_hush_stock,Factory stock
 gunmod_sealed_vge_boundary_stock,Factory stock
 gunmod_sealed_vge_boundary_underbarrel,No under-coil mount
 cfg_range,Underground range & league
-cfg_range_tip,"Running the underground range, practice, and the Saturday shooting league. When off, the range closes, its entrance and upgrade cards are hidden, and no rent is charged; a round already under way still plays out. Everything inside stays as it is and is back when you switch it on again."
+cfg_range_tip,"Running the underground range, practice, and the Saturday shooting league. When off, the range closes, its entrance and upgrade cards are hidden, and no rent is charged. Everything inside stays as it is and is back when you switch it on again. Requires a game restart."
 cfg_paint,Paint & stickers
-cfg_paint_tip,"Spray cans, Paint Crates and stickers. When off, traders, thieves and locked crates stop supplying them, and no new collector orders appear. Paint and stickers already on guns stay, and whatever you have left can still be used."
+cfg_paint_tip,"Spray cans, Paint Crates and stickers. When off, traders, thieves and locked crates stop supplying them, and no new collector orders appear. Paint and stickers already on guns stay, and whatever you have left can still be used. Requires a game restart."
 cfg_hidden_damage,Hidden damage & appraisal
-cfg_hidden_damage_tip,"Used guns in Fair or Poor condition may carry hidden damage, lowering stats and capping condition. Inspect the exterior with a Magnifying Glass and interior with a Flashlight. Confront sellers to lower prices, or repair your own with materials once found. Mercenaries and upper-level buyers inspect guns on delivery. When off, no new hidden damage appears, the inspection window no longer opens, and existing damage no longer lowers stats or caps condition. Turning it back on restores everything."
+cfg_hidden_damage_tip,"Used guns in Fair or Poor condition may carry hidden damage, lowering stats and capping condition. Inspect the exterior with a Magnifying Glass and interior with a Flashlight. Confront sellers to lower prices, or repair your own with materials once found. Mercenaries and upper-level buyers inspect guns on delivery. When off, no new hidden damage appears, the inspection window no longer opens, and existing damage no longer lowers stats or caps condition. Turning it back on restores everything. Requires a game restart."
 hidden_damage_feature_frame,Hidden Damage: Cracked Frame
 hidden_damage_feature_grip,Hidden Damage: Cracked Grip/Stock
 hidden_damage_feature_barrel,Hidden Damage: Dented Barrel
@@ -1246,7 +1252,8 @@ hidden_damage_confront_wrong_1,"Check again, there is nothing wrong with it."
 hidden_damage_confront_wrong_2,What damage? Your eyes are playing tricks on you.
 hidden_damage_confront_wrong_3,Perfectly good gun. Quit inventing flaws.
 hidden_damage_confront_wrong_4,If you want a discount, at least be reasonable about it.
-vge_bay_tip_expand,"Storage bay expansion: tabs {0}/{1}, row kits {2}/{3} (each adds 3 rows to all tabs)"
+vge_bay_tip_expand,Expansion kits: {0}/{1} (each adds 3 rows to all tabs)
+vge_bay_print_needs,Print needs:
 vge_box_dispenser_name,Box Dispenser
 vge_box_dispenser_flavor,A simple old machine. Plug it in and it steadily spits out empty ammo boxes.
 vge_box_dispenser_button,Dispense
@@ -2694,3 +2701,19 @@ fp_ret_k_r9_2,{0}'s Carry Piece
 fp_ret_k_r9_3,{0}'s Go-To
 fp_ret_k_r9_4,{0}'s Piece
 # famous_1126_names end
+liquid_vge_nc_slurry,Gunpowder Slurry
+liquid_vge_propellant_adv,High-Energy Propellant Base
+powder_chem_failed,Not enough active ingredient; failed to make Advanced Gunpowder.
+vge_powder_recipe_name,Makeshift Advanced Gunpowder Recipe
+vge_powder_recipe_desc,A note left by the Revolution Gunsmith explaining how to refine Advanced Gunpowder with chemistry gear.
+powder_recipe_title,Makeshift Advanced Gunpowder
+powder_recipe_sub,Chemical Refining Process
+powder_recipe_step1,"1. Slurry: Pour alcohol into a bottle (2x+ volume) first, then blend regular or loose gunpowder into slurry."
+powder_recipe_step2,2. Nitration: Add Acid 1:1 (Reducing Agent boosts yield). Heat at 55-75°C on Heating Plate; never exceed 80°C or alcohol boils off and base ruins.
+powder_recipe_step3,"3. Wash & Filter: Neutralize leftover Acid with Base, then use a filter to strain out coarse debris."
+powder_recipe_step4,"4. Dry & Press: Evaporate water and alcohol overnight in Evaporator, then press in Chem Finisher. Purity sets grams."
+dialog_rev_gunsmith_chem_1,Our comrades in the Revolution think you can be trusted.
+dialog_rev_gunsmith_chem_2,I brought you a recipe for Advanced Gunpowder. Have a look.
+dialog_rev_gunsmith_chem_3,I left it on the counter. Keep it safe.
+dialog_rev_gunsmith_chem_4,Now take a look at my goods.
+log_powder_recipe,The Revolution Gunsmith left a Makeshift Advanced Gunpowder Recipe on the counter.
