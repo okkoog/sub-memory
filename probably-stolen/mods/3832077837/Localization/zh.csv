@@ -396,7 +396,8 @@ strain_tooltip_genome,基因组：{0}
 strain_tooltip_traits,"纯度 {0} ／ 产量 {1} ／ 生长速度 {2} ／ 碳源利用效率 {3}"
 strain_tooltip_target,萃取目标：{0}
 strain_tooltip_inoculate,双击取出一支菌种
-strain_tooltip_seed,育种菌种：打碎只出蛋白质
+strain_tooltip_seed,育种菌种：打碎只出蛋白质，无法出售
+strain_seed_feature,育种菌种
 antibiotic_name,抗生素片
 antibiotic_desc,头孢菌素 C 压制的药片。只有药用级以上才能出售。也能放进饲料分配器打碎，当晚治好同笼牲畜的疾病。
 antibiotic_flavor,一板药片，一整条产线的尽头。
@@ -496,6 +497,8 @@ setting_filter_residue,可回收滤出物
 setting_filter_residue_tooltip,开启时，韧棉织物、高级韧棉织物、滤水器、高级滤水器等过滤器会留住滤下的东西，拖到容器上可以倒出来。关闭后滤出物会直接消失，和原版一样；已经留住的仍然可以倒出。
 setting_fabric_repair,高级韧棉织物每晚恢复耐久
 setting_fabric_repair_tooltip,高级韧棉织物每晚恢复的耐久度，填 0–1000 之间的整数。1000 为默认，即每晚完全恢复；0 为不恢复；超出范围按最近的边界算。
+setting_hplc_methanol,色谱仪甲醇消耗（%）
+setting_hplc_methanol_tooltip,色谱仪分离溶质时消耗的甲醇量，100 为默认（每毫升溶质消耗 0.02×(50+样品最高极性) 毫升甲醇，约 1–3 毫升）。200 为两倍，50 为一半，0 为不消耗（流动相仍需 99% 以上的甲醇）。
 hplc_name,高效液相色谱仪
 sep_funnel_name,分液漏斗
 sep_funnel_desc,"装在铁架台上的梨形分液漏斗，容量 5 升。能当普通液体容器用；双击打开，可以把不相溶的两层液体分开：油相（油脂、甲苯、乙酸乙酯、辣酯）在上，水相（水、酒精、甲醇、乙酸）在下，从活塞放出。"
@@ -634,4 +637,58 @@ meat_notes_2,"[[section:第2步：分离蛋白质和油脂]]\n[[image:vanilla_ch
 meat_notes_3,"[[section:第3步：配比]]\n[[image:vanilla_chem_ext:100ml75|w=24|h=24|gap=6|float=left]]\n- 准备至少25毫升干燥的原料\n- 蛋白质占蛋白质和油脂合计的75%-85%，约为4:1\n- 蛋白质和油脂合计占总量的95%以上\n- 例如：20毫升蛋白质加5毫升油脂"
 meat_notes_4,"[[section:第4步：制取细胞悬液]]\n[[image:vanilla_chem_ext:chem_finisher_b|w=24|h=24|gap=6|float=left]]\n- 将容器放入化学制剂成型机\n- 选择“冻存管（细胞悬液）”配方\n- 按下“输出”按钮：每次消耗25毫升原料，产出一支装有5毫升细胞悬液的冻存管\n- 比例不对时，成型机会提示“蛋白质和油脂的比例不对”"
 meat_notes_5,"[[section:第5步：培养]]\n[[image:vanilla_chem_ext:icon_fermenter_meat|w=24|h=24|gap=6|float=left]]\n- 把冻存管放进发酵罐的菌种格\n- 确保发酵罐装有能量电池，饲料分配器里有足够的热量\n- 两晚一轮，每5毫升细胞悬液长出一块人造肉\n- 每块人造肉消耗1500千卡饲料热量\n- 细胞悬液会被用完，空冻存管留在菌种格里\n[[gap:4]]\n[[text:提示：把几支冻存管合并成一满管（25毫升），一轮就能长出5块|color=#3D823F|align=center]]"
-meat_notes_6,"[[section:附录：冻存管]]\n[[image:vanilla_chem_ext:icon_meat_cells|w=24|h=24|gap=6|float=left]]\n- 冻存管容量25毫升，只能装细胞悬液\n- 把一支冻存管拖到另一支上，可以合并细胞悬液\n- 空冻存管可以留着重复使用\n[[section:附录：产物介绍]]\n[[image:vanilla_chem_ext:icon_artificial_meat|w=24|h=24|gap=6|float=left]]\n- 人造肉的价值和标签与原版大肉相同，可以当作大肉出售或食用"
+meat_notes_6,"[[section:附录：冻存管]]\n[[image:vanilla_chem_ext:icon_meat_cells|w=24|h=24|gap=6|float=left]]\n- 冻存管容量25毫升，只能装细胞悬液\n- 把一支冻存管拖到另一支上，可以合并细胞悬液\n- 冻存管是一次性的，倒空或在发酵罐里用完后就会消失\n[[section:附录：产物介绍]]\n[[image:vanilla_chem_ext:icon_artificial_meat|w=24|h=24|gap=6|float=left]]\n- 人造肉的价值和标签与原版大肉相同，可以当作大肉出售或食用"
+isotope_separator_name,"激光同位素分离机"
+isotope_separator_desc,"把金属锭蒸成金属蒸汽，用激光分离铀同位素。热功率在 500～2000 MW 时提纯铀，效率满格时能提到 60%；超过 2000 MW 时把铀转化为钚。"
+sep_label_ingots,"金属锭"
+sep_label_uranium,"铀"
+sep_label_control,"控制"
+sep_label_output,"产物"
+sep_out_u235,"浓缩铀"
+sep_out_tails,"尾料"
+sep_out_pu,"钚"
+sep_draw,"耗电量 {0}（上限 {1}）"
+sep_score,"锭分数 {0}/{1}，平均 {2}"
+sep_threshold,"耗电门槛 {0}"
+sep_threshold_over,"耗电门槛 {0}：超出部分效果大减"
+sep_heat,"热功率 {0} MW"
+sep_zone_idle,"不工作（低于 500 MW）"
+sep_zone_enrich,"提纯：效率 {0}%，可提到 {1}%"
+sep_zone_breed,"增殖：钚 {0} mL/晚，钚-240 {1}%"
+sep_share,"铀-235 浓度 {0}%（共 {1} mL）"
+sep_no_uranium,"铀容器里没有铀"
+liquid_u235,"铀-235"
+liquid_u238,"铀-238"
+liquid_pu239,"钚-239"
+liquid_pu240,"钚-240"
+sep_calculator,"计算器"
+calc_title,"分离机计算器"
+calc_ingots,"金属锭（最多 4 块）"
+calc_battery,"电池剩余 {0}"
+calc_draw,"耗电量 {0}"
+calc_draw_capped,"耗电量 {0}（电池只够 {1}）"
+calc_share,"铀-235 浓度 {0}%"
+calc_purity_0,"空"
+calc_purity_1,"极低 5"
+calc_purity_2,"低 6"
+calc_purity_3,"一般 7"
+calc_purity_4,"高 8"
+calc_purity_5,"极高 9"
+calc_purity_6,"完美 10"
+calc_results,"预测"
+calc_cell_score,"锭分数"
+calc_cell_threshold,"耗电门槛"
+calc_cell_heat,"热功率"
+calc_cell_mode,"档位"
+calc_score_value,"{0} / {1}（平均 {2}）"
+calc_threshold_over,"{0}（已超出）"
+calc_mode_idle,"不工作"
+calc_mode_enrich,"提纯"
+calc_mode_breed,"增殖"
+calc_eff_idle,"热功率不足 500 MW，机器不工作"
+calc_eff_enrich,"效率 {0}%：每晚把铀提纯到 {1}%"
+calc_eff_breed,"每晚产钚 {0} mL，其中钚-240 {1}%"
+calc_heat_bar,"{0} / {1} MW"
+calc_dot,"曲线：效果随铀-235 浓度的变化，白点为当前浓度。提纯时虚线为原料浓度，曲线低于虚线就提纯不了"
+sep_zone_enrich_none,"热功率只够提到 {0}%，这批铀的浓度已经不低于它"
+calc_eff_enrich_none,"只能提到 {0}%，不高于原料的 {1}%，提纯不了"
