@@ -82,6 +82,7 @@ Korean Translation (워크샵 3828896687) v1.0.11의 `Data/ko.tsv`, `Data/ko_har
 | 사이버 볶음밥 v0.5.25 | cyber_fried_rice / 3834071305 | [사이버 볶음밥](mods/Cyber_Fried_Rice.md) |
 | 바닐라 오버홀 - 건스미스 (Vanilla Overhaul - Gunsmith) v3.0.1 | gunsmith_expansion / 3834619049 | [바닐라 오버홀 - 건스미스](mods/Gunsmith_Expansion.md) |
 | 감정 확장 v0.9.3 | ryohto.appraisal-buyout / 3834694965 | [감정 확장](mods/Appraisal_Buyout.md) |
+| 감정+ (Appraiser+) v1.1.8 | appraiser_plus / 3843582575 | [감정+](mods/Appraiser_Plus.md) |
 | 와이프 바 v1.0.1 | egirl_bar / 3834908067 | [와이프 바](mods/Waifu_Bar.md) |
 | Vanilla Overhaul - Storage v0.6.5 | vanilla_overhaul_storage / 3838215296 | [Vanilla Overhaul - Storage](mods/Vanilla_Overhaul_Storage.md) |
 | Vanilla Overhaul - Velvet Quay Collective v0.6.4 | vanilla_overhaul_faction_velvet_quay / 3838215537 | [Vanilla Overhaul - Velvet Quay Collective](mods/Vanilla_Overhaul_Velvet_Quay_Collective.md) |
