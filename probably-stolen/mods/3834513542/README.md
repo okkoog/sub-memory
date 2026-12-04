@@ -16,7 +16,7 @@ Move water around your inventory grids automatically, and build a purification s
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 1.2.1:
+### What's new in 1.2.2:
 - Works on Shop Expansion shelves
 - Siphons are now kits for your store's faucet, and the grade choice comes with the Upper Pipe Siphon
 

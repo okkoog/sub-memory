@@ -1,4 +1,4 @@
-# 可能是背包乱斗 1.0.0
+# 可能是背包乱斗 1.0.1
 
 适用于《深空当铺》Windows Steam 版 100-REV13。在游戏模组列表启用后，进入新档或旧档，领取「远征背包」。打烊后，从夜间地图进入「下层回收站」，打开远征背包。同一夜可出发一次。
 
@@ -38,3 +38,11 @@
 护甲、遗物、宝藏、芯片以及部分武器和补给品使用 Mod 像素图标。立绘、音效和其余装备图标沿用《深空当铺》资源。 [《背包乱斗》职业](https://backpackbattles.wiki.gg/wiki/Classes) · [游戏机制](https://backpackbattles.wiki.gg/wiki/Game_Mechanics) · [宝藏](https://backpackbattles.wiki.gg/wiki/Treasure) · [宝石插槽](https://backpackbattles.wiki.gg/wiki/Gemstone)
 
 运行 `build.ps1 -Check` 可生成 TXT 和 ZIP，并运行规则测试和本体 Mod 扫描器。加 `-Install` 安装到本机游戏目录。游戏更新后，用 `-RefreshCatalog` 重新读取物品注册和中文、英文本地化数据。构建默认使用工作区的 Roslyn 编译器与 Python 3，可用 `-Compiler` 指定编译器。
+
+### 本地化 / Localization
+
+Mod 随包提供本体支持的 11 种语言。简体中文 `zh`、英语 `en`、德语 `de`、西班牙语 `es`、法语 `fr`、意大利语 `it`、日语 `ja`、韩语 `ko`、波兰语 `pl`、巴西葡萄牙语 `ptBR` 和俄语 `ru` 的译文位于已安装 Mod 的 `Localization` 目录。中英文以外的译文使用离线机器翻译并校订了部分术语。`Localization/Templates` 和单独的 `ProbablyBackpackBattles-TranslationKit.zip` 也提供英文底稿。
+
+只翻译逗号后双引号里的内容。保留逗号前的键、`{0}`、`{1:0.#}` 等占位符和 `\n` 换行。译文中的双引号写成 `""`。把译好的 UTF-8 文件去掉文件名中的 `.template`，例如将 `ko.template.csv` 另存为 `ko.csv`，放进已安装 Mod 的 `Localization` 文件夹。选择游戏里的对应语言并重启。缺漏的条目会回退到英文。巴西葡语使用 `ptBR.csv`，`pt-BR.csv` 也可读取。
+
+The mod ships translations for all 11 game languages in its `Localization` folder. The nine translations beyond Chinese and English were generated using offline machine translation with terminology edits. English-source templates remain in `Localization/Templates` and the separate translation kit. Edit the quoted values only. Keep keys, placeholders such as `{0}` and `{1:0.#}`, and escaped line breaks (`\n`). Double embedded quotation marks. Save the UTF-8 file in the installed mod's `Localization` folder, such as `Localization/ko.csv`. Restart the game in the corresponding language. Missing entries fall back to English. Brazilian Portuguese accepts both `ptBR.csv` and `pt-BR.csv`.

@@ -1,6 +1,7 @@
-# Artisan Workshop v0.1.28
+# Artisan Workshop v0.1.29
 M|artisan_workshop,1
 W|3844812991,1
+K|tooltip_partial_types,일부 내용물:
 K|diagnostics_title,문제 제보
 K|diagnostics_preview,제보 글에 붙여 넣기 전에 아래 내용을 확인하세요.
 K|diagnostics_copy,진단 보고서 복사
@@ -12,7 +13,7 @@ K|machine_auto_pack,자동 포장
 K|machine_auto_pack_desc,"체크하면 투입 칸에 물품을 넣거나, 완제품 칸에 빈자리가 생기거나, 전원 공급이 재개될 때 자동으로 포장합니다."
 K|machine_panel_input,투입
 K|machine_panel_output,완제품
-K|machine_hardcore_power_desc,전원을 장착하세요. 한 묶음을 포장할 때마다 전력이 2씩 듭니다.
+K|machine_hardcore_power_desc,전력이 2 이상 남은 전원을 장착하세요. 한 묶음을 포장할 때마다 전력 2를 소모합니다.
 K|ui_workshop_craft,작업장 제작
 K|ui_workshop_recipe,작업장 레시피
 K|ui_chem_pack_recipe_name,{0} ({1}개입)
@@ -91,7 +92,7 @@ K|pack.artisan_workshop_energy_drink_pack,에너지 드링크 한 상자
 K|pack.artisan_workshop_toilet_paper_pack_v2,화장지 대용량 팩
 K|pack.artisan_workshop_paper_towel_pack,종이 타월 대용량 팩
 K|pack.artisan_workshop_box_tampon_pack,PAX 탐폰 대용량 팩
-K|pack.artisan_workshop_shampoo_pack,4-in-1 세정제 대용량 병
+K|pack.artisan_workshop_shampoo_pack,4 in 1 세정제 대용량 병
 K|pack.artisan_workshop_toothpaste_pack,치약 세트
 K|pack.artisan_workshop_packet_red_cigarette_pack,헤밍웨이 담배 한 보루
 K|pack.artisan_workshop_lottery_ticket_pack,복권 10장 묶음
@@ -118,7 +119,7 @@ K|pack.artisan_workshop_topical_bandage_item_pack,외용약 도포 붕대 한 �
 K|pack.artisan_workshop_hemostatic_bandage_item_pack,지혈 붕대 전술 케이스
 K|pack.artisan_workshop_tilapia_skin_graft_pack,틸라피아 피부 이식편 한 상자
 K|pack.artisan_workshop_blood_bag_pack,혈액 팩 냉장 상자
-K|pack.artisan_workshop_blue_blood_bag_pack,‘푸른 피’ 보온 상자
+K|pack.artisan_workshop_blue_blood_bag_pack,‘푸른 피’ 온도 조절 상자
 K|pack.artisan_workshop_smelling_salt_pack,스멜링 솔트 병
 K|pack.artisan_workshop_large_alcohol_bottle,소독용 알코올 병 (대형)
 K|pack.artisan_workshop_common_electronic_pack,일반 전자 부품 케이스
@@ -148,12 +149,14 @@ K|pack.artisan_workshop_hydroreed_filter_grid_pack,하이드로리드 필터 묶
 K|pack.artisan_workshop_dream_cap_grid_pack,밀 캡 한 바구니
 K|pack.artisan_workshop_dream_cap_chem_grid_pack,드림 캡 병
 K|pack.artisan_workshop_nightmare_cap_pack,나이트메어 캡 병
+K|settings_packing_premium_label,포장 상품 카운터 판매가 가산
+K|settings_packing_premium_tip,내용물이 든 작업장 용기형 포장이나 밀봉 포장을 카운터에서 손님에게 팔면 제시 가격이 5% 오릅니다. 변경 사항은 즉시 적용됩니다.
 K|settings_warn_restart,게임 재시작
 K|settings_warn_clear_drugs,(기존 저장에서 이 기능을 끄기 전에 관련 물품과 액체를 정리하세요.)
 K|settings_warn_remove_filters,(기존 저장에서 이 기능을 끄기 전에 물통과 물탱크에 장착한 정수 필터를 빼세요.)
-K|settings_warn_empty_machines,"이 기능을 켜거나 끄기 전에 모든 포장기의 투입 칸, 완제품 칸, 배터리 슬롯, 설명서 슬롯을 비우고 저장하세요."
-K|settings_pure_grade_label,약품 최고 순도 등급
-K|settings_pure_grade_tip,"순도 100%인 약품은 ‘최고 순도’ 등급을 받을 수 있습니다. 감정가가 250% 오르고 사치품으로 분류됩니다. 메인 메뉴에서 바꾸면 저장을 불러올 때 적용되고, 플레이 중 변경하면 {0}이 필요합니다."
+K|settings_warn_empty_machines,"이 기능을 켜거나 끄기 전에 모든 포장기의 투입 칸, 완제품 칸, 에너지 셀 슬롯, 설명서 슬롯을 비우고 저장하세요."
+K|settings_pure_grade_label,최고 순도 등급
+K|settings_pure_grade_tip,"순도 100%인 약품이나 추출 커피는 ‘최고 순도’ 등급을 받을 수 있습니다. 감정가가 250% 오르고 사치품으로 분류됩니다. 메인 메뉴에서 바꾸면 저장을 불러올 때 적용되고, 플레이 중 변경하면 {0}이 필요합니다."
 K|settings_drug_recipes_label,자이아나이드 알약 및 피임약 제작
 K|settings_drug_recipes_tip,"슬래그 회수 칩, 황색 결정 슬래그, 효모 블렌더 가공 및 스캔, 두 종류의 화학 반응과 제조법 메모를 활성화합니다. {0} 메인 메뉴에서 바꾸면 저장을 불러올 때 적용되고, 플레이 중 변경하면 {1}이 필요합니다."
 K|settings_filter_containers_label,물통·물탱크 다단 여과
@@ -162,6 +165,8 @@ K|settings_ras_tank_label,RAS 물탱크 용량 확장
 K|settings_ras_tank_tip,"고철이나 금속 주괴로 RAS 물탱크를 최대 50 L까지 늘릴 수 있습니다. 이미 확장한 물탱크는 용량이 그대로 유지됩니다. 메인 메뉴에서 바꾸면 저장을 불러올 때 적용되고, 플레이 중 변경하면 {0}이 필요합니다."
 K|settings_double_click_label,새 포장 더블클릭으로 개봉
 K|settings_double_click_tip,켜면 새로 만든 포장을 더블클릭할 때 내용물 창을 여는 대신 안에 든 물품을 한꺼번에 꺼냅니다. 기존 포장의 개봉 방식은 바뀌지 않습니다. 즉시 적용됩니다.
+K|settings_whole_pack_heat_label,좀도둑 포장 전체 가격으로 수배도 판정
+K|settings_whole_pack_heat_tip,좀도둑이 새로 내놓는 포장은 할인 전 전체 기본가를 기준으로 본편의 수배도 등급을 한 번 판정해 내용물 모두에 적용합니다. 끄면 각 물품의 기본가로 판정합니다.
 K|settings_sealed_packs_label,새 포장 밀봉
 K|settings_sealed_packs_tip,"켜면 포장기와 화학 완성기에서 새로 만들거나 방문객이 새로 내놓는 작업장 용기형 포장이 내부 인벤토리와 내용물 창이 없는 밀봉 물품 하나로 저장됩니다. 사용하면 낱개 물품을 한꺼번에 꺼내고 겉포장은 사라집니다. 대량 제작, 저장 불러오기, 마우스를 올릴 때의 끊김을 줄입니다. 기존 용기형 포장에는 적용되지 않으며, ‘새 포장 더블클릭으로 개봉’과는 별개입니다. 즉시 적용됩니다."
 K|settings_discard_empty_label,빈 포장 버리기

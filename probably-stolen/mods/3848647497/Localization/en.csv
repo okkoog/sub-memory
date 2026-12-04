@@ -187,7 +187,7 @@ oden_stew_separate,"Cook the chicken and mushrooms separately from this batch."
 oden_above_capacity,"The broth would overflow. Use a larger bottle."
 oden_change_broth,"This batch cannot use this broth. Try a bottle of clean water."
 oden_recipe_failed,"This batch cannot be prepared. Try clean water or cook the ingredients separately."
-oden_take_failed,"Could not draw broth. Reinsert the bottle and try again."
+oden_take_failed,"Could not draw broth. Reinsert the bottle and try again. You can copy diagnostics in Assist Settings."
 oden_invalid_broth,Check ingredients and broth capacity
 oden_low_broth,Not enough broth: this batch needs {0} mL
 oden_too_many,The pot holds up to {0} portions.
@@ -323,6 +323,7 @@ market_vendor_name,Dottie
 market_select,{0} | Select (remaining {1})
 market_selected,Selected. You have not paid yet.
 market_counter_full,The goods counter is full. Collect your purchased items first.
+market_leave_goods,"No room for {0}. Choose Leave again to give up these items without a refund."
 market_return_no_room,"Your shop counter and storage need more space. Your goods are still here. Pack them or make room before leaving."
 market_native_hint,Drag to the front counter for a price.
 market_equipment_hint,Suggested buying order\n1. Hand mortar\n2. Tabletop electric oven\n3. Sausage maker
@@ -853,8 +854,8 @@ farm092_feed_task_items,1 [red_beer] + 2 eggs
 farm092_feed_task_faction,Adoption farm
 farm092_feed_task_repeatable,Repeatable
 farm092_feed_task_phone_choice,How do I send feed?
-farm092_feed_task_phone_desc,Submit [red_beer] and eggs through the computer request list in the upper right.
-farm092_feed_task_phone_reply,The order's on your shop computer. One [red_beer] and two eggs make a batch. Send it when ready.
+farm092_feed_task_phone_desc,Submit [red_beer] and eggs through Marketplace Requests at the top right of the shop. This computer is unlocked through Wild.
+farm092_feed_task_phone_reply,"The order's on your shop's Marketplace Requests, on the computer unlocked through Wild. One [red_beer] and two eggs make a batch. Send it when ready."
 sushi_platter_name,Sushi platter
 sashimi_platter_name,Sashimi platter
 platter_desc,Each piece can be lifted from the plate. Take enough pieces away and it becomes a serving plate again.
@@ -1107,7 +1108,7 @@ aquatic_gene_2,Maximum health
 aquatic_gene_3,Fertility
 aquatic_lineage_readout,Dam #{0}: {1}/4 premium-feed nights\nSire #{2}: {3}/4 premium-feed nights\nThis animal: {4}/4 nights\nEligible for premium quality: {5}
 octopus_fertile_egg_name,Fertilized octopus egg
-octopus_fertile_egg_desc,"Place in the livestock grid of a recirculating system. A pressure tank cannot hatch it. Leave room for two or three babies from a purchased egg, including a male and a female. A home-bred egg hatches one."
+octopus_fertile_egg_desc,"Place in the livestock grid of a recirculating system. A pressure tank cannot hatch it. At 0 days, a purchased egg waits until at least two babies fit, counting its own cell. The clutch includes both sexes and can hatch a third if there is room. A home-bred egg hatches one."
 octopus_baby_name,Juvenile octopus
 premium_octopus_baby_name,Premium juvenile octopus
 octopus_baby_dead_name,Dead juvenile octopus
@@ -1736,7 +1737,7 @@ handbook_20_1_body,"Each skewer takes 50 g of food and 20 mL of broth. Try meat,
 handbook_20_2_title,Other uses
 handbook_20_2_body,"Boil whole sausages, raw dumplings, eggs or a whole young octopus. A boiled sausage can be grilled later."
 handbook_20_3_title,MSG broth
-handbook_20_3_body,"Add MSG seasoning to a broth bottle, 1 mL at a time. Leave space in the bottle. Food cooked in this broth gains a single 5% value bonus."
+handbook_20_3_body,"Add MSG seasoning to a broth bottle, 1 mL at a time. Leave space in the bottle. Food cooked in this broth gains a single 5% value bonus. Dumplings can't use MSG broth for now; boil them in unseasoned drinking water."
 handbook_21_title,Eggs
 handbook_21_intro,Eggs sold at the Food Shop are for cooking. Fertilised chicken eggs can also be cooked.
 handbook_21_1_title,Whole eggs
@@ -1812,7 +1813,7 @@ handbook_30_intro,The feed room uses one [red_beer] and two eggs a day. Keep it 
 handbook_30_1_title,Check beef quality
 handbook_30_1_body,Call the farm and check beef quality for the current grade and feeding progress. At 8/8 the beef reaches its highest grade.
 handbook_30_2_title,Send a ration
-handbook_30_2_body,Use the task computer at the top right of the shop. Submit one [red_beer] and two eggs together for the farm feed task. You can submit more than one ration.
+handbook_30_2_body,Submit Extra farm feed through Marketplace Requests at the top right of the shop (unlocked through Wild): one [red_beer] and two eggs make one ration. You can submit more than one ration.
 handbook_30_3_title,If it will not submit
 handbook_30_3_body,The beer and both eggs must be yours. Gather a complete ration before submitting.
 handbook_31_title,"Doing business with Rook"
@@ -2084,7 +2085,36 @@ oden_dumpling_water,"Use unseasoned drinking water of standard quality or better
 oden_dumpling_power,"Fit a charged standard or large battery to boil dumplings."
 plate_pack_partial,{0} plates remain. Clear another 2×2 space to unpack more.
 plate_pack_left,Plate pack ({0} left)
-equipment_incomplete_load,Some kitchen equipment could not be loaded. The previous save is protected. Exit and reload a complete save.
+equipment_incomplete_load,Some kitchen equipment could not be loaded. The previous save is protected. Exit and reload a complete save. You can copy diagnostics in Assist Settings.
 merchant_owned_no_room,Your {0} is still inside the merchant's goods and there is no room for it. Dismiss again to leave it behind.
 market_take_home,Your purchases will be sent to the shop counter or storage. Leave now?
 market_finish_drag,Put down the item you are dragging before leaving.
+food_hot,Heated
+food_degrees,Temperature {0} °C
+pot_mode,Change heat setting
+pot_heat_once,Heat once (1 kJ)
+pot_boil,Boil · 100 °C
+pot_medium,Medium-high · 62 °C
+pot_fry,Fry · 170 °C
+pot_owned,Buy this pot to use it.
+pot_heat_empty_tray,Remove the ingredients to heat the liquid on its own.
+pot_need_oil,Use pure cooking oil for frying.
+pot_need_liquid,Insert a bottle of liquid.
+pot_medium_hint,Insert liquid and select Heat once.
+pot_hot_enough,Already at the target temperature.
+pot_heat_done,Heating complete.
+machine_grid_changed,The container slots do not match the actual layout. Action canceled. Your items are safe. You can copy diagnostics in Assist Settings.
+diag_copy,Copy diagnostics
+diag_help,"Click when something breaks, then paste the report to the author.\nIncludes versions, enabled mods and cooking errors. Generated on this device."
+diag_copied,Copied. Paste it to the mod author.
+diag_copied_no_file,Copied the short report. The full report could not be saved.
+diag_saved_only,Copy failed. The full report is in diagnostics.txt in this mod's data folder.
+diag_failed,Could not copy diagnostics.
+market_loss_title,These items will be left behind. You will not receive a refund.
+market_loss_cancel,Go back
+market_loss_confirm,Leave them behind
+compat_features_off,Probably Delicious has disabled incompatible features ({0}). See Copy diagnostics in the guide.
+compat_native_cooking_unavailable,Possible conflict or bug. This feature has been turned off for now. Please use Copy diagnostics and send it to the author.
+equipment_load_warning,"Some things in this save didn't load, so the game can't be saved. Please stop here and use Copy diagnostics in Convenience settings, then send it to the author."
+equipment_save_unavailable_status,Saving unavailable. Unsaved progress will be lost when you quit.
+equipment_save_blocked,This save didn't go through.
