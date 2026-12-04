@@ -1,241 +1,234 @@
 # Compatibility Notes for Other Mods
 
-This document describes the two compatibility interfaces exposed by
-`Pen_mod_QoL_Tweaks`:
+This document lists the interfaces other mods must use or avoid so custom items, tools, machines, and seed slots are recognized correctly.
 
-1. `PEN_MOD_QOL_BOXSELECT_EXCLUDE`: opt an item out of this mod's box-selection batch flow.
-2. `PowerHelper.CanDrawPowerSource` / `PowerHelper.DrawPowerSource`: compatibility points used by automatic battery replacement.
+Do not reference this mod's assembly from another mod. Use tags, panel roles, or the public vanilla methods below.
+
+| Interface | Purpose |
+|---|---|
+| `PEN_MOD_QOL_BOXSELECT_EXCLUDE` | Exclude an item from box-selection batching |
+| `PowerHelper.CanDrawPowerSource` / `DrawPowerSource` | Automatic battery replacement |
+| `WINE_YEAST_REUSABLE_TAG` | Identify a custom yeast bioreactor |
+| `WINE_INGREDIENT_TAG` / `WINE_YEAST_TAG` | Wine preview ingredient and yeast recognition |
+| `MachineryPanel.role = "seed"` and variants | Identify additional hydroponic seed slots |
 
 ---
 
-## 1. `PEN_MOD_QOL_BOXSELECT_EXCLUDE`
+## 1. Exclude an Item from Box-Selection Batching
 
-### Purpose
-
-If an item has this tag:
+Add this item tag:
 
 ```csharp
 PEN_MOD_QOL_BOXSELECT_EXCLUDE
 ```
 
-this mod will not treat it as a box-selection batch tool and will not take over
-its box-selection behavior.
-
-It only affects this mod's batch handling. It does not change an item's normal
-single-use behavior, `MayTarget`, `CanTarget`, `Target`, or liquid-container
-capabilities.
-
-### Recommended usage
-
-Other mods should not reference this mod's assembly just to call
-`BatchToolCompat`. Use the string tag directly:
-
 ```csharp
 item.EnableTag("PEN_MOD_QOL_BOXSELECT_EXCLUDE", false);
 ```
 
-This creates no external assembly dependency and requires no reflection lookup
-of this mod's types.
+With the tag, this mod will not treat the item as a box-selection batch tool and will not take over its box-selection behavior.
 
-### When to add it
+This is an item tag, not transient UI state. Ensure it exists when the item is created and when it is rebuilt after loading a save.
 
-Add the tag when the item is created and again when an item is rebuilt after
-loading a save.
+It only affects box-selection batching. It does not change:
 
-Do not mark only transient UI state; this mod reads the item tag.
+- normal single-item use;
+- `MayTarget` / `CanTarget` / `Target`;
+- liquid-container behavior;
+- automatic battery replacement.
 
-### Where it is checked
-
-When deciding whether a tool participates in box-selection batching, this mod
-first checks:
-
-```csharp
-item.IsTag("PEN_MOD_QOL_BOXSELECT_EXCLUDE")
-```
-
-This tag therefore takes priority over the later tool-type checks.
-
-### Suitable cases
-
-Use it for:
-
-- Tools that must not be taken over by this mod's box-selection batch flow;
-- Custom tools whose per-item target logic would break if run in a batch;
-- Items that implement their own box-selection or multi-select flow.
-
-Do not add this tag to ordinary batteries, liquids, or labels. It only affects
-"whether this mod takes over the tool as a batch tool"; it does not prevent
-automatic battery replacement.
-
-### Result
-
-With the tag:
-
-```text
-Box-select the tool
--> this mod does not record it as a batch tool
--> no QoL batch branch runs
--> vanilla behavior remains
-```
+Do not add this tag to ordinary batteries, liquids, or labels.
 
 ---
 
-## 2. `CanDrawPowerSource` / `DrawPowerSource`
+## 2. Automatic Battery Replacement
 
-### 2.1 The two hooks this mod observes
+When another mod's machine or tool consumes power through these public methods, this mod's automatic battery replacement can recognize the power path and replace the battery when needed:
 
 ```csharp
 PowerHelper.CanDrawPowerSource(GameItem gameItem, int amount)
 PowerHelper.DrawPowerSource(GameItem gameItem, int amount)
 ```
 
-- `CanDrawPowerSource`: the check phase;
-- `DrawPowerSource`: the actual power-consumption phase.
+Both methods must be used:
 
-Listening only to `DrawPowerSource` is not enough: some machines, turbines, and
-pre-check paths return immediately when `CanDrawPowerSource` is false and never
-reach Draw.
+- `CanDrawPowerSource` checks whether enough power is available;
+- `DrawPowerSource` actually consumes power.
 
-### 2.2 Behavior of `CanDrawPowerSource`
-
-When all of the following are true:
-
-- `gameItem` is a `power_source_item`;
-- it is in a machine/tool battery slot recognized by this mod;
-- the battery is not pinned;
-- vanilla returns `false`;
-- this mod's previous search did not exhaust candidates;
-
-this mod attempts to find a replacement battery.
-
-When one is found:
+Calling only one of them, or writing directly to:
 
 ```text
-swap with GraphUtils.SwapItemsInPlace
--> the old battery returns to the new battery's previous slot
--> this mod changes __result to the replacement's CanDraw result
-```
-
-Other mods may therefore observe a different `CanDrawPowerSource` result after
-this mod has swapped the battery.
-
-When none is found:
-
-```text
-mark this battery + slot as exhausted
--> leave the result false
--> do not repeat a full-inventory search on later CanDraw calls
-```
-
-This cache only records "search exhausted". It never overwrites a real false
-with an old true.
-
-### 2.3 Behavior of `DrawPowerSource`
-
-#### Battery has enough power
-
-Vanilla logic runs normally; this mod does not change the result.
-
-#### Battery is low
-
-This mod tries a replacement and then:
-
-```csharp
-__result = PowerHelper.DrawPowerSource(replacement, amount);
-```
-
-It returns `false` to skip the original battery's vanilla draw.
-
-Other Harmony patches may therefore observe:
-
-```text
-outer DrawPowerSource(old) -> skipped
-inner DrawPowerSource(new) -> actually runs
-```
-
-There may be **two DrawPowerSource calls in one machine cycle**. Patches in
-other mods must allow this reentrancy and must not assume one Draw per cycle.
-
-#### Draw after a CanDraw replacement
-
-If `CanDrawPowerSource` already swapped the battery earlier in the same frame,
-a later `DrawPowerSource` for the old battery may be redirected to the new one.
-
-If another mod caches the old `GameItem` reference, it should re-read
-`parentInventory` / `childItem` instead of continuing to use a battery that has
-left the slot.
-
-### 2.4 Battery-slot recognition
-
-This mod recognizes:
-
-```csharp
-battery.parentInventory as GameSlotInventory
-```
-
-and requires:
-
-```csharp
-slot.childItem == battery
-```
-
-For the machine side it first matches:
-
-```csharp
-MachineHelper.GetBatterySlot(host) == slot
-```
-
-Custom machines may fall back to:
-
-```csharp
-host.contentWindow != null
-```
-
-If these conditions are not met, this mod will not replace the battery even
-when `CanDrawPowerSource` / `DrawPowerSource` returns false.
-
-An empty battery slot does not trigger replacement. This mod does not install a
-battery into an empty slot.
-
-### 2.5 Pinned-battery protection
-
-This mod skips:
-
-```csharp
-ItemPinHelper.IsPinned(item)
-```
-
-This includes:
-
-- A pinned battery already in a machine/tool: it is not removed;
-- A pinned candidate in storage: it is not taken as a replacement.
-
-Other mods that want to protect a battery can use the vanilla pin mechanism.
-
-### 2.6 Preferred calls for other mods
-
-Prefer:
-
-```csharp
-PowerHelper.CanDrawPowerSource(battery, amount)
-PowerHelper.DrawPowerSource(battery, amount)
-```
-
-or the vanilla wrappers:
-
-```csharp
-MachineHelper.CanPower(machine, batterySlot)
-MachineHelper.TryDrawCyclePower(machine, batterySlot)
-```
-
-Do not bypass these interfaces by writing directly to:
-
-```csharp
 power_source_item_energy
 ```
 
-Writing the energy tag directly:
+is not recognized as a replaceable power path.
 
-- Does not trigger low-power battery replacement;
-- Does not refresh the "search exhausted" state;
-- Leaves this mod and other logic that depends on vanilla power events with stale state.
+After a replacement, the old battery may leave its slot and later draw calls may be redirected to the new battery. Do not cache the old `GameItem` long-term. Re-read `parentInventory` / `childItem`, and allow multiple Draw calls within one cycle.
+
+Do not bypass these interfaces by writing the energy tag directly; that will not trigger low-power replacement.
+
+---
+
+## 3. Yeast Bioreactor
+
+This mod identifies bioreactors only by:
+
+```text
+WINE_YEAST_REUSABLE_TAG
+```
+
+A fixed identifier is no longer required.
+
+For a custom bioreactor, keep:
+
+```text
+WINE_YEAST_TAG
+WINE_YEAST_REUSABLE_TAG
+WINE_YEAST_POWER_INT
+```
+
+and continue to call:
+
+```csharp
+WineHelper.InitInfiniteYeast(item, power);
+```
+
+This mod uses the tag for:
+
+- equipment behavior attachment;
+- save-load repair;
+- wine-bottle targeting;
+- box-selection batching;
+- wine preview.
+
+---
+
+## 4. Wine Ingredient/Yeast Preview
+
+Ingredient recognition:
+
+```text
+WINE_INGREDIENT_TAG
+```
+
+Yeast recognition:
+
+```text
+WINE_YEAST_TAG
+or WINE_YEAST_POWER_INT
+```
+
+The target bottle must have:
+
+```text
+WINE_CONTAINER_TAG
+WINE_CONTAINER_STATE == 0
+```
+
+The preview appends tooltip text only when dragging onto a wine bottle:
+
+```text
+RichTextGenerator.InsertItemInOtherItem
+RichTextGenerator.UseItemOnOtherItem
+```
+
+It is controlled by:
+
+```text
+wine_preview
+```
+
+### Score Sources
+
+| Source | Use |
+|---|---|
+| Bottle `WINE_SCORE_INT` | Base score |
+| Ingredient `BERRY_CONDITION_INT` | Quality score of each `WINE_INGREDIENT_TAG` ingredient |
+| Number of ingredients already in the bottle | Bonus when reaching two ingredients |
+| `WINE_YEAST_TAG` / `WINE_YEAST_ILLEGAL_TAG` | Yeast and illegal-yeast bonuses |
+| `WineHelper.GetWaterQualityScore(bottle)` | Water-quality score |
+| Bioreactor preview | Bonus for yeast supplied by a bioreactor when no yeast is present |
+
+When previewing a newly added ingredient, this mod also reads that ingredient's:
+
+```text
+BERRY_CONDITION_INT
+```
+
+Negative condition values are corrected using vanilla rules.
+
+The preview only uses these values to build tooltip text. It does not write or modify those tags, and does not change vanilla fermentation checks, ingredient/yeast consumption, bottle state, or water requirements.
+
+---
+
+## 5. Additional Hydroponic Seed Slots
+
+This mod finds seed slots by `MachineryPanel.role`.
+
+### Allowed Role Format
+
+`MachineryPanel.role` must contain a token in one of these forms:
+
+```text
+seed
+seed<digits>
+```
+
+Tokens are separated by `_` or `-`; matching is case-insensitive.
+
+Allowed examples:
+
+```text
+seed
+seed2
+seed_2
+seed_extra
+mod_hydro_seed2
+```
+
+Not allowed:
+
+```text
+seedling
+seeds
+```
+
+`seed` is not a prefix match. Only these are recognized as seed slots:
+
+```text
+token == seed
+token == seed + only digits
+```
+
+### Replant Source and Targets
+
+Source:
+
+```text
+role == "output"
+```
+
+Targets:
+
+```text
+all empty seed-type slots
+```
+
+Rules:
+
+- at most one seed per empty slot;
+- occupied slots are not overwritten;
+- the same seed is not moved into multiple slots in a row;
+- perennial crops keep their original seed;
+- if no role matches, fall back to vanilla `GetInputSlot` / `GetOutputSlot`.
+
+### Adding a Seed Slot
+
+```csharp
+MachineryPanel panel = new MachineryPanel(
+    label,
+    new GameSlotInventory(),
+    "seed2");
+```
+
+After the panel is added to a `MachineryPanelRow`, this mod recognizes it by role.

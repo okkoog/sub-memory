@@ -78,8 +78,8 @@ settings_multi_select_toggle,框选增删物品
 settings_multi_select_toggle_tip,按住修饰键点击物品可加入或取消框选；关闭后不显示对应快捷键
 settings_labeler_memory,标签机记忆 / 右键快速套用
 settings_labeler_memory_tip,记录标签机修改的标签，并允许右键快速套用；关闭后不再记录和显示记忆
-settings_blue_labeler_memory,蓝色标签机记忆 / 预填名称
-settings_blue_labeler_memory_tip,记住蓝色标签机上次确认的名称；再次打开同名物品时预填，右键同类物品可直接套用
+settings_blue_labeler_memory,蓝色标签机记忆 / 右键预填
+settings_blue_labeler_memory_tip,记住蓝色标签机上次确认的名称，并在悬停蓝色标签机时显示；右键任意物品自动打开面板并预填该名称
 settings_section_trash,垃圾桶与柜台
 settings_trash_auto_pickup,白天自动拾取垃圾桶物品
 settings_trash_auto_pickup_tip,白天把垃圾桶里非报纸、非单据的物品移回后柜台
@@ -89,7 +89,7 @@ settings_black_market_only_tip,开启时垃圾桶自动拾取只处理黑市兑�
 settings_section_farming,种植与养殖
 settings_hydroponic_auto_replant,水培自动补种
 settings_hydroponic_auto_replant_tip,水培作物收获后，如果种子输入槽为空，自动把输出区位置最前的种子放回输入槽
-settings_section_quick_actions,交易与快捷操作
+settings_section_quick_actions,快捷操作优化
 settings_quick_buy_space,快速购买
 settings_quick_buy_space_tip,按设置的快捷购买键购买柜台上客户出售、玩家已放在内柜台的全部物品；仍需先把物品放到柜台。对话等待时优先推进对话
 settings_quick_sell_space,快速出售
@@ -126,9 +126,9 @@ save_cleanup_notice,【Pen 的便利性优化】读档安全修复：发现并�
 save_cleanup_confirm,知道了
 save_cleanup_notice_both,【Pen 的便利性优化】读档安全修复：清理了 {0} 个失效引用，并从已卸载模组（{2}）中救出 {1} 件物品，放入实际打开的垃圾桶。
 save_rescue_notice,已拯救存档卸载模组{1}容器中的 {0} 件物品，追回物品放置在垃圾桶，请尽快拾取。
-save_rescue_destinations,去向：垃圾桶 {0} 件，内柜台 {1} 件，失败 {2} 件；排除文档 {3} 件。
-settings_save_rescue_exclude_documents,读档救援排除文档类物品
-settings_save_rescue_exclude_documents_tip,开启后从已卸载模组容器救出物品时，跳过带 DOCUMENT 标签或类型的纸条、说明书、单据等
+save_rescue_destinations,去向：垃圾桶 {0} 件，内柜台 {1} 件，失败 {2} 件；排除机器说明书 {3} 件。
+settings_save_rescue_exclude_documents,读档救援排除机器说明书
+settings_save_rescue_exclude_documents_tip,开启后从已卸载模组容器救出物品时，跳过机器说明书；普通纸条、小票和其他文档仍会正常救援
 settings_barter_pager,显示多页交易/库存翻页按钮
 settings_barter_pager_tip,在 Barter 多报价组或官方库存多页时，于柜台窗口两侧显示翻页按钮
 settings_filter_auto_replace,滤芯耐久耗尽自动更换
@@ -138,8 +138,38 @@ settings_filter_reapply_on_replace_tip,任何来源更换滤芯后（自动、�
 settings_filter_empty_container_target,空滤芯容器点击液体容器过滤
 settings_filter_empty_container_target_tip,装备空的滤芯容器点击另一个液体容器时，消耗该空容器内滤芯耐久，原地过滤目标液体，不转移液体
 settings_section_filters,滤芯与水处理
-settings_section_save,存档与救援
+settings_section_save,存档保护相关
 settings_quick_unload,快捷卸载
 settings_quick_unload_tip,按设置的快捷键卸载鼠标悬浮物品的全部内容；无内容窗口、锁定或禁用卸载的物品跳过
 keybind_quick_unload,快捷卸载
 keybind_quick_unload_tip,卸载鼠标悬浮物品的全部内容；无内容窗口、锁定或禁用卸载的物品跳过
+save_rescue_pending_title,救援物品未处理
+save_rescue_pending_body,临时容器中还有 {0} 件救援物品未放入垃圾桶。开始过夜后将清除这些物品。
+save_rescue_pending_ok,知道了
+
+save_rescue_buffered,临时容器 {0} 件，等待垃圾桶空位
+
+settings_wine_preview,酿酒品质预览
+settings_wine_preview_tip,悬停酒瓶、酿酒原料或酵母时显示预计品质；与酵母生物反应器批量功能独立
+
+
+load_guard_notice_body,{3}本次读档检测到外部 Mod 补丁异常，已临时禁用并重试成功。异常来源：{0}。{1}为恢复读档同时临时禁用的其它 LoadGame 补丁：{2}。这些补丁未被判定为故障，仅用于安全重试。
+load_guard_notice_confirm,知道了
+load_guard_notice_warning,为保证游戏正常运行，建议卸载异常来源后重新读取存档，否则可能对存档造成不可逆影响
+load_guard_notice_unknown,未能定位具体异常来源
+load_guard_notice_none,无
+load_guard_notice_source,【Pen 的便利性优化】弹窗来源：读档保护。
+load_guard_notice_intro,本次读档检测到外部 Mod 补丁异常，已临时禁用并重试成功。
+load_guard_notice_suspect,异常来源：{0}。
+load_guard_notice_other,为恢复读档同时临时禁用的其它 LoadGame 补丁：{0}。
+load_guard_notice_other_note,这些补丁未被判定为故障，仅用于安全重试。
+settings_load_guard,读档保护
+settings_load_guard_tip,检测到外部 Mod 在 PlayerStore.LoadGame 抛异常时记录来源；优先只禁用异常来源补丁并重试，必要时再安全重试并阻止空仓库覆盖保存
+settings_save_rescue,物品拯救
+settings_save_rescue_tip,从已卸载或未知 Mod 容器中救出孤立物品；关闭后不记录也不搬运这些物品
+load_guard_notice_session_intro,读档保护仍处于安全模式：本次读档未重新启用此前禁用的 LoadGame 补丁。
+load_guard_notice_session_sources,此前禁用来源：{0}。
+settings_section_batch,批量化操作
+settings_section_automation,自动化处理
+settings_section_display,界面显示优化
+settings_section_interface,界面操作优化

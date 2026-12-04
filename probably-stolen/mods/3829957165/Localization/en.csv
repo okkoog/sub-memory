@@ -78,8 +78,8 @@ settings_multi_select_toggle,Box-select add/remove item
 settings_multi_select_toggle_tip,Hold the modifier and click an item to add or remove it from the box selection; disabling also hides the keybind
 settings_labeler_memory,Labeler memory / right-click apply
 settings_labeler_memory_tip,Remember labels changed with the labeler and allow right-click quick apply; disabling clears and hides the memory
-settings_blue_labeler_memory,Blue labeler memory / prefill name
-settings_blue_labeler_memory_tip,Remember the last name confirmed in the blue labeler; prefill it for the same item type and allow right-click quick apply
+settings_blue_labeler_memory,Blue labeler memory / right-click prefill
+settings_blue_labeler_memory_tip,Remember the last confirmed blue labeler name and show it when hovering the blue labeler; right-click any item to open the panel with that name prefilled.
 settings_section_trash,Trash & Counters
 settings_trash_auto_pickup,Move trash items to the counter
 settings_trash_auto_pickup_tip,During the day move non-newspaper non-document trash items to the back counter
@@ -89,7 +89,7 @@ settings_black_market_only_tip,When enabled trash pickup only handles black-mark
 settings_section_farming,Farming & Ranching
 settings_hydroponic_auto_replant,Automatic hydroponic replant
 settings_hydroponic_auto_replant_tip,After a hydroponic harvest, if the seed input slot is empty, move the frontmost seed by position from the output area back into the input slot
-settings_section_quick_actions,Trading & Quick Actions
+settings_section_quick_actions,Quick Actions
 settings_quick_buy_space,Quick buy
 settings_quick_buy_space_tip,Buy all items the customer is selling that the player has placed on the inner counter with the configured quick buy key; items still have to be placed on the counter first. Dialogue advance still takes priority while waiting
 settings_quick_sell_space,Quick sell
@@ -126,9 +126,9 @@ save_cleanup_notice,[Pen QoL] Save safety repair: removed {0} dangling item chil
 save_cleanup_confirm,OK
 save_cleanup_notice_both,[Pen QoL] Save safety repair: cleaned {0} dangling reference(s) and rescued {1} item(s) from an uninstalled mod ({2}) into the actual open trashcan.
 save_rescue_notice,Rescued {0} item(s) from the uninstalled mod ({1}) container. Please pick them up from the trashcan soon.
-save_rescue_destinations,Destinations: trashcan {0}, inner counter {1}, failed {2}; documents excluded {3}.
-settings_save_rescue_exclude_documents,Exclude documents from save rescue
-settings_save_rescue_exclude_documents_tip,When rescuing items from an uninstalled mod container, skip items tagged or typed as DOCUMENT, such as notes, manuals and slips.
+save_rescue_destinations,Destinations: trashcan {0}, inner counter {1}, failed {2}; machine manuals excluded {3}.
+settings_save_rescue_exclude_documents,Exclude machine manuals from save rescue
+settings_save_rescue_exclude_documents_tip,When rescuing items from an uninstalled mod container, skip machine manuals; ordinary notes, slips and other documents are still rescued.
 settings_barter_pager,Show multi-page trade/stock arrows
 settings_barter_pager_tip,Show side arrows when a Barter offer has multiple sets or the official stock pager has multiple pages.
 settings_filter_auto_replace,Auto-replace exhausted filters
@@ -138,8 +138,38 @@ settings_filter_reapply_on_replace_tip,After any filter replacement (automatic, 
 settings_filter_empty_container_target,Filter liquid containers with an empty filter container
 settings_filter_empty_container_target_tip,With an empty filter container equipped, click another liquid container to consume the source filter's durability and filter the target's liquid in place without transferring liquid.
 settings_section_filters,Filters & Water Treatment
-settings_section_save,Save Rescue
+settings_section_save,Save Protection
 settings_quick_unload,Quick unload
 settings_quick_unload_tip,Unload all contents of the hovered item with the configured key; items without a content window, locked items, and unload-disabled items are skipped
 keybind_quick_unload,Quick unload
 keybind_quick_unload_tip,Unload all contents of the hovered item; items without a content window, locked items, and unload-disabled items are skipped
+save_rescue_pending_title,Unprocessed rescue items
+save_rescue_pending_body,{0} rescue item(s) are still in the temporary buffer and were not placed in the trashcan. They will be cleared after sleeping.
+save_rescue_pending_ok,Got it
+
+save_rescue_buffered,{0} item(s) in the temporary buffer waiting for trashcan space
+
+settings_wine_preview,Wine quality preview
+settings_wine_preview_tip,Show projected wine quality when hovering a wine bottle, winemaking ingredient or yeast; independent of yeast bioreactor batch mode
+
+
+"load_guard_notice_body","{3}This load was recovered by temporarily disabling the mod patch(es) that threw. Suspected source: {0}. {1} Other LoadGame patches disabled for the safe retry: {2}. They were not identified as faulty."
+load_guard_notice_confirm,OK
+"load_guard_notice_warning","To keep the game stable, uninstall the suspected source and reload the save. Otherwise the save may be irreversibly damaged."
+load_guard_notice_unknown,source not identified
+load_guard_notice_none,none
+"load_guard_notice_source","[Pen QoL] Dialog source: Load protection."
+load_guard_notice_intro,This load detected a failing external Mod patch and recovered after temporarily disabling it.
+load_guard_notice_suspect,Suspected source: {0}.
+load_guard_notice_other,Other LoadGame patches disabled for the safe retry: {0}.
+load_guard_notice_other_note,They were not identified as faulty and are disabled only for this retry.
+settings_load_guard,Load protection
+"settings_load_guard_tip","When an external Mod throws in PlayerStore.LoadGame, record the source and retry after disabling only the suspected patch. Falls back to safe mode and blocks overwriting a failed load."
+settings_save_rescue,Rescue orphaned items
+"settings_save_rescue_tip","Rescue orphaned items from uninstalled or unknown mod containers. When disabled, they are not recorded or moved."
+load_guard_notice_session_intro,Load protection is still in safe mode: LoadGame patches disabled earlier were not re-enabled for this load.
+load_guard_notice_session_sources,Previously disabled sources: {0}.
+settings_section_batch,Batch Operations
+settings_section_automation,Automation
+settings_section_display,UI Display
+settings_section_interface,UI Interaction

@@ -165,9 +165,11 @@ cfg_gameplay,玩法
 cfg_scav_percent,拾荒遇蛇概率
 cfg_scav_percent_help,携带捕蛇夹时，每次真实有效拾荒的基础遇蛇百分比；效率模块影响实际值，另有互斥的安全蛋掷点（见下方可配）。未携带不触发本模组蛇事件。
 cfg_scav_egg,拾荒安全蛋概率
-cfg_scav_egg_help,携带捕蛇夹时，每次真实有效拾荒产出安全受精蛋（而非遇蛇）的百分比；与遇蛇掷点互斥。下限1%保证能捡到蛋；调高可更频繁体验捡蛋。
-cfg_mutation_mult,变异概率倍率
-cfg_mutation_mult_help,眼镜蛇→王蛇每增长一档变异概率的倍率。×1保持基础值（约每100g档0.1%）；×10约提高十倍。下限×1保证变异可达。
+cfg_scav_egg_help,携带捕蛇夹时，每次真实有效拾荒产出安全受精蛋（而非遇蛇）的百分比；与遇蛇掷点互斥。0–100%，默认1%；设为0则不再捡到蛋。
+cfg_scav_king_egg,拾荒王蛇蛋概率
+cfg_scav_king_egg_help,已经捡到安全蛋时，这枚蛋是王蛇蛋的百分比。默认1%；100%时每次捡到的蛋都是王蛇蛋。不改变遇蛇/捡蛋的总概率。
+cfg_king_egg_mult,王蛇蛋概率倍率
+cfg_king_egg_mult_help,在父母/蛇球加成之后，对每枚王蛇蛋概率再乘算。×1 保持基础 1%–2%；×50 为 50%–100%；×100 固定 100%（最低基础也满）。只影响王蛇蛋，不影响眼镜蛇吃食。
 cfg_pure_color,纯色变异概率
 cfg_pure_color_help,新刷眼镜蛇/王蛇始祖携带纯色变异的百分比（七色均匀）。颜色会遗传给蛋与子代，并按稀有度加价；不含鉴定/伪造机制。下限1%；调高可更常见到变色。
 pure_color_morph,纯色变异：{0}
@@ -427,6 +429,7 @@ panel_gene_used,王八蛋强化：已强化（不记录具体基因）
 panel_gestation,孕期还需{0}夜 · 本窝待交付{1}枚
 panel_gestation_hungry,孕期饥饿：本窝已损健康 {1}%（{0}/3 夜）
 panel_growth,成长 {0}/{1} 生理日 · 距成年还差{2}生理日
+panel_growth_estimate,按当前平均进度约还需 {0} 夜；喂食和消化会改变这个估计
 panel_low_health,生命未满，仍可维生进食。
 panel_mating,交配第{0}天 · {1}条参与
 panel_mating_active,交配中
@@ -658,8 +661,9 @@ venom_tip_wine,酒容器固定价值
 venom_tip_wine_mid, / 来源溢价 
 venom_tip_wine_tail,（相加）；来源耗尽后回到固定价值。
 weapon_prefix,饿疯了的
-egg_guard_enclosed,成年蛇护蛋中。挑战成功率 {0}%，失败即死，成功吃蛋并登阶。普通笼每夜一次；蛇与蛋可分别拖动。
-egg_guard_pending,成年蛇护蛋中，暂未围拢。挑战成功率 {0}%，失败即死，成功吃蛋并登阶。普通笼每夜一次。
+egg_guard_enclosed,成年蛇护蛋中。偷蛋鼠成功率 {0}%，失败即死，成功吃蛋并登阶。普通笼每夜一次；蛇与蛋可分别拖动。
+egg_guard_pending,成年蛇护蛋中，暂未围拢。偷蛋鼠成功率 {0}%，失败即死，成功吃蛋并登阶。普通笼每夜一次。
+egg_guard_cumulative,剩余 {0} 夜至少发生一次偷蛋事件约 {1}%（按偷蛋鼠成功率估算）
 egg_thief_rat_name,偷蛋鼠
 egg_thief_rat_tooltip,偷蛋鼠：一次增加{0}克体重，基础售价增加{1}。
 egg_challenger_rat_name,挑战者·吞蛋鼠
@@ -1024,8 +1028,8 @@ wine_snake_bone_reject_space,空瓶无处放置。请先腾出一个自有库存
 mech_condition_bone_wine_t3,蛇骨酒 T3
 mech_condition_bone_wine_low,劣质蛇骨酒
 item_feature_category_bone_wine_quality,蛇骨酒品质
-cfg_guard_challenge_success,护蛋挑战成功率（%）
-cfg_guard_challenge_success_help,老鼠挑战护蛋蛇的单次成功率，默认5%。成功后吃蛋并登阶，失败会死亡；0%必败，100%必成。修改即时生效，挑战资格和每夜次数不变。
+cfg_guard_challenge_success,偷蛋鼠成功率（%）
+cfg_guard_challenge_success_help,这是偷蛋鼠单次挑战护蛋蛇的成功率，不是护蛋成功率；默认5%。成功后吃蛋并登阶，失败会死亡；0%必败，100%必成。修改即时生效，挑战资格和每夜次数不变。
 night_rat_challenge_single,偷蛋挑战成功！
 night_rat_challenge_count,今晚有 {0} 只老鼠躲过了护蛋蛇。
 night_rat_counterbite_count,{0} 条蛇捕食时遭到老鼠反咬。

@@ -1,3 +1,10 @@
+# Snake Ranch 0.8.1 — 偷蛋/成长信息、概率设置与贴图修复 / Clearer theft and growth info, probability settings and sprite fix
+
+- 护蛋设置与提示改为“偷蛋鼠成功率”，明确这是老鼠单次挑战的成功率，不是护蛋成功率；蛋的提示新增“剩余孵化期至少一次偷蛋事件”的累计概率，默认 5% 在剩余 8 夜约 34%。 / The egg-guard setting and tooltip now say “egg-thief rat success rate”, making clear it is the rat's per-attempt chance, not the guard's success rate. Egg tooltips add the cumulative chance of at least one theft over the remaining hatch nights: 5% over 8 nights is about 34%.
+- 未成年蛇的成长提示新增“按当前平均进度约还需多少夜”，并保留“生理日”作为成长进度单位；喂食和消化仍会改变实际速度。 / Juvenile growth tooltips add a rough “nights remaining at the current average pace” estimate while keeping physiological days as the progress unit; feeding and digestion still change the real pace.
+- 概率设置：拾荒遇蛇、拾荒安全蛋、拾荒王蛇蛋（捡到蛋后的条件概率）、交配王蛇蛋倍率、纯色变异等滑条旁实时显示当前数值。王蛇只有两条来源：拾荒直接捡到王蛇蛋；普通眼镜蛇交配时逐枚受精蛋概率变异。吃食变异不再产生王蛇。 / Probability settings now show live numeric values beside the sliders for scavenger encounters, scavenged safe eggs, scavenged king eggs (conditional on finding an egg), the mating king-egg multiplier, and pure-color morphs. King cobras have only two sources: a king egg found while scavenging, or a per-egg mutation during a common-cobra mating. Feeding no longer produces king cobras.
+- 动态贴图兜底：读档后 `useSpriteFromMod` 尚未恢复时，渲染器会优先从本模组的 `Sprites` 解析；鼠阶段、骨酒三档、交配图不再因为原生图集查不到而显示问号。死鼠仍走原版尸体图。 / Dynamic sprite fallback: before `useSpriteFromMod` is restored after a load, the renderer now resolves our own `Sprites` first. Rat stages, all three bone-wine tiers, and mating images no longer show the dummy question mark; dead rats still use the native corpse sprite.
+
 # Snake Ranch 0.8.0 — Auto Rat 兼容提示 / Auto Rat overlap notice
 
 - 已知重叠检测现在识别 Auto Rat Ranch 的实际 ID `deep_space.auto_rat_ranch`，并与 `ratlin` 共用标签去重；两个都装时只提示一次。仍然只提示，不自动禁用对方。 / Known-overlap detection now recognizes Auto Rat Ranch's actual ID `deep_space.auto_rat_ranch`, shares and deduplicates the label with `ratlin`, and warns once when both are installed. It still only warns and never disables the other mod.

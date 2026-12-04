@@ -165,9 +165,11 @@ cfg_gameplay,Gameplay
 cfg_scav_percent,Scavenging snake encounter chance
 cfg_scav_percent_help,Base snake-encounter percentage per valid scavenge while carrying a Snake Catching Kit. Efficiency changes the actual rate; a separate mutually exclusive safe-egg roll (configurable below) remains. No kit means no mod snake events.
 cfg_scav_egg,Scavenging safe-egg chance
-cfg_scav_egg_help,Percentage per valid scavenge (while carrying a Snake Catching Kit) that yields a safe fertile egg instead of a snake encounter; mutually exclusive with the snake-encounter roll. Minimum 1% so eggs stay reachable; raise it to hunt eggs more often.
-cfg_mutation_mult,Mutation chance multiplier
-cfg_mutation_mult_help,Multiplies the per-growth-step cobra-to-king mutation chance. x1 keeps the base rate (about 0.1% per 100g step); x10 makes mutation roughly ten times more likely. Minimum x1 so mutation stays reachable.
+cfg_scav_egg_help,Percentage per valid scavenge (while carrying a Snake Catching Kit) that yields a safe fertile egg instead of a snake encounter; mutually exclusive with the snake-encounter roll. 0–100%, default 1%; 0% disables scavenged eggs.
+cfg_scav_king_egg,Scavenged king-egg chance
+cfg_scav_king_egg_help,Conditional on already finding a safe egg: the percentage that it is a king egg. Default 1%; 100% makes every scavenged egg a king egg. Does not change the snake/egg event rate.
+cfg_king_egg_mult,King-egg chance multiplier
+cfg_king_egg_mult_help,Multiplies each king-egg chance after the parent/group bonus. x1 keeps the shipped 1%-2% band; x50 gives 50%-100%; x100 is always 100% even at the 1% base. Only affects king eggs, not cobra feeding.
 cfg_pure_color,Pure-color morph chance
 cfg_pure_color_help,Percentage of newly spawned cobra/king founders carrying a solid pure-color morph (uniform across the seven colours). Colour passes to eggs and offspring and adds a rarity price premium; no inspection or forgery mechanics. Minimum 1%; raise it to see morphs more often.
 pure_color_morph,Pure-color morph: {0}
@@ -427,6 +429,7 @@ panel_gene_used,Bastard egg upgrade: enhanced (specific gene not recorded)
 panel_gestation,Gestation: {0} nights left; {1} eggs still to deliver
 panel_gestation_hungry,Gestation hunger: {1}% max health lost this clutch ({0}/3 nights)
 panel_growth,Growth {0}/{1} physiological days; {2} to adulthood
+panel_growth_estimate,At the current average pace about {0} more nights; feeding and digestion can change this
 panel_low_health,Health is below full; maintenance feeding remains available.
 panel_mating,Mating day {0}; {1} participants
 panel_mating_active,Mating
@@ -658,8 +661,9 @@ venom_tip_wine,Fixed wine-container value
 venom_tip_wine_mid, / source premium 
 venom_tip_wine_tail, (added); once the source runs out the value returns to the fixed base.
 weapon_prefix,Starving 
-egg_guard_enclosed,An adult snake guards these eggs. Challenge success: {0}%. Failure kills the rat; success eats an egg and grants ascension. Normal cages allow one challenge per night. Snake and eggs move separately.
-egg_guard_pending,An adult snake guards these eggs but has not coiled around them. Challenge success: {0}%. Failure kills the rat; success eats an egg and grants ascension. Normal cages allow one challenge per night.
+egg_guard_enclosed,An adult snake guards these eggs. Egg-thief rat success rate: {0}%. Failure kills the rat; success eats an egg and grants ascension. Normal cages allow one challenge per night. Snake and eggs move separately.
+egg_guard_pending,An adult snake guards these eggs but has not coiled around them. Egg-thief rat success rate: {0}%. Failure kills the rat; success eats an egg and grants ascension. Normal cages allow one challenge per night.
+egg_guard_cumulative,About {1}% chance of at least one theft event over the remaining {0} nights (based on egg-thief rat success rate)
 egg_thief_rat_name,Egg Thief Rat
 egg_thief_rat_tooltip,Egg thief: gained {0} g once; base sale value +{1}.
 egg_challenger_rat_name,Challenger Egg Thief
@@ -1024,8 +1028,8 @@ wine_snake_bone_reject_space,No space to place the empty bottle. Free one slot i
 mech_condition_bone_wine_t3,Snake-bone wine T3
 mech_condition_bone_wine_low,Low-quality snake-bone wine
 item_feature_category_bone_wine_quality,Snake-bone wine quality
-cfg_guard_challenge_success,Egg-guard challenge success (%)
-cfg_guard_challenge_success_help,Chance for each eligible rat to survive an egg-guard challenge (default 5%). Success eats the egg and ascends; failure is fatal. 0% always fails and 100% always succeeds. Changes apply immediately; eligibility and nightly limits stay the same.
+cfg_guard_challenge_success,Egg-thief rat success rate (%)
+cfg_guard_challenge_success_help,Chance for each eligible egg-thief rat to succeed against a guard snake, not the guard's success rate. Default 5%. Success eats an egg and ascends; failure is fatal. 0% always fails and 100% always succeeds. Changes apply immediately; eligibility and nightly limits stay the same.
 night_rat_challenge_single,Egg-guard challenge succeeded!
 night_rat_challenge_count,Rats that slipped past the egg guards: {0}.
 night_rat_counterbite_count,Snakes bitten by their prey: {0}.

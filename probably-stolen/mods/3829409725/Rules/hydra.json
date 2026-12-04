@@ -31,7 +31,7 @@
             "pipette.acid": 1
           },
           "produce": {
-            "mineral": 0.1
+            "mineral": 4
           }
         },
         {
@@ -161,7 +161,7 @@
             "pipette.base": 1
           },
           "produce": {
-            "mineral": 0.1
+            "mineral": 4
           }
         },
         {
@@ -508,6 +508,9 @@
           "temperatureMax": 999,
           "labelKey": "hydra_stage_dream"
         }
+      ],
+      "linkedLiquids": [
+        "dream_cap_extract"
       ]
     },
     {
@@ -557,6 +560,9 @@
           "temperatureMax": 999,
           "labelKey": "hydra_stage_nightmare"
         }
+      ],
+      "linkedLiquids": [
+        "nightmare_extract"
       ]
     },
     {
@@ -606,6 +612,9 @@
           "temperatureMax": 999,
           "labelKey": "hydra_stage_coffee"
         }
+      ],
+      "linkedLiquids": [
+        "caffeine"
       ]
     },
     {
@@ -735,6 +744,57 @@
           "catalyticMin": 1,
           "labelKey": "hydra_stage_mineral",
           "balanceUsePlantMin": true
+        }
+      ]
+    },
+    {
+      "id": "blend_fanta",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_blend_fanta",
+      "mainLiquid": "fanta",
+      "priority": 70,
+      "minShare": 0.5,
+      "euphoriaTarget": "next",
+      "stages": [
+        {
+          "id": "blend",
+          "kind": "euphoria",
+          "labelKey": "hydra_stage_blend"
+        }
+      ]
+    },
+    {
+      "id": "blend_dream_cap_extract",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_blend_dream_cap_extract",
+      "mainLiquid": "dream_cap_extract",
+      "priority": 70,
+      "minShare": 0.5,
+      "euphoriaTarget": "next",
+      "stages": [
+        {
+          "id": "blend",
+          "kind": "euphoria",
+          "labelKey": "hydra_stage_blend"
+        }
+      ]
+    },
+    {
+      "id": "blend_nightmare_extract",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_blend_nightmare_extract",
+      "mainLiquid": "nightmare_extract",
+      "priority": 70,
+      "minShare": 0.5,
+      "euphoriaTarget": "next",
+      "stages": [
+        {
+          "id": "blend",
+          "kind": "euphoria",
+          "labelKey": "hydra_stage_blend"
         }
       ]
     }
