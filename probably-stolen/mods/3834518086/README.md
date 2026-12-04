@@ -17,7 +17,7 @@ Brew beer and make new wines from new crops in this expansion mod. Automate your
 
 ### Age your wine:
 - Age Well Expansion Kits add two rows to an Age Well
-- The Age Well Hopper Port is a slot for an outlet hopper that feeds the wine grid
+- The Age Well Hopper Port is a slot for an outlet hopper that feeds the wine grid; link any number of intake hoppers to it
 - Sold at Dr. Jackson's once you own the Winemaker upgrade
 
 ### Grow crops:
@@ -35,7 +35,7 @@ Brew beer and make new wines from new crops in this expansion mod. Automate your
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 1.2.1:
+### What's new in 1.2.2:
 - Wider Bottling Line, bottling all in one night
 - Reusable yeast slots, and one yeast is enough at the Winery
 - Age Well Expansion Kit and Hopper Port

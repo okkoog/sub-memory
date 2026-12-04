@@ -23,7 +23,7 @@ Keep a collection of fish in your store for you and customers to view. Purchase 
 
 Prices, bonus and caps can be changed under the gear button in the Mods menu.
 
-### What's new in 2.0.3:
+### What's new in 2.0.4:
 - Aquarium Feature Wall, a bigger tank in 4 styles
 - Customize the big tank's look
 - Bigger fish grid, Expansion Kits at Dr. Jackson
@@ -32,6 +32,7 @@ Prices, bonus and caps can be changed under the gear button in the Mods menu.
 Should work with these mods:
 - [GoFishing](https://steamcommunity.com/sharedfiles/filedetails/?id=3829110153)
 - [Agri Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3832249311)
+- [WaterTowerPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=3829418785): with its tower in the store, the tank stands one cell higher and the water line takes the first free spot beside it, so nothing overlaps
 
 ---
 
