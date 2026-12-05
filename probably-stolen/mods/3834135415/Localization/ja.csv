@@ -14,7 +14,6 @@ casing_recovery,薬莢回収
 casing_ledger_invalid,回収記録を読み込めなかった。元の記録はそのまま残してある。
 casing_claim,{0}を店に送る（受け取り待ち{1}組、計{2}発）
 casing_claim_failed,店内に空きが足りない。
-casing_empty,受け取れる空薬莢はない。
 casing_auto_sent,射撃場から空薬莢{0}組（計{1}発）が店へ返送された。
 vge_shell_22_metal_name,.22金属空薬莢
 vge_shell_22_poly_name,.22ポリマー空薬莢
@@ -74,7 +73,7 @@ cfg_famous_upkeep_tip,名銃に7日間ガンオイルを差さないと、付加
 cfg_merc_kills,傭兵の銃にキル数
 cfg_merc_kills_tip,傭兵が売りに来る銃に確率でキル数が付き、一定数に達すると名銃になる。オフにすると付かなくなる。
 cfg_merc_rental,傭兵への銃レンタル
-cfg_merc_rental_tip,傭兵がときどき銃を借りに来る。オフにすると新規のレンタルは発生しないが、貸出中の銃は予定どおり返却または弁償される。
+cfg_merc_rental_tip,傭兵がときどき銃を借りに来る。ショーケースに武器許可証 IIIを飾っていてIIがないときは、傭兵の銃の買い手も来店する。オフにすると新規のレンタルは発生せず、武器許可証 IIIが傭兵の銃の買い手を呼ぶこともなくなるが、貸出中の銃は予定どおり返却または弁償される。
 rental_borrower,傭兵{0}号
 rental_tab_title,銃レンタル
 rental_tab_days,{0}日間、{1}日目に返却
@@ -331,7 +330,7 @@ manual_company_title,企業銃
 manual_company_body,<color=#9E1F1A>4社の8丁</color>\n- Meridianはラインガードとウォッチタワーの10mm銃2丁を製造\n- フロンティア・アームズはブレイクブランチとパックホースの回転式銃2丁\n- ブルーシールドのエスコート・コードンとEchelonのハッシュ・バウンダリーはバッテリー駆動\n\n<color=#9E1F1A>入手経路と素材</color>\n- 革命家の銃工が骨格チップを売る。ウォッチタワー、パックホース、バウンダリーは持ち込みが少なめ\n- 上層世界の銃工、兵站係、上層世界の来客がたまに完成品を持ってくる。戦損銃に混ざることもある\n- ハッシュとバウンダリーのプリントには電子部品（希少）各1個が必要。上層世界の銃工がよく持ってくる\n- このコイル銃2丁を分解すると、状態にかかわらず必ず電子部品（希少）1個が戻る
 manual_flaws_title,隠れた損傷
 manual_flaws_body,<color=#9E1F1A>どんな銃に付くか</color>\n- 状態が普通か不良の中古銃は入荷時に隠れた損傷を持つことがあり、戦損銃に多い\n- 射撃場で撃たれた中古銃やレンタル返却後の銃にも新たな損傷が付くことがある\n\n<color=#9E1F1A>影響</color>\n- 損傷1か所ごとに性能が1つ下がり、状態上限も1段階下がるが、修理すれば元に戻る\n- 見抜いて初めて査定額が下がる。気づかずに売ると目利きの検品でその場で見破られることがある
-manual_flaws_body2,<color=#9E1F1A>第1歩：検査</color>\n- 虫眼鏡か懐中電灯を選んで銃をクリックすると検査画面が開く\n- 虫眼鏡はフレーム・グリップや銃床・接点、懐中電灯は錆と火薬銃の銃身・給弾を調べる\n- 痕跡を見つけたら該当項目にチェックを入れる（複数選択可）\n- 痕跡の見分け方は「隠れた損傷の鑑定ガイド」を参照。革命家の銃工とジャックソン博士が売っている\n\n<color=#9E1F1A>第2歩：指摘</color>\n- 1つでも誤るとその回の指摘は無効。売り手に濡れ衣を着せると評判も下がる\n- 指摘が成功すれば仕入れ値を下げられる\n\n<color=#9E1F1A>第3歩：修理</color>\n- 判明した損傷だけ修理でき、対応素材を銃にドラッグすれば直る\n- 改造画面の「修理」ボタンからも直接直せる
+manual_flaws_body2,<color=#9E1F1A>第1歩：検査</color>\n- 虫眼鏡か懐中電灯を選んで銃をクリックすると検査画面が開く\n- 虫眼鏡はフレーム・グリップや銃床・接点、懐中電灯は錆と火薬銃の銃身・給弾を調べる\n- 痕跡を見つけたら該当項目にチェックを入れる（複数選択可）\n- 痕跡の見分け方は「隠れた損傷の鑑定ガイド」を参照。革命家の銃工とジャックソン博士が売っている\n\n<color=#9E1F1A>第2歩：指摘</color>\n- 1つでも誤るとその回の指摘は無効。売り手に濡れ衣を着せると評判も下がる\n- 指摘が成功すれば仕入れ値を下げられる\n\n<color=#9E1F1A>第3歩：修理</color>\n- 判明した損傷だけ修理でき、対応素材を銃にドラッグすれば直る\n- 改造画面の「修理」ボタンからも直接直せる\n- 武器許可証 Iのみの間は客が銃の修理を持ち込み、1か所直すたびに報酬が払われる。II を取ると来なくなる
 manual_settings_title,設定
 manual_settings_body,<color=#9E1F1A>MODの設定</color>\n- ゲームのMOD一覧からこのMODの各機能をいつでもオン・オフできる\n- 射撃場、塗装、隠れた損傷が要らなければ、「発展要素」の項目でそれぞれオフにできる\n- 「発展要素」と「チップラック」の変更は再起動が必要、他は即時反映される\n- 機能をオフにしても所持品は消えず、進行中の注文も最後まで続く\n- 射撃場をオフにすると休業するが、場内の物はそのまま残り、オンに戻せば続きから使える
 vge_flaw_guide_name,隠れた損傷の鑑定ガイド
@@ -350,6 +349,8 @@ flaw_guide_light_hint,懐中電灯で銃をクリックし、光を動かして�
 flaw_guide_rust,内側に赤茶色の錆が出ています。「錆の問題」にチェックを入れます。
 flaw_guide_barrel,火薬式の銃のみです。銃身にへこみがあれば「銃身の問題」にチェックを入れます。
 flaw_guide_feed,火薬式の銃のみです。給弾部に欠けがあれば「給弾の問題」にチェックを入れます。
+flaw_guide_jobs_title,持ち込み修理
+flaw_guide_jobs,武器許可証 Iがあり、まだ II を持っていない間、虫眼鏡か懐中電灯を備えておくと、銃の修理を頼みに客が来ます。隠れた損傷を見つけて1か所直すたびに、その場で1か所分の報酬が支払われ、全部直しきらなくても構いません。素材を持参する客もいますが、ない場合は使った素材の代金も支払われます。
 flaw_guide_deal_title,指摘と修理
 flaw_guide_confront,売り手の銃は「指摘する」を押します。チェックが全部合っていれば、見落としがあっても15%引き。1つでも違えば評判が2下がります。
 flaw_guide_repair,自分の銃はチェック後「決定」で記録し、記録分だけ直せます。道具で銃をクリックすれば直り、ドライバーとガンオイルは減りません。
@@ -410,14 +411,90 @@ side_rev,革命家
 side_sec,警察
 hist_clash,{0}日目の街頭衝突で{1}が使用
 hist_league,第{0}回地下射撃リーグ{1}位
+hist_league_tier,第{0}回地下射撃リーグ（{2}）{1}位
 hist_record,射撃場記録：{0}点
 hist_near_perfect,射撃場でほぼ全弾命中：{0}点
 hist_engaged,キル数{0}
 hist_subdued,制圧数{0}
+kill_title_1_1,赤い手形
+kill_title_1_2,処刑人
+kill_title_1_3,死の天使
+kill_title_1_4,真夜中の亡霊
+kill_title_1_5,殲滅令
+kill_title_2_1,調書の一頁
+kill_title_2_2,悪名轟く
+kill_title_2_3,街頭の悪夢
+kill_title_2_4,都市の禁忌
+kill_title_2_5,時代の脚注
+kill_title_3_1,名無しの客
+kill_title_3_2,葬儀屋
+kill_title_3_3,蒼白の騎士
+kill_title_3_4,血色の子午線
+kill_title_3_5,往日の挽歌
+kill_title_4_1,掃除屋
+kill_title_4_2,法外の裁き手
+kill_title_4_3,沈黙の清算
+kill_title_4_4,終末時計
+kill_title_4_5,ゼロデイ災厄
+kill_title_5_1,機械精霊の目覚め
+kill_title_5_2,鍛造の聖遺物
+kill_title_5_3,鋼鉄の賛歌
+kill_title_5_4,暗黒技術
+kill_title_5_5,機械仕掛けの神
+kill_title_6_1,塹壕の遺物
+kill_title_6_2,鋼鉄の防衛線
+kill_title_6_3,肉挽き機
+kill_title_6_4,鋼鉄の雨
+kill_title_6_5,ただ戦争のみ
+kill_title_7_1,最初の足掛かり
+kill_title_7_2,取り立て屋
+kill_title_7_3,始末のプロ
+kill_title_7_4,主席連合の忌み名
+kill_title_7_5,鉛弾のレクイエム
+kill_title_8_1,実弾の古強者
+kill_title_8_2,狙撃手
+kill_title_8_3,白い死神
+kill_title_8_4,未亡人製造機
+kill_title_8_5,鋼鉄の嵐
+kill_title_9_1,交渉の切り札
+kill_title_9_2,ハードカレンシー
+kill_title_9_3,競売の目玉
+kill_title_9_4,鮮血の優良株
+kill_title_9_5,値知れぬ一点物
+kill_title_10_1,三面記事
+kill_title_10_2,地元のトップ記事
+kill_title_10_3,一面の常連
+kill_title_10_4,検閲の禁句
+kill_title_10_5,歴史を飾る一面
+kill_title_11_1,外傷記録
+kill_title_11_2,危篤通知
+kill_title_11_3,鉛中毒の元凶
+kill_title_11_4,都市の流行病
+kill_title_11_5,死因第1位
+kill_title_12_1,裏路地の耳打ち
+kill_title_12_2,雨夜の噂
+kill_title_12_3,都市伝説
+kill_title_12_4,長夜の囁き
+kill_title_12_5,消灯ラッパ
+kill_title_13_1,序曲
+kill_title_13_2,休止符
+kill_title_13_3,鎮魂曲
+kill_title_13_4,死の舞踏
+kill_title_13_5,神々の黄昏
+kill_title_14_1,おやすみの挨拶
+kill_title_14_2,熟睡導入
+kill_title_14_3,物理麻酔
+kill_title_14_4,全区消灯
+kill_title_14_5,永遠の静寂
+kill_title_15_1,口頭警告
+kill_title_15_2,夜間外出禁止
+kill_title_15_3,高圧防衛線
+kill_title_15_4,戒厳の鉄則
+kill_title_15_5,絶対平和
 hist_podium,リーグ3位以内{0}回
 hist_maint,最終注油：{0}日目
 hist_maint_late,注油期限を{0}日超過、名銃の価値が低下
-feature_history,来歴{0}件
+feature_history,名声ボーナス
 feature_famous,名銃
 feature_famous_faded,名銃（手入れ不足）
 feature_war,戦損
@@ -671,6 +748,12 @@ range_practice_faster,加速！
 range_zoom_hint,右ボタン長押しでカーソル位置をズーム
 range_practice_no_stock,試射では在庫の弾薬を消費しない。
 range_league_enter,参加する（{0}クレジット）
+range_league_tier,クラス：{0}
+range_league_tier_prize,優勝賞金{0}クレジット
+range_league_tier_opened,{0}が開放された：次回からレーン画面で申し込む前にクラスを切り替えられる。参加費も賞金もより高くなる。
+range_league_tier_standard,標準クラス
+range_league_tier_advanced,上級クラス
+range_league_tier_master,マスタークラス
 range_ammo_sponsored,今夜の客の弾薬はスポンサーが負担する。
 range_ammo_none,営業用の弾薬がない。店で弾薬を右クリックすれば送れる。
 range_return_all,射撃場の銃と弾薬をすべて返送
@@ -694,7 +777,7 @@ range_buyer_1,昨夜、地下射撃場で何ラウンドか撃ったらまだ撃
 range_buyer_2,射撃場のほうで、銃は全部ここが卸してると聞きましてね。私も1丁注文しに来ました。
 range_buyer_3,昨夜、射撃場でここの銃を試したら本当に手になじみましてね。同じように1丁仕立ててください。
 range_league_title,地下射撃リーグ
-range_league_desc,毎週土曜に開催されるアヒル撃ちの得点戦。賃貸中は会場側が主催し、買取後は自分で主催できる。優勝賞金は{0}クレジット。順位は銃の来歴に刻まれ、同じ銃で3回3位以内に入ると名銃になる。
+range_league_desc,毎週土曜に開催されるアヒル撃ちの得点戦。賃貸中は会場側が主催し、買取後は自分で主催できる。優勝賞金は{0}クレジット。順位は銃の来歴に刻まれ、同じ銃で、上級クラス以上にて1回優勝するか、優勝後にもう1回3位以内に入るか、または3回3位以内に入ると名銃になる。
 range_game_title,試射：{0}
 range_game_title_league,リーグ：{0}
 range_game_sponsor,第{1}回リーグ、スポンサーは{0}
@@ -875,7 +958,7 @@ vge_sticker_pack_flavor,ステッカーのパック。銃に独特の味わい�
 cfg_welder_refurbish,プラズマカッターで銃を修復
 cfg_welder_refurbish_tip,プラズマカッターで状態が不良の銃を普通まで修復できる（銃の部品は消費しない）。オフにすると無効になる。
 cfg_gun_mod_view,改造画面：銃のプレビューとクリックで装着
-cfg_gun_mod_view_tip,改造画面に銃のプレビューを表示し、スロットをクリックすると店内やカウンターにある適合パーツを一覧から直接装着できる。オフにするとバニラの改造画面に戻る。
+cfg_gun_mod_view_tip,改造画面に銃のプレビューを表示し、スロットをクリックすると店内やカウンターにある適合パーツを一覧から直接装着できる。単体の改造パーツもダブルクリックまたは右クリックの「装着」で近くの銃に装着できる。オフにするとバニラの改造画面と操作に戻る。
 cfg_aug_tie_in,AI人間狩りの注文とシルエット標的
 cfg_aug_tie_in_tip,AI人間が暴れている間、下層世界と傭兵の銃の買い手が高額報酬のAI人間狩りの注文を出すことがあり、地下射撃リーグにもAI人間のシルエット標的が加わる。オフにすると出なくなるが、進行中の注文はそのまま完了できる。
 cfg_cabinet_showcase,ガンキャビネット内の銃を陳列品扱いにする
@@ -921,7 +1004,7 @@ cfg_printer_chip_title_tip,3Dプリンターのタイトルとツールチップ
 cfg_gun_bay_storage,銃工の保管ケースに工房の品を収納
 cfg_gun_bay_storage_tip,銃工の保管ケースにガンキャビネット、骨格、チップ、弾薬、近接武器、金属・電子素材、フラックス剤、ガラクタ、およびこのMODのアイテムを追加で収納できる。オフにするとバニラの制限に戻るが、入っている物は取り出せる。
 cfg_ammo_vendor_stock,バニラの商人が弾薬と素材を扱う
-cfg_ammo_vendor_stock_tip,バニラの商人が弾薬箱、.45 AFP弾薬、12ゲージ散弾（武器許可証 IIIが必要）、弾薬箱供給機を追加販売するようになる。3Dプリンターを所持すると、ジャックソン博士も薬莢プレスモジュールを販売する。さらに革命家の補給係や襲撃者にも軍需素材を売る随員が付く。オフにすると追加されなくなるが、他の入手先は変わらない。
+cfg_ammo_vendor_stock_tip,バニラの商人が弾薬箱、.45 AFP弾薬、12ゲージ散弾（武器許可証 IIIが必要）、弾薬箱供給機を追加販売するようになる。下層世界の銃工、引退した化学者、採掘人は火薬を販売する。3Dプリンターを所持すると、ジャックソン博士も薬莢プレスモジュールを販売する。さらに革命家の補給係や襲撃者にも軍需素材を売る随員が付く。オフにすると追加されなくなるが、他の入手先は変わらない。
 cfg_attachment_vendor_stock,商人が改造パーツを扱う
 cfg_attachment_vendor_stock_tip,各地の銃の売り手や商人が確率でこのMODの新改造パーツを扱うようになる（多くは発展要素オンが必要）。オフにすると販売されなくなる。
 cfg_manual_delivery,オーディンがマニュアルを届ける
@@ -941,6 +1024,9 @@ scrape_pick_sticker,ステッカー：{0}
 gunmod_slot_tip,改造パーツを選択
 gunmod_role_cylinder,シリンダー
 gunmod_pick_title,{0}：パーツ選択
+gunmod_guns_title,{0}：装着する銃を選択
+gunmod_fit_to_gun,装着
+gunmod_no_guns,近くにこのパーツを装着できる銃がない
 gunmod_stock_main,インベントリ
 gunmod_stock_back,カウンター
 gunmod_stock_away,手持ち
@@ -1161,6 +1247,7 @@ range_ammo_col_caliber,口径
 range_ammo_col_onsite,場内
 range_ammo_col_tonight,今夜使用可
 range_ammo_col_needed,見込み
+range_ammo_col_price,5発料金
 range_reserve_hint,予備の銃は営業レーンを使わない。
 range_reserve_leaving,今夜は使用停止、閉店時に返送
 range_stat_record,銃種の記録
@@ -1192,7 +1279,7 @@ cfg_range_tip,地下射撃場の営業、練習、毎週土曜の射撃リーグ
 cfg_paint,塗装とステッカー
 cfg_paint_tip,スプレー缶、塗料箱、ステッカー。オフにすると商人、泥棒、鍵付きの箱から出なくなり、新しいコレクターの注文も来なくなる。銃に施した塗装とステッカーはそのまま残り、手元に残った物も使える。変更にはゲームの再起動が必要。
 cfg_hidden_damage,隠れた損傷と鑑定
-cfg_hidden_damage_tip,状態が普通か不良の中古銃は隠れた損傷を抱えていることがあり、性能と状態上限を下げる。虫眼鏡で外観、懐中電灯で内部を調べ、売り手の銃は指摘して値下げさせられ、自分の銃は見つけた後に素材で直せる。傭兵と上層世界の買い手は納品時に銃を検品する。オフにすると新たな損傷は発生せず、鑑定もできなくなり、既存の損傷も性能と状態上限に影響しなくなる。オンに戻せば元どおりになる。変更にはゲームの再起動が必要。
+cfg_hidden_damage_tip,状態が普通か不良の中古銃は隠れた損傷を抱えていることがあり、性能と状態上限を下げる。虫眼鏡で外観、懐中電灯で内部を調べ、売り手の銃は指摘して値下げさせられ、自分の銃は見つけた後に素材で直せる。武器許可証 Iのみ所持している間は、修理を頼みに銃を持ち込む客も現れる。傭兵と上層世界の買い手は納品時に銃を検品する。オフにすると新たな損傷は発生せず、鑑定もできなくなり、既存の損傷も性能と状態上限に影響しなくなる。オンに戻せば元どおりになる。変更にはゲームの再起動が必要。
 hidden_damage_feature_frame,隠れた損傷：フレームのひび割れ
 hidden_damage_feature_grip,隠れた損傷：グリップ・銃床のひび割れ
 hidden_damage_feature_barrel,隠れた損傷：銃身のへこみ
@@ -1230,6 +1317,7 @@ hidden_damage_pin_all_checked,この道具で調べられる箇所はすべて�
 hidden_damage_mismatch,チェックに誤りがあるため今回の記録は無効。直してからやり直そう。
 hidden_damage_info_seller,売り手はこの銃に不具合はないと言い張っている。虫眼鏡か懐中電灯で痕跡を見つけてチェックし、「指摘する」を押そう。1か所見つかれば十分。1つでも誤判があれば相手は認めず、あなたの評判も下がる。
 hidden_damage_info_own,これは自分の銃だ。虫眼鏡か懐中電灯で隠れた損傷を見つけてチェックし、「決定」で記録しよう。道具を持ち替えて調べ続けることもでき、チェック済みを再クリックすると外せる。誤りがあれば今回は記録されないが、評判は下がらない。
+hidden_damage_info_job,これは客が修理に持ち込んだ銃だ。虫眼鏡か懐中電灯で隠れた損傷を見つけてチェックし、「決定」で記録してから修理しよう。1か所直すたびにその場で代金が支払われ、全部直しきらなくても構わない。
 hidden_damage_confront_admit_1,ああ、本当ですね。
 hidden_damage_confront_admit_2,へえ、気付きませんでした。
 hidden_damage_confront_admit_3,まいりました、あなたの目はごまかせませんね。
@@ -1243,6 +1331,13 @@ hidden_damage_confront_rust,中まで錆びてますか？奥にしまいっぱ�
 hidden_damage_confront_price_1,値下げしましょう。
 hidden_damage_confront_price_2,わかりました、少し安くしましょう。
 hidden_damage_confront_price_3,ええ、お値段は相談しましょう。
+repair_job_greet_1,オーナー、最近この銃がよく不調を起こすんです。すみませんが診てもらえますか。
+repair_job_greet_2,見つかった分だけ直してください。1か所直るごとにその分お支払いしますよ、ここで待ってますんで。
+repair_job_greet_brought,修理に使う素材は自分で持ってきました。カウンターに置いておきますね、余った分は持って帰ります。
+repair_job_paid,そこ、直りましたか？はい、{0}クレジットどうぞ。残りもよろしくお願いします。
+repair_job_done,全部直りましたか、見事な腕ですね！こちら{0}クレジットです。また今度もお願いしますね。
+repair_job_tip,持ち込み修理の銃：1か所直すたびに{0}クレジット、使った素材代も別途支払い。
+repair_job_tip_brought,持ち込み修理の銃：1か所直すたびに{0}クレジット、素材は客が持参。
 hidden_damage_confront_price_4,ついてませんね、少しお引きしますよ。
 hidden_damage_confront_again_1,こちらも不具合ですか？わかりました、まとめてお安くします。
 hidden_damage_confront_again_2,また傷を見つけられましたか、もう少し下げますよ。
@@ -1261,6 +1356,21 @@ range_lane_fee_hint,レンタル料はこの銃の現在価格（状態、改造
 range_practice_random_hint,試射時は弾種がランダムに選ばれ、在庫の弾薬は消費しない。
 range_practice_level,アヒル撃ちの難易度：{0}
 range_practice_quota,初期標的{0}個：固定{1}、移動{2}
+range_reticle_shape,照準：{0}
+range_reticle_tint,照準の色：{0}
+range_reticle_shape_0,サイト準拠
+range_reticle_shape_1,十字
+range_reticle_shape_2,十字とドット
+range_reticle_shape_3,ドット
+range_reticle_shape_4,サークル
+range_reticle_shape_5,サークルとドット
+range_reticle_tint_0,サイト準拠
+range_reticle_tint_1,白
+range_reticle_tint_2,赤
+range_reticle_tint_3,緑
+range_reticle_tint_4,黄色
+range_reticle_tint_5,水色
+range_reticle_tint_6,ピンク
 range_locker_stored,射撃場ロッカーに収納：{0}
 range_locker_full,射撃場ロッカーに入らない：{0}
 range_guest_load_hint,客は今夜使える弾種からランダムに選び、備えが多い弾種ほどよく使われる。
@@ -1289,6 +1399,22 @@ rack_chip_locked,ロック中
 dispenser_cost,空箱1個につき電力{0}
 dispenser_connect,残量のあるバッテリーをつなぐ
 dispenser_clear,出力欄を空ける
+cfg_gunsmith_gift,引退した銃工が非致死性弾薬チップを贈る
+cfg_gunsmith_gift_tip,引退した銃工をアンロックしたとき、または「銃工」で開始したとき、.22、10mm、.45の3種類の非致死性弾薬の標準チップ各1枚（ボロボロ）と火薬2瓶が贈られる。オフにすると贈られなくなる。
+cfg_arc_module,ジャックソン博士がアーク溶鉱炉モジュールを売る
+cfg_arc_module_tip,溶鉱炉を所持すると、ジャックソン博士が確率でアーク溶鉱炉モジュールを販売する。取り付けると、溶鉱炉でインゴットを1個精錬するたびに50%の確率でもう1個多くできる。オフにすると販売されなくなるが、所持中のモジュールはそのまま使える。
+cfg_bay_print_needs,銃工の保管ケースにプリント必要数を表示
+cfg_bay_print_needs_tip,銃工の保管ケースにカーソルを合わせると、今夜稼働するプリンターに必要な素材の合計と現在の在庫をまとめて表示し、不足分は赤く表示する。オフにすると非表示になる。
+cfg_chip_stock_tooltip,改造パーツチップのツールチップに在庫を表示
+cfg_chip_stock_tooltip_tip,改造パーツチップのツールチップに、その改造パーツが店内にいくつあるかを表示する。オフにすると非表示になる。
+cfg_kill_titles,銃のツールチップにキル称号を表示
+cfg_kill_titles_tip,キル数が20、100、1000、1万、5万に達すると、銃名の下の1行目に赤い角括弧で称号を表示する。オフにすると非表示になるだけで、キル数と名声は通常どおり加算される。
+cfg_order_budget,銃の注文の予算変動
+cfg_order_budget_tip,通常の銃の注文で、客の予算がバニラ報酬の1～2倍の間でランダムに決まる。オフにすると新しい注文はバニラの固定報酬に戻るが、既存の注文は変わらない。
+cfg_rare_electronic_stock,泥棒と工学鋳造所の物資箱に電子部品（希少）
+cfg_rare_electronic_stock_tip,泥棒が50%、素材を売る泥棒が10%の確率で電子部品（希少）を1個販売する。工学鋳造所の物資箱からは10%の確率（箱の運を乗算）で1個多く出るが、箱がいっぱいの場合は入らない。オフにすると追加で出なくなる。
+cfg_repair_jobs,持ち込み修理の客
+cfg_repair_jobs_tip,武器許可証 Iのみを所持し（IIはまだなし）、店内に虫眼鏡か懐中電灯を備えていると、銃の修理を頼みに客が来店し、1か所直すたびにその場で代金が支払われる。「隠れた損傷と鑑定」をオンにする必要がある。オフにすると新たな持ち込み修理の客は来なくなるが、すでに来ている客の分はそのまま最後まで修理できる。
 cfg_section_crafting,製作と改造
 cfg_section_storage,収納と表示
 cfg_section_visitors,来客とストーリー

@@ -14,7 +14,6 @@ casing_recovery,Casing recovery
 casing_ledger_invalid,Could not read the recovery record. The existing record has been kept.
 casing_claim,Send {0} to the shop ({1} waiting, {2} rounds total)
 casing_claim_failed,Not enough room in the shop.
-casing_empty,No cases to claim.
 casing_auto_sent,The range sent back empty cases: {0} ({1} rounds total).
 vge_shell_22_metal_name,.22 Metal Empty Cases
 vge_shell_22_poly_name,.22 Polymer Empty Cases
@@ -74,7 +73,7 @@ cfg_famous_upkeep_tip,"If a famous gun goes seven days without gun oil, its bonu
 cfg_merc_kills,Mercenary guns with kills
 cfg_merc_kills_tip,"Guns sold by mercenaries have a chance to come with kills, becoming famous once they reach enough. When off, they come with none."
 cfg_merc_rental,Mercenary gun rentals
-cfg_merc_rental_tip,"Mercenaries drop by now and then to rent a gun. When off, no new rentals start, while guns already out are still returned or paid for on schedule."
+cfg_merc_rental_tip,"Mercenaries drop by now and then to rent a gun; when Weapon Permit III is in the display case without Permit II, mercenary gun buyers visit too. When off, no new rentals start and Permit III no longer draws mercenary gun buyers; guns already out are still returned or paid for on schedule."
 rental_borrower,Mercenary No. {0}
 rental_tab_title,Gun Rental
 rental_tab_days,"{0} days, back on day {1}"
@@ -331,7 +330,7 @@ manual_company_title,Company guns
 manual_company_body,<color=#9E1F1A>Four makers, eight guns</color>\n- Meridian makes the Lineguard and Watchtower 10mm guns\n- Frontier Arms makes the Breakbranch and Packhorse revolving guns\n- Blue Shield's Escort and Cordon and Echelon's Hush and Boundary all run on energy cells\n\n<color=#9E1F1A>Sources and materials</color>\n- The Revolution Gunsmith sells frame chips; he brings Watchtower, Packhorse, and Boundary less often\n- Upper-Level Gunsmith, logistics officers, and upper-level visitors may bring whole guns; some turn up war-damaged\n- Printing a Hush or Boundary takes 1 Electronic Parts (Rare), often carried by the Upper-Level Gunsmith\n- Disassembling either coil gun always refunds 1 Electronic Parts (Rare), regardless of condition
 manual_flaws_title,Hidden damage
 manual_flaws_body,<color=#9E1F1A>Which guns have it</color>\n- Used guns in Fair or Poor condition may arrive with hidden damage, most often war-damaged ones\n- Used guns fired at the range or returned from rentals may gain new hidden damage\n\n<color=#9E1F1A>Effects</color>\n- Each flaw lowers a stat and drops the condition cap by one grade until repaired\n- Value drops only once found; selling unfound flaws risks getting caught by sharp buyers
-manual_flaws_body2,<color=#9E1F1A>Step 1: Inspect</color>\n- Select a Magnifying Glass or Flashlight and click a gun to inspect it\n- Magnifying Glass: frame, grip/stock, contacts; Flashlight: rust, plus powder guns' barrel and feed\n- Tick each issue you spot; you can pick more than one\n- Check the Hidden Damage Appraisal Guide to spot signs; sold by the Revolution Gunsmith and Dr. Jackson\n\n<color=#9E1F1A>Step 2: Confront</color>\n- Even one wrong tick voids the confront; falsely accusing a seller costs Reputation\n- A valid confront drives down the purchase price\n\n<color=#9E1F1A>Step 3: Repair</color>\n- Only found damage can be repaired; drag the matching material onto the gun to fix it\n- You can also fix it directly via Repair in the gun-mod window
+manual_flaws_body2,<color=#9E1F1A>Step 1: Inspect</color>\n- Select a Magnifying Glass or Flashlight and click a gun to inspect it\n- Magnifying Glass: frame, grip/stock, contacts; Flashlight: rust, plus powder guns' barrel and feed\n- Tick each issue you spot; you can pick more than one\n- Check the Hidden Damage Appraisal Guide to spot signs; sold by the Revolution Gunsmith and Dr. Jackson\n\n<color=#9E1F1A>Step 2: Confront</color>\n- Even one wrong tick voids the confront; falsely accusing a seller costs Reputation\n- A valid confront drives down the purchase price\n\n<color=#9E1F1A>Step 3: Repair</color>\n- Only found damage can be repaired; drag the matching material onto the gun to fix it\n- You can also fix it directly via Repair in the gun-mod window\n- With only Weapon Permit I, customers bring guns in for repair and pay per fix; they stop coming at Permit II
 manual_settings_title,Settings
 manual_settings_body,"<color=#9E1F1A>Mod settings</color>\n- Toggle any of this mod's features anytime from the game's mod list\n- Don't want the range, paint or hidden damage? Switch each one off in the ""Deep content"" section\n- Changing ""Deep content"" or ""Printer chip rack"" requires a game restart; others apply immediately\n- Turning a feature off won't delete existing items, and active orders finish as usual\n- Switching the range off closes it; everything inside stays put and is back when you switch it on"
 vge_flaw_guide_name,Hidden Damage Appraisal Guide
@@ -350,8 +349,10 @@ flaw_guide_light_hint,Use the Flashlight and move the beam. Left is intact, righ
 flaw_guide_rust,"Reddish-brown rust spots inside. Tick ""Rust Issues""."
 flaw_guide_barrel,"Only on powder guns. For dents in the barrel, tick ""Barrel Issues""."
 flaw_guide_feed,"Only on powder guns. For a notch at the feed, tick ""Feed Issues""."
+flaw_guide_jobs_title,Repair Customers
+flaw_guide_jobs,"With Weapon Permit I but not yet II, keep a Magnifying Glass or Flashlight on hand and customers will bring guns in for repair. Each flaw you find and fix is paid on the spot, even if some stay unfixed. Some bring their own materials; otherwise they pay full price for what you use."
 flaw_guide_deal_title,Confront and Repair
-flaw_guide_confront,"On a seller's gun, press ""Confront"". Every tick right gets 15% off, even with some missed. One wrong tick costs 2 reputation."
+flaw_guide_confront,"On a seller's gun, press ""Confront"". If all your ticks are right, it's 15% off, even with some missed. One wrong tick: no discount, and 2 reputation lost."
 flaw_guide_repair,"On your own gun, press ""Confirm"" first; only confirmed flaws can be fixed. Click the gun with a tool below. Tools are never used up."
 flaw_guide_screwdriver,Screwdriver\nFixes confirmed grip or stock cracks
 flaw_guide_oil,Gun Oil\nRemoves confirmed internal rust
@@ -410,14 +411,90 @@ side_rev,the Revolution
 side_sec,Security
 hist_clash,Used by {1} in the street clash of day {0}
 hist_league,Underground League #{0}: place {1}
+hist_league_tier,Underground League #{0} ({2}): place {1}
 hist_record,Range record: {0} points
 hist_near_perfect,Near-perfect range run: {0} points
 hist_engaged,Kills: {0}
 hist_subdued,Subdued: {0}
+kill_title_1_1,Red Handprint
+kill_title_1_2,Executioner
+kill_title_1_3,Angel of Death
+kill_title_1_4,Midnight Wraith
+kill_title_1_5,Extermination Order
+kill_title_2_1,A Page in the Dossier
+kill_title_2_2,Grim Reputation
+kill_title_2_3,Street Nightmare
+kill_title_2_4,Citywide Taboo
+kill_title_2_5,Footnote of an Era
+kill_title_3_1,Nameless Drifter
+kill_title_3_2,Undertaker
+kill_title_3_3,Pale Rider
+kill_title_3_4,Blood Meridian
+kill_title_3_5,Elegy for the Old Days
+kill_title_4_1,Cleaner
+kill_title_4_2,Outlaw Judge
+kill_title_4_3,Silent Reckoning
+kill_title_4_4,Doomsday Clock
+kill_title_4_5,Zero-Day Cataclysm
+kill_title_5_1,Machine Spirit Wakes
+kill_title_5_2,Forge Relic
+kill_title_5_3,Hymn of Steel
+kill_title_5_4,Dark Age Tech
+kill_title_5_5,Deus Ex Machina
+kill_title_6_1,Trench Relic
+kill_title_6_2,Line of Steel
+kill_title_6_3,Meat Grinder
+kill_title_6_4,Rain of Steel
+kill_title_6_5,Only War
+kill_title_7_1,Foot in the Door
+kill_title_7_2,Debt Collector
+kill_title_7_3,Cleanup Specialist
+kill_title_7_4,Taboo of the High Table
+kill_title_7_5,Requiem in Lead
+kill_title_8_1,Live-Fire Veteran
+kill_title_8_2,Ambush Sniper
+kill_title_8_3,The White Death
+kill_title_8_4,Widowmaker
+kill_title_8_5,Storm of Steel
+kill_title_9_1,Bargaining Chip
+kill_title_9_2,Hard Currency
+kill_title_9_3,Auction Headliner
+kill_title_9_4,Bloodied Blue Chip
+kill_title_9_5,Priceless Rarity
+kill_title_10_1,News Brief
+kill_title_10_2,Local Headline
+kill_title_10_3,Front-Page Regular
+kill_title_10_4,Banned by Censors
+kill_title_10_5,Front Page of History
+kill_title_11_1,Trauma Record
+kill_title_11_2,On the Critical List
+kill_title_11_3,Lead Poisoning Source
+kill_title_11_4,Urban Epidemic
+kill_title_11_5,Leading Cause of Death
+kill_title_12_1,Dark Alley Whisper
+kill_title_12_2,Rainy-Night Rumor
+kill_title_12_3,Urban Legend
+kill_title_12_4,Long Night's Murmur
+kill_title_12_5,Lights Out
+kill_title_13_1,Overture
+kill_title_13_2,Final Rest
+kill_title_13_3,Requiem
+kill_title_13_4,Danse Macabre
+kill_title_13_5,Twilight of the Gods
+kill_title_14_1,Goodnight Greeting
+kill_title_14_2,Deep Sleep Aid
+kill_title_14_3,Physical Anesthesia
+kill_title_14_4,Citywide Blackout
+kill_title_14_5,Eternal Quiet
+kill_title_15_1,Verbal Warning
+kill_title_15_2,Block Curfew
+kill_title_15_3,High-Voltage Line
+kill_title_15_4,Iron Martial Law
+kill_title_15_5,Absolute Peace
 hist_podium,League top-three finishes: {0}
 hist_maint,Last oiled: day {0}
 hist_maint_late,{0} days overdue for oil; famous gun value has dropped
-feature_history,History ({0})
+feature_history,Fame bonus
 feature_famous,Famous gun
 feature_famous_faded,Famous gun (neglected)
 feature_war,War-damaged
@@ -671,6 +748,12 @@ range_practice_faster,Faster!
 range_zoom_hint,Hold right mouse to zoom at the pointer
 range_practice_no_stock,Practice doesn't use ammo from stock.
 range_league_enter,Enter ({0} Credits)
+range_league_tier,Division: {0}
+range_league_tier_prize,First prize: {0} Credits
+range_league_tier_opened,The {0} division is now open: you can switch divisions on the lane page before entering; entry fees and prizes are higher.
+range_league_tier_standard,Standard
+range_league_tier_advanced,Advanced
+range_league_tier_master,Master
 range_ammo_sponsored,Guests' ammo is covered by the sponsor tonight.
 range_ammo_none,No ammo for guests. Right-click ammo in the shop to send some over.
 range_return_all,Return all range guns and ammo
@@ -694,7 +777,7 @@ range_buyer_1,"Fired a few rounds at the underground range last night and I'm st
 range_buyer_2,Heard at the range that you supply their guns, so I'm here to order one.
 range_buyer_3,Tried one of your guns at the range last night, and it felt great. Set me up with one like it.
 range_league_title,Underground Shooting League
-range_league_desc,"Held every Saturday. Shoot tin ducks for points. Hosted by the venue while leased, or host it yourself after buying out the range. Winner gets {0} Credits, placements are recorded in the gun's history, and three top-three finishes make a gun famous."
+range_league_desc,"Held every Saturday. Shoot tin ducks for points. Hosted by the venue while leased, or host it yourself after buying out the range. Winner gets {0} Credits, placements are recorded in the gun's history, and the same gun becomes famous with a win in the Advanced division or higher, a win plus another top-three finish, or three top-three finishes."
 range_game_title,Practice: {0}
 range_game_title_league,League: {0}
 range_game_sponsor,"League #{1}, sponsored by {0}"
@@ -875,7 +958,7 @@ vge_sticker_pack_flavor,A pack of stickers that adds a touch of unique flair to 
 cfg_welder_refurbish,Refurbish guns with the Plasma Cutter
 cfg_welder_refurbish_tip,"Allows using a Plasma Cutter to refurbish Poor-condition guns to Fair without using Gun Parts. Disabled when off."
 cfg_gun_mod_view,Gun-mod window: gun preview and click to fit
-cfg_gun_mod_view_tip,"Shows a gun preview in the gun-mod window; clicking a mod slot lists and lets you fit compatible gun mods from the shop and counter. Reverts to the vanilla window when off."
+cfg_gun_mod_view_tip,"Shows a gun preview in the gun-mod window; clicking a mod slot lists and lets you fit compatible gun mods from the shop and counter. You can also fit a loose gun mod onto a nearby gun by double-clicking it or right-clicking and choosing ""Fit to Gun"". Reverts to the vanilla window and controls when off."
 cfg_aug_tie_in,Aug hunt orders and silhouettes
 cfg_aug_tie_in_tip,"While Augs are active, lower-level and mercenary gun buyers may place high-bounty Aug hunt orders, and Aug silhouettes appear in the Underground Shooting League. When off, neither appears; existing orders finish as usual."
 cfg_cabinet_showcase,Guns in a showcased cabinet count as shown
@@ -921,7 +1004,7 @@ cfg_printer_chip_title_tip,"Shows the loaded chip and required materials in the 
 cfg_gun_bay_storage,Gunsmith Storage Bay takes workshop goods
 cfg_gun_bay_storage_tip,"Allows the Gunsmith Storage Bay to also store gun cabinets, frames, chips, ammo, melee weapons, metal and electronic materials, flux, junk, and this mod's items. Reverts to vanilla limits when off; items already inside can still be removed."
 cfg_ammo_vendor_stock,Vanilla vendors stock ammo and materials
-cfg_ammo_vendor_stock_tip,"Adds ammo boxes, .45 AFP rounds, 12-gauge shells (requires Permit III), and the Box Dispenser to vanilla vendors. Once you own a 3D Printer, Dr. Jackson also sells the Case Press Module. Revolution Quartermasters and Raiders bring companions selling arms materials too. When off, these extras stop appearing while standard stock stays unchanged."
+cfg_ammo_vendor_stock_tip,"Adds ammo boxes, .45 AFP rounds, 12-gauge shells (requires Permit III), and the Box Dispenser to vanilla vendors; the Lower Level Gunsmith, Retired Chemist, and Miner sell gunpowder. Once you own a 3D Printer, Dr. Jackson also sells the Case Press Module. Revolution Quartermasters and Raiders bring companions selling arms materials too. When off, these extras stop appearing while standard stock stays unchanged."
 cfg_attachment_vendor_stock,Sellers stock extra gun mods
 cfg_attachment_vendor_stock_tip,"Gives gun sellers and vendors a chance to carry this mod's new gun mods (most require Deep content). When off, they aren't sold."
 cfg_manual_delivery,Odin brings the manual
@@ -941,6 +1024,9 @@ scrape_pick_sticker,Sticker: {0}
 gunmod_slot_tip,Click to pick a mod
 gunmod_role_cylinder,Cylinder
 gunmod_pick_title,{0}: pick a mod
+gunmod_guns_title,{0}: pick a gun
+gunmod_fit_to_gun,Fit to Gun
+gunmod_no_guns,No nearby guns take this mod
 gunmod_stock_main,Storage
 gunmod_stock_back,Counter
 gunmod_stock_away,Carried
@@ -1161,6 +1247,7 @@ range_ammo_col_caliber,Caliber
 range_ammo_col_onsite,On site
 range_ammo_col_tonight,For tonight
 range_ammo_col_needed,Expected
+range_ammo_col_price,5-round fee
 range_reserve_hint,Reserve guns take no lane.
 range_reserve_leaving,"Out of use tonight, ships at closing"
 range_stat_record,Model record
@@ -1192,7 +1279,7 @@ cfg_range_tip,"Running the underground range, practice, and the Saturday shootin
 cfg_paint,Paint & stickers
 cfg_paint_tip,"Spray cans, Paint Crates and stickers. When off, traders, thieves and locked crates stop supplying them, and no new collector orders appear. Paint and stickers already on guns stay, and whatever you have left can still be used. Requires a game restart."
 cfg_hidden_damage,Hidden damage & appraisal
-cfg_hidden_damage_tip,"Used guns in Fair or Poor condition may carry hidden damage, lowering stats and capping condition. Inspect the exterior with a Magnifying Glass and interior with a Flashlight. Confront sellers to lower prices, or repair your own with materials once found. Mercenaries and upper-level buyers inspect guns on delivery. When off, no new hidden damage appears, the inspection window no longer opens, and existing damage no longer lowers stats or caps condition. Turning it back on restores everything. Requires a game restart."
+cfg_hidden_damage_tip,"Used guns in Fair or Poor condition may carry hidden damage, lowering stats and capping condition. Inspect the exterior with a Magnifying Glass and interior with a Flashlight. Confront sellers to lower prices, or repair your own with materials once found; while you only hold Weapon Permit I, customers also bring guns in for repair. Mercenaries and upper-level buyers inspect guns on delivery. When off, no new hidden damage appears, the inspection window no longer opens, and existing damage no longer lowers stats or caps condition. Turning it back on restores everything. Requires a game restart."
 hidden_damage_feature_frame,Hidden Damage: Cracked Frame
 hidden_damage_feature_grip,Hidden Damage: Cracked Grip/Stock
 hidden_damage_feature_barrel,Hidden Damage: Dented Barrel
@@ -1230,6 +1317,7 @@ hidden_damage_pin_all_checked,You've checked every area this tool can inspect.
 hidden_damage_mismatch,"One or more ticked issues are wrong, so this check doesn't count. Adjust your picks and try again."
 hidden_damage_info_seller,"The seller claims nothing is wrong with this gun. Use the Magnifying Glass or Flashlight to find signs, tick them, and press Confront. Finding just one is enough. Even one wrong pick voids the claim and costs you Reputation."
 hidden_damage_info_own,"This gun is yours. Use the Magnifying Glass or Flashlight to find hidden damage, tick the issues, and press Confirm to log them (or switch tools to keep checking; click again to untick). Any wrong pick voids the log with no Reputation penalty."
+hidden_damage_info_job,"A customer brought this gun in for repair. Use the Magnifying Glass or Flashlight to find hidden damage, tick the issues, and press Confirm to log them before repairing. Each flaw you fix pays on the spot, even if you don't fix them all."
 hidden_damage_confront_admit_1,"Ah yes, I see it now."
 hidden_damage_confront_admit_2,Is there? I had no idea.
 hidden_damage_confront_admit_3,"Alright, can't get anything past your eyes."
@@ -1243,6 +1331,13 @@ hidden_damage_confront_rust,Rusted inside? Must've been sitting in storage too l
 hidden_damage_confront_price_1,I will lower the price.
 hidden_damage_confront_price_2,"Deal, I'll cut you a break on the price."
 hidden_damage_confront_price_3,"Fair enough, we can talk price."
+repair_job_greet_1,"Hey boss, this gun of mine's been acting up lately. Mind taking a look?"
+repair_job_greet_2,"Fix however many you find. I'll pay for each one as you fix it, and I'll wait right here."
+repair_job_greet_brought,"I brought my own materials for the job and left them on the counter. Whatever's left over, I'm taking back."
+repair_job_paid,"Got that one fixed? Alright, here's {0} Credits. Please take care of the rest too."
+repair_job_done,All fixed. Fine work! Here's {0} Credits. I'll come back to you next time.
+repair_job_tip,"Gun for repair: {0} Credits per flaw fixed, plus materials at full price."
+repair_job_tip_brought,Gun for repair: {0} Credits per flaw fixed; customer brought materials.
 hidden_damage_confront_price_4,My bad luck. I'll take something off the price.
 hidden_damage_confront_again_1,"This one has an issue too? Fine, I'll discount it as well."
 hidden_damage_confront_again_2,"You dug up another flaw? Fine, I'll drop the price again."
@@ -1261,6 +1356,21 @@ range_lane_fee_hint,"Loaner fees scale with the gun's current value (including c
 range_practice_random_hint,Practice assigns a random ammo type and doesn't use stock.
 range_practice_level,Duck drill: {0}
 range_practice_quota,Starts with {0} targets: {1} fixed, {2} moving
+range_reticle_shape,Reticle: {0}
+range_reticle_tint,Color: {0}
+range_reticle_shape_0,Match sight
+range_reticle_shape_1,Cross
+range_reticle_shape_2,Cross-dot
+range_reticle_shape_3,Dot
+range_reticle_shape_4,Circle
+range_reticle_shape_5,Circle-dot
+range_reticle_tint_0,Match sight
+range_reticle_tint_1,White
+range_reticle_tint_2,Red
+range_reticle_tint_3,Green
+range_reticle_tint_4,Yellow
+range_reticle_tint_5,Cyan
+range_reticle_tint_6,Pink
 range_locker_stored,Put in the range locker: {0}
 range_locker_full,No room in the range locker: {0}
 range_guest_load_hint,"Guests pick randomly from tonight's available ammo types. Whichever you stock more of gets used more often."
@@ -1289,6 +1399,22 @@ rack_chip_locked,Chip locked
 dispenser_cost,{0} power per empty box
 dispenser_connect,Connect a charged battery
 dispenser_clear,Clear the output
+cfg_gunsmith_gift,Retired Gunsmith gives non-lethal ammo chips
+cfg_gunsmith_gift_tip,"Unlocking the Retired Gunsmith or starting as a gunsmith gives a Shabby standard chip for each non-lethal round (.22, 10mm, .45) and 2 jars of gunpowder. When off, none are given."
+cfg_arc_module,Dr. Jackson sells the Arc Furnace Module
+cfg_arc_module_tip,"Once you own a Furnace, Dr. Jackson has a chance to sell the Arc Furnace Module; when fitted, each Metal Ingot the Furnace smelts has a 50% chance to yield an extra ingot. When off, he stops selling it; existing modules still work."
+cfg_bay_print_needs,Gunsmith Storage Bay shows print needs
+cfg_bay_print_needs_tip,"Hovering over a Gunsmith Storage Bay lists the total materials needed by printers starting tonight alongside current stock, highlighting shortages in red. Hidden when off."
+cfg_chip_stock_tooltip,Show stock in gun mod chip tooltips
+cfg_chip_stock_tooltip_tip,"In a gun mod chip's tooltip, shows how many of that mod you already have in the shop. Hidden when off."
+cfg_kill_titles,Show kill titles in gun tooltips
+cfg_kill_titles_tip,"At 20, 100, 1,000, 10,000 and 50,000 kills, a title in red brackets shows on the first line under the gun's name. When off, the title is only hidden; kills and fame still count as usual."
+cfg_order_budget,Variable gun order budgets
+cfg_order_budget_tip,"Customers on regular gun orders get a random budget between 1 and 2 times the vanilla reward. When off, new orders revert to the vanilla fixed reward, while existing orders stay unchanged."
+cfg_rare_electronic_stock,Thieves & engineering crates carry rare electronics
+cfg_rare_electronic_stock_tip,"Thieves have a 50% chance and material thieves a 10% chance to sell one Electronic Parts (Rare); Engineering Foundry Supply Crates have a 10% chance (times the crate's luck) to hold one more, which only goes in while the crate has room. When off, these extras stop appearing."
+cfg_repair_jobs,Repair customers
+cfg_repair_jobs_tip,"While you hold only Weapon Permit I (not yet II) and keep a Magnifying Glass or Flashlight in the shop, customers bring guns in for repair and pay per flaw fixed. Requires ""Hidden damage & appraisal"" to be on. When off, no new repair customers arrive, while those already here finish as usual."
 cfg_section_crafting,Crafting & modding
 cfg_section_storage,Storage & display
 cfg_section_visitors,Visitors & story
