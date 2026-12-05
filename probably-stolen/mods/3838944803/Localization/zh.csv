@@ -1278,7 +1278,9 @@ battle.spotted_police,警察局的巡逻看见你了，这事会记进你的档�
 battle.spotted_rev,革命渗透部的人看见你了，他们不喜欢有人在这儿翻东西。革命渗透部声望 -{0}
 battle.spotted_council,共和国的巡查看见你了，这片街区归他们管。共和国声望 -{0}
 battle.spotted_no_rep,巡逻看见你了，这事会记进你的档案，但对方没认出你的底细（未扣声望）。
+battle.spotted_rep_capped,巡逻再次发现你了，已记入档案（今晚声望扣除已达上限，不再追加扣除）。
 battle.fight_tonight,今晚交火区有交火。
+battle.fight_tonight_log,交火区今晚有交火：新鲜尸体增多，但巡逻与受伤风险上升。
 npc_clinic_name,索恩
 clinic.intro.1,白塔诊所，采购部，索恩。
 clinic.intro.2,我们只收原生的。打印的我们自己就能做。
@@ -1801,7 +1803,7 @@ readme.p4.body,"1. 凯就是上层区的王哥，打电话就能用人脉。想�
 readme.p5.title,派系和熟客
 readme.p5.body,"上层区主要有四股势力加警察局：共和国、赫利俄斯财团、范德林家族、革命渗透部，再加上警察局。\n\n每周会有熟客固定上门，卖给他们每卖一件对应派系声望都会往上涨（常客渠道最多带到 +60），而且卖给一家不会扣别家声望，放心做生意：\n· 警察局：亚瑟警司，收烟酒\n· 革命渗透部：联络员，收药和罐头\n· 共和国：税务巡查，按营业额收合规费\n· 范德林家族：奥斯卡，收奢侈品\n· 赫利俄斯财团：管家，买新鲜食物"
 readme.p6.title,晚上出门干嘛
-readme.p6.body,"打烊后打开地图可以出门：\n· 米勒工作室：晚上买设备、大背包、写卡芯片和各种耗材最方便。\n· 回收站：翻废品和回收材料。\n· 交火区：所有职业开局就能去！地上尸体可以右键搜索摸金（搜过的尸体带不回店），没搜过的尸体可以塞口袋带回去解体。\n\n记住：晚上出门有风险，别忘了明天还要开店。"
+readme.p6.body,"打烊后打开地图可以出门：\n· 米勒工作室：晚上买设备、大背包、写卡芯片和各种耗材最方便（中/大背包仅晚上工作室概率刷新，大背包需第 30 天起且手里尚无大包，投资工作室可提高概率）。\n· 回收站：翻废品和回收材料。\n· 交火区：所有职业开局就能去！地上尸体可以右键搜索摸金（搜过的尸体带不回店），没搜过的尸体可以塞口袋带回去解体。\n\n记住：晚上出门有风险，别忘了明天还要开店。"
 readme.p7.title,几个容易踩的小坑
 readme.p7.body,"1. 开门点右边玻璃上的圆按钮，绿按钮照旧是打烊。\n\n2. 柜台右边那块格子放的是不卖的私人物品，放心摆。\n\n3. 开局特性按「通用 / 器官 / 开箱 / 海军」分了四个标签，很多特性可以跨职业混搭。\n\n4. 写卡机写出来的带「（自写）」标签的钥匙卡只能拿去开箱，不能扔进垃圾桶去私人交换会换盲箱。\n\n5. 不习惯赛博界面或切界面闪退，去「设置 → 上层区」切回原版界面就行，原版开局也能单独开这套装修。"
 readme.p8.title,最后说两句
@@ -1916,7 +1918,7 @@ uc.water_resident.2,有瓶装泉水吗？密封的那种。
 uc.water_corp.name,企业采购代表
 uc.water_corp.1,公司的会议室和高管层要用水。只要优质的。
 uc.water_corp.2,纯度够高，价钱好说。空桶我自带了，直接分装就行。
-pex.give.smuggler,走私者暗格（5×5 标准型或 6×5 加大型均可）+ 3 袋“蓝血” + 3 件高价值物品（单件估值 ≥ 900）
+pex.give.smuggler,走私者暗格（5×5 标准型或 6×5 加大型均可）+ 2 袋“蓝血” + 2 件高价值物品（单件估值 ≥ 900）
 pex.give.smuggler_big,加大或小号走私者暗格 + 8 袋“蓝血”（曾装在上面的扩建套件会一并退回）
 pex.get.smuggler,走私者暗格（改进，10×10 隐藏储藏区）
 pex.give.junk_card,10 件上层区废弃杂物 + 1 个电子元件
@@ -3607,7 +3609,8 @@ navy.term.diag_visit,下次上门
 navy.term.unit_beacon,{0} 枚
 navy.term.unit_intel,{0} 份
 navy.term.day_n,第 {0} 天
-navy.term.diag_tip,点击「打开装备箱」会保持终端开启并停靠到上半屏，可直接从下方主仓拖放装备，数值实时刷新。
+navy.term.diag_tip,点击「打开装备箱」会保持终端停靠上半屏，可直接从下方主仓拖放装备。交单会优先收柜台上的货；不想被收单或一键补给抓走的物品，用钉子钉住即可。
+navy.order.take_preview,（将收：{0}）
 navy.term.squad_title,当前在编 {0} 人  ·  在途小队 {1} / {2}
 navy.term.squad_sub,每支自建编队可编入 1～3 人，已签约 ≥ 3 人时最多同时派出 2 支自建编队（另可外包 1 支雇佣兵团），海军本职与外包许可均开放全五档雇佣兵。
 navy.term.btn_go_recruit,+ 招募新队员
@@ -4676,18 +4679,18 @@ perfume.note.wood,木质
 perfume.note.resin,树脂
 perfume.note.spice,辛香
 perfume.effect.citrus,提高涨价和压价成功率。配树脂后调可在夜间外出防轻伤，过夜多恢复 1 点伤势。
-perfume.effect.gourmand,穿香：抬升买家预算，食物与日用品卖价加成
+perfume.effect.gourmand,穿香：抬升买家预算，食物与日用品成交后额外返现（不占预算）
 perfume.effect.metallic,穿香：进货压价，收购成交价返现
-perfume.effect.smoke,穿香：抬高奢侈品与烟酒溢价，降低赃物被识破概率
-perfume.effect.ozone,穿香：抬升奢侈品卖价，掩味防警局抽查与赃物暴露
+perfume.effect.smoke,穿香：奢侈品与烟酒成交后额外返现（不占预算），降低赃物被识破概率
+perfume.effect.ozone,穿香：奢侈品/稀有品成交后额外返现（不占预算），掩味防警局抽查与赃物暴露
 perfume.effect.clean,穿香：合法成交概率额外涨上层区与警局声望
-perfume.effect.clinical,医疗和化工品卖价提高，每天可安抚一次有风险的搜查。配树脂后调可在夜间外出时减轻重伤。
+perfume.effect.clinical,医疗和化工品成交后额外返现（不占预算），每天可安抚一次有风险的搜查。配树脂后调可在夜间外出时减轻重伤。
 perfume.effect.addictive,【禁忌】穿香：向客人收货返还货款；卖掉后会让客人上瘾并定期回来复购
-perfume.effect.hallucinogen,暗香提高卖价、压低赃物被识破的概率，也能拓宽常规买家的品类。遇搜查容易起疑。
-perfume.effect.floral,穿香：大幅提升全品类卖货成交加成
+perfume.effect.hallucinogen,暗香在成交后提供全品类额外返现（不占预算）、压低赃物被识破概率，并让普通随机买家（不含橱窗/特定买家）无视品类偏好。遇搜查容易起疑。
+perfume.effect.floral,穿香：大幅提升全品类卖货报价加成
 perfume.effect.wood,穿香：提高买家预算，且留香持续一整天
 perfume.effect.resin,穿香：后调留香整晚，喷洒次数 +2，过夜冲淡犯罪证据
-perfume.effect.spice,原版常规买家可能愿意看其他品类，成交时有机会多收一笔。
+perfume.effect.spice,让普通随机买家（不含橱窗/特定买家）愿意看其他品类，成交时有机会额外返现。
 perfume.seed.desc,培育箱专用种子（{0}）· 生长 {1} 晚 · 收获 {2} 份。
 perfume.herb.desc,恒温香草培育箱收获物（{0}）。可萃取同香调原精。
 perfume.essence.name_fmt,{0}原精 ({1}/{2}ml · {3}%)
@@ -5032,6 +5035,9 @@ perfguide.p8.title,物品萃取香调速查（上）
 perfguide.p8.body,按原料种类对应 13 种香调，直接把白名单物品丢进萃取器即可：\n\n• 花香：培育箱花材（玫瑰、晚香玉、鸢尾）。\n• 木质：培育箱花材（雪松、广藿香、沉香），以及杜松子酒。\n• 树脂：培育箱花材（没药、安息香）。\n• 辛香：培育箱花材（佛手柑、藏红花）。\n• 柑橘：营养果、果汁、鲜榨橙汁、蔬菜沙拉、礼盒蜜瓜。\n• 美食：各类食品饮料（面包、肉酱意面、炖牛肉罐头、鸡肉派/三明治、咖啡豆、蛋糕、冰淇淋、蜂蜜罐、军官巧克力、军粮、压缩饼干、香肠、泡面、奶酪、牛奶、辣酱、红啤、汽水、能量饮料等）。\n• 烟熏：各类香烟与雪茄（紫罗兰/薄荷/金叶/绯红/主权香烟、各类雪茄与雪茄盒）。
 perfguide.p9.title,物品萃取香调速查（下）
 perfguide.p9.body,• 臭氧：优质及以上纯度的水（≥50ml，如过滤水/泉水/纯净水）、海盐薄荷利口酒、金汤力、香槟、汤力水。\n• 铁锈（金属）：铝/铜/磁铁材料、黄铜弹壳、钛锭、防风打火机、镀金罗盘、金属螺母、撬棍、手斧、厨刀、钢管、战术刀、赌徒硬币。\n• 洁净（皂感）：洗发水、干洗喷雾、牙膏、漱口水、花瓣香皂、洗衣液、化妆棉/棉柔巾、蜂蜡烛、蜂蜡布、大地/浪漫原版香水。\n• 临床：消毒喷雾/湿巾、止血凝胶、纱布敷料、止痛贴、医用酒精、药膏、嗅盐、外用绷带。\n• 成瘾（暗香·违禁）：幽灵兰、各类血袋（小/中/大血袋、原版血袋）、武士香水。\n• 致幻（暗香·违禁）：蓝曼陀罗、梦境/噩梦胶囊与粉尘、神经活性香水。\n\n提示：枪械、弹药、机器、容器、种子、空耗材与普通低纯度水无法萃取；同调原精可复萃合并提纯。
+perfguide.p10.title,和谐度口诀与实用贴士
+perfguide.p10.body,• 天作之合（×1.22）：命中 17 款名香配方必出天作之合；或者用木质、树脂、臭氧、烟熏做后调，且前中后三调互不重复即可稳出天作之合。\n• 撞香禁忌（×0.90）：三调全相同，或「洁净前调 + 烟熏/成瘾中调」、「美食前调 + 临床中调」、「柑橘 + 铁锈 + 美食」会撞香。\n• 万能化解：后调放树脂可化解一切撞香（三调全同也会抬到和谐）。\n\n快捷看原料：\n• 开启调香线后，鼠标悬停任意可萃取物品（包括客人摆在柜台上的货），信息栏底部会直接标出「可萃取：XX香调」，不用死背清单。\n\n培育箱提示：\n• 性能模组合计 ≥ +50% 可缩短 1 晚生长周期（最多缩短 1 晚）；质量模组按百分比概率多收 1 份（100% 必多产）。
+perfume.tip.extractable,可萃取：{0}
 perfume.route.pending_delivery,店里放不下的调香用品，会在腾出空间后的清晨补送。
 mach_scent_low_yield,原料不足 5ml，请再加一件同香调原料。
 mach_scent_mix_essence,合瓶提纯只收同一香调的原精。
@@ -5073,21 +5079,21 @@ perfume.tip.slot_heart,中调
 perfume.tip.slot_base,后调
 perfume.tip.note.citrus,砍价成功率 +{0}%
 perfume.tip.note.citrus_night,砍价成功率 +{0}%；夜间外出有几率避开轻伤，过夜多恢复 1 点伤势
-perfume.tip.note.gourmand,买家预算 +{0}%；食品和日用品卖价 +{1}%
+perfume.tip.note.gourmand,买家预算 +{0}%；食品和日用品成交返现 +{1}%（不占预算）
 perfume.tip.note.metallic,向客人收货后返还 {0}% 货款
-perfume.tip.note.smoke,奢侈品和烟酒卖价 +{0}%；卖赃物被识破几率 -{1}%
-perfume.tip.note.ozone,奢侈品卖价 +{0}%；警局搜查降级，{1}% 几率掩味放行
+perfume.tip.note.smoke,奢侈品和烟酒成交返现 +{0}%（不占预算）；卖赃物被识破几率 -{1}%
+perfume.tip.note.ozone,奢侈品/稀有品成交返现 +{0}%（不占预算）；警局搜查降级，{1}% 几率掩味放行
 perfume.tip.note.clean,合法成交时 {0}% 几率额外加 1 点上层区/警局声望
-perfume.tip.note.clinical,医疗和化工品卖价 +{0}%；每天 1 次 {1}% 几率安抚警员跳过搜查
-perfume.tip.note.clinical_night,医疗和化工品卖价 +{0}%；{1}% 几率安抚搜查；夜间外出可护轻伤并将重伤降为轻伤
+perfume.tip.note.clinical,医疗和化工品成交返现 +{0}%（不占预算）；每天 1 次 {1}% 几率安抚警员跳过搜查
+perfume.tip.note.clinical_night,医疗和化工品成交返现 +{0}%（不占预算）；{1}% 几率安抚搜查；夜间外出可护轻伤并将重伤降为轻伤
 perfume.tip.note.addictive,【禁忌】向客人收货返还 {0}% 货款；卖掉后会让客人上瘾并定期回购
-perfume.tip.note.hallucinogen,【禁忌】所有商品卖价 +{0}%；无视买家偏好品类；卖赃物被识破几率 -{1}%
-perfume.tip.note.floral,所有商品卖价 +{0}%
+perfume.tip.note.hallucinogen,【禁忌】全品类成交返现 +{0}%（不占预算）；仅限普通随机买家无视品类偏好（不含橱窗/特定买家）；卖赃物被识破几率 -{1}%
+perfume.tip.note.floral,所有商品卖货报价 +{0}%
 perfume.tip.note.wood,进门买家预算 +{0}%
 perfume.tip.note.wood_base,进门买家预算 +{0}%，留香持续一整天
 perfume.tip.note.resin,放到后调可留香整晚、多喷 2 次、睡前消除 12 点犯罪证据
 perfume.tip.note.resin_base,留香整晚并护伤、多喷 2 次、睡前消除 12 点犯罪证据
-perfume.tip.note.spice,普通买家愿意收平时不买的品类；成交有 {0}% 几率多给 25% 小费
+perfume.tip.note.spice,仅限普通随机买家（不含橱窗/特定买家）愿收其他品类；成交 {0}% 几率额外返现 25%（不占预算）
 perfume.liquid.citrus,柑橘原精
 perfume.liquid.gourmand,美食原精
 perfume.liquid.metallic,金属原精
@@ -5216,8 +5222,8 @@ act2.oscar4.6,我过段时间回来拿，你可别给我卖了啊！
 act2.seraphina1.1,我是赫利俄斯的总监，塞拉菲娜，奥萝拉那孩子向我推荐了你。
 act2.seraphina1.2,我是她的母亲。
 act2.seraphina1.3,我需要看看你的潜力如何，在上层区，赏识是必要的。
-act2.seraphina1.4,明天我会叫员工带来一些香水。
-act2.seraphina1.5,三天之内卖掉，我或许会考虑一下。
+act2.seraphina1.4,这十瓶“武士”信息素香水我已经让人放到你店里了。
+act2.seraphina1.5,五天之内卖完，我或许会考虑一下。
 act2.seraphina1.p1,这是正道仓库里的香水吗？
 act2.seraphina1.6,先做好你该做的，下次我再告诉你想知道的。
 act2.seraphina1.7,下次见。
@@ -5658,8 +5664,8 @@ challenger.notify.phone_dead,手机欠费：电话已停机，无法拨号。
 challenger.notify.butter_fingers,手滑星人：手一滑摔了「{0}」，估价永久 -30%！
 challenger.notify.antisocial,孤僻症：你已被上层区社交圈与地下拍卖会拒之门外。
 challenger.blind_box_val,预估价值：???，基础价值：???
-perfume.wear.sale_bonus_notify,穿香额外收益 +{0}c
-perfume.wear.spice_crit_amount,辛香暴击！穿香额外收益 +{0}c
+perfume.wear.sale_bonus_notify,穿香成交返现 +{0}c（不占预算）
+perfume.wear.spice_crit_amount,辛香暴击！穿香成交返现 +{0}c（不占预算）
 perfume.wear.rebate_notify,穿香回扣返现 +{0}c
 scenario.auctioneer.title,拍卖行主理人
 scenario.auctioneer.desc,白天把每位散客当成拼图选秀淘散件，过夜用典藏策展台装裱或组套，夜晚亲赴自家私拍厅凭情报与大户人脉敲响大槌。

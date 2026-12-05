@@ -1263,7 +1263,9 @@ battle.spotted_police,"A police patrol saw you, and it will go on your file. Pol
 battle.spotted_rev,"Someone from the Revolution saw you, and they don't like people picking through this place. Revolution reputation -{0}"
 battle.spotted_council,"A Republic inspector saw you. This block is theirs to watch. Republic reputation -{0}"
 battle.spotted_no_rep,"A patrol spotted you and filed it away, but they did not tie it to your faction standing (no reputation lost)."
+battle.spotted_rep_capped,"A patrol spotted you again and filed it away (tonight's reputation loss cap reached)."
 battle.fight_tonight,There's fighting in the firefight zone tonight.
+battle.fight_tonight_log,"Fighting tonight in the Combat Zone: more fresh corpses, higher patrol and injury risk."
 npc_clinic_name,Thorne
 clinic.intro.1,White Tower Clinic, procurement. Thorne.
 clinic.intro.2,We only take natural. We can print the rest ourselves.
@@ -1786,7 +1788,7 @@ readme.p4.body,"1. Kai is the Upper Levels fixer. Call him whenever you want sid
 readme.p5.title,Factions & Regulars
 readme.p5.body,"Five powers matter up here: the Republic, the Helios Consortium, the Vanderlin family, the Infiltration Bureau, and the Police.\n\nWeekly regulars visit your shop. Each item you sell them nudges their faction rep upward (up to +60 from regular sales), and selling to one faction never hurts another:\n· Police: Superintendent Arthur buys smokes & booze\n· Infiltration Bureau: Liaison buys meds & canned food\n· Republic: Tax Inspector collects a small compliance fee\n· Vanderlin: Oscar buys luxury goods\n· Helios: The Butler buys fresh food"
 readme.p6.title,After Hours
-readme.p6.body,"Once you close up, check the night map:\n· Miller's Studio: best place for machines, bigger backpacks, writing chips, and supplies.\n· Recycling Yard: scavenge scrap and recyclable materials.\n· Combat Zone: open from Day 1 for every profession! Right-click corpses to loot them (searched bodies stay behind), or pocket unsearched bodies if you're running an organ lab.\n\nWatch your back—you still have to open shop tomorrow."
+readme.p6.body,"Once you close up, check the night map:\n· Miller's Studio: best place for machines, bigger backpacks, writing chips, and supplies (medium/large backpacks only roll at night in his studio; the large backpack starts rolling from Day 30 if you don't own one yet—studio investments boost the odds).\n· Recycling Yard: scavenge scrap and recyclable materials.\n· Combat Zone: open from Day 1 for every profession! Right-click corpses to loot them (searched bodies stay behind), or pocket unsearched bodies if you're running an organ lab.\n\nWatch your back—you still have to open shop tomorrow."
 readme.p7.title,Handy Tips
 readme.p7.body,"1. Press the round button on the right glass pane to open the door; the green button still closes up.\n\n2. The slots on the right side of the desk are safe storage—nothing placed there gets sold.\n\n3. Starting traits are split into 4 tabs (General / Organ / Crate / Navy), and many can be mixed across professions.\n\n4. Keycards marked (Crafted) can only open crates—don't toss them into the trash for Private Exchange blind crates.\n\n5. Prefer the vanilla UI, or hitting a UI glitch? Toggle vanilla UI under Settings → Upper Levels."
 readme.p8.title,One Last Note
@@ -1901,7 +1903,7 @@ uc.water_resident.2,Got any bottled spring water? The sealed kind.
 uc.water_corp.name,Corporate Procurement Rep
 uc.water_corp.1,Our boardrooms and executive floors need water. High quality only.
 uc.water_corp.2,"If the purity's right, the price isn't a problem. I brought empty jugs—just pour straight in."
-pex.give.smuggler,"Smuggler's bay (5×5; the organ dealer's enlarged bay also works) + 3 bags of ""Blue Blood"" + 3 red-tier items (value ≥ 900)"
+pex.give.smuggler,"Smuggler's bay (5×5; the organ dealer's enlarged bay also works) + 2 bags of ""Blue Blood"" + 2 red-tier items (value ≥ 900)"
 pex.give.smuggler_big,"Large or small smuggler bay + 8 bags of ""Blue Blood"" (expansion kits used on it are returned)"
 pex.get.smuggler,"Modded smuggler's bay (10x10, hidden from inspections)"
 pex.give.junk_card,10 pieces of Upper Levels junk + 1 electronic component
@@ -3592,7 +3594,8 @@ navy.term.diag_visit,Next Visit
 navy.term.unit_beacon,{0}
 navy.term.unit_intel,{0}
 navy.term.day_n,Day {0}
-navy.term.diag_tip,Opening a gearbox keeps the terminal docked on top so you can drag gear straight from your warehouse with live stat updates.
+navy.term.diag_tip,"Opening a gearbox docks the terminal on top for live drag-and-drop. Orders take counter items first; pin any item to keep it safe from orders and auto-resupply."
+navy.order.take_preview," (takes: {0})"
 navy.term.squad_title,Active Roster: {0}  ·  Deployed {1} / {2}
 navy.term.squad_sub,"Each own squad fields 1-3 operatives (up to 2 own squads at 3+ hired, plus 1 mercenary company). All 5 recruit grades (A-E) are open to both Navy Contractors and Outsourced Permits."
 navy.term.btn_go_recruit,+ Recruit Crew
@@ -4661,18 +4664,18 @@ perfume.note.wood,Wood
 perfume.note.resin,Resin
 perfume.note.spice,Spice
 perfume.effect.citrus,"Improves haggling odds. With a Resin base, it can prevent minor wounds on night outings and heals one extra point overnight."
-perfume.effect.gourmand,"Wear: Boosts buyer budgets and food/household sell prices"
+perfume.effect.gourmand,"Wear: Boosts buyer budgets and pays a post-sale bonus on food/daily goods (beyond buyer budget)"
 perfume.effect.metallic,Wear: Rebate when buying goods from sellers
-perfume.effect.smoke,"Wear: Luxury/booze sell bonus and hides stolen items from buyers"
-perfume.effect.ozone,"Wear: Luxury sell bonus and masks shop during police inspections"
+perfume.effect.smoke,"Wear: Post-sale bonus on luxury/booze (beyond buyer budget) and hides stolen items from buyers"
+perfume.effect.ozone,"Wear: Post-sale bonus on luxury/rare goods (beyond buyer budget) and masks shop during police inspections"
 perfume.effect.clean,Wear: Extra Upper Levels & police rep on clean sales
-perfume.effect.clinical,"Raises medical and chemical sale prices. Calms one risky inspection per day. With a Resin base, it can lessen major wounds on night outings."
+perfume.effect.clinical,"Post-sale bonus on medical and chemical goods (beyond buyer budget). Calms one risky inspection per day. With a Resin base, it can lessen major wounds on night outings."
 perfume.effect.addictive,"[Dark] Wear: Purchase rebate; sold dark bottles hook repeat addicts"
-perfume.effect.hallucinogen,"This dark note raises sale prices, makes stolen stock harder to spot and broadens what regular buyers will consider. It may arouse suspicion during an inspection."
-perfume.effect.floral,Wear: Strong sell-price bonus across all goods
+perfume.effect.hallucinogen,"This dark note pays a post-sale bonus on all goods (beyond buyer budget), makes stolen stock harder to spot, and lets regular random buyers (excluding showcase/special clients) ignore category limits. May arouse suspicion during inspections."
+perfume.effect.floral,Wear: Strong quoted sell-price bonus across all goods
 perfume.effect.wood,Wear: Raises buyer budgets and lasts all day
 perfume.effect.resin,"Wear: Lasts overnight, +2 sprays, and decays crime evidence"
-perfume.effect.spice,Lets regular buyers consider more categories and can earn a bonus on a sale.
+perfume.effect.spice,"Lets regular random buyers (excluding showcase/special clients) consider off-category goods, with a chance for a post-sale bonus (beyond budget)."
 perfume.seed.desc,Spice Terrarium seed ({0}) · {1} nights · yields {2}.
 perfume.herb.desc,Spice Terrarium harvest ({0}). Yields essence of the same note.
 perfume.essence.name_fmt,{0} Essence ({1}/{2}ml · {3}%)
@@ -5017,6 +5020,9 @@ perfguide.p8.title,Item-to-Note Extraction Guide (I)
 perfguide.p8.body,"Drop whitelisted items into the extractor to distill their matching note:\n\n• Floral: Terrarium herbs only (Rose, Tuberose, Iris).\n• Wood: Terrarium herbs (Cedar, Patchouli, Oud) and Gin.\n• Resin: Terrarium herbs only (Myrrh, Benzoin).\n• Spice: Terrarium herbs only (Bergamot, Saffron).\n• Citrus: Nutrifruit, Processed Juice, Orange Juice, Salad Bowl, Gift Melon.\n• Gourmand: Foods & drinks (bread, pasta, beef stew, chicken pie/sandwich, coffee beans, cake, ice cream, honey, chocolate, MRE, biscuits, sausage, noodles, cheese, milk, hot sauce, red beer, soda, energy drink, etc.).\n• Smoke: Cigarettes & cigars (Violet, Mint, Goldleaf, Crimson, Sovereign, cigar tubes, tins, cedar/Churchill cigars, cigar boxes)."
 perfguide.p9.title,Item-to-Note Extraction Guide (II)
 perfguide.p9.body,"• Ozone: High-quality or purer water (≥50ml, e.g. filtered/spring/pure water), Sea-Salt Mint Liqueur, Gin & Tonic, Champagne, Tonic Water.\n• Metallic: Aluminum/copper/magnet mats, brass casings, titanium billet, storm lighter, gilded compass, metal nuts, crowbar, hatchet, kitchen/combat knife, pipe weapon, gambler's coin.\n• Clean: Shampoo, dry shampoo, toothpaste, mouthwash, petal soap, laundry liquid, cotton pads/wipes, beeswax candle/wrap, Earth/Romance perfumes.\n• Clinical: Disinfectant spray/wipes, hemostatic gel, gauze, pain patch, rubbing alcohol, salve, smelling salts, topical bandage.\n• Addictive (Dark · Illegal): Ghost Orchid, blood bags (small/medium/large/standard), Samurai perfume.\n• Hallucinogen (Dark · Illegal): Blue Datura, Dream/Nightmare caps & dust, Neuroactive perfume.\n\nNote: Guns, ammo, machines, containers, seeds, empty items, and low-purity water cannot be extracted. Matching essences can be re-distilled to concentrate."
+perfguide.p10.title,Harmony Rules & Practical Tips
+perfguide.p10.body,"• Perfect Harmony (×1.22): Any of the 17 signature recipes is always Perfect; otherwise use Wood, Resin, Ozone, or Smoke as the Base note with three distinct notes.\n• Clash (×0.90): Three identical notes, Clean top + Smoke/Addictive heart, Gourmand top + Clinical heart, or Citrus + Metallic + Gourmand.\n• Universal Fix: Using Resin as the Base note resolves all clashes (even three identical notes become Harmonious).\n\nQuick Ingredient Check:\n• With the Perfumer route active, hovering any extractable item (even on a seller's counter) displays ""Extractable: <Note>"" at the bottom of its tooltip.\n\nTerrarium Tip:\n• +50% total Performance modules cuts growth by 1 night (max -1 night); Quality modules add a percentage chance for +1 bonus harvest."
+perfume.tip.extractable,Extractable: {0}
 perfume.route.pending_delivery,Any supplies that didn't fit will arrive on a later morning when there's room.
 mach_scent_low_yield,Less than 5ml of base yield. Add another matching ingredient.
 mach_scent_mix_essence,Use essences of the same note to re-distill a batch.
@@ -5058,21 +5064,21 @@ perfume.tip.slot_heart,Heart
 perfume.tip.slot_base,Base
 perfume.tip.note.citrus,Haggle success +{0}%
 perfume.tip.note.citrus_night,"Haggle +{0}%; chance to avoid minor night injury & heals +1 overnight"
-perfume.tip.note.gourmand,"Buyer budget +{0}%; food & daily goods +{1}%"
+perfume.tip.note.gourmand,"Buyer budget +{0}%; food & daily goods +{1}% post-sale bonus (beyond budget)"
 perfume.tip.note.metallic,Refunds {0}% of what you pay when buying items
-perfume.tip.note.smoke,"Luxury & drinks +{0}%; stolen item detection -{1}%"
-perfume.tip.note.ozone,"Luxury +{0}%; softens police raid & {1}% chance to mask scent"
+perfume.tip.note.smoke,"Luxury & drinks +{0}% post-sale bonus (beyond budget); stolen item detection -{1}%"
+perfume.tip.note.ozone,"Luxury/rare +{0}% post-sale bonus (beyond budget); softens police raid & {1}% chance to mask scent"
 perfume.tip.note.clean,{0}% chance for +1 Upper/Police rep on legal deals
-perfume.tip.note.clinical,"Medical & chem +{0}%; once/day {1}% chance to calm a police raid"
-perfume.tip.note.clinical_night,"Medical & chem +{0}%; {1}% calm raid; protects against minor night wounds & downgrades heavy ones"
+perfume.tip.note.clinical,"Medical & chem +{0}% post-sale bonus (beyond budget); once/day {1}% chance to calm a police raid"
+perfume.tip.note.clinical_night,"Medical & chem +{0}% post-sale bonus (beyond budget); {1}% calm raid; protects against minor night wounds & downgrades heavy ones"
 perfume.tip.note.addictive,"[Dark] Refunds {0}% on purchases; buyers get hooked and return to reorder"
-perfume.tip.note.hallucinogen,"[Dark] All sales +{0}%; buyers ignore item category; stolen detection -{1}%"
-perfume.tip.note.floral,All item sale prices +{0}%
+perfume.tip.note.hallucinogen,"[Dark] All sales +{0}% post-sale bonus (beyond budget); regular random buyers ignore category (excl. showcase/special); stolen detection -{1}%"
+perfume.tip.note.floral,Quoted sell price +{0}% on all items
 perfume.tip.note.wood,Buyer budget +{0}%
 perfume.tip.note.wood_base,"Buyer budget +{0}%, lasts all day"
 perfume.tip.note.resin,"Use as Base note: lasts overnight, +2 sprays, -12 crime evidence at sleep"
 perfume.tip.note.resin_base,"Lasts overnight with injury guard, +2 sprays, -12 evidence at sleep"
-perfume.tip.note.spice,"Regular buyers accept off-category items; {0}% chance for +25% tip"
+perfume.tip.note.spice,"Regular random buyers (excl. showcase/special) accept off-category items; {0}% chance for +25% post-sale bonus (beyond budget)"
 perfume.liquid.citrus,Citrus Essence
 perfume.liquid.gourmand,Gourmand Essence
 perfume.liquid.metallic,Metallic Essence
@@ -5194,8 +5200,8 @@ act2.oscar4.6,"I'll come back for it later—don't you dare sell it!"
 act2.seraphina1.1,"I'm Seraphina, Director at Helios. Aurora recommended you."
 act2.seraphina1.2,I'm her mother.
 act2.seraphina1.3,"I need to see what you're capable of. Up here, patronage matters."
-act2.seraphina1.4,I'll have staff drop off some perfume for you.
-act2.seraphina1.5,"Sell it all within three days, and I might consider you."
+act2.seraphina1.4,"I've already had ten bottles of Samurai pheromone perfume placed in your shop."
+act2.seraphina1.5,"Sell them all within five days, and I might consider you."
 act2.seraphina1.p1,Is this perfume from Weight's warehouse?
 act2.seraphina1.6,"Do your job first. Next time I'll tell you what you want to know."
 act2.seraphina1.7,Until next time.
@@ -5629,8 +5635,8 @@ challenger.notify.phone_dead,Phone Disconnected: Outgoing calls are disabled.
 challenger.notify.butter_fingers,"Butterfingers: Dropped ""{0}""—value permanently -30%!"
 challenger.notify.antisocial,Antisocial: You are barred from Upper Levels society and the auction.
 challenger.blind_box_val,"Est. Value: ???, Base Value: ???"
-perfume.wear.sale_bonus_notify,Perfume wear bonus +{0}c
-perfume.wear.spice_crit_amount,Spice crit! Perfume wear bonus +{0}c
+perfume.wear.sale_bonus_notify,Perfume post-sale bonus +{0}c (beyond budget)
+perfume.wear.spice_crit_amount,Spice crit! Perfume post-sale bonus +{0}c (beyond budget)
 perfume.wear.rebate_notify,Perfume rebate +{0}c
 scenario.auctioneer.title,Private Auctioneer
 scenario.auctioneer.desc,"Scout loose pieces from daytime walk-ins, frame or bundle Set Lots overnight at the Curation Bench, and host private evening auctions for Upper Levels collectors."
