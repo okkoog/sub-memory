@@ -2,23 +2,30 @@
 
 Move water around your inventory grids automatically, and build a purification setup that supplies any grade.
 
+# Check out my newest mod: [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)!
+
 ### Upgrade your water line:
 - The Faucet keeps a container full from your water line
-- Raise your line to High Quality with the Industrial Filter and two siphon kits for your store's faucet, sold by the water merchant and the Hypertech Smuggler; the Upper Pipe Siphon also lets you pick a lower grade
+- Raise your line to High Quality with three line filters you fit to your store's faucet, sold by the water merchant and the Hypertech Smuggler; the Hypertech Line Filter also lets you pick a lower grade
 - Basic pipes move water between containers in a grid
+- Upgraded line water carries chemicals and heavy metals, so the next grade takes a purifier
 
 ### Automate:
 - Smart pipes move water by grade, and smart bridge pipes move it between grids like hoppers
+- The Splitter Pipe shares water evenly among up to 3 containers or machines, each outlet switchable
 - Overnight pipes run once a night, with the same order setting as hoppers
 - The Pure Module lets a purifier reach Pure water
-- The Algae Biofilter turns piped water into nutrient water for hydroponic racks, [Grow Racks](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513637) included
+- The Algae Biofilter turns piped water into nutrient water for any container or pipe, hydroponic racks and [Grow Racks](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513637) included, at the plant's mineral level or one you set
 - Also included: the Water Bottler, Compact Tank and Cistern
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 1.2.2:
+### What's new in 1.3.0:
+- Splitter Pipe shares water among up to 3 outlets
+- Algae Biofilter feeds any container or pipe, with its own mineral level
+- Upgraded line water carries chemicals and heavy metals
+- Setting to turn off scanners in tanks
 - Works on Shop Expansion shelves
-- Siphons are now kits for your store's faucet, and the grade choice comes with the Upper Pipe Siphon
 
 ### Future plans:
 - Glass chemistry pipes
@@ -47,6 +54,7 @@ If you like this mod, a rating is much appreciated.
 + [Grow Rack](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513637): the Algae Biofilter feeds its racks
 + [Fortune Aquarium](https://steamcommunity.com/sharedfiles/filedetails/?id=3834518140)
 + [Unified Transit Hub](https://steamcommunity.com/sharedfiles/filedetails/?id=3836809715)
++ [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)
 + [After Hours Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3832002697)
 + [Point of No Return](https://steamcommunity.com/sharedfiles/filedetails/?id=3833834455)
 + [Automated Vending](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513599): pipes fill the Fountain Pipe System

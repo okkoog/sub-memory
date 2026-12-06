@@ -2,6 +2,8 @@
 
 Run a farm line without lifting a finger: the Grow Rack hosts 4 hydroponic racks on one battery and one water container, and plants, feeds and harvests them overnight.
 
+# Check out my newest mod: [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)!
+
 ### Features:
 - Hosts 4 vanilla racks you supply, which grow crops just as they would by hand
 - Hoppers bring in seeds and tablets and carry the harvest away
@@ -14,7 +16,7 @@ The Grow Rack's price, nutrient tablets per night and restock chance can be chan
 
 The pipes in the screenshots are from [Water Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513542), and its Algae Biofilter keeps a Grow Rack topped up with water and nutrients, no tablets needed.
 
-### What's new in 1.2.9:
+### What's new in 1.2.10:
 - Dr. Jackson sells the Grow Rack without Better Merchants
 - Swap a seed in a hosted rack
 - Turbo Boosters speed up hosted racks
@@ -40,6 +42,7 @@ If you like this mod, a rating is much appreciated.
 + [Brewing & Winemaking](https://steamcommunity.com/sharedfiles/filedetails/?id=3834518086)
 + [Fortune Aquarium](https://steamcommunity.com/sharedfiles/filedetails/?id=3834518140)
 + [Unified Transit Hub](https://steamcommunity.com/sharedfiles/filedetails/?id=3836809715)
++ [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)
 + [After Hours Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3832002697)
 + [Point of No Return](https://steamcommunity.com/sharedfiles/filedetails/?id=3833834455)
 + [Automated Vending](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513599)
