@@ -42,13 +42,23 @@ printer_title_loaded,{0} · {1}
 gunmod_title_condition,{0} · {1}
 gunmod_repair,Refurbish
 gunmod_repair_welder_tip,"Refurbish with the Plasma Cutter. Uses no Gun Parts."
+gunmod_repair_welder_caption,Restore, no parts used
 gun_refurbish_menu,Refurbish
 powder_pour_menu,Pour Out
 powder_hint_no_room,No free space. The powder wasn't touched.
 gunmod_repair_tip,Restore condition: {0}% chance
+gunmod_repair_flaw_cap_hint," (unrepaired hidden damage still caps condition)"
 tooltip_quality,Print quality: {0}%
 client_rev_gunsmith_name,Revolution Gunsmith
 dialog_rev_gunsmith_1,Joe Wild pointed me your way. Our comrades got these chips and mods ready. Take your pick.
+dialog_rev_gunsmith_2,"The comrades asked me to bring a shipment over. Chips and mods, all here. Take your time."
+dialog_rev_gunsmith_3,Joe Wild had me bring some stock along on my way. Chips and mods both. Grab whatever catches your eye.
+dialog_rev_gunsmith_story_discount,"That job last time was clean work, and the comrades remember it. By the rules, this batch is 10% off for you."
+dialog_rev_gunsmith_story_discount_2,The organization remembers what you did last time. Today's batch is 10% off.
+dialog_rev_gunsmith_story_discount_3,"Word from the comrades: your goods are 10% off, by the rules. Have a look."
+dialog_rev_gunsmith_story_markup,"That thing from last time never came back, and the higher-ups are watching closely now. I'll still bring you goods, but prices are up 20%."
+dialog_rev_gunsmith_story_markup_2,"The higher-ups are still looking into last time. Deliveries go on as usual, but prices are up 20%."
+dialog_rev_gunsmith_story_markup_3,"I brought your goods all the same, but after what happened last time, it's 20% extra."
 dialog_gunsmith_bulk_1,Hey. A few old buddies closed up shop recently.
 dialog_gunsmith_bulk_2,"They couldn't haul off the heavy fixtures, so they asked me to find a reliable buyer."
 dialog_gunsmith_bulk_3,"The gear's still solid, and I hauled over their leftover materials too. Care to take a look?"
@@ -63,7 +73,7 @@ upgrade_rev_gunsmith_desc,"Wild will refer you to a Revolution Gunsmith. He will
 cfg_ingot_recipes,Vanilla recipes use metal ingots
 cfg_ingot_recipes_tip,"Vanilla chips such as the silencer, red dot sight, laser sight, 10mm magazines, and Ironcraft 10 frame use metal ingots instead (requires the Metal Printing Module). Applies to existing chips too. Turning this off restores the vanilla recipes."
 cfg_deep_content,Deep content
-cfg_deep_content_tip,"Master switch for street clashes, reputation, famous guns, paint and stickers, hidden damage, the Upper-Level Gunsmith and the underground range. When off, all of these stop and anything in progress pauses: rented guns wait until you turn this back on to return, and active clashes do not settle. Upgrade cards are hidden and the range closes. Guns, gun mods, ammo and crafting are unaffected, and chips for company guns and their gun mods are still on sale. Existing items and progress stay in your save. The other switches in this section and the three Deep groups below are disabled too. Requires a game restart."
+cfg_deep_content_tip,"Master switch for street clashes, reputation, famous guns, paint and stickers, hidden damage, the Upper-Level Gunsmith and the underground range. When off, all of these pause (save progress is kept); basic guns, gun mods, ammo and company gun chips are unaffected. The five Deep groups below are disabled too. Requires a game restart."
 cfg_deep_clashes,Street clashes
 cfg_deep_clashes_tip,"Controls street clashes between the Revolution and Security. When off, no new clashes trigger, while one already underway plays out."
 cfg_gun_buyer_rep,Gun buyer reputation
@@ -82,6 +92,7 @@ rental_tab_rate,{0}% of the gun's value
 rental_tab_lend,Rent Out
 rental_handoff_1,Counted it all out. Left the IOU right here on the counter.
 rental_note_space,Clear some room on the counter so I can leave the IOU.
+rental_note_space_2,The counter's full. Make some room and I'll set down the IOU.
 rental_handoff_2,"Rent's right here, keep the IOU safe. I'll bring the gun back right on time."
 rental_handoff_3,"All paid up, I'm taking the gun. Don't lose the IOU."
 rental_decline,Not this time.
@@ -95,6 +106,7 @@ rental_return_visit_1,Done with it. Here's your {0}.
 rental_return_visit_2,Time's up. Brought your {0} back.
 rental_return_visit_3,Job went smooth. Here's your {0} back.
 rental_return_space,Clear a spot on the counter or in storage so I can put the gun down.
+rental_return_space_2,Counter's packed. Clear a spot so I can put the gun down.
 rental_collect_1,Cleared some space. Put it here.
 rental_collect_2,Alright, right here is fine.
 rental_note_taken_1,I'll take the IOU back. We're square on this one.
@@ -126,9 +138,16 @@ rental_claim_full_2,"Didn't bring back your {0}. I know the rules. Here's the cl
 rental_claim_short_1,"Things went sideways and your {0} was lost. Here's the claim, but I'm strapped for cash. This is the most I can scrape together."
 rental_claim_short_2,"Job went bust, didn't see a Credit, and lost your {0} too. Claim's right here. Can we settle on this number?"
 rental_claim_space,Clear a spot on the counter so I can put the claim down.
+rental_claim_space_2,No space left on the counter. Clear a spot and I'll put the claim down.
 rental_claim_note_taken,"Got my IOU. Sell me the claim, and I'll pay whatever we agree on."
+rental_claim_note_taken_2,I'm taking my IOU. Sell me the claim at the price we agreed on.
+rental_claim_note_taken_3,Got the IOU. Sell me the claim and we'll settle up right now.
 rental_claim_note_missing,Can't find the IOU? Forget it, just sell me the claim and we'll settle up.
+rental_claim_note_missing_2,Lost the IOU? Never mind. Just sell me the claim.
+rental_claim_note_missing_3,No IOU is fine too. Sell me the claim and we're square all the same.
 rental_claim_paid,Deal. We're square.
+rental_claim_paid_2,All settled. See you around.
+rental_claim_paid_3,There. We're even.
 rental_floor_paid,The mercenary paid the minimum compensation for {0}: {1} Credits.
 cfg_collector_orders,Collector orders
 cfg_collector_orders_tip,"High-end orders from the Upper Levels have a chance to become collector orders, asking for a pricey gun in Rare or Very rare paint and paying extra for the paint. When off, no new orders appear."
@@ -298,7 +317,7 @@ vge_module_nitration_desc,"A module that nitrates Kotton Fiber straight into loo
 vge_module_nitration_effect,Produce Loose Gunpowder instead of Kotton Fiber
 vge_ammo_chip_bulk_name,Advanced {0}
 upgrade_auto_feed_title,Auto Feed
-upgrade_auto_feed_desc,"Every night before work starts, 3D printers with a chip loaded automatically restock the materials they need from your Gunsmith Storage Bays. Furnaces also top up to one smelt of Metal Ore or Scrap Metal (ore first), adding a flux if none is inside and it still lifts purity (Advanced first), or topping up to 6 Junk if short on ore/scrap with a Junk Processing module fitted (skipped when 6 Junk are already waiting)."
+upgrade_auto_feed_desc,"Every night before work starts, 3D printers and furnaces automatically restock the materials they need from your Gunsmith Storage Bays. Furnaces use ore first and add flux when needed; when short on materials with a Junk Processing module fitted, they top up Junk instead."
 upgrade_auto_store_title,Auto Stock
 upgrade_auto_store_desc,"When a 3D printer finishes or a furnace completes a cycle, products are automatically moved to a Gunsmith Storage Bay with room, stacking with matching items first."
 log_manual,Odin left a Vanilla Gun Expansion Manual right in the shop.
@@ -322,7 +341,7 @@ manual_famous_title,Famous guns and history
 manual_famous_body,<color=#9E1F1A>History</color>\n- Guns record their past, such as clashes, league finishes, range records, or mercenary jobs\n- War-damaged guns carry kills, and mercenary-sold guns may too\n\n<color=#9E1F1A>Becoming famous</color>\n- Enough history, kills, or league top-three finishes make a gun famous with animated visuals\n- Each save has a cap on famous guns, including ones you sold\n\n<color=#9E1F1A>Upkeep</color>\n- Go seven days without gun oil and a famous gun's bonus value slowly fades\n- Put gun oil in a Gun Cabinet for auto upkeep, or unlock Range Famous Gun Upkeep
 manual_famous_body2,<color=#9E1F1A>Display and buyers</color>\n- Famous guns attract upper-level buyers; war-damaged guns attract lower-level ones\n- Owning a famous gun adds bonuses to upper-level orders and may draw collectors buying one by name\n- Famous gun collectors usually call ahead; agree and they visit the next day\n- On a range lane, famous guns earn higher loaner fees but wear faster\n\n<color=#9E1F1A>Mercenary rentals</color>\n- Rentals last several days, up to two guns at once; you get an IOU and rent at handoff\n- Returned guns often gain kills or new history; if one is lost, settle with the compensation claim\n- Regulars have traits and backgrounds listed on their IOU that affect job outcomes and gains
 manual_paint_title,Paint, stickers and collectors
-manual_paint_body,<color=#9E1F1A>Paint</color>\n- Spray cans come in Basic, Fine, and Premium; higher tiers have better odds but fewer uses\n- Paint comes in Common, Uncommon, Rare, and Very rare, usable on guns and vanilla melee weapons\n- Worse condition chips more paint; use a Box Cutter to scrape off paint or peel off stickers\n\n<color=#9E1F1A>Spray can sources</color>\n- The Upper-Level Gunsmith, Revolution Gunsmith, and thieves sell paint crates\n- With a firearm neon sign on display, locked crates occasionally drop spray cans\n\n<color=#9E1F1A>Stickers</color>\n- 5 per pack, up to 2 per gun, each slightly raising sale price\n- Sold by the Upper-Level Gunsmith and thieves\n\n<color=#9E1F1A>Collectors</color>\n- Upper-level buyers sometimes place collector orders for pricey guns in Rare or Very rare paint\n- Matching his named Rare paint pays extra; while he's at the counter, Premium cans offer it
+manual_paint_body,<color=#9E1F1A>Paint</color>\n- Spray cans come in Basic, Fine, and Premium; higher tiers have better odds of rarer paint but fewer uses\n- Paint comes in Common, Uncommon, Rare, and Very rare, usable on guns and vanilla melee weapons\n- Worse condition chips more paint; use a Box Cutter to scrape off paint or peel off stickers\n\n<color=#9E1F1A>Spray can sources</color>\n- The Upper-Level Gunsmith, Revolution Gunsmith, and thieves sell paint crates\n- With a firearm neon sign on display, locked crates occasionally drop spray cans\n\n<color=#9E1F1A>Stickers</color>\n- 5 per pack, up to 2 per gun, each slightly raising sale price; faction or collector-themed stickers earn extra on order delivery\n- Sold by the Upper-Level Gunsmith and thieves\n\n<color=#9E1F1A>Collectors</color>\n- Upper-level buyers sometimes place collector orders for pricey guns in Rare or Very rare paint\n- Matching their named Rare paint pays extra; while they're at the counter, Premium cans always offer it
 manual_range_title,Range and league
 manual_range_body,<color=#9E1F1A>Step 1: Lease the range</color>\n- With Weapon Permit II, lease the underground range on Wild's Network, then add lanes or buy out to expand\n\n<color=#9E1F1A>Step 2: Stock guns and ammo</color>\n- Right-click guns or ammo in the shop to send them to the range, or bring them at night\n- Better lane guns draw more guests; empty lanes only take guests with their own guns\n\n<color=#9E1F1A>Step 3: Open and collect</color>\n- Guests pay separately for lanes, loaner guns, and ammo; pricier guns earn more rent and wear with firing\n- After buying out the range, claim spent cases from the range terminal
 manual_range_body2,<color=#9E1F1A>Saturday league</color>\n- Once owned, pay to host on Saturdays and stay open; more guests mean bigger sponsorship\n- League nights don't drain ammo stock, and sponsors cover rent and power\n- Pay the entry fee to shoot ducks yourself; the top three win prizes\n\n<color=#9E1F1A>Energy weapons and cell cabinet</color>\n- The four Blue Shield and Echelon energy guns work at the range too; guests pay a charging fee instead\n- Range Cell Cabinet on Wild's Network stores cells and auto-swaps empty lane guns\n- Rechargeable cells inside charge overnight, faster after unlocking Commercial-Grade Power Unit
@@ -330,9 +349,9 @@ manual_company_title,Company guns
 manual_company_body,<color=#9E1F1A>Four makers, eight guns</color>\n- Meridian makes the Lineguard and Watchtower 10mm guns\n- Frontier Arms makes the Breakbranch and Packhorse revolving guns\n- Blue Shield's Escort and Cordon and Echelon's Hush and Boundary all run on energy cells\n\n<color=#9E1F1A>Sources and materials</color>\n- The Revolution Gunsmith sells frame chips; he brings Watchtower, Packhorse, and Boundary less often\n- Upper-Level Gunsmith, logistics officers, and upper-level visitors may bring whole guns; some turn up war-damaged\n- Printing a Hush or Boundary takes 1 Electronic Parts (Rare), often carried by the Upper-Level Gunsmith\n- Disassembling either coil gun always refunds 1 Electronic Parts (Rare), regardless of condition
 manual_flaws_title,Hidden damage
 manual_flaws_body,<color=#9E1F1A>Which guns have it</color>\n- Used guns in Fair or Poor condition may arrive with hidden damage, most often war-damaged ones\n- Used guns fired at the range or returned from rentals may gain new hidden damage\n\n<color=#9E1F1A>Effects</color>\n- Each flaw lowers a stat and drops the condition cap by one grade until repaired\n- Value drops only once found; selling unfound flaws risks getting caught by sharp buyers
-manual_flaws_body2,<color=#9E1F1A>Step 1: Inspect</color>\n- Select a Magnifying Glass or Flashlight and click a gun to inspect it\n- Magnifying Glass: frame, grip/stock, contacts; Flashlight: rust, plus powder guns' barrel and feed\n- Tick each issue you spot; you can pick more than one\n- Check the Hidden Damage Appraisal Guide to spot signs; sold by the Revolution Gunsmith and Dr. Jackson\n\n<color=#9E1F1A>Step 2: Confront</color>\n- Even one wrong tick voids the confront; falsely accusing a seller costs Reputation\n- A valid confront drives down the purchase price\n\n<color=#9E1F1A>Step 3: Repair</color>\n- Only found damage can be repaired; drag the matching material onto the gun to fix it\n- You can also fix it directly via Repair in the gun-mod window\n- With only Weapon Permit I, customers bring guns in for repair and pay per fix; they stop coming at Permit II
+manual_flaws_body2,<color=#9E1F1A>Step 1: Inspect</color>\n- Select a Magnifying Glass or Flashlight and click a gun to inspect it\n- Magnifying Glass: frame, grip/stock, contacts; Flashlight: rust, plus powder guns' barrel and feed\n- Tick each issue you spot; you can pick more than one\n- Check the Hidden Damage Appraisal Guide to spot signs; sold by the Revolution Gunsmith and Dr. Jackson\n\n<color=#9E1F1A>Step 2: Confront</color>\n- Even one wrong tick voids the confront; falsely accusing a seller costs Reputation\n- A valid confront drives down the purchase price\n\n<color=#9E1F1A>Step 3: Repair</color>\n- Only found damage can be repaired; drag the matching material onto the gun to fix it\n- You can also fix it directly via Repair in the gun-mod window\n- With any Weapon Permit, customers bring guns in for repair and pay per fix; less often at Permit II and III, but with better guns
 manual_settings_title,Settings
-manual_settings_body,"<color=#9E1F1A>Mod settings</color>\n- Toggle any of this mod's features anytime from the game's mod list\n- Don't want the range, paint or hidden damage? Switch each one off in the ""Deep content"" section\n- Changing ""Deep content"" or ""Printer chip rack"" requires a game restart; others apply immediately\n- Turning a feature off won't delete existing items, and active orders finish as usual\n- Switching the range off closes it; everything inside stays put and is back when you switch it on"
+manual_settings_body,"<color=#9E1F1A>Mod settings</color>\n- Toggle any of this mod's features anytime from the game's mod list\n- Deep content, Hidden damage & appraisal, Paint & stickers, and Underground range now have separate sections; toggle each as needed\n- Changing ""Deep content"", ""Hidden damage & appraisal"", ""Paint & stickers"", ""Underground range"" or ""Printer chip rack"" requires a game restart; others apply immediately\n- Turning a feature off won't delete existing items, and active orders finish as usual\n- Switching the range off closes it; everything inside stays put and is back when you switch it on"
 vge_flaw_guide_name,Hidden Damage Appraisal Guide
 vge_flaw_guide_desc,Teaches you how to use a Magnifying Glass and Flashlight to check battered firearms for six types of hidden damage.
 flaw_guide_title,Hidden Damage Appraisal Guide
@@ -350,7 +369,7 @@ flaw_guide_rust,"Reddish-brown rust spots inside. Tick ""Rust Issues""."
 flaw_guide_barrel,"Only on powder guns. For dents in the barrel, tick ""Barrel Issues""."
 flaw_guide_feed,"Only on powder guns. For a notch at the feed, tick ""Feed Issues""."
 flaw_guide_jobs_title,Repair Customers
-flaw_guide_jobs,"With Weapon Permit I but not yet II, keep a Magnifying Glass or Flashlight on hand and customers will bring guns in for repair. Each flaw you find and fix is paid on the spot, even if some stay unfixed. Some bring their own materials; otherwise they pay full price for what you use."
+flaw_guide_jobs,"With a Weapon Permit and a Magnifying Glass or Flashlight on hand, customers bring guns in for repair (less often at Permit II and III, but with better guns and pay). Each flaw you find and fix is paid on the spot, and they take the gun back even if some stay unfixed. Some bring their own materials; otherwise they pay full price for what you use."
 flaw_guide_deal_title,Confront and Repair
 flaw_guide_confront,"On a seller's gun, press ""Confront"". If all your ticks are right, it's 15% off, even with some missed. One wrong tick: no discount, and 2 reputation lost."
 flaw_guide_repair,"On your own gun, press ""Confirm"" first; only confirmed flaws can be fixed. Click the gun with a tool below. Tools are never used up."
@@ -367,6 +386,8 @@ op_col_nocore_2,We'll call it closed.
 op_rev_1_fighter_killed,"We haven't forgotten what happened to Reno. Still, you dropped those two officers, so we're even."
 rack_prev,Previous chip
 rack_next,Next chip
+rack_prev_to,Previous: {0}
+rack_next_to,Next: {0}
 op_qm_report_client,...You sold out the Revolution.
 op_qm_report_sec,The rebel quartermaster? Walked right into our hands. The bounty's yours.
 op_log_qm_reported,"You reported Quartermaster Reno, and Security took him along with the neural core module. Security Reputation +20, Revolution Reputation -20, 300 Credits bounty."
@@ -403,6 +424,8 @@ clash_log_rev,"The street clash has died down, with the Revolution coming out on
 clash_log_sec,"The street clash has died down, with Security coming out on top (score: Revolution {0}, Security {1}).{2}{3}"
 clash_log_security_ammo,"Within a week, someone from Security will come by to sell surplus post-clash ammo, priced by remaining rounds at 10% off."
 sec_surplus_offer,"Surplus ammo inventoried after the clash. Priced by the rounds left, with 10% off."
+sec_surplus_offer_2,"Leftover ammo counted up after the clash. Priced by the rounds left, 10% off. Interested?"
+sec_surplus_offer_3,"We cleared a batch of loose rounds out of storage. Priced by what's actually left, then 10% off. Take it if it suits you."
 clash_log_tiebreak," Both sides were tied, so one last firefight settled it."
 clash_log_wave," Over the next few days, gun sellers will trickle in with war-damaged guns left from the clash."
 clash_log_wave_nosign," Sellers only bring war-damaged guns if you have a Firearm or Heavy Firearm Neon Sign in your display case."
@@ -574,17 +597,20 @@ paint_offer_own,This gun currently has this paint.
 order_req_paint_high,Rare or Very rare paint
 order_req_value,Worth at least {0}
 vge_sticker_pack_name,Sticker Pack
-vge_sticker_pack_desc,Contains 5 stickers. Applying one to a gun raises its sale price by {0}%.
+vge_sticker_pack_desc,Contains 5 stickers. Applying one to a gun raises its sale price by {0}%; stickers matching a faction or collector theme earn extra when an order is delivered.
 sticker_pack_left,In the pack: {0}
 sticker_pick_title,Sticker Pack: pick one
 sticker_spot_title,Where does {0} go?
 sticker_spot_1,Spot 1
 sticker_spot_2,Spot 2
 feature_sticker,Stickers: {0}
+sticker_react_sec,"Oh, a Security badge on the gun? You know how things work. I'll add a little extra to this one."
+sticker_react_rev,Now that's the right sticker. You're one of us. I'll pay you a bit extra.
+sticker_react_collector,"A tasteful choice of stickers, just to my liking. I'll add a little more."
 list_sep,", "
 client_ul_gunsmith_name,Upper-Level Gunsmith
 upgrade_ul_gunsmith_title,Upper-Level Gunsmith
-upgrade_ul_gunsmith_desc,"Wild will give you an Upper-Level Gunsmith's business card. Call the number on it ({0}) to book a visit. He brings fine-condition guns (matching your highest weapon permit tier), premium gun mods, paint crates, sticker packs, and Electronic Parts (Rare). (Unlocks Upper-Level Gunsmith content.)"
+upgrade_ul_gunsmith_desc,"Get the Upper-Level Gunsmith's business card (number {0}) and call to book a visit. He brings high-end guns (matching your highest weapon permit tier), premium gun mods, paint crates, sticker packs, and Electronic Parts (Rare)."
 log_ul_card,The Upper-Level Gunsmith's business card has been left on the counter. Number: {0}.
 log_ul_card_shop,No room on the counter, so the Upper-Level Gunsmith's business card was moved to shop storage. Number: {0}.
 log_ul_card_lost,"Neither the counter nor shop storage had room for the Upper-Level Gunsmith's business card. Note down his number: {0}."
@@ -593,13 +619,21 @@ vge_ul_card_desc,Heavy ivory card stock with gilded edges, printed with nothing 
 ul_phone_intro_1,"Good day, Upper Levels Gun Studio. Mr. Wild has already sent word."
 ul_phone_intro_2,"Everything the Upper Levels grew tired of ends up with me: fine firearms, premium gun mods, paint, and stickers. Call this number whenever you want to browse, and I'll make the trip myself."
 ul_phone_ask,Which day suits you?
+ul_phone_ask_2,When would be convenient for you?
+ul_phone_ask_3,Which day shall I come by?
 ul_phone_tomorrow,[Book a visit for tomorrow]
 ul_phone_tomorrow_ok,"Very well. I'll pack the stock and be there first thing when you open tomorrow."
+ul_phone_tomorrow_ok_2,Very well. I'll bring the goods over before you open tomorrow.
+ul_phone_tomorrow_ok_3,"Fine. Until tomorrow morning, then."
 ul_phone_dayafter,[Book a visit for the day after tomorrow]
 ul_phone_dayafter_ok,"Very well. I'll pack the stock and be there when you open the day after tomorrow."
+ul_phone_dayafter_ok_2,Very well. I'll bring the goods over first thing the day after tomorrow.
+ul_phone_dayafter_ok_3,Fine. I'll be there when you open the day after tomorrow.
 ul_phone_no,Maybe another day. [End Call]
 ul_phone_bye,Call me whenever you need anything.
+ul_phone_bye_2,Very well. Call me when you need stock.
 ul_phone_booked,We already have an appointment. See you then.
+ul_phone_booked_2,"We've already set a time, haven't we? I'll be there right on schedule."
 ul_phone_cooldown,Still wrapping up a big order. Call me back in {0} days.
 ul_phone_cooldown_1,Still finishing up an order. Call me tomorrow.
 dialog_ul_gunsmith_1,"Quite a trek down from the Upper Levels. Everything's in the case, and the condition is spotless."
@@ -648,7 +682,7 @@ sticker_droplet,Droplet
 sticker_toxic_skull,Toxic Skull
 sticker_euphoria,Euphoria Face
 sticker_skull,Skull
-sticker_price_tag,Pawn Tag
+sticker_price_tag,Store Price Tag
 sticker_wax_seal,Wax Seal
 sticker_crosshair,Crosshair
 sticker_tin_duck,Tin Duck
@@ -678,7 +712,7 @@ sticker_dice,Dice
 sticker_rose,Rose
 range_card,Underground Range
 upgrade_vge_range_title,Underground Range
-upgrade_vge_range_desc,"Wild will lease you an underground range starting with 4 lanes, at 30 Credits a day (rising slightly each week). Visit from the map after closing; during the day, right-click guns or ammo in the shop to send them over. Guests pay separately for lanes, loaner guns, and ammo. Untick Range Rent at End the Day to close for the night."
+upgrade_vge_range_desc,"Wild will lease you an underground range (4 lanes to start, from 30 Credits a day, rising slightly each week). Visit from the map after closing; right-click guns or ammo in the shop to send them over for business. Untick Range Rent at End the Day to close for the night."
 upgrade_vge_range_rent1_title,Extra Lanes I
 upgrade_vge_range_rent2_title,Extra Lanes II
 upgrade_vge_range_rent3_title,Extra Lanes III
@@ -690,7 +724,7 @@ upgrade_vge_range_return_desc,"Once enabled on the upgrade card or range termina
 upgrade_vge_range_refill_title,Range Auto Refill
 upgrade_vge_range_refill_desc,"When enabled, the range automatically draws your loose rounds from Gunsmith Storage Bays for paying guests and sends collected empty cases back to the shop the next morning."
 upgrade_vge_range_locker_title,Range Storage Locker
-upgrade_vge_range_locker_desc,"Adds a 24×20 storage locker on the left side of the range, accessible only during night visits. Ammo placed directly inside can be used for guests, while ammo in other containers is only stored; story items and time-limited procurement slips aren't accepted."
+upgrade_vge_range_locker_desc,"Adds a 24×20 storage locker on the left side of the range, accessible only during night visits. Ammo placed directly inside is used for guests automatically; story items and time-limited procurement slips aren't accepted."
 range_locker_title,Range Storage Locker
 range_locker_load_failed,Could not read the locker contents. Existing saved data has been kept.
 upgrade_vge_range_care_title,Range Gun Care Kit
@@ -877,7 +911,7 @@ range_league_entered,You've already entered tonight's league.
 range_sponsor_progress_lease,Progress: leagues you host only start counting after you buy out the range.
 range_game_hud,Score {0}   {1}s left   Loaded {2}/{3}   Reserve {4}
 range_game_reloading,Reloading...
-range_game_help,"Ducks: 30 seconds per round, up to {0} rounds. Center-body hits score full points, grazing hits score half; for buckshot and nets, only the center point scores this way and the rest score half of that. Hitting multiple targets with one shot counts only the highest score. Farther ducks and smaller tin rats score more, while hitting a tin cat costs points. Accuracy, Reliability, and condition affect spread and sway, Recoil Control affects muzzle climb, and Ergonomics sets reload speed."
+range_game_help,"Ducks: 30 seconds per round, up to {0} rounds. Center-body hits score full points, grazing hits score half; farther ducks and smaller tin rats score more, while hitting a tin cat costs points. The gun's stats and condition set spread, recoil and reload speed."
 range_game_penalty,Tin cat penalty -{0}
 range_game_score,Score: {0}, scoring hits: {1}/{2}
 range_paper_title,Paper practice: {0}
@@ -954,9 +988,9 @@ vge_module_ammo_press_flavor,"Fit this and your printer turns into a miniature a
 vge_gun_oil_flavor,Essential for weapon upkeep. Old collectors in the Upper Levels all use it to care for their guns.
 vge_paint_crate_flavor,Labeled as art supplies.
 vge_spray_can_flavor,Shake well before spraying. Never point it at anyone.
-vge_sticker_pack_flavor,A pack of stickers that adds a touch of unique flair to a gun.
+vge_sticker_pack_flavor,"A pack of stickers in assorted designs, often used to decorate guns."
 cfg_welder_refurbish,Refurbish guns with the Plasma Cutter
-cfg_welder_refurbish_tip,"Allows using a Plasma Cutter to refurbish Poor-condition guns to Fair without using Gun Parts. Disabled when off."
+cfg_welder_refurbish_tip,"Allows using a Plasma Cutter to refurbish Poor-condition guns to Fair without using Gun Parts; while the shop has no Plasma Cutter yet, Dr. Jackson may sell one. Disabled when off."
 cfg_gun_mod_view,Gun-mod window: gun preview and click to fit
 cfg_gun_mod_view_tip,"Shows a gun preview in the gun-mod window; clicking a mod slot lists and lets you fit compatible gun mods from the shop and counter. You can also fit a loose gun mod onto a nearby gun by double-clicking it or right-clicking and choosing ""Fit to Gun"". Reverts to the vanilla window and controls when off."
 cfg_aug_tie_in,Aug hunt orders and silhouettes
@@ -1004,7 +1038,7 @@ cfg_printer_chip_title_tip,"Shows the loaded chip and required materials in the 
 cfg_gun_bay_storage,Gunsmith Storage Bay takes workshop goods
 cfg_gun_bay_storage_tip,"Allows the Gunsmith Storage Bay to also store gun cabinets, frames, chips, ammo, melee weapons, metal and electronic materials, flux, junk, and this mod's items. Reverts to vanilla limits when off; items already inside can still be removed."
 cfg_ammo_vendor_stock,Vanilla vendors stock ammo and materials
-cfg_ammo_vendor_stock_tip,"Adds ammo boxes, .45 AFP rounds, 12-gauge shells (requires Permit III), and the Box Dispenser to vanilla vendors; the Lower Level Gunsmith, Retired Chemist, and Miner sell gunpowder. Once you own a 3D Printer, Dr. Jackson also sells the Case Press Module. Revolution Quartermasters and Raiders bring companions selling arms materials too. When off, these extras stop appearing while standard stock stays unchanged."
+cfg_ammo_vendor_stock_tip,"Vanilla vendors also sell ammo boxes, .45 and 12-gauge ammo, the Box Dispenser and gunpowder; once you own a printer, Dr. Jackson sells the Case Press Module, and the Revolution brings companions selling arms materials. When off, vendors keep only their vanilla stock."
 cfg_attachment_vendor_stock,Sellers stock extra gun mods
 cfg_attachment_vendor_stock_tip,"Gives gun sellers and vendors a chance to carry this mod's new gun mods (most require Deep content). When off, they aren't sold."
 cfg_manual_delivery,Odin brings the manual
@@ -1014,6 +1048,8 @@ dialog_aug_hunt_2,There's bounties out for Augs everywhere. Set me up with a gun
 dialog_aug_hunt_3,Got Aug trouble on my floor. I want a piece that'll put one down in a single shot.
 order_req_aug_hunt,Aug hunt
 range_host_aug,"Host: With Augs acting up lately, we've put out a few Aug silhouettes tonight. Hit 'em for bonus points!"
+range_host_aug_2,"Host: Augs have been busy lately, so we've put out a few Aug silhouettes tonight. Hitting them earns bonus points!"
+range_host_aug_3,"Host: Special Aug silhouettes tonight, so don't go easy on them. Every hit earns bonus points!"
 paint_scrape_confirm,"Scrape the ""{1}"" paint off {0}? Used spray paint won't be refunded."
 tooltip_box_cutter_scrape,Select and click a weapon you own to scrape off paint or peel off stickers.
 tooltip_welder_refurbish,Refurbish {0}
@@ -1056,11 +1092,11 @@ vge_water_jacket_desc,"A coolant-filled steel sleeve wrapped around the barrel t
 vge_heavy_cylinder_name,Heavy Steel Cylinder
 vge_heavy_cylinder_desc,"A thick cylinder machined from solid steel. Fits the Lancewell Revolver, Packhorse, or Breakbranch to tame muzzle climb, though the weight drags down handling."
 vge_brass_cylinder_name,Brass-Banded Cylinder
-vge_brass_cylinder_desc,"A brass-banded cylinder that turns heads once polished. Fits the Lancewell Revolver, Packhorse, and Breakbranch. Purely built to boost style."
+vge_brass_cylinder_desc,"A brass-banded cylinder. Fits the Lancewell Revolver, Packhorse, and Breakbranch. Mainly built to boost style."
 vge_vent_rib_name,Vent-Rib Heavy Barrel
 vge_vent_rib_desc,"A heavy barrel topped with a cooling vent rib. Fits the barrel slot of the Lancewell Revolver, Packhorse, or Breakbranch, boosting accuracy and style, though it's weighty and incompatible with a Match Grade Barrel."
 vge_insulated_guard_name,Insulated Handguard
-vge_insulated_guard_desc,"A handguard wrapped in thick insulating rubber so your hand stays safe from the discharge fork. Exclusive to the Escort Stun Carbine's special slot: better handling, slightly lower reliability."
+vge_insulated_guard_desc,"A handguard wrapped in thick insulating rubber. Exclusive to the Escort Stun Carbine's special slot: better handling, slightly lower reliability."
 vge_air_launcher_name,Gas Bottle Launcher
 vge_air_launcher_desc,"An extended launch tube with an underslung gas bottle, made for the Cordon Net Launcher's barrel slot. Throws nets farther and harder, but the leaky bottle fitting takes a real bite out of reliability."
 vge_long_coil_name,Long Coil Stack
@@ -1131,7 +1167,7 @@ range_load_nonlethal,Non-lethal
 range_load_buckshot,Buckshot
 range_load_slug,Slug
 range_save_failed,Failed to save range inventory; write halted and previous save kept. Clear items from the lanes first and try again.
-range_buyout_confirm,"Pay {0} Credits to buy out the underground range? You'll stop paying daily rent, keep all {1} leased lanes, expand lanes through Wild, claim empty cases at the terminal, and unlock league sponsorships. Open nights cost power, and Saturday leagues become yours to host ({2} Credits each)."
+range_buyout_confirm,"Pay {0} Credits to buy out the underground range? You'll stop paying daily rent, keep all {1} leased lanes, and unlock expansion, case recovery and league sponsorships. Open nights cost power instead, and Saturday leagues become yours to host ({2} Credits each)."
 range_return_all_confirm,"Send all range guns and ammo back to the shop? Once confirmed, they won't be rented or used tonight and will ship at closing; anything that doesn't fit waits until the next night."
 range_return_all_cancel,Cancel all returns
 range_shoot_lower_confirm,Click again to end early with your current score
@@ -1142,7 +1178,7 @@ range_league_owner_hint,"There's a league tonight, but this is your own range: c
 range_league_you,you {0}
 range_game_title_ducks,Duck practice: {0} ({1})
 cfg_chip_rack,Printer chip rack
-cfg_chip_rack_tip,"Adds a chip rack and switch buttons to the printer's chip panel. When off, reverts to the vanilla single slot and returns extra chips to the output, counter, or shop storage; rack expansions are kept. Requires a game restart. Disables itself if another mod alters the chip panel."
+cfg_chip_rack_tip,"Adds a chip rack and switch buttons to the printer's chip panel. When off, reverts to the vanilla single slot, returns extra chips automatically and keeps rack expansions; disables itself if another mod alters the chip panel. Requires a game restart."
 compat_notice,"Vanilla Gun Expansion has automatically disabled ""{0}"" ({1})."
 compat_chip_rack,printer chip rack
 compat_reason_mod,it conflicts with the mod {0}
@@ -1174,10 +1210,12 @@ vge_boundary_name,Boundary Coil Rifle
 vge_boundary_desc,"Echelon's signature laser rifle. Every pull of the trigger sends out a blinding beam. Usually seen in the hands of Command and the Upper-Level elite."
 vge_frame_boundary_name,Boundary Coil Rifle Frame
 vge_caliber_energy,Energy cell
+gun_charge_bar,Charge {0} {1}/{2} shots
+gun_charge_empty,Charge: no cell loaded
 vge_bay_rows_desc,"""{0}"": after all tabs are unlocked, you can install {1} more."
 vge_bay_rows_done,No more Storage Bay Expansion Kits can be fitted.
 upgrade_overclock_title,Overclocked Printing
-upgrade_overclock_desc,"Adds an Overclock button to 3D printers: spends four times the power required for the remaining work to finish the current print immediately, or prints one item at once when idle if the chip and materials are ready. Furnaces get this button too, spending four times the power to smelt a batch right away. Limited to 3 uses per machine per day."
+upgrade_overclock_desc,Adds an Overclock button to 3D printers and furnaces: spends four times the power to finish the current print or smelt immediately. Limited to 3 uses per machine per day.
 upgrade_overclock_ii_title,Overclock Regulator
 upgrade_overclock_ii_desc,Cuts printer and furnace overclock power consumption from four times to twice.
 overclock_button,Overclock
@@ -1196,7 +1234,7 @@ vge_ul_echelon_seller_1,"Bought it for self-defense and never fired a shot. The 
 vge_ul_echelon_seller_deal,Finally done paying service fees on this hunk of metal.
 vge_ul_echelon_seller_no,Alright, I'll check another shop then.
 upgrade_vge_range_cells_title,Range Cell Cabinet
-upgrade_vge_range_cells_desc,"Adds a charging cabinet to the range exclusively for energy cells (up to 30). When an energy gun on a lane runs empty, it automatically swaps in the cell with the most charge left. Rechargeable cells gain 3 charge per night, or 6 after unlocking ""{0}"" (paused on blackout nights)."
+upgrade_vge_range_cells_desc,"Adds a charging cabinet for energy cells to the range (holds 30). When an energy gun on a lane runs empty, its cell is swapped automatically. Rechargeable cells regain 3 charge per night, or 6 after unlocking ""{0}"" (paused on blackout nights)."
 range_cells_title,Range Cell Cabinet
 range_cells_load_failed,Could not read cell cabinet contents. Existing saved data has been kept.
 range_log_power_short,insufficient charge: {0} guests turned away
@@ -1279,7 +1317,7 @@ cfg_range_tip,"Running the underground range, practice, and the Saturday shootin
 cfg_paint,Paint & stickers
 cfg_paint_tip,"Spray cans, Paint Crates and stickers. When off, traders, thieves and locked crates stop supplying them, and no new collector orders appear. Paint and stickers already on guns stay, and whatever you have left can still be used. Requires a game restart."
 cfg_hidden_damage,Hidden damage & appraisal
-cfg_hidden_damage_tip,"Used guns in Fair or Poor condition may carry hidden damage, lowering stats and capping condition. Inspect the exterior with a Magnifying Glass and interior with a Flashlight. Confront sellers to lower prices, or repair your own with materials once found; while you only hold Weapon Permit I, customers also bring guns in for repair. Mercenaries and upper-level buyers inspect guns on delivery. When off, no new hidden damage appears, the inspection window no longer opens, and existing damage no longer lowers stats or caps condition. Turning it back on restores everything. Requires a game restart."
+cfg_hidden_damage_tip,"Used guns in Fair or Poor condition may carry hidden damage, lowering stats and capping condition. Once you inspect them with a Magnifying Glass and Flashlight, confront sellers to lower prices or repair with materials; with a Weapon Permit, customers also bring guns in for repair. When off, no new hidden damage appears and existing damage stops taking effect. Requires a game restart."
 hidden_damage_feature_frame,Hidden Damage: Cracked Frame
 hidden_damage_feature_grip,Hidden Damage: Cracked Grip/Stock
 hidden_damage_feature_barrel,Hidden Damage: Dented Barrel
@@ -1293,9 +1331,15 @@ hidden_damage_part_feed,feed
 hidden_damage_part_contacts,contacts
 hidden_damage_part_rust,internals
 hidden_damage_client_expose,"Don't try fooling me. I've handled plenty of guns. There's hidden damage in the {0}, so I'm only paying what it's actually worth."
+hidden_damage_client_expose_2,"Hold on, there's hidden damage in the {0}, isn't there? I can only pay what it's really worth."
+hidden_damage_client_expose_3,"I can see the trouble with the {0}. I'll still take the gun, but only at its real value."
 hidden_damage_part_join,", "
 hidden_damage_order_expose,Hold on, the {0} has hidden damage! Trying to get me killed sending me into a fight with a busted gun?
+hidden_damage_order_expose_2,"Hey, there's hidden damage in the {0}! I'm not paying full price for a damaged gun. Refund me the difference."
+hidden_damage_order_expose_3,The {0} clearly has hidden damage. I won't accept that price. Work it out again at the real value!
 hidden_damage_order_expose_upper,The flaw on the {0} is plain as day, and you dare hand this over? Refund me the difference.
+hidden_damage_order_expose_upper_2,You'd hand this over with hidden damage in the {0}? Charge me the real value and refund the rest.
+hidden_damage_order_expose_upper_3,"There's a problem with this gun's {0}, and you still meant to sell it as sound goods? Refund the difference."
 hidden_damage_window_title,Hidden Damage Check
 hidden_damage_tool_magnifier,Exterior Check
 hidden_damage_tool_flashlight,Interior Check
@@ -1334,8 +1378,14 @@ hidden_damage_confront_price_3,"Fair enough, we can talk price."
 repair_job_greet_1,"Hey boss, this gun of mine's been acting up lately. Mind taking a look?"
 repair_job_greet_2,"Fix however many you find. I'll pay for each one as you fix it, and I'll wait right here."
 repair_job_greet_brought,"I brought my own materials for the job and left them on the counter. Whatever's left over, I'm taking back."
+repair_job_greet_brought_2,I brought my own materials. I'll leave them on the counter and take back whatever's left.
+repair_job_greet_brought_3,I've got everything the job needs. I'll collect the leftovers afterward.
 repair_job_paid,"Got that one fixed? Alright, here's {0} Credits. Please take care of the rest too."
+repair_job_paid_2,"Good, that one's fixed. Here's {0} Credits for now. Please keep going with the rest."
+repair_job_paid_3,"Nice. Take {0} Credits, and I'm counting on you for the rest."
 repair_job_done,All fixed. Fine work! Here's {0} Credits. I'll come back to you next time.
+repair_job_done_2,All fixed? That's a relief. Here's {0} Credits.
+repair_job_done_3,"Everything's fixed. Take {0} Credits, and thanks a lot!"
 repair_job_tip,"Gun for repair: {0} Credits per flaw fixed, plus materials at full price."
 repair_job_tip_brought,Gun for repair: {0} Credits per flaw fixed; customer brought materials.
 hidden_damage_confront_price_4,My bad luck. I'll take something off the price.
@@ -1352,7 +1402,7 @@ vge_bay_print_needs,Print needs:
 vge_box_dispenser_name,Box Dispenser
 vge_box_dispenser_flavor,A simple old machine. Plug it in and it steadily spits out empty ammo boxes.
 vge_box_dispenser_button,Dispense
-range_lane_fee_hint,"Loaner fees scale with the gun's current value (including condition, mods, paint, and stickers) and shop growth, though increases taper off on pricey guns and fees start lower while the range is still building its name. Famous guns charge 25% more and wear faster."
+range_lane_fee_hint,"Loaner fees rise with the gun's current value and shop growth, though increases taper off on pricey guns. Famous guns charge 25% more and wear faster."
 range_practice_random_hint,Practice assigns a random ammo type and doesn't use stock.
 range_practice_level,Duck drill: {0}
 range_practice_quota,Starts with {0} targets: {1} fixed, {2} moving
@@ -1400,7 +1450,7 @@ dispenser_cost,{0} power per empty box
 dispenser_connect,Connect a charged battery
 dispenser_clear,Clear the output
 cfg_gunsmith_gift,Retired Gunsmith gives non-lethal ammo chips
-cfg_gunsmith_gift_tip,"Unlocking the Retired Gunsmith or starting as a gunsmith gives a Shabby standard chip for each non-lethal round (.22, 10mm, .45) and 2 jars of gunpowder. When off, none are given."
+cfg_gunsmith_gift_tip,"Unlocking the Retired Gunsmith or starting as a gunsmith gives a standard chip for each non-lethal round (.22, 10mm, .45) and a Flashlight (all Shabby), 2 jars of gunpowder, and the Hidden Damage Appraisal Guide (if hidden damage is on and the shop has none). When off, none are given."
 cfg_arc_module,Dr. Jackson sells the Arc Furnace Module
 cfg_arc_module_tip,"Once you own a Furnace, Dr. Jackson has a chance to sell the Arc Furnace Module; when fitted, each Metal Ingot the Furnace smelts has a 50% chance to yield an extra ingot. When off, he stops selling it; existing modules still work."
 cfg_bay_print_needs,Gunsmith Storage Bay shows print needs
@@ -1412,21 +1462,37 @@ cfg_kill_titles_tip,"At 20, 100, 1,000, 10,000 and 50,000 kills, a title in red 
 cfg_order_budget,Variable gun order budgets
 cfg_order_budget_tip,"Customers on regular gun orders get a random budget between 1 and 2 times the vanilla reward. When off, new orders revert to the vanilla fixed reward, while existing orders stay unchanged."
 cfg_rare_electronic_stock,Thieves & engineering crates carry rare electronics
-cfg_rare_electronic_stock_tip,"Thieves have a 50% chance and material thieves a 10% chance to sell one Electronic Parts (Rare); Engineering Foundry Supply Crates have a 10% chance (times the crate's luck) to hold one more, which only goes in while the crate has room. When off, these extras stop appearing."
+cfg_rare_electronic_stock_tip,"Thieves and Engineering Foundry Supply Crates have a chance to offer extra Electronic Parts (Rare). When off, these extras stop appearing."
 cfg_repair_jobs,Repair customers
-cfg_repair_jobs_tip,"While you hold only Weapon Permit I (not yet II) and keep a Magnifying Glass or Flashlight in the shop, customers bring guns in for repair and pay per flaw fixed. Requires ""Hidden damage & appraisal"" to be on. When off, no new repair customers arrive, while those already here finish as usual."
+cfg_repair_jobs_tip,"With a Weapon Permit and a Magnifying Glass or Flashlight in the shop, customers bring guns in for repair and pay on the spot for each flaw fixed (less often at Permit II and III, with better guns). Requires ""Hidden damage & appraisal"" to be on. When off, no new repair customers arrive."
 cfg_section_crafting,Crafting & modding
 cfg_section_storage,Storage & display
 cfg_section_visitors,Visitors & story
 cfg_section_deep,Deep content
 cfg_section_deep_orders,Deep: clashes & orders
 cfg_section_deep_guns,Deep: famous guns & circulation
-cfg_section_deep_paint_range,Deep: paint & range
+cfg_section_deep_hidden_damage,Deep: hidden damage & appraisal
+cfg_section_deep_paint,Deep: paint & stickers
+cfg_section_deep_range,Deep: underground range
 clash_credit_sale,I'll count this batch as yours.
+clash_credit_sale_2,I'll log this one in your favor.
+clash_credit_sale_3,It'll all be squared with you later.
+rep_hint_high_1,"Heard the guns from your shop are always reliable, so I came here specially to order one."
+rep_hint_high_2,Everyone out there says your guns are solid. Set me up with one that handles well.
+rep_hint_low_1,Heard the guns you've been handing over lately aren't too reliable. Don't palm off any junk on me this time.
+rep_hint_low_2,"Word out there about you isn't great. I need this gun for a job, so don't skimp on quality."
 # famous_r8 begin
 slip_day,Day {0}: {1}
 slip_head,"{0}, <nobr>serial {1}</nobr>"
 slip_counter_location,"Your self-defense piece, normally kept tucked under the counter."
+slip_location,Whereabouts: {0}
+famous_where_shop,In the shop
+famous_where_lane,Range lane {0}
+famous_where_range,Stored at the range
+famous_where_locker,Range storage locker
+famous_where_rented,Rented out (days left: {0})
+famous_where_returning,Rented out (due back today)
+famous_where_expedition,Out on an expedition
 slip_rents,"From day {0}, rented to {1}, <nobr>{2} trips in all</nobr>"
 slip_rent_once,Day {0}: rented to {1} for a job
 slip_named," Out on the streets, they call it <nobr>""{0}""</nobr>."
@@ -1444,6 +1510,7 @@ famous_catalogue_title,Contents
 famous_catalogue_handled,Handled by the shop
 famous_catalogue_heard,Heard of
 famous_catalogue_cont,{0} (cont.)
+famous_catalogue_entry_where,{0} · {1}
 famous_relic_title,To the shopkeeper
 famous_relic_body,"This {0} is yours.\nIf I don't come back, {1} will bring it to you.\nIt never jammed on me once."
 famous_relic_sign,- {0}
@@ -1464,11 +1531,18 @@ rental_retire_greeting_2,Had enough risking my neck. No more jobs for me. That {
 rental_retire_sell,Sell it at its price: {0}
 rental_retire_keep,I'd rather keep this one in the shop.
 rental_retire_bought,Thanks. Won't be dropping by anymore. Take care.
+rental_retire_bought_2,Thanks. I'm done taking jobs. Take care.
+rental_retire_bought_3,Many thanks. I'm out of this line of work for good. Take care.
 rental_retire_kept,Fair enough. Let me leave a few words on it, then.
+rental_retire_kept_2,"All right, I'll leave a few words on the gun then."
+rental_retire_kept_3,Understood. Let me leave a few words on the gun before I go.
 rental_retire_bye_1,I'm quitting this line of work. Stopped by to say goodbye.
 rental_retire_bye_2,No more jobs from here on out. Thanks for looking out for me all this time.
 rental_retire_log_bought,{0} retired and bought the {1}.
 rental_retire_log,{0} retired.
+rental_retire_at_range,"You've got that {0} at your range, haven't you? No rush. Get it back and I'll drop by again tomorrow."
+rental_retire_at_range_2,The {0} is still at the range? That's fine. I'll come back tomorrow once it's back.
+rental_retire_log_range,{0} heard the {1} was at the range and will come back tomorrow.
 fp_def_w_battle,Defense of {0}
 fp_def_w_defense,Defense of {0}
 fp_def_p_hold,Holdout at {0}
@@ -2078,19 +2152,33 @@ rental_tone_cartel_2,"Back when I collected bad debts, the junk they issued me w
 rental_tone_bodyguard_1,Those Upper-Level bigshots pay generously. They just don't treat their bodyguards like human beings.
 rental_tone_bodyguard_2,Back when I guarded VIPs, the guns they handed me never felt as good as yours.
 famous_collector_named,"I heard ""{0}"" is in your shop. That's the exact gun I came for. I'll go up to one and a half times market price, and I brought a full {1} Credits."
+famous_collector_named_2,"Heard ""{0}"" is here. I came specially to buy it. Up to one and a half times market price, and I brought {1} Credits."
+famous_collector_named_3,"I came for ""{0}"" and nothing else. I'll go up to one and a half times market price, with {1} Credits on hand."
 order_req_famous_named,"""{0}"" by name"
 famous_call_caller,Unknown number
-famous_call_hello,Hello? The pawnshop in the Lower Levels?
+famous_call_hello,Hello? The shop in the Lower Levels?
+famous_call_hello_2,Hello? Is this the shop in the Lower Levels?
+famous_call_hello_3,"Good day. That shop down in the Lower Levels, I take it?"
 famous_call_hello_reply,Yes, what can I do for you?
 famous_call_offer,"Heard you're sitting on ""{0}""? If you really have it, I'll pay up to one and a half times market price."
+famous_call_offer_2,"I hear ""{0}"" is in your shop now. If you're willing to sell, I'll pay up to one and a half times market price."
+famous_call_offer_3,"Are you holding on to ""{0}""? I'm willing to pay up to one and a half times market price."
 famous_call_ask,Mind if I come down tomorrow to inspect it?
+famous_call_ask_2,Could I come by tomorrow and take a look?
+famous_call_ask_3,How about I come and inspect it tomorrow?
 famous_call_yes,Sure, come by tomorrow.
 famous_call_no,Not for sale.
 famous_call_accepted,"Settled. See you tomorrow."
+famous_call_accepted_2,"Good. See you tomorrow, then."
 famous_call_declined,"Fine, forget I called."
+famous_call_declined_2,Very well. Sorry to bother you.
 famous_call_missed,An unknown number called, but you missed it.
 famous_call_arrive,"I'm the one who called yesterday. Let's take a look at ""{0}""? Up to one and a half times market price, and I brought {1} Credits."
+famous_call_arrive_2,"I called yesterday about ""{0}"". Up to one and a half times market price, and I brought {1} Credits."
+famous_call_arrive_3,"I'm the one who arranged yesterday to see ""{0}"". I brought {1} Credits and will pay up to one and a half times market price."
 famous_call_gone,"...Gone? What a wasted trip."
+famous_call_gone_2,"Already sold? Well, that's a wasted trip."
+famous_call_gone_3,"It's gone? Fine, forget it then."
 fl_fl19,You'd heard about it from {0} before.
 fl_fl20,Sold to a customer with an Aug hunt order.
 fl_fl21,Stolen from the shop by a thief overnight.

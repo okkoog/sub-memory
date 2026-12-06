@@ -1,0 +1,114 @@
+# Assistant Profile Packs
+
+## Create a profile in the game
+
+Double-click your Pocket Watch, then select **Assistant Profile Editor**. Select a local profile, click **Copy Profile Folder**, and paste the path into your file manager's address bar to find its `profile.xml` and textures.
+
+On Windows, press Win+R and enter the following path, then open `ModData\desktopmaid`.
+
+```text
+%USERPROFILE%\AppData\LocalLow\Questing Goose Studio\Probably Stolen
+```
+
+Put your PNGs or folders of numbered frames in `ModData\desktopmaid\CompanionImport` and choose them in the editor. Use the bundled Xiaoye profile's transparent 128 × 128 canvas as a reference and keep the feet and collar aligned. The editor saves profiles in `ModData\desktopmaid\CompanionProfiles`. Assistants already in the shop load the saved artwork when you reload the save.
+
+## Create and share a pack by hand
+
+Put each profile in its own folder. The folder name tells the mod where to look. The XML `id` tells save files which profile to use. Keep the same ID when sharing or moving an existing profile.
+
+```text
+CompanionProfiles/
+  my_assistant/
+    profile.xml
+    Texture/
+      stand.png
+      flounder/
+        01.png
+        02.png
+        03.png
+```
+
+```xml
+<MaidProfile id="my_assistant">
+  <Name>Profile Name</Name>
+  <DefaultName>Default Assistant Name</DefaultName>
+  <Author>Author</Author>
+  <Description>A short description of this appearance.</Description>
+  <Persona>The assistant's personality and background.</Persona>
+  <Activities>
+    <Solo key="idle_sweep" allowed="true" />
+    <Group key="grooming" allowed="false" />
+  </Activities>
+  <Poses>
+    <Pose key="stand" path="Texture/stand.png" />
+    <Pose key="lift" path="Texture/flounder" fps="10" />
+    <Pose key="lift_hold" path="Texture/lift_hold.png" />
+    <Pose key="head_nuzzle" path="Texture/head_nuzzle" fps="10" />
+    <Pose key="get_up" path="Texture/get_up" fps="10" />
+    <Pose key="eat" path="Texture/eat" fps="6" />
+    <Pose key="drink" path="Texture/drink" fps="6" />
+  </Poses>
+</MaidProfile>
+```
+
+- An `id` can contain letters, numbers, hyphens, and underscores, up to 64 characters. Give every profile from the same source a unique ID.
+- A profile needs `stand` to be available when opening a box. The other standard pose keys are `carry`, `fall`, `cry`, `sleep`, `confused`, `operate`, `frightened`, `point`, `head_touch`, `look_front`, `prone`, and `lift`. If a standard pose is missing, the profile uses its standing sprite, with the specific fallbacks below.
+- `tired_stand` and `tired_carry` are optional when energy falls below 15%. Match the regular pose's canvas, feet, and carrying anchor. A missing tired pose falls back to the profile's regular pose.
+- `walk` and `walk_full_control` are optional empty-handed walk cycles for regular and fully controlled assistants. Draw the frames facing right with the same canvas and foot baseline as the standing pose. The game mirrors them for leftward movement. Supply the cycle in the character's own profile. Missing cycles fall back to that character's standing pose. Carrying uses its own pose.
+- `operate_machine` is an optional right-facing clip played after the assistant reaches a machine. Profiles without their own clip use `operate`.
+- Draw the head on the right in the lying frames of `sleep` and `wake_up`. The opened case uses a single sprite at `TexturesOverride/Textures/Items/dm_box_bed.png`. Keep the pillow on the right so the bed and its occupant can rotate and mirror together. To replace the opening animation, use `TexturesOverride/Home/box_opening.png`, with 20 frames of 64 × 48 pixels arranged from left to right. Match the first and last frames to the closed case and opened bed sprites.
+- Draw every frame of `lift` (collar pinch), `lift_dangle` (dangle from a finger), `lift_hold` (finger hold), and `lift_seated` (sit on a finger) facing left. The game uses the sprite's original orientation while the assistant is held. To update an older custom pack with right-facing sprites, flip the affected PNGs horizontally within their original canvases and keep the frame order.
+- `lift_dangle` is for Friendly assistants who are not fully controlled. For a custom profile, place the grip at about 33% from the left and 57% from the bottom. Use multiple frames to animate leg swings or ear flicks. For the older `lift_hold` pose, place the grip about 31% from the left and 55% from the bottom.
+- `lift_seated` is for fully controlled assistants sitting on a horizontal finger. For a custom profile, place the seat at about 51% from the left and 34% from the bottom. The game uses the first frame of an animated pose.
+- `idle_sweep` and `idle_write` are optional idle poses. Include the broom touching the floor in the sweeping art and the notebook and pen in the writing art. Custom profiles can supply looping frames with the props drawn in. Face right and use the standing pose's foot position.
+- Pair grooming uses `groom_sit` and `groom_brush`. Both source poses face right and use the same floor baseline. The seated assistant extends her tail to the left, and her partner reaches to the right with a small comb. A profile needs the corresponding pose to take that role.
+- `head_nuzzle` is the optional expression and ear movement while nuzzling your hand. It falls back to the forward-facing pose. `get_up` is the optional animation after a fall when you let go, and `prone` is the still pose for the story collapse. Both fall back to the falling sprite.
+- `head_nuzzle` and `get_up` play once per action. To replace individual frames of the bundled profile, use names such as `head_nuzzle_0.png` and `get_up_0.png` inside `TexturesOverride/Actors/`. The first frame has index zero.
+- `eat` and `drink` are one-shot animations for eating a cookie and tilting back to drink. Both fall back to the equipment-operating pose. You can also override the bundled frames with names such as `eat_0.png` or `drink_0.png`.
+- `traverse_reach`, `traverse_hang`, and `traverse_pull` are the rear-view jump, ledge hang, and pull-up poses. Downward landings use one clip, `traverse_land`. In `Texture/traverse_land/`, 01.png is standing, 02.png is a half crouch and 03.png is a full crouch. The default sequence is `1,2,3,2,1` at 12 fps. Packs can replace the frames, order and fps. Climbing onto a ledge still uses `traverse_back_stand`. Align traversal frames on a square canvas with a center-bottom origin. `traverse_dive` is the sideways dive and lands with `fall` and `get_up`. All these poses are optional and can be imported in the profile editor.
+- Point a still pose at a PNG. Point an animated pose at a folder and number the frames `01.png`, `02.png`, and so on, up to `120.png`. Loading stops at the first missing frame. Use a square canvas up to 256 pixels wide and keep every frame of an animation the same size. Frame rates can range from 1 to 30, with a default of 10.
+- Character details are stored with the profile so players can read and edit them.
+
+### Configure optional activities
+
+`Activities` is optional. Optional activities are allowed by default and still use the usual game conditions. Set `allowed="false"` to disable an activity or `allowed="true"` to explicitly allow it. If the same entry appears more than once, the last valid entry wins.
+
+| Entry | Activities |
+| --- | --- |
+| `Solo` | `idle_sweep` sweep, `idle_write` write notes, `idle_hum` hum, `observe_device` look at a device while idle |
+| `Group` | `grooming` pair grooming, `peer_conversation` casual conversation between assistants |
+
+Both profiles must allow a group activity. With `grooming` disabled, the assistant skips both roles and the pack can omit the grooming sprites. Each profile defines its own activity settings. The table lists every configurable key. The game controls core actions such as sleep, collapse, carrying items, falling, head pats, traversal, and item pickup.
+
+### Configure preset dialogue
+
+Add a `Dialogue` element under `MaidProfile` in `profile.xml`. Each `Pool` represents one pose or interaction. Add multiple bilingual `Line` entries to let the game pick a variant.
+
+```xml
+<Dialogue>
+  <Pool key="event/greet">
+    <Line zh="嗯？我在呢。" en="Hm? I'm here." />
+    <Line zh="手好暖呀。" en="Your hand is so warm." />
+  </Pool>
+</Dialogue>
+```
+
+Use `pose/` followed by a pose key, such as `pose/idle_write`, for occasional pose captions. Use `event/` for interactions such as `carry_touch`, `wake`, `gift_receive`, `bed_accept`, and `negotiation_success`. Interactions select a line in the current language. AI responses still take priority when available. A missing interaction pool falls back to the original shared presets.
+
+### Share a pack
+
+To share a profile directly with a friend, put the entire profile folder into their `ModData\desktopmaid\CompanionProfiles`. To share it as a separate mod, put the profile under `CompanionProfiles` at the root of that mod and put an `index.xml` next to the profile folders. Follow the game's mod format, include the required `IMod` assembly, and declare `desktopmaid` as a dependency in your manifest. Pawnshop Assistant loads the profile XML and PNG files. The separate mod's assembly only needs to meet the game's loading requirements. [Official modding guide](https://github.com/dragonpan2/probably-stolen-modding/blob/main/ModdingGuide.md#depending-on-another-mod)
+
+```xml
+<CompanionProfiles>
+  <Profile directory="my_assistant" />
+</CompanionProfiles>
+```
+
+Pawnshop Assistant scans these indexes in enabled mods. The bundled Xiaoye profile and profiles from other mods are read from their respective installation folders, while the editor manages local profiles. Profiles from mods and local profiles use separate ID namespaces, so they can share a name. An existing assistant keeps her profile ID. If the pack is unavailable, she uses the bundled default appearance until you enable the pack again.
+
+A separate mod can add a `loc` attribute to `Name`, `DefaultName`, `Description`, and `Persona`, for example `<Name loc="profile_my_assistant_name">Profile Name</Name>`. Define those keys in the separate mod's `Localization/` tables. If no translated value can be resolved, the XML text is used. The default name is suggested when opening a box if the profile has no name presets.
+
+Add an optional `Naming` element to define automatic Chinese nicknames, for example `<Naming minLength="2" maxLength="3" suffix="狐"><AIGuidance>Name her after a visual or personality trait.</AIGuidance><Preset>晚霞狐</Preset></Naming>`. The length includes the suffix. Omit `suffix` to allow any ending and add one `Preset` element per name. When AI is enabled and configured, it can suggest a name following `AIGuidance`. An invalid or failed response leaves the preset in place. Existing and player-entered names are kept.
+
+The `TexturesOverride/Actors/` folder introduced in 0.1.12 still supports individual replacements for the bundled Xiaoye profile. Its source images are now under `CompanionProfiles/xiaoye/Texture`. Frames `flounder/01.png` through `flounder/05.png` correspond to the old `Actors/lift_0.png` through `Actors/lift_4.png`.

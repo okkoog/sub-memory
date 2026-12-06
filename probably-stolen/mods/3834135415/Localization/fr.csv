@@ -42,13 +42,23 @@ printer_title_loaded,{0} · {1}
 gunmod_title_condition,{0} · {1}
 gunmod_repair,Rénover
 gunmod_repair_welder_tip,"Rénover à la Torche à plasma, sans consommer de Pièces détachées d'arme."
+gunmod_repair_welder_caption,Rénover sans pièces
 gun_refurbish_menu,Rénover
 powder_pour_menu,Verser
 powder_hint_no_room,Pas de place libre. La poudre n'a pas bougé.
 gunmod_repair_tip,Rénover l'état : {0} % de réussite
+gunmod_repair_flaw_cap_hint," (état plafonné par des vices cachés non réparés)"
 tooltip_quality,Qualité d'impression : {0} %
 client_rev_gunsmith_name,Armurier de la Révolution
 dialog_rev_gunsmith_1,Je viens de la part de Joe Wild. Nos camarades ont préparé ces puces et mods pour arme. Faites votre choix.
+dialog_rev_gunsmith_2,"Les camarades m'ont demandé de vous apporter une livraison. Puces et mods pour arme, tout est là. Prenez votre temps."
+dialog_rev_gunsmith_3,"Joe Wild m'a demandé de vous apporter un peu de marchandise en passant. Il y a des puces et des mods pour arme, servez-vous."
+dialog_rev_gunsmith_story_discount,"Le dernier travail a été fait proprement, et les camarades s'en souviennent. Comme le veut la règle, vous avez 10 % de remise sur ce lot."
+dialog_rev_gunsmith_story_discount_2,"L'organisation n'a pas oublié la dernière fois. Aujourd'hui, 10 % de remise sur tout le lot."
+dialog_rev_gunsmith_story_discount_3,"Les camarades ont donné la consigne : 10 % de remise pour vous, comme le veut la règle. Regardez à votre aise."
+dialog_rev_gunsmith_story_markup,"L'objet de la dernière fois n'est jamais revenu, et la direction nous surveille de près. Je vous apporte quand même la marchandise, mais les prix sont majorés de 20 %."
+dialog_rev_gunsmith_story_markup_2,"La direction enquête encore sur la dernière fois. Les livraisons continuent normalement, mais les prix sont majorés de 20 %."
+dialog_rev_gunsmith_story_markup_3,"Je vous ai quand même apporté la marchandise, mais après ce qui s'est passé la dernière fois, c'est 20 % de plus."
 dialog_gunsmith_bulk_1,Salut. Quelques vieux potes ont cédé leur boutique et raccroché.
 dialog_gunsmith_bulk_2,"Ils ne pouvaient pas emporter le gros matériel, alors ils m'ont demandé de leur trouver un repreneur fiable."
 dialog_gunsmith_bulk_3,"Tout le matériel est encore bien solide, et j'ai embarqué le reste de leurs matériaux avec. Vous voulez jeter un œil ?"
@@ -63,7 +73,7 @@ upgrade_rev_gunsmith_desc,"Wild vous présentera un Armurier de la Révolution. 
 cfg_ingot_recipes,Recettes d'origine en lingots
 cfg_ingot_recipes_tip,"Les puces d'origine comme le silencieux, le viseur point rouge, le laser, les chargeurs 10 mm et la carcasse d'Ironcraft 10 utilisent des lingots de métal (Module d'impression métallique requis), y compris les puces existantes. Désactivé, les recettes d'origine reviennent."
 cfg_deep_content,Contenu avancé
-cfg_deep_content_tip,"Interrupteur général couvrant combats de rue, réputation, armes célèbres, peintures et autocollants, vices cachés, Armurier des strates supérieures et stand de tir souterrain. Désactivé, tout s'arrête et ce qui était en cours reste en suspens : les armes louées attendent la réactivation pour revenir et les combats en cours ne se règlent plus. Les cartes d'amélioration sont masquées et le stand de tir ferme. Armes, mods pour arme, munitions et fabrication ne changent pas, et les puces des armes d'entreprise et de leurs mods restent en vente. Vos objets et votre progression restent dans la sauvegarde. Les autres interrupteurs de cette section et les trois groupes « Avancé » ci-dessous sont aussi désactivés. Redémarrage du jeu requis."
+cfg_deep_content_tip,"Interrupteur général couvrant combats de rue, réputation, armes célèbres, peintures et autocollants, vices cachés, Armurier des strates supérieures et stand de tir souterrain. Désactivé, tout cela est mis en pause (la progression reste dans la sauvegarde) ; armes de base, mods pour arme, munitions et puces des armes d'entreprise ne changent pas. Les cinq groupes « Avancé » ci-dessous sont aussi désactivés. Redémarrage du jeu requis."
 cfg_deep_clashes,Combats de rue
 cfg_deep_clashes_tip,"Active les combats de rue entre la Révolution et la Sécurité. Désactivé, aucun nouveau combat ne se déclenche ; celui en cours va jusqu'au bout."
 cfg_gun_buyer_rep,Réputation (acheteurs)
@@ -82,6 +92,7 @@ rental_tab_rate,{0} % de la valeur
 rental_tab_lend,Louer
 rental_handoff_1,Le compte est bon, je vous pose la reconnaissance de dette sur le comptoir.
 rental_note_space,Faites un peu de place sur le comptoir pour la reconnaissance de dette.
+rental_note_space_2,Le comptoir est plein. Faites un peu de place que je pose la reconnaissance de dette.
 rental_handoff_2,"Le loyer est là, gardez bien la reconnaissance de dette. Je vous rapporte l'arme à la date prévue."
 rental_handoff_3,"Je règle d'avance et j'embarque l'arme. Ne perdez pas la reconnaissance de dette."
 rental_decline,Pas cette fois.
@@ -95,6 +106,7 @@ rental_return_visit_1,J'ai fini avec l'arme. Voilà votre {0}, tout est en ordre
 rental_return_visit_2,C'est le jour prévu, je vous rapporte votre {0}.
 rental_return_visit_3,Boulot plié proprement. Voilà votre {0}.
 rental_return_space,Faites de la place sur le comptoir ou en réserve que je pose l'arme.
+rental_return_space_2,Le comptoir déborde. Libérez un coin que je pose l'arme.
 rental_collect_1,J'ai fait de la place, posez-la ici.
 rental_collect_2,C'est bon, posez ça là.
 rental_note_taken_1,Je reprends ma reconnaissance de dette, on est quittes pour cette fois.
@@ -126,9 +138,16 @@ rental_claim_full_2,"Je n'ai pas pu ramener votre {0}. Je connais les règles, v
 rental_claim_short_1,"Il y a eu un pépin et j'ai perdu votre {0}. Voilà le bon d'indemnisation, mais je suis à sec en ce moment : c'est le maximum que je peux sortir."
 rental_claim_short_2,"Le contrat a foiré, pas un crédit de gagné, et j'y ai laissé votre {0}. Voilà le bon d'indemnisation, voyez si ce montant vous convient."
 rental_claim_space,Faites un peu de place sur le comptoir que je pose le bon d'indemnisation.
+rental_claim_space_2,Plus de place sur le comptoir. Libérez un coin que je pose le bon d'indemnisation.
 rental_claim_note_taken,"Je reprends ma reconnaissance de dette. Vendez-moi le bon d'indemnisation, je paierai le prix convenu."
+rental_claim_note_taken_2,Je reprends ma reconnaissance de dette. Vendez-moi le bon d'indemnisation au prix convenu.
+rental_claim_note_taken_3,J'ai récupéré la reconnaissance de dette. Vendez-moi le bon d'indemnisation et on règle les comptes tout de suite.
 rental_claim_note_missing,Pas grave pour la reconnaissance de dette, vendez-moi directement le bon d'indemnisation qu'on règle ça.
+rental_claim_note_missing_2,La reconnaissance de dette est perdue ? Tant pis. Vendez-moi directement le bon d'indemnisation.
+rental_claim_note_missing_3,"Sans reconnaissance de dette, ça ira aussi. Vendez-moi le bon d'indemnisation, on soldera les comptes quand même."
 rental_claim_paid,Ça marche, on est quittes.
+rental_claim_paid_2,Les comptes sont réglés. À la prochaine.
+rental_claim_paid_3,"Voilà, on est quittes."
 rental_floor_paid,Le mercenaire a versé l'indemnité minimale pour {0} : {1} Crédits.
 cfg_collector_orders,Commandes collectionneur
 cfg_collector_orders_tip,"Les commandes haut de gamme des strates supérieures ont une chance de devenir des commandes de collectionneur, exigeant une arme chère en peinture rare ou très rare avec un bonus selon la peinture. Désactivé, aucune nouvelle commande."
@@ -145,7 +164,7 @@ op_note_title,Avis d'opération
 op_note_body,Gros coup dans trois jours. Préparez des armes et des soins, un camarade passera vous voir.
 op_note_sign,- La Révolution
 op_courier_1,"Chut, parlez moins fort."
-op_courier_2,On m'a chargé de vous passer un mot, tout est sur ce papier. Faites-le vite disparaître après lecture.
+op_courier_2,On m'a [g:chargé|chargée] de vous passer un mot, tout est sur ce papier. Faites-le vite disparaître après lecture.
 op_log_note,"La Révolution vous a fait passer un mot : gros coup dans trois jours, préparez des armes et des soins."
 op_qm_gun_1,C'est vous dont Joe m'a parlé ?
 op_qm_gun_2,Le temps presse, allons droit au but.
@@ -185,8 +204,8 @@ op_log_qm_caught,Le bruit a couru dans la nuit : ce garde-magasin n'a pas écha
 op_b_1,"Sécurité, fouille d'urgence ! Quelqu'un a vu de ses propres yeux un gars de la Révolution entrer dans votre boutique."
 op_b_2,Ils viennent de dérober quelque chose d'important.
 op_b_3,"Du calme, on ne cherche que cet objet. Mettez-vous de côté et gardez les mains tranquilles !"
-op_b_trusted_1,"Vraiment désolé, patron, fouille d'urgence. On a vu quelqu'un de la Révolution passer chez vous tout à l'heure."
-op_b_trusted_2,Ils ont volé quelque chose d'important, on nous met la pression d'en haut, je suis obligé de suivre la procédure.
+op_b_trusted_1,"Vraiment [g:désolé|désolée], patron, fouille d'urgence. On a vu quelqu'un de la Révolution passer chez vous tout à l'heure."
+op_b_trusted_2,Ils ont volé quelque chose d'important, on nous met la pression d'en haut, je suis [g:obligé|obligée] de suivre la procédure.
 op_b_trusted_3,"Ne vous faites pas d'idées, on ne cherche que ça. Veuillez vous écarter un instant, ce sera vite réglé."
 op_b_1_kill,"On n'a rien trouvé sur ce garde-magasin, alors l'objet ne peut être que dans votre boutique."
 op_b_1_angry,"Vous osez tirer sur la Sécurité ?! Aujourd'hui, on retourne votre taule de fond en comble !"
@@ -199,7 +218,7 @@ op_b_found_2_kill,C'était bien planqué chez vous.
 op_b_found_3_kill,"Vu que vous avez abattu ce garde-magasin, on passe l'éponge pour cette fois."
 op_b_clean_1,"...Rien ? Étrange, il a pourtant bel et bien franchi votre porte."
 op_b_clean_2,"On passera souvent dans le coin cette semaine. Tenez-vous tranquille et pas de coups tordus."
-op_b_clean_trusted_2,"Désolé pour le dérangement, patron. On risque de repasser plusieurs fois ces prochains jours, ne m'en voulez pas."
+op_b_clean_trusted_2,"[g:Désolé|Désolée] pour le dérangement, patron. On risque de repasser plusieurs fois ces prochains jours, ne m'en voulez pas."
 op_insp_arrive_1_1,Gardez votre calme. C'est un contrôle de sécurité de routine.
 op_insp_arrive_1_2,"L'objet volé hier reste introuvable, toutes les boutiques du quartier y passent."
 op_insp_arrive_2_1,Encore nous. L'objet reste introuvable et là-haut ils nous harcèlent tous les jours.
@@ -298,7 +317,7 @@ vge_module_nitration_desc,Module qui nitre directement les fibres de koton en po
 vge_module_nitration_effect,Produit de la poudre en vrac au lieu de fibres de koton
 vge_ammo_chip_bulk_name,{0} avancée
 upgrade_auto_feed_title,Apport auto
-upgrade_auto_feed_desc,"Chaque soir avant de lancer le travail, les imprimantes 3D équipées d'une puce prennent les matériaux requis dans le Casier d'armurier. Le four complète aussi pour une fonte de minerai de métal ou ferraille (minerai d'abord), ajoute un fondant s'il n'en a pas et qu'il peut améliorer la pureté (avancé d'abord), ou complète à 6 déchets s'il manque de métal avec un module de gestion des déchets (rien n'est ajouté si 6 déchets attendent déjà)."
+upgrade_auto_feed_desc,"Chaque soir avant de lancer le travail, les imprimantes 3D et les fours prennent automatiquement les matériaux requis dans le Casier d'armurier. Les fours utilisent d'abord du minerai et ajoutent du fondant si besoin ; s'ils manquent de matériaux et qu'un module de gestion des déchets est installé, ils complètent plutôt avec des déchets."
 upgrade_auto_store_title,Dépôt auto
 upgrade_auto_store_desc,"Une fois l'impression 3D ou la fonte terminée, les produits finis sont envoyés automatiquement dans un Casier d'armurier ayant de la place, en priorité avec les objets du même type."
 log_manual,Odin a laissé un exemplaire du « Manuel de l'extension d'armes » dans la boutique.
@@ -322,7 +341,7 @@ manual_famous_title,Armes célèbres et historique
 manual_famous_body,<color=#9E1F1A>Historique</color>\n- Les armes retiennent leur vécu : combat de rue, classement de ligue, record au stand ou mission avec un mercenaire\n- Les armes abîmées au combat arrivent avec des tués ; celles vendues par les mercenaires peuvent aussi en avoir\n\n<color=#9E1F1A>Devenir arme célèbre</color>\n- Avec assez de vécu, de tués ou plusieurs podiums en ligue, l'arme devient célèbre et gagne un effet animé\n- Chaque sauvegarde a une limite d'armes célèbres, armes vendues comprises\n\n<color=#9E1F1A>Entretien</color>\n- Sans huile pour arme pendant sept jours, la valeur ajoutée d'une arme célèbre s'estompe peu à peu\n- Mettez l'huile en armoire à armes (entretien auto), ou débloquez « Entretien d'armes célèbres au stand de tir »
 manual_famous_body2,<color=#9E1F1A>Exposition et acheteurs</color>\n- Armes célèbres et armes abîmées au combat attirent respectivement acheteurs des strates supérieures et inférieures\n- Avec une arme célèbre, les commandes des strates supérieures paient mieux et un collectionneur peut la demander à prix d'or\n- Ce collectionneur appelle le plus souvent avant de venir et passe le lendemain si vous acceptez\n- Sur un poste de tir, une arme célèbre rapporte un loyer plus élevé mais s'use plus vite\n\n<color=#9E1F1A>Location aux mercenaires</color>\n- Location sur quelques jours (2 armes max à la fois), contre reconnaissance de dette et loyer à la remise\n- Elles reviennent souvent avec des tués ou du vécu en plus ; en cas de perte, le bon d'indemnisation vous dédommage\n- Les habitués ont traits et passé notés sur la reconnaissance de dette, qui influent sur l'issue et le butin
 manual_paint_title,Peintures, autocollants et collectionneurs
-manual_paint_body,<color=#9E1F1A>Peinture</color>\n- Bombes de peinture Basique, Standard et Premium : meilleure rareté en montant en gamme, mais moins d'utilisations\n- Quatre raretés (commune, peu commune, rare, très rare), applicables aux armes à feu et armes de mêlée de base\n- Plus l'état est mauvais, plus la peinture s'écaille ; le Cutter retire peintures et autocollants\n\n<color=#9E1F1A>Où trouver des bombes</color>\n- L'Armurier des strates supérieures, l'Armurier de la Révolution et les voleurs vendent des caisses de peinture\n- Avec une enseigne néon d'armes à feu en vitrine, les caisses verrouillées donnent parfois une bombe de peinture\n\n<color=#9E1F1A>Autocollants</color>\n- 5 par paquet, 2 max par arme, chacun augmentant légèrement le prix de vente\n- En vente chez l'Armurier des strates supérieures et les voleurs\n\n<color=#9E1F1A>Collectionneur</color>\n- Les acheteurs des strates supérieures proposent parfois une commande exigeant une arme chère en peinture rare ou très rare\n- La peinture rare demandée rapporte un bonus ; lui au comptoir, les bombes Premium la proposent dans leurs choix
+manual_paint_body,<color=#9E1F1A>Peinture</color>\n- Bombes de peinture Basique, Standard et Premium : meilleure rareté en montant en gamme, mais moins d'utilisations\n- Quatre raretés (commune, peu commune, rare, très rare), applicables aux armes à feu et armes de mêlée de base\n- Plus l'état est mauvais, plus la peinture s'écaille ; le Cutter retire peintures et autocollants\n\n<color=#9E1F1A>Où trouver des bombes</color>\n- L'Armurier des strates supérieures, l'Armurier de la Révolution et les voleurs vendent des caisses de peinture\n- Avec une enseigne néon d'armes à feu en vitrine, les caisses verrouillées donnent parfois une bombe de peinture\n\n<color=#9E1F1A>Autocollants</color>\n- 5 par paquet, 2 max par arme, chacun augmentant légèrement le prix de vente ; ceux d'une faction ou au thème d'un collectionneur rapportent un supplément à la livraison\n- En vente chez l'Armurier des strates supérieures et les voleurs\n\n<color=#9E1F1A>Collectionneur</color>\n- Les acheteurs des strates supérieures proposent parfois une commande exigeant une arme chère en peinture rare ou très rare\n- La peinture rare demandée rapporte un bonus ; pendant sa visite, les bombes Premium la proposent toujours dans leurs choix
 manual_range_title,Stand de tir et ligue
 manual_range_body,<color=#9E1F1A>Étape 1 : Louer le stand de tir</color>\n- Avec le Permis II, louez le stand de tir souterrain sur le Réseau de Wild, puis ajoutez des postes ou rachetez-le\n\n<color=#9E1F1A>Étape 2 : Placer armes et munitions</color>\n- Clic droit sur armes ou munitions en boutique pour les envoyer au stand, ou apportez-les la nuit\n- De meilleures armes attirent plus de clients ; un poste vide n'accueille que les clients venus avec leur arme\n\n<color=#9E1F1A>Étape 3 : Ouvrir et encaisser</color>\n- Les clients paient poste, location et cartouches ; une arme chère se loue plus cher et s'use au tir\n- Après rachat du stand, récupérez au terminal les douilles laissées par les clients
 manual_range_body2,<color=#9E1F1A>Ligue du samedi</color>\n- Après rachat, payez pour l'organiser le samedi en restant ouvert : plus il y a de clients, plus le sponsoring grimpe\n- Ce soir-là, les munitions ne puisent pas dans le stock ; le sponsor couvre loyer et électricité\n- Payez l'inscription pour tirer aux canards vous-même ; le top 3 gagne des primes\n\n<color=#9E1F1A>Armes à énergie et armoire à batteries</color>\n- Les quatre armes à énergie Bouclier azur et Échelon vont aussi au stand ; les clients paient la recharge\n- « Armoire à batteries » (Réseau de Wild) stocke les batteries et remplace automatiquement celles des postes vides\n- Les batteries rechargeables se rechargent chaque nuit dans l'armoire, plus vite avec « Unité d'alimentation commerciale »
@@ -330,9 +349,9 @@ manual_company_title,Armes d'entreprise
 manual_company_body,<color=#9E1F1A>Huit armes, quatre fabricants</color>\n- Meridian produit les armes 10 mm Lineguard et Watchtower\n- Armurerie Frontières produit les armes à barillet Breakbranch et Packhorse\n- Escort et Cordon (Bouclier azur), ainsi que Hush et Boundary (Échelon), fonctionnent tous sur batterie\n\n<color=#9E1F1A>Accès et matériaux</color>\n- L'Armurier de la Révolution vend les puces de carcasse ; il apporte Watchtower, Packhorse et Boundary plus rarement\n- Armurier et visiteurs des strates supérieures ou Intendant en apportent parfois ; il s'en mêle aussi aux armes abîmées au combat\n- Imprimer Hush ou Boundary coûte 1 unité de Composants électroniques (rares), souvent chez l'Armurier des strates supérieures\n- Démonter ces deux armes à bobine rend toujours 1 unité de Composants électroniques (rares), quel que soit l'état
 manual_flaws_title,Vices cachés
 manual_flaws_body,<color=#9E1F1A>Armes concernées</color>\n- Les armes d'occasion en état acceptable ou mauvais état peuvent cacher des vices, surtout celles abîmées au combat\n- Les armes usagées tirées au stand ou rendues après location peuvent en gagner un nouveau\n\n<color=#9E1F1A>Effets</color>\n- Chaque vice réduit une stat et abaisse l'état maximal d'un palier jusqu'à réparation\n- L'estimation ne baisse qu'une fois le vice repéré ; sans le voir, un acheteur averti peut le dénoncer à la vente
-manual_flaws_body2,<color=#9E1F1A>Étape 1 : Inspecter</color>\n- Sélectionnez la Loupe ou la Lampe de poche puis cliquez sur l'arme pour ouvrir l'inspection\n- Loupe : carcasse, poignée/crosse et contacts ; Lampe de poche : rouille, canon et alimentation des armes à poudre\n- Repérez les traces et cochez les défauts correspondants (plusieurs choix possibles)\n- Pour reconnaître les traces : « Guide d'examen des vices cachés », vendu par l'Armurier de la Révolution et le Dr Jackson\n\n<color=#9E1F1A>Étape 2 : Signaler</color>\n- Une seule erreur annule le signalement ; accuser à tort un vendeur retire de la réputation\n- Réussir le signalement fait baisser le prix d'achat\n\n<color=#9E1F1A>Étape 3 : Réparer</color>\n- Seuls les vices repérés se réparent : glissez le matériau correspondant sur l'arme\n- Le bouton « Réparer » dans la fenêtre de mods pour arme fonctionne aussi\n- Avec seulement le Permis I, des clients apportent des armes à réparer et paient chaque défaut réglé (fini au Permis II)
+manual_flaws_body2,<color=#9E1F1A>Étape 1 : Inspecter</color>\n- Sélectionnez la Loupe ou la Lampe de poche puis cliquez sur l'arme pour ouvrir l'inspection\n- Loupe : carcasse, poignée/crosse et contacts ; Lampe de poche : rouille, canon et alimentation des armes à poudre\n- Repérez les traces et cochez les défauts correspondants (plusieurs choix possibles)\n- Pour reconnaître les traces : « Guide d'examen des vices cachés », vendu par l'Armurier de la Révolution et le Pr Jackson\n\n<color=#9E1F1A>Étape 2 : Signaler</color>\n- Une seule erreur annule le signalement ; accuser à tort un vendeur retire de la réputation\n- Réussir le signalement fait baisser le prix d'achat\n\n<color=#9E1F1A>Étape 3 : Réparer</color>\n- Seuls les vices repérés se réparent : glissez le matériau correspondant sur l'arme\n- Le bouton « Réparer » dans la fenêtre de mods pour arme fonctionne aussi\n- Avec un permis, des clients font réparer leurs armes et paient chaque défaut réglé (dès le Permis II : moins de clients, meilleures armes)
 manual_settings_title,Réglages
-manual_settings_body,<color=#9E1F1A>Réglages du mod</color>\n- Activez ou coupez chaque fonction de ce mod à tout moment dans la liste des mods du jeu\n- Pas besoin du stand de tir, de la peinture ou des vices cachés ? Coupez-les un par un dans « Contenu avancé »\n- « Contenu avancé » et « Râtelier à puces » exigent un redémarrage ; tout le reste agit aussitôt\n- Désactiver une option ne supprime aucun objet acquis ; les commandes en cours vont à leur terme\n- Couper le stand de tir le ferme, mais tout ce qu'il contient reste en place jusqu'à sa réactivation
+manual_settings_body,<color=#9E1F1A>Réglages du mod</color>\n- Activez ou coupez chaque fonction de ce mod à tout moment dans la liste des mods du jeu\n- « Contenu avancé », « Vices cachés et examen », « Peintures et autocollants » et « Stand de tir souterrain » ont désormais leur propre section, à activer au besoin\n- « Contenu avancé », « Vices cachés et examen », « Peintures et autocollants », « Stand de tir souterrain » et « Râtelier à puces » exigent un redémarrage ; tout le reste agit aussitôt\n- Désactiver une option ne supprime aucun objet acquis ; les commandes en cours vont à leur terme\n- Couper le stand de tir le ferme, mais tout ce qu'il contient reste en place jusqu'à sa réactivation
 vge_flaw_guide_name,Guide d'examen des vices cachés
 vge_flaw_guide_desc,Vous apprend à utiliser une loupe et une lampe de poche pour déceler les six types de vices cachés sur les armes abîmées.
 flaw_guide_title,Guide d'examen des vices cachés
@@ -350,7 +369,7 @@ flaw_guide_rust,Taches de rouille brun-rouge à l'intérieur. Cochez « Problè
 flaw_guide_barrel,Armes à poudre seulement. Enfoncement sur le canon : cochez « Problème de canon ».
 flaw_guide_feed,Armes à poudre seulement. Encoche à l'alimentation : cochez « Problème d'alimentation ».
 flaw_guide_jobs_title,Armes de clients
-flaw_guide_jobs,"Tant que vous n'avez que le Permis I et que vous gardez une loupe ou une lampe de poche, des clients apportent des armes à réparer. Chaque vice décelé puis réparé est payé sur place, même sans tout finir. Certains apportent leurs matériaux ; sinon, ceux utilisés vous sont remboursés."
+flaw_guide_jobs,"Avec un permis d'armement et une loupe ou une lampe de poche sous la main, des clients apportent des armes à réparer (moins souvent avec le Permis II ou III, mais avec de meilleures armes et une meilleure paie). Chaque vice décelé puis réparé est payé sur place, même sans tout finir. Certains apportent leurs matériaux ; sinon, ceux utilisés vous sont remboursés."
 flaw_guide_deal_title,Signaler et réparer
 flaw_guide_confront,"Sur l'arme d'un vendeur, cochez puis cliquez sur « Signaler ». Si tout est juste (même sans tout trouver), -15 %. Une erreur : pas de remise et -2 de réputation."
 flaw_guide_repair,"Sur votre arme, d'abord « Confirmer » : seuls les défauts confirmés se réparent. Cliquez sur l'arme avec un outil, il ne s'use pas."
@@ -367,6 +386,8 @@ op_col_nocore_2,On tourne la page sur cette affaire.
 op_rev_1_fighter_killed,"On n'oublie pas l'affaire Reno. Mais vous avez aussi abattu les deux agents, alors on est quittes."
 rack_prev,Puce précédente
 rack_next,Puce suivante
+rack_prev_to,Puce précédente : {0}
+rack_next_to,Puce suivante : {0}
 op_qm_report_client,...Vous avez vendu la Révolution.
 op_qm_report_sec,Le garde-magasin de la Révolution ? Il se jette dans la gueule du loup. La prime est à vous.
 op_log_qm_reported,"Vous avez dénoncé le garde-magasin Reno ; la Sécurité l'a emmené avec le module de noyau neuronal. Réputation Sécurité +20, réputation Révolution -20, prime de 300 crédits."
@@ -403,6 +424,8 @@ clash_log_rev,"Les combats de rue touchent à leur fin et la Révolution prend l
 clash_log_sec,"Les combats de rue touchent à leur fin et la Sécurité prend le dessus (score : Révolution {0}, Sécurité {1}).{2}{3}"
 clash_log_security_ammo,"Dans la semaine, un agent de la Sécurité passera vendre un surplus de munitions d'après-combat, calculé selon les cartouches restantes avec 10 % de remise."
 sec_surplus_offer,"Voici un surplus de munitions inventorié après les combats. Vous payez selon les cartouches restantes, avec 10 % de remise en plus."
+sec_surplus_offer_2,"Des munitions restantes, inventoriées après les combats. Prix selon les cartouches restantes, 10 % de remise. Ça vous intéresse ?"
+sec_surplus_offer_3,"On a sorti un lot de cartouches en vrac de la réserve. Prix selon ce qui reste vraiment, puis 10 % de remise. Prenez-le si ça vous convient."
 clash_log_tiebreak," Les scores étant à égalité, un nouvel échange de tirs a tranché."
 clash_log_wave," Dans les prochains jours, les vendeurs d'armes apporteront au compte-gouttes des armes abîmées au combat."
 clash_log_wave_nosign," Placez une Enseigne néon (armes à feu) ou une Enseigne néon (armes lourdes) en vitrine pour que des vendeurs apportent des armes abîmées au combat."
@@ -563,7 +586,7 @@ vge_paint_crate_desc,Une caisse de peinture d'origine douteuse contenant 2 à 4 
 order_req_skin,Peinture : {0}
 collector_order_value,"Je veux une arme de valeur, d'au moins {1} crédits au prix du marché, en peinture rare ou très rare. J'ajoute un bonus au prix, et encore davantage si c'est « {0} »."
 collector_1,Je ne prends que des pièces dignes d'une collection, inutile de sortir de la camelote sur le comptoir.
-collector_2,J'ai entendu dire que quelques peintures rares sont passées par chez vous, je suis venu voir ça.
+collector_2,J'ai entendu dire que quelques peintures rares sont passées par chez vous, je suis [g:venu|venue] voir ça.
 collector_3,Je cherche une peinture à mon goût. Si vous avez ça, on s'arrangera sur le prix.
 vge_spray_can_name,Bombe de peinture ({0})
 vge_spray_can_desc,"Peint les armes à feu et sept armes de mêlée de base (certaines armes de mods ne sont pas compatibles). Propose {0} choix par usage (commune {1}, peu commune {2}, rare {3}, très rare {4}), pour {5} utilisations."
@@ -574,17 +597,20 @@ paint_offer_own,Cette arme porte déjà cette peinture.
 order_req_paint_high,Peinture rare/très rare
 order_req_value,Vaut au moins {0}
 vge_sticker_pack_name,Paquet d'autocollants
-vge_sticker_pack_desc,Contient 5 autocollants. Chacun collé sur une arme augmente son prix de vente de {0} %.
+vge_sticker_pack_desc,Contient 5 autocollants. Chacun collé sur une arme augmente son prix de vente de {0} % ; ceux qui correspondent à une faction ou au thème d'un collectionneur rapportent un supplément à la livraison d'une commande.
 sticker_pack_left,Contenu : {0}
 sticker_pick_title,Autocollants : choisissez
 sticker_spot_title,Où coller « {0} » ?
 sticker_spot_1,Zone 1
 sticker_spot_2,Zone 2
 feature_sticker,Autocollants : {0}
+sticker_react_sec,"Tiens, un badge Sécurité sur l'arme ? Vous connaissez la musique. J'ajoute un petit supplément sur cette affaire."
+sticker_react_rev,Voilà le bon autocollant. Vous êtes des nôtres. Je vous paie un peu plus.
+sticker_react_collector,"Des autocollants bien assortis, exactement ce que j'aime. J'ajoute encore un petit quelque chose."
 list_sep,", "
 client_ul_gunsmith_name,Armurier des strates supérieures
 upgrade_ul_gunsmith_title,Armurier des strates supérieures
-upgrade_ul_gunsmith_desc,"Wild vous remettra la carte de visite d'un Armurier des strates supérieures. Appelez le numéro indiqué ({0}) pour prendre rendez-vous : il apportera des armes en très bon état (selon votre plus haut palier de permis), des mods pour arme haut de gamme, des caisses de peinture, des paquets d'autocollants et des Composants électroniques (rares). (Débloque le contenu de l'Armurier des strates supérieures.)"
+upgrade_ul_gunsmith_desc,"Obtenez la carte de visite de l'Armurier des strates supérieures (numéro {0}) et appelez pour prendre rendez-vous. Il apporte des armes haut de gamme (selon votre plus haut palier de permis), des mods pour arme de premier choix, des caisses de peinture, des paquets d'autocollants et des Composants électroniques (rares)."
 log_ul_card,La carte de visite de l'Armurier des strates supérieures est posée sur le comptoir, numéro {0}.
 log_ul_card_shop,Faute de place sur le comptoir, la carte de visite de l'Armurier des strates supérieures a été rangée en réserve, numéro {0}.
 log_ul_card_lost,Plus de place sur le comptoir ni en réserve pour la carte de visite de l'Armurier des strates supérieures. Notez son numéro : {0}.
@@ -593,13 +619,21 @@ vge_ul_card_desc,"Carte rigide ivoire à bord doré, imprimée d'un simple numé
 ul_phone_intro_1,"Bonjour, atelier d'armurerie des strates supérieures. M. Wild nous a déjà prévenus."
 ul_phone_intro_2,"J'ai tout le beau matériel dont là-haut on s'est lassé : belles armes, mods pour arme haut de gamme, peintures et autocollants. Appelez ce numéro si vous voulez voir la marchandise, je me déplace moi-même."
 ul_phone_ask,Quel jour vous convient ?
+ul_phone_ask_2,Quel jour vous arrangerait ?
+ul_phone_ask_3,Quel jour dois-je passer ?
 ul_phone_tomorrow,[Fixer une visite demain]
 ul_phone_tomorrow_ok,"Entendu, je prépare le tout et je serai là demain dès l'ouverture."
+ul_phone_tomorrow_ok_2,"Entendu, j'apporterai la marchandise demain avant l'ouverture."
+ul_phone_tomorrow_ok_3,"Bien, à demain matin alors."
 ul_phone_dayafter,[Fixer une visite après-demain]
 ul_phone_dayafter_ok,"Entendu, je prépare le tout et je serai là après-demain dès l'ouverture."
+ul_phone_dayafter_ok_2,"Entendu, j'apporterai la marchandise après-demain à la première heure."
+ul_phone_dayafter_ok_3,"Bien, je serai là après-demain dès l'ouverture."
 ul_phone_no,On verra un autre jour. [Raccrocher]
 ul_phone_bye,Rappelez-moi dès que vous avez besoin.
+ul_phone_bye_2,Bien. Appelez-moi quand vous aurez besoin de marchandise.
 ul_phone_booked,Le rendez-vous est déjà pris, à très vite.
+ul_phone_booked_2,"Nous avons déjà convenu d'une heure, non ? Je serai là à l'heure."
 ul_phone_cooldown,J'ai encore une grosse commande à boucler, rappelez-moi dans {0} jours.
 ul_phone_cooldown_1,J'ai encore une commande à finir, rappelez-moi demain.
 dialog_ul_gunsmith_1,"Sacrée expédition pour descendre des strates supérieures. Tout est dans les caisses, un état irréprochable."
@@ -678,7 +712,7 @@ sticker_dice,Dés
 sticker_rose,Rose
 range_card,Stand de tir souterrain
 upgrade_vge_range_title,Stand de tir souterrain
-upgrade_vge_range_desc,"Wild vous loue un stand de tir souterrain de 4 postes de tir, dès 30 crédits de loyer par jour avec une légère hausse hebdomadaire. Rendez-vous-y la nuit via la carte ; de jour, faites un clic droit sur armes et munitions en boutique pour les y envoyer. Les clients paient séparément poste de tir, location et cartouches. Décochez « Loyer du stand de tir » à la fermeture pour fermer ce soir-là."
+upgrade_vge_range_desc,"Wild vous loue un stand de tir souterrain (4 postes de tir au départ, dès 30 crédits de loyer par jour avec une légère hausse hebdomadaire). Rendez-vous-y via la carte après la fermeture ; en boutique, faites un clic droit sur armes et munitions pour les y envoyer. Décochez « Loyer du stand de tir » à la fermeture pour fermer ce soir-là."
 upgrade_vge_range_rent1_title,Postes de tir en plus I
 upgrade_vge_range_rent2_title,Postes de tir en plus II
 upgrade_vge_range_rent3_title,Postes de tir en plus III
@@ -690,7 +724,7 @@ upgrade_vge_range_return_desc,"Une fois activé sur la carte d'amélioration ou 
 upgrade_vge_range_refill_title,Recharge auto du stand de tir
 upgrade_vge_range_refill_desc,"Une fois activé, le stand de tir puise automatiquement vos cartouches en vrac dans le Casier d'armurier pour les clients payants et renvoie les douilles accumulées en boutique le lendemain matin."
 upgrade_vge_range_locker_title,Casier du stand de tir
-upgrade_vge_range_locker_desc,"Ajoute un casier de 24×20 cases à gauche du stand de tir, accessible uniquement sur place la nuit. Les munitions posées directement dedans servent aux clients, celles rangées dans un autre conteneur restent simplement stockées ; refuse objets d'histoire et bons d'achat à durée limitée."
+upgrade_vge_range_locker_desc,"Ajoute un casier de 24×20 cases à gauche du stand de tir, accessible uniquement sur place la nuit. Les munitions posées directement dedans servent automatiquement aux clients ; refuse objets d'histoire et bons d'achat à durée limitée."
 range_locker_title,Casier du stand de tir
 range_locker_load_failed,Impossible de lire le contenu du casier. Les données sauvegardées d'origine ont été conservées.
 upgrade_vge_range_care_title,Kit d'entretien du stand de tir
@@ -877,7 +911,7 @@ range_league_entered,Vous participez déjà à la ligue de ce soir.
 range_sponsor_progress_lease,Progression : les ligues que vous organisez ne commencent à compter qu'après le rachat du stand de tir.
 range_game_hud,Score {0}   Reste {1} s   Chargé {2}/{3}   Réserve {4}
 range_game_reloading,Rechargement...
-range_game_help,"Canards : 30 secondes par manche, limite de {0} cartouches. Toucher le corps d'une cible donne tous les points, l'effleurer en donne la moitié ; avec la chevrotine et le filet, seul le point central compte ainsi et les autres valent moitié moins. Un tir touchant plusieurs cibles ne retient que le score le plus élevé. Plus un canard est loin et plus un rat en tôle est petit, plus il rapporte ; toucher un chat en tôle retire des points. Précision, Fiabilité et état régissent la dispersion et l'oscillation, la Stabilité du tir régit le relèvement du canon et l'Ergonomie la vitesse de rechargement."
+range_game_help,"Canards : 30 secondes par manche, limite de {0} cartouches. Toucher le corps d'une cible donne tous les points, l'effleurer en donne la moitié ; plus un canard est loin et plus un rat en tôle est petit, plus il rapporte, et toucher un chat en tôle retire des points. Les stats et l'état de l'arme déterminent la dispersion, le recul et la vitesse de rechargement."
 range_game_penalty,Malus chat en tôle -{0}
 range_game_score,Score : {0}, tirs comptés : {1}/{2}
 range_paper_title,Entraînement papier : {0}
@@ -954,9 +988,9 @@ vge_module_ammo_press_flavor,"Une fois monté, il fait de l'imprimante une petit
 vge_gun_oil_flavor,Indispensable pour prendre soin d'une arme. Les vieux collectionneurs des strates supérieures l'utilisent tous pour entretenir leurs armes.
 vge_paint_crate_flavor,Sur l'étiquette : « Fournitures d'art ».
 vge_spray_can_flavor,Bien agiter avant emploi. Ne jamais viser quelqu'un.
-vge_sticker_pack_flavor,Un paquet d'autocollants pour donner un cachet unique à vos armes.
+vge_sticker_pack_flavor,"Un paquet d'autocollants aux motifs variés, souvent utilisés pour décorer les armes."
 cfg_welder_refurbish,Restaurer les armes à la torche à plasma
-cfg_welder_refurbish_tip,"Permet de rénover à la Torche à plasma une arme en mauvais état jusqu'à état acceptable, sans consommer de Pièces détachées d'arme. Désactivé, sans effet."
+cfg_welder_refurbish_tip,"Permet de rénover à la Torche à plasma une arme en mauvais état jusqu'à état acceptable, sans consommer de Pièces détachées d'arme ; tant que la boutique n'a pas de Torche à plasma, le Pr Jackson peut en vendre une. Désactivé, sans effet."
 cfg_gun_mod_view,Fenêtre de mods : aperçu de l'arme et pose au clic
 cfg_gun_mod_view_tip,"Affiche un aperçu de l'arme dans la fenêtre de modification et permet, en cliquant sur un emplacement, de lister et monter les mods compatibles en boutique ou sur le comptoir ; les mods non montés peuvent aussi être fixés sur une arme à proximité par double-clic ou clic droit « Monter ». Désactivé, revient à la fenêtre et aux interactions d'origine."
 cfg_aug_tie_in,Chasse aux Augs : commandes et cibles
@@ -1004,7 +1038,7 @@ cfg_printer_chip_title_tip,"Le titre et l'infobulle de l'imprimante 3D affichent
 cfg_gun_bay_storage,Objets d'atelier dans le Casier d'armurier
 cfg_gun_bay_storage_tip,"Permet au Casier d'armurier de ranger aussi armoires à armes, carcasses, puces, munitions, armes de mêlée, métaux, composants électroniques, fondants, déchets et objets de ce mod. Désactivé, revient aux limites d'origine ; le contenu déjà rangé reste récupérable."
 cfg_ammo_vendor_stock,Munitions et matériaux chez les marchands
-cfg_ammo_vendor_stock_tip,"Ajoute boîtes de munitions, cartouches .45 AFP, cartouches cal. 12 (Permis III requis) et distributeur de boîtes aux marchands d'origine ; l'armurier des strates inférieures, le chimiste retraité et le mineur vendent de la poudre. Dès que vous avez une imprimante 3D, le Pr Jackson vend aussi le Module presse-douilles. Le garde-magasin et le pillard révolutionnaires viennent aussi avec un camarade vendant des matériaux d'armement. Désactivé, aucun ajout ; les autres sources ne changent pas."
+cfg_ammo_vendor_stock_tip,"Les marchands d'origine vendent aussi boîtes de munitions, cartouches .45 et cal. 12, distributeur de boîtes et poudre ; dès que vous avez une imprimante, le Pr Jackson vend le Module presse-douilles, et les révolutionnaires viennent accompagnés d'un camarade vendant des matériaux d'armement. Désactivé, les marchands reviennent à leur stock d'origine."
 cfg_attachment_vendor_stock,Mods pour arme chez les marchands
 cfg_attachment_vendor_stock_tip,"Donne aux vendeurs d'armes et marchands une chance de proposer les nouveaux mods pour arme de ce mod (la plupart exigent Contenu avancé). Désactivé, ils n'en vendent plus."
 cfg_manual_delivery,Odin apporte le manuel
@@ -1014,6 +1048,8 @@ dialog_aug_hunt_2,Les primes de chasse aux Augs pleuvent dehors, donnez-moi une 
 dialog_aug_hunt_3,Un Aug sème la pagaille à mon étage. Je veux un engin capable de le coucher d'un seul coup.
 order_req_aug_hunt,Chasse aux Augs
 range_host_aug,"Animateur : Les Augs font des vagues ces temps-ci, alors on a ajouté des silhouettes d'Augs ce soir : touchez-les pour des points bonus !"
+range_host_aug_2,"Animateur : Les Augs s'agitent beaucoup ces derniers temps, alors on a ajouté quelques silhouettes d'Augs ce soir. Les toucher rapporte des points bonus !"
+range_host_aug_3,"Animateur : Silhouettes d'Augs spéciales ce soir, alors pas de pitié. Chaque touche rapporte des points bonus !"
 paint_scrape_confirm,Gratter la peinture « {1} » sur {0} ? La peinture utilisée ne sera pas rendue.
 tooltip_box_cutter_scrape,Sélectionnez-le puis cliquez sur l'une de vos armes pour gratter la peinture ou décoller les autocollants.
 tooltip_welder_refurbish,Restaurer {0}
@@ -1056,11 +1092,11 @@ vge_water_jacket_desc,"Manchon d'acier rempli d'eau de refroidissement qui envel
 vge_heavy_cylinder_name,Barillet lourd en acier
 vge_heavy_cylinder_desc,"Barillet épaissi usiné d'un bloc d'acier. Monté sur le Revolver Lancewell, le Packhorse ou le Breakbranch, il dompte le relèvement du canon, mais son poids gêne la prise en main."
 vge_brass_cylinder_name,Barillet cerclé de laiton
-vge_brass_cylinder_desc,"Barillet cerclé de laiton qui attire tous les regards une fois poli. Compatible avec le Revolver Lancewell, le Packhorse et le Breakbranch, purement pour le style."
+vge_brass_cylinder_desc,"Barillet cerclé de laiton. Compatible avec le Revolver Lancewell, le Packhorse et le Breakbranch, surtout pour le style."
 vge_vent_rib_name,Canon lourd ventilé
 vge_vent_rib_desc,"Canon lourd épaissi surmonté d'une bande ventilée. Monté sur l'emplacement de canon du Revolver Lancewell, du Packhorse ou du Breakbranch, il gagne en précision et en style, mais alourdit l'arme et est incompatible avec un canon de compétition."
 vge_insulated_guard_name,Garde-main isolé
-vge_insulated_guard_desc,"Garde-main gainé d'un épais caoutchouc isolant pour garder prise sans toucher la fourche de décharge. Propre à la Carabine paralysante Escort (emplacement spécial) : meilleure prise en main, mais fiabilité légèrement en baisse."
+vge_insulated_guard_desc,"Garde-main gainé d'un épais caoutchouc isolant. Propre à la Carabine paralysante Escort (emplacement spécial) : meilleure prise en main, mais fiabilité légèrement en baisse."
 vge_air_launcher_name,Tube lanceur à gaz
 vge_air_launcher_desc,"Tube lanceur allongé à bouteille de gaz comprimé fixée dessous, conçu pour l'emplacement de canon du Lance-filet Cordon. Projette le filet plus loin et plus fort, mais le raccord fuit facilement et réduit nettement la fiabilité."
 vge_long_coil_name,Bobines longues
@@ -1131,7 +1167,7 @@ range_load_nonlethal,Non létales
 range_load_buckshot,Chevrotine
 range_load_slug,Balle slug
 range_save_failed,Échec de la sauvegarde de l'inventaire du stand : écriture annulée et ancienne sauvegarde conservée. Rangez les objets du poste puis réessayez.
-range_buyout_confirm,"Payer {0} crédits pour racheter le stand de tir souterrain ? Plus de loyer quotidien, les {1} postes de tir loués sont à vous, et vous pourrez agrandir auprès de Wild, récupérer les douilles au terminal et débloquer le sponsoring de ligue. L'électricité est facturée les soirs d'ouverture et vous organiserez vous-même les ligues du samedi ({2} crédits chacune)."
+range_buyout_confirm,"Payer {0} crédits pour racheter le stand de tir souterrain ? Plus de loyer quotidien, les {1} postes de tir loués sont à vous, et vous débloquez l'agrandissement, la récupération des douilles et le sponsoring de ligue. L'électricité est facturée les soirs d'ouverture et vous organiserez vous-même les ligues du samedi ({2} crédits chacune)."
 range_return_all_confirm,Renvoyer toutes les armes et munitions du stand de tir à la boutique ? Après confirmation, plus aucune location ni munition ne servira ce soir ; tout partira à la fermeture, et le surplus attendra la nuit suivante.
 range_return_all_cancel,Annuler les renvois
 range_shoot_lower_confirm,Cliquez encore pour baisser l'arme et valider ce score
@@ -1142,7 +1178,7 @@ range_league_owner_hint,"Il y a une ligue ce soir, mais le stand est à vous : 
 range_league_you,vous {0}
 range_game_title_ducks,Tir aux canards : {0} ({1})
 cfg_chip_rack,Râtelier à puces
-cfg_chip_rack_tip,"Ajoute un râtelier à puces et des boutons de sélection au panneau de puce de l'imprimante. Désactivé, revient à l'emplacement unique d'origine et renvoie les puces en trop dans la sortie, sur le comptoir ou en réserve ; la capacité agrandie est conservée. Redémarrage du jeu requis. Se désactive automatiquement si un autre mod modifie ce panneau."
+cfg_chip_rack_tip,"Ajoute un râtelier à puces et des boutons de sélection au panneau de puce de l'imprimante. Désactivé, revient à l'emplacement unique d'origine, renvoie automatiquement les puces en trop et conserve la capacité agrandie ; se désactive automatiquement si un autre mod modifie ce panneau. Redémarrage du jeu requis."
 compat_notice,"Vanilla Gun Expansion a automatiquement désactivé « {0} » ({1})."
 compat_chip_rack,râtelier à puces d'imprimante
 compat_reason_mod,conflit avec le mod « {0} »
@@ -1174,10 +1210,12 @@ vge_boundary_name,Fusil à bobine Boundary
 vge_boundary_desc,"Fusil laser emblématique d'Échelon : à chaque tir jaillit un faisceau aveuglant. On le croise surtout entre les mains de la direction et des puissants des strates supérieures."
 vge_frame_boundary_name,Carcasse de fusil à bobine Boundary
 vge_caliber_energy,Batterie
+gun_charge_bar,Charge {0} {1}/{2} tirs
+gun_charge_empty,Charge : pas de batterie
 vge_bay_rows_desc,"« {0} » : une fois tous les onglets débloqués, vous pouvez encore en installer {1}."
 vge_bay_rows_done,Limite atteinte pour les Kits d'extension de casier.
 upgrade_overclock_title,Impression surcadencée
-upgrade_overclock_desc,"Ajoute le bouton « Surcadencer » aux imprimantes 3D : consomme quatre fois l'énergie restante pour terminer aussitôt l'impression en cours ; à l'arrêt, imprime directement un objet si la puce et les matériaux sont prêts. Le four reçoit aussi ce bouton, consommant quatre fois l'énergie pour lancer une fonte immédiate. Limité à 3 fois par jour et par machine."
+upgrade_overclock_desc,Ajoute le bouton « Surcadencer » aux imprimantes 3D et aux fours : consomme quatre fois l'énergie pour terminer aussitôt l'impression ou la fonte en cours. Limité à 3 fois par jour et par machine.
 upgrade_overclock_ii_title,Régulateur surcadencé
 upgrade_overclock_ii_desc,Réduit la consommation d'énergie du surcadençage des imprimantes et des fours de quatre fois à deux fois.
 overclock_button,Surcadencer
@@ -1196,7 +1234,7 @@ vge_ul_echelon_seller_1,"Je l'ai achetée pour me défendre, jamais tiré un seu
 vge_ul_echelon_seller_deal,Enfin fini de payer l'entretien pour ce bout de métal.
 vge_ul_echelon_seller_no,"Très bien, j'irai voir ailleurs."
 upgrade_vge_range_cells_title,Armoire à batteries
-upgrade_vge_range_cells_desc,"Ajoute au stand de tir une armoire de charge dédiée aux batteries (30 max). Quand une arme à énergie sur un poste est vide, elle reçoit automatiquement la batterie la plus chargée ; les batteries rechargeables gagnent 3 points par nuit, ou 6 avec « {0} » (en pause les soirs de coupure)."
+upgrade_vge_range_cells_desc,"Ajoute au stand de tir une armoire de charge pour batteries (30 max). Quand une arme à énergie sur un poste est vide, sa batterie est changée automatiquement ; les batteries rechargeables gagnent 3 points par nuit, ou 6 avec « {0} » (en pause les soirs de coupure)."
 range_cells_title,Armoire à batteries
 range_cells_load_failed,Impossible de lire le contenu de l'armoire à batteries. Les données sauvegardées d'origine ont été conservées.
 range_log_power_short,charge insuffisante, {0} client(s) non accueilli(s)
@@ -1279,7 +1317,7 @@ cfg_range_tip,"Exploitation du stand de tir souterrain, entraînement et ligue d
 cfg_paint,Peintures et autocollants
 cfg_paint_tip,"Bombes de peinture, caisses de peinture et autocollants. Désactivé, marchands, voleurs et caisses fermées n'en fournissent plus, et aucune nouvelle commande collectionneur n'arrive. Les peintures et autocollants déjà posés restent, et vous pouvez toujours utiliser ce qu'il vous reste. Redémarrage du jeu requis."
 cfg_hidden_damage,Vices cachés et examen
-cfg_hidden_damage_tip,"Les armes d'occasion en état acceptable ou mauvais état peuvent cacher des vices réduisant leurs stats et leur état maximal. Inspectez l'extérieur à la loupe et l'intérieur à la lampe de poche : signalez-les au vendeur pour baisser le prix, ou réparez vos armes avec des matériaux ; tant que vous n'avez que le Permis I, des clients apportent aussi des armes à réparer. Mercenaires et acheteurs des strates supérieures inspectent à la livraison. Désactivé, aucun nouveau vice caché n'apparaît, l'examen n'est plus possible et les vices existants n'affectent plus les stats ni l'état maximal. Réactivé, tout revient. Redémarrage du jeu requis."
+cfg_hidden_damage_tip,"Les armes d'occasion en état acceptable ou mauvais état peuvent cacher des vices réduisant leurs stats et leur état maximal. Après inspection à la loupe et à la lampe de poche, signalez-les au vendeur pour baisser le prix, ou réparez avec des matériaux ; avec un permis d'armement, des clients apportent aussi des armes à réparer. Désactivé, aucun nouveau vice caché n'apparaît et les vices existants cessent de faire effet. Redémarrage du jeu requis."
 hidden_damage_feature_frame,Vice caché : carcasse fissurée
 hidden_damage_feature_grip,Vice caché : poignée/crosse fissurée
 hidden_damage_feature_barrel,Vice caché : canon cabossé
@@ -1293,9 +1331,15 @@ hidden_damage_part_feed,alimentation
 hidden_damage_part_contacts,contacts
 hidden_damage_part_rust,intérieur
 hidden_damage_client_expose,"N'essayez pas de m'avoir, j'ai manié assez d'armes. Il y a un vice caché côté {0}, je paierai seulement ce qu'elle vaut vraiment."
+hidden_damage_client_expose_2,"Attendez, il y a un vice caché côté {0}, non ? Je ne peux payer que sa vraie valeur."
+hidden_damage_client_expose_3,"Je vois bien le problème côté {0}. Je prends quand même l'arme, mais seulement à sa vraie valeur."
 hidden_damage_part_join,", "
 hidden_damage_order_expose,"Minute, il y a un vice caché ({0}) ! Vous voulez ma mort en m'envoyant au casse-pipe avec une arme pareille ?"
+hidden_damage_order_expose_2,"Hé, il y a un vice caché ({0}) ! Je ne paie pas plein tarif pour une arme abîmée. Remboursez-moi la différence."
+hidden_damage_order_expose_3,"Il y a clairement un vice caché ({0}). Je refuse ce prix, recalculez à la vraie valeur !"
 hidden_damage_order_expose_upper,"Le défaut ({0}) saute aux yeux, et vous osez me livrer ça ? Remboursez-moi la différence."
+hidden_damage_order_expose_upper_2,Vous osez livrer ça avec un vice caché ({0}) ? Comptez la vraie valeur et remboursez-moi le reste.
+hidden_damage_order_expose_upper_3,"Cette arme a un défaut ({0}), et vous comptiez la vendre comme en bon état ? Remboursez la différence."
 hidden_damage_window_title,Contrôle vices cachés
 hidden_damage_tool_magnifier,Contrôle externe
 hidden_damage_tool_flashlight,Contrôle interne
@@ -1334,8 +1378,14 @@ hidden_damage_confront_price_3,"Bien, on peut s'arranger sur le prix."
 repair_job_greet_1,"Patron, mon arme fait des siennes ces derniers temps, vous voulez bien y jeter un œil ?"
 repair_job_greet_2,"Réparez ce que vous trouvez : je paie à chaque défaut réglé, et j'attends là."
 repair_job_greet_brought,"J'ai apporté les matériaux pour réparer, ils sont sur le comptoir ; je reprendrai ce qu'il reste."
+repair_job_greet_brought_2,J'ai apporté mes propres matériaux. Je les laisse sur le comptoir et je reprendrai ce qu'il reste.
+repair_job_greet_brought_3,J'ai tout ce qu'il faut pour la réparation. Je reprendrai le surplus ensuite.
 repair_job_paid,"Celui-là est réglé ? Bien, voilà {0} crédits. Je vous laisse continuer pour le reste."
+repair_job_paid_2,"Bon, celui-là est réparé. Voilà {0} crédits pour l'instant. Je compte sur vous pour la suite."
+repair_job_paid_3,"Parfait, prenez {0} crédits. Je vous confie aussi le reste."
 repair_job_done,"Tout est réparé, beau travail ! Voilà {0} crédits, je reviendrai vous voir."
+repair_job_done_2,"Tout est réparé ? Quel soulagement, voilà {0} crédits."
+repair_job_done_3,"Tout est remis en état. Prenez {0} crédits, et merci beaucoup !"
 repair_job_tip,"Arme de client : {0} crédits par défaut réparé, matériaux remboursés en plus."
 repair_job_tip_brought,"Arme de client : {0} crédits par défaut réparé, matériaux fournis par le client."
 hidden_damage_confront_price_4,Pas de chance pour moi, je baisse un peu le prix.
@@ -1352,7 +1402,7 @@ vge_bay_print_needs,Besoins d'impression :
 vge_box_dispenser_name,Distributeur de boîtes
 vge_box_dispenser_flavor,Une vieille machine toute simple : branchez-la, et elle crache régulièrement des boîtes de munitions vides.
 vge_box_dispenser_button,Produire
-range_lane_fee_hint,"Le tarif de location augmente selon la valeur actuelle de l'arme (état, mods, peinture et autocollants inclus) et la croissance de la boutique, mais progresse plus lentement sur les armes chères et reste plus bas tant que le stand débute. Une arme célèbre rapporte 25 % de plus et s'use plus vite."
+range_lane_fee_hint,"Le tarif de location augmente selon la valeur actuelle de l'arme et la croissance de la boutique, mais progresse plus lentement sur les armes chères. Une arme célèbre rapporte 25 % de plus et s'use plus vite."
 range_practice_random_hint,Munitions attribuées au hasard à l'entraînement, sans puiser dans le stock.
 range_practice_level,Canards : {0}
 range_practice_quota,{0} cibles au départ : {1} fixes, {2} mobiles
@@ -1400,7 +1450,7 @@ dispenser_cost,{0} d'énergie par boîte vide
 dispenser_connect,Branchez une batterie chargée
 dispenser_clear,Dégagez la sortie
 cfg_gunsmith_gift,L'armurier retraité offre des puces non létales
-cfg_gunsmith_gift_tip,"Lorsque vous débloquez l'Armurier retraité ou choisissez la spécialité « Armes » au départ, vous recevez une puce standard (de bric et de broc) pour chacun des trois types de munitions non létales (.22, 10 mm et .45) ainsi que 2 flacons de poudre. Désactivé, ils ne sont plus offerts."
+cfg_gunsmith_gift_tip,"Lorsque vous débloquez l'Armurier retraité ou choisissez la spécialité « Armes » au départ, vous recevez une puce standard pour chacun des trois types de munitions non létales (.22, 10 mm et .45) et une lampe de poche (le tout de bric et de broc), 2 flacons de poudre et le Guide d'examen des vices cachés (si les vices cachés sont activés et que la boutique n'en a pas). Désactivé, ils ne sont plus offerts."
 cfg_arc_module,Pr Jackson vend le module de four à arc
 cfg_arc_module_tip,"Dès que vous avez un four, le Pr Jackson a une chance de vendre le Module de four à arc : une fois monté sur le four, chaque lingot de métal produit a une chance sur deux d'en donner un second. Désactivé, il ne le vend plus ; vos modules existants fonctionnent toujours."
 cfg_bay_print_needs,Casier d'armurier : besoins d'impression
@@ -1412,21 +1462,37 @@ cfg_kill_titles_tip,"À 20, 100, 1 000, 10 000 et 50 000 tués, affiche un ti
 cfg_order_budget,Budget variable des commandes d'armes
 cfg_order_budget_tip,"Sur les commandes d'armes ordinaires, le budget du client est tiré au hasard entre 1 et 2 fois la rémunération d'origine. Désactivé, les nouvelles commandes retrouvent la rémunération fixe d'origine ; celles déjà en cours ne changent pas."
 cfg_rare_electronic_stock,Voleurs et caisses : composants électroniques rares
-cfg_rare_electronic_stock_tip,"Les voleurs ont 50 % de chances et les voleurs de matériaux 10 % de vendre une unité de Composants électroniques (rares) ; les caisses de ravitaillement (service mécanique) ont 10 % de chances (multiplié par la chance de la caisse) d'en contenir une unité en plus, mais rien ne s'y ajoute si la caisse est pleine. Désactivé, ces ajouts supplémentaires n'apparaissent plus."
+cfg_rare_electronic_stock_tip,"Les voleurs et les caisses de ravitaillement (service mécanique) peuvent proposer en plus des Composants électroniques (rares). Désactivé, ces ajouts n'apparaissent plus."
 cfg_repair_jobs,Clients pour réparation d'armes
-cfg_repair_jobs_tip,"Tant que vous n'avez que le Permis I (sans le Permis II) et une loupe ou une lampe de poche en boutique, des clients apportent des armes à réparer et paient à chaque défaut réparé. Nécessite « Vices cachés et examen ». Désactivé, plus aucun nouveau client ne vient faire réparer son arme ; ceux déjà arrivés terminent normalement."
+cfg_repair_jobs_tip,"Avec un permis d'armement et une loupe ou une lampe de poche en boutique, des clients apportent des armes à réparer et paient sur place chaque défaut réparé (moins souvent avec le Permis II ou III, mais avec de meilleures armes). Nécessite « Vices cachés et examen ». Désactivé, plus aucun nouveau client ne vient faire réparer son arme."
 cfg_section_crafting,Fabrication & mods
 cfg_section_storage,Stockage & affichage
 cfg_section_visitors,Clients & histoire
 cfg_section_deep,Contenu avancé
 cfg_section_deep_orders,Avancé : conflits & commandes
 cfg_section_deep_guns,Avancé : armes célèbres & marché
-cfg_section_deep_paint_range,Avancé : peinture & stand
+cfg_section_deep_hidden_damage,Avancé : vices cachés & examen
+cfg_section_deep_paint,Avancé : peintures & autocollants
+cfg_section_deep_range,Avancé : stand de tir souterrain
 clash_credit_sale,Je mets ce lot à votre actif.
+clash_credit_sale_2,Je le note à votre actif pour l'instant.
+clash_credit_sale_3,On réglera tout ça avec vous plus tard.
+rep_hint_high_1,"Il paraît que les armes de votre boutique sont toujours fiables, alors je viens exprès en commander une."
+rep_hint_high_2,"Dehors, tout le monde vante la solidité de vos armes. Trouvez-m'en une bien en main."
+rep_hint_low_1,Il paraît que vos armes ne sont pas très fiables ces derniers temps. Ne me refilez pas de camelote cette fois.
+rep_hint_low_2,"Votre réputation n'est pas fameuse dehors. J'ai besoin de cette arme pour un travail, alors soignez la qualité."
 # famous_r8 begin
 slip_day,Jour {0} : {1}
 slip_head,"{0}, <nobr>série {1}</nobr>"
 slip_counter_location,"Votre arme de défense, gardée d'ordinaire sous le comptoir."
+slip_location,Emplacement : {0}
+famous_where_shop,En boutique
+famous_where_lane,"Stand de tir, poste {0}"
+famous_where_range,En dépôt au stand de tir
+famous_where_locker,Casier du stand de tir
+famous_where_rented,En location (jours restants : {0})
+famous_where_returning,En location (retour aujourd'hui)
+famous_where_expedition,En expédition
 slip_rents,"Dès le jour {0}, louée à {1}, <nobr>{2} sorties au total</nobr>"
 slip_rent_once,Jour {0} : louée à {1} pour un contrat
 slip_named," Dehors, tout le monde l'appelle <nobr>« {0} »</nobr>."
@@ -1444,6 +1510,7 @@ famous_catalogue_title,Sommaire
 famous_catalogue_handled,Passées en boutique
 famous_catalogue_heard,Par ouï-dire
 famous_catalogue_cont,{0} (suite)
+famous_catalogue_entry_where,{0} · {1}
 famous_relic_title,Pour le patron
 famous_relic_body,"L'arme ({0}) est à vous.\nSi je reviens pas, {1} vous la ramènera.\nElle s'est jamais enrayée une seule fois."
 famous_relic_sign,- {0}
@@ -1460,15 +1527,22 @@ rental_relic_visit_2,{0} y est resté là-bas. Voilà votre {1} : avant de part
 rental_relic_visit_3,"Je faisais équipe avec {0}. Il ne s'en est pas sorti, alors je vous rapporte votre {1} à sa place."
 rental_relic_log,{0} n'a pas pu rentrer ; {1} a rapporté l'arme ({2}) à la boutique.
 rental_retire_greeting_1,J'arrête le métier, c'est ma dernière visite. Vous accepteriez de me vendre votre {0} ?
-rental_retire_greeting_2,"J'ai assez risqué ma peau, j'arrête les contrats. Votre {0} m'a suivi sur tant de coups que j'aimerais l'acheter en souvenir."
+rental_retire_greeting_2,"J'ai assez risqué ma peau, j'arrête les contrats. Votre {0} m'a [g:suivi|suivie] sur tant de coups que j'aimerais l'acheter en souvenir."
 rental_retire_sell,Lui vendre à son prix : {0}
 rental_retire_keep,Je préfère garder cette arme en boutique.
 rental_retire_bought,Merci. Je ne repasserai plus par ici, prenez soin de vous.
+rental_retire_bought_2,"Merci. Je ne prends plus de contrats, prenez soin de vous."
+rental_retire_bought_3,"Merci bien. J'en ai fini avec ce métier, prenez soin de vous."
 rental_retire_kept,D'accord, permettez-moi de laisser un mot dessus.
+rental_retire_kept_2,"Bon, alors je laisse un mot sur l'arme."
+rental_retire_kept_3,Compris. Laissez-moi juste écrire un mot sur l'arme avant de partir.
 rental_retire_bye_1,J'arrête ce métier, je passais juste vous dire au revoir.
 rental_retire_bye_2,Plus de contrats pour moi. Merci pour tout ce temps.
 rental_retire_log_bought,{0} a pris sa retraite et racheté l'arme ({1}).
 rental_retire_log,{0} a pris sa retraite.
+rental_retire_at_range,"Votre {0} est au stand de tir, c'est ça ? Rien ne presse, récupérez l'arme et je repasserai demain."
+rental_retire_at_range_2,"Votre {0} est encore au stand de tir ? Pas de souci, je reviendrai demain une fois l'arme récupérée."
+rental_retire_log_range,{0} a appris que l'arme ({1}) était au stand de tir et repassera demain.
 fp_def_w_battle,Défense de {0}
 fp_def_w_defense,Défense de {0}
 fp_def_p_hold,Résistance à {0}
@@ -2057,9 +2131,9 @@ rental_tone_butcher_1,J'ai essuyé le sang sur le canon avec un chiffon, c'est �
 rental_tone_butcher_2,Mieux vaut ne pas demander comment j'ai réglé ça.
 rental_tone_addict_1,Mes mains tremblent un peu, mais rien qui empêche de tenir une arme.
 rental_tone_addict_2,Vous auriez pas un peu de... non ? Laissez tomber.
-rental_tone_lucky_1,Les balles sifflaient au ras de mes oreilles, et pas une ne m'a touché.
+rental_tone_lucky_1,Les balles sifflaient au ras de mes oreilles, et pas une ne m'a [g:touché|touchée].
 rental_tone_lucky_2,J'ai ramassé un joli pactole en chemin, sacrée veine aujourd'hui.
-rental_tone_junker_1,"Il y avait des tas de bonne ferraille là-bas, dommage que je ne puisse pas tout porter seul."
+rental_tone_junker_1,"Il y avait des tas de bonne ferraille là-bas, dommage que je ne puisse pas tout porter [g:seul|seule]."
 rental_tone_junker_2,Ne jetez pas les vieilles pièces démontées, mettez-les-moi de côté.
 rental_tone_treasurehunter_1,Il y a un vieil entrepôt à moitié effondré là-bas, faudra que j'y retourne fouiller.
 rental_tone_treasurehunter_2,J'ai eu vent d'un vieux coffre jamais forcé caché dans les strates inférieures.
@@ -2073,24 +2147,38 @@ rental_tone_miner_1,Bien plus calme que les galeries de mine : on croise de tou
 rental_tone_miner_2,"Avant, quand j'escortais les convois de minerai, chaque trajet durait quinze jours."
 rental_tone_dump_1,Cette odeur de rouille à la Décharge, à force on la trouverait presque familière.
 rental_tone_dump_2,C'est rien du tout ça, j'ai enduré bien pire étant gosse.
-rental_tone_cartel_1,Les gars du cartel du secteur 13 m'ont reconnu : on s'est dévisagés, personne n'a bougé le premier.
+rental_tone_cartel_1,Les gars du cartel du secteur 13 m'ont [g:reconnu|reconnue] : on s'est dévisagés, personne n'a bougé le premier.
 rental_tone_cartel_2,"Quand je recouvrais les mauvaises dettes, les tas de ferraille qu'on me filait n'arrivaient pas à la cheville de la vôtre."
 rental_tone_bodyguard_1,"Les bourgeois des strates supérieures paient bien, mais ils ne traitent vraiment pas leurs gardes du corps comme des humains."
 rental_tone_bodyguard_2,"Quand je gardais des gros bonnets, les armes de service n'étaient pas aussi maniables que la vôtre."
 famous_collector_named,On m'a dit que « {0} » était dans votre boutique. Je viens uniquement pour elle. Je monte jusqu'à une fois et demie le prix du marché, j'ai apporté {1} crédits.
+famous_collector_named_2,"On m'a dit que « {0} » était ici. Je suis là exprès pour l'acheter. Jusqu'à une fois et demie le prix du marché, j'ai apporté {1} crédits."
+famous_collector_named_3,"Je ne viens que pour « {0} ». Je monte jusqu'à une fois et demie le prix du marché, j'ai {1} crédits sur moi."
 order_req_famous_named,Exige « {0} »
 famous_call_caller,Numéro inconnu
-famous_call_hello,Allô ? Le prêteur sur gages des strates inférieures ?
+famous_call_hello,Allô ? La boutique des strates inférieures ?
+famous_call_hello_2,"Allô ? Excusez-moi, c'est bien la boutique des strates inférieures ?"
+famous_call_hello_3,"Bonjour, vous êtes la boutique des strates inférieures, je suppose ?"
 famous_call_hello_reply,Oui, c'est à quel sujet ?
 famous_call_offer,"On m'a dit que vous gardiez une arme nommée « {0} » ? Si vous l'avez vraiment, je monte jusqu'à une fois et demie le prix du marché."
+famous_call_offer_2,"Il paraît que « {0} » est dans votre boutique en ce moment. Si vous acceptez de la vendre, je monte jusqu'à une fois et demie le prix du marché."
+famous_call_offer_3,Vous gardez bien une arme nommée « {0} » ? Je veux bien payer jusqu'à une fois et demie le prix du marché.
 famous_call_ask,Est-ce que je peux descendre l'examiner demain ?
+famous_call_ask_2,Je peux passer y jeter un œil demain ?
+famous_call_ask_3,Et si je passais l'examiner demain ?
 famous_call_yes,Très bien, passez demain.
 famous_call_no,Pas à vendre.
 famous_call_accepted,"Entendu, à demain."
+famous_call_accepted_2,"Bien, à demain alors."
 famous_call_declined,"Très bien, faites comme si je n'avais pas appelé."
+famous_call_declined_2,"Très bien, excusez-moi pour le dérangement."
 famous_call_missed,Un numéro inconnu a appelé, mais vous avez manqué l'appel.
 famous_call_arrive,C'est moi qui ai appelé hier. Vous me montrez « {0} » ? Jusqu'à une fois et demie le prix du marché, j'ai apporté {1} crédits.
-famous_call_gone,...Elle n'est plus là ? Je suis venu pour rien.
+famous_call_arrive_2,"J'ai appelé hier pour « {0} ». Jusqu'à une fois et demie le prix du marché, j'ai apporté {1} crédits."
+famous_call_arrive_3,C'est avec moi que vous avez pris rendez-vous hier pour « {0} ». J'ai apporté {1} crédits et je paie jusqu'à une fois et demie le prix du marché.
+famous_call_gone,...Elle n'est plus là ? Je suis [g:venu|venue] pour rien.
+famous_call_gone_2,"Déjà vendue ? Dommage, un déplacement pour rien."
+famous_call_gone_3,"Elle n'est plus là ? Bon, tant pis."
 fl_fl19,{0} vous en avait déjà parlé.
 fl_fl20,Vendue à un client venu pour une commande de chasse aux Augs.
 fl_fl21,Dérobée à la boutique par un voleur pendant la nuit.
