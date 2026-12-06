@@ -63,19 +63,19 @@ item_popsicle_processed_cheese_flavor,咸甜交织的奶酪冰棍，因为特殊
 item_popsicle_beis_icecream_name,香草冰淇淋冰棍
 item_popsicle_beis_icecream_flavor,用冰淇淋再冻一遍做成的冰棍，奢侈得毫无必要，就像用外面卖的巧克力自己化一遍做巧克力一样。
 psp_aged_flavor,陈化中：
-psp_card_status,已下单：单格 {0} / 三格 {1} / 冰淇淋 {2}；未送达：单格 {3} / 三格 {4} / 冰淇淋 {5}
+psp_card_status,已下单：单格 {0} / 三格 {1} / 冰淇淋 {2} / 冰柜 {3}；未送达：单格 {4} / 三格 {5} / 冰淇淋 {6} / 冰柜 {7}
 psp_panel_status,订货状态
 psp_cfg_aging,陈化速度（每天价值）
-psp_cfg_aging_tip,酒类冰棍每天增加的陈化价值，0 表示关闭陈化。
+psp_cfg_aging_tip,1档 1 / 2档 2 / 3档 3（默认） / 4档 4 / 5档 5；只影响之后新做的酒类冰棍。
 psp_cfg_contraband,纯梦帽菇冰棍价值系数
-psp_cfg_contraband_tip,只影响纯梦帽菇冰棍，用来控制违禁品的暴利程度。
+psp_cfg_contraband_tip,1档 ×0.4 / 2档 ×0.5 / 3档 ×0.6（默认） / 4档 ×0.8 / 5档 ×1.0；只影响纯梦帽菇冰棍。
 psp_cfg_repeat,违禁冰棍回头客
 psp_cfg_repeat_tip,关闭后，卖出违禁冰棍不会再招来回头客。
 psp_aged_days, 天
 psp_cfg_price,冰棍价值倍率
-psp_cfg_price_tip,只影响之后新做的冰棍，已有冰棍不会重算。
+psp_cfg_price_tip,1档 ×0.6 / 2档 ×0.8 / 3档 ×1.0（默认） / 4档 ×1.25 / 5档 ×1.5；只影响之后新做的冰棍。
 psp_cfg_mold_price,模具价格倍率
-psp_cfg_mold_price_tip,1.0 表示单支 60、三支 150；想多攒几天就调高，想开局轻松就调低。
+psp_cfg_mold_price_tip,1档 ×0.6 / 2档 ×0.8 / 3档 ×1.0（单支60、三支150） / 4档 ×1.25 / 5档 ×1.5；只影响新订单。
 item_icecream_mold_name,冰淇淋模具
 item_icecream_mold_desc,放入乳基（代乳或奶酪）和一份口味原料，封盖后放进冰箱。第二天就能挖出一盒冰淇淋。做好之后，小料还能直接拖到成品上。
 item_icecream_mold_flavor,和冰棍模具不同，这东西做出来的东西在旧世界似乎被称之为Gelato，但现在已经不会有人在下层区区分这种事情了。里面添加了乳基，看起来更奢侈，该说是心理慰藉吗？总让人觉得似乎也能吹到哪里来的上层区的微风。
@@ -102,7 +102,7 @@ item_icecream_coffee_flavor,美味的咖啡和奶味混合，经常在中层区�
 item_icecream_nudka_name,努特加冰淇淋
 item_icecream_nudka_flavor,酒精只是被冻住了，但没消失。吃的时候经常让人忘记这一点，然后就上头了。不喜欢酒精味但想体验微醺的人应该会很喜欢这款冰淇淋。
 psp_cfg_topping,冰淇淋小料价值倍率
-psp_cfg_topping_tip,小料价格 =（冰淇淋价值 + 小料价值）× 这个倍率。1.0 表示原价相加，调高让加料更赚钱。
+psp_cfg_topping_tip,1档 ×0.6 / 2档 ×0.8 / 3档 ×1.0（默认） / 4档 ×1.25 / 5档 ×1.5；小料价格 =（冰淇淋价值 + 小料价值）× 倍率。
 psp_topping_dream_cap_desc,上面撒了一把梦帽菇碎，颜色有点不对劲。吃下去大概会看见不该看见的东西。
 psp_topping_energy_desc,上面撒了一层能量棒碎，焦糖味十分美好。
 psp_topping_choco_desc,上面撒了一层巧克力碎，酥酥脆脆，威化被碾碎的滋味和巧克力混起来非常好吃。
@@ -120,6 +120,46 @@ item_icecream_mint_flavor,下层区没有薄荷，只有牙膏。加上奶味之
 item_icecream_wine_name,葡萄酒冰淇淋
 item_icecream_wine_flavor,用酿好的酒做的冰淇淋，颜色深得像果酱，真的不是果酱吗？但味道确实足够奢华。
 psp_cfg_wine,葡萄酒制品价值倍率
-psp_cfg_wine_tip,只影响用葡萄酒做出来的成品（冰棍和冰淇淋）。默认 1.3，让“拿酒做冰棍”不再亏本。
+psp_cfg_wine_tip,1档 ×0.9 / 2档 ×1.1 / 3档 ×1.3（默认） / 4档 ×1.55 / 5档 ×1.8；只影响葡萄酒成品。
 psp_cfg_overnight,过夜自动封盖
 psp_cfg_overnight_tip,开启后，装了料却忘了封盖的模具，放进冰箱也会在夜里自动封盖并结算，第二天直接出货。
+psp_card_order_freezer,订购冰柜（{0}）
+psp_card_window_title,冰棍厂订购单
+psp_card_phone_hint,电话：45510（订购王尔德服务后可用）
+psp_freezer_name,冰棍冰柜
+psp_freezer_desc,一页 17×10 的储藏空间；用原版储藏区扩建套件可增加一页，最多 5 页。只收自家冰棍/冰淇淋（袋/盒也可以）。
+psp_freezer_tab_popsicle,冰棍
+psp_freezer_tab_icecream,冰淇淋
+psp_network_title,冰棍厂合作服务
+psp_network_desc,王尔德知道了你的喜好，替你拿到了冰棍厂原料商的联络名片。现在可以通过电话批量订购原料，送货员也会定期来店里。
+psp_network_already,已经是合作伙伴了。
+psp_network_tab,冰棍厂
+psp_cfg_network_tab,王尔德服务使用独立标签页
+psp_cfg_network_tab_tip,开启时把“冰棍厂合作服务/小股东”放在王尔德窗口的独立“冰棍厂”标签页，避免引荐卡或推荐栏被其他模组挤满；关闭后放回引荐卡。
+psp_network2_title,小股东：冰棍厂
+psp_network2_desc,送货员的批发折扣再增加 15%；每周五早上在柜台收到各类冰品制作材料（8种）各两份作为分红。
+psp_network2_already,你已经是股东了。
+psp_cfg_dividend_day,股东分红日（0=周日 … 6=周六）
+psp_cfg_dividend_day_tip,默认 5 = 周五；改成别的日期后，下一次分红按新日期发放。
+psp_courier_name,冰棍厂送货员
+psp_courier_arrive,货到了，老板。之前说好的都在这。
+psp_courier_ask_next,下次需要什么？我送点别的。
+psp_courier_opt_dairy,乳基和奶酪
+psp_courier_opt_food,食物
+psp_courier_opt_snack,零食
+psp_courier_opt_freezer,冰柜
+psp_courier_opt_same,都一样来点
+psp_courier_done,那我走了，下次见。
+psp_phone_name,冰棍厂原料供货商
+psp_phone_greet_1,这里是冰棍厂原料提供商，请问您需要什么？
+psp_phone_greet_2,您好！请问您需要什么呢？
+psp_phone_greet_3,欢迎！请说出您的需要。
+psp_phone_menu_order,我要订货！
+psp_phone_menu_bye,没啥事，挂了。
+psp_phone_order_food,订购食物
+psp_phone_order_snack,订购零食
+psp_phone_order_dairy,订购代乳和奶酪
+psp_phone_wrong,我打错了，下次来。
+psp_phone_confirm,记下了，明天早上派送员会带过来；买不买都行。
+psp_phone_locked,电话没有被打通，也许需要先在王尔德处订购服务？
+psp_seal_no_space,目前空间已满，请清理后再试。

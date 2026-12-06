@@ -441,7 +441,7 @@ item.pipe_hatch.desc,The way down to the pipe gallery. Double-click to open the 
 item.pipe_hatch.name,"Pipe Hatch"
 item.pipe_port.desc,"Connects the -1F run to the shop's tap (or its drain). Has a 60 mL pump chamber. As laid it is on the tap, and water enters the run here; its settings can move it to the drain, where the run empties. To reach a machine or a container, use a riser."
 item.pipe_port.name,Water Intake
-item.pipe_riser.desc,"Connects the -1F run to the machine or container on the same cell above. Has a 60 mL pump chamber that fills its target or draws from it. When the cell above is a container (machine bay, storage bay, backpack), its settings list the machines and loose bottles inside, so the riser can be put on one machine (and one panel) or one bottle; the panel names the container and the connected target. Its direction is settled as it is laid, from the machine above: purifiers and tea urns cycle, evaporators and the like are drawn from, anything else is fed. It can be changed in its settings. A riser switched to nights only works at night. Risers never connect to each other: for water to pass between two machines, at least one tile goes between their risers."
+item.pipe_riser.desc,"Connects the -1F run to the machine or container on the same cell above. Has a 60 mL pump chamber that fills its target or draws from it. When the cell above is a container (machine bay, storage bay, backpack), its settings list the machines and loose bottles inside, so the riser can be put on one machine (and one panel) or one bottle; the panel names the container and the connected target. It feeds what stands above it as it is laid; drawing from it, or cycling, is set in its settings. A riser switched to nights only works at night. Risers never connect to each other: for water to pass between two machines, at least one tile goes between their risers."
 item.pipe_riser.name,"Riser"
 item.pipe_tank.desc,"A 4000 mL glass reservoir connected to the run. Liquid and temperature follow the vanilla rules."
 item.pipe_tank.name,"Node Tank"
@@ -707,7 +707,7 @@ pipe.config.sides.none,"none"
 pipe.config.sides.separator,", "
 pipe.tooltip.mode.drain,"Drain: the run empties here"
 pipe.tooltip.mode.faucet,"Faucet: water enters the run here"
-pipe.tooltip.mode.legacy,"A riser from an older save: its direction still follows its target until one is picked in its settings"
+pipe.tooltip.mode.legacy,"A riser from an older save: no direction picked yet, so it feeds the machine. Pick one in its settings to keep it"
 pipe.tooltip.sides,"In: {0} · Out: {1}"
 pipe.tooltip.sides.legacy,"Open on every side (own line only)"
 pipe.tooltip.sides.none,"No inlet or outlet set"
@@ -875,10 +875,6 @@ iris.serum.refresh_failed,Cannot read machine
 iris.serum.refresh_failed.detail,Could not read this machine; see the log.
 iris.extract.refresh_failed,Cannot read machine
 iris.extract.refresh_failed.detail,Could not read this machine; see the log.
-iris.serum.foreign,Other liquid mixed in
-iris.serum.foreign.detail,Has {0} in it, which cannot be sealed. Empty the bottle and fill it with reactor solution only.
-iris.extract.foreign,Other liquid mixed in
-iris.extract.foreign.detail,Has {0} in it, which cannot be sealed. Empty the bottle and fill it with iris solution only.
 pipe.reactor.reason.dry,Nothing of it in the cell beside the port: {0} is missing
 pipe.reactor.reason.low,"{0} is only {1}%, under {2}%"
 pipe.reactor.reason.high,"{0} is {1}%, above {2}%"
@@ -1150,5 +1146,3 @@ codex.stage.pool.short,Pool
 codex.stage.glass,Wine bottle
 codex.stage.hatch,Hatch
 codex.stage.office,Supply desk
-# 1.7.0 — the concentrate's mixed-feed line
-iris.concentrate.foreign.detail,"Has {0} in it, which cannot be sealed. Empty the bottle and draw a fresh one from the evaporation pool."

@@ -1,0 +1,102 @@
+M|traversal-optimizer,1
+W|3849535066,1
+K|mod.description,"전체 최적화를 한꺼번에 켜거나 끌 수 있으며, 게임을 다시 시작하지 않고도 항목별로 전환할 수 있습니다. 기본값은 모두 켜짐입니다. 아이템 ID 조회, 판매된 물품 목록, 사용자 지정 순회, 아이템 형태 병합, UI 글자 수 계산, 저장·불러오기, 대량 재고 처리, 호퍼 이송, 닫힌 창의 표시, 낮 시간의 초 단위 처리, UI 레이캐스트와 영역 선택, 실행 중의 델리게이트 호출과 슬롯 배치, 수조와 가축 사육, 판매와 진열장 등을 최적화합니다."
+K|section.settlement,저장·불러오기 및 대량 재고 처리
+K|section.runtime,실행 중 메모리 할당 제거
+K|cfg.all-optimizations.tip,이 모드의 최적화를 한꺼번에 켜거나 끕니다. 게임을 다시 시작하지 않아도 됩니다.
+K|cfg.unique-id.label,가게 전체 아이템 ID 조회
+K|cfg.unique-id.tip,가게 안 모든 아이템의 고유 ID를 색인에 등록해 ID로 더 빨리 찾을 수 있게 합니다.
+K|cfg.sold-inventory.label,판매된 물품 조회 및 정리
+K|cfg.sold-inventory.tip,판매된 물품 목록을 직접 읽어 조회와 정리 중 발생하는 중복 복사를 줄입니다.
+K|cfg.custom-traversals.label,사용자 지정 순회 최적화
+K|cfg.custom-traversals.tip,다른 모드에서 글자나 재고를 순회할 때 검증된 빠른 처리 경로를 이용할 수 있게 합니다.
+K|cfg.shape-merge-scan.label,아이템 형태 병합 검사 최적화
+K|cfg.shape-merge-scan.tip,아이템의 격자 형태를 합칠 때 검사하는 경계 범위를 줄입니다.
+K|cfg.text-count.tip,UI 글자 수를 셀 때 불필요한 순회 작업을 생략합니다.
+K|cfg.inventory-snapshots.label,불러오기·거래·기계용 대량 재고 스냅샷
+K|cfg.inventory-snapshots.tip,저장 파일을 불러오거나 거래하거나 기계를 점검할 때 대량 재고의 스냅샷을 재사용합니다.
+K|cfg.save-graph-indexes.label,필요할 때만 저장 데이터 노드 색인 생성
+K|cfg.save-graph-indexes.tip,저장 데이터의 노드 색인이 필요한 경우에만 만들어 저장과 불러오기 시간을 줄입니다.
+K|cfg.decode-grid-parent.label,불러올 때 숨겨진 격자 노드 바로 생성
+K|cfg.decode-grid-parent.tip,데이터를 불러올 때 대상 숨김 부모 노드 아래에 격자를 바로 만들어 부모 노드를 여러 번 바꾸지 않도록 합니다.
+K|cfg.decode-vent-parent.tip,데이터를 불러올 때 숨김 부모 노드 아래에 기계 통풍구를 바로 만듭니다.
+K|cfg.decode-item-node-parents.tip,데이터를 불러올 때 대상 부모 노드 아래에 숨겨진 아이템과 기계 노드를 바로 만듭니다.
+K|cfg.grid-candidate-admission.label,연속 배치 시 빈칸 수납 검사 재사용
+K|cfg.grid-candidate-admission.tip,같은 유형의 여러 빈칸에 아이템을 넣어 볼 때 해당 보관함에 넣을 수 있는지 검사한 결과를 재사용합니다.
+K|cfg.night-liquid-reactions.label,밤사이 액체 반응 일괄 처리와 불필요한 단계 생략
+K|cfg.night-liquid-reactions.tip,"움직이지 않는 용기에 든 액체의 밤사이 반응을 묶어 처리하고, 반응에 영향을 주지 않는 액적 처리 단계는 생략합니다."
+K|cfg.decode-slot-modifiers.label,불러올 때 불필요한 수정자 슬롯 조회 생략
+K|cfg.decode-slot-modifiers.tip,수정자 슬롯이 없는 아이템을 불러올 때 불필요한 슬롯 조회를 생략합니다.
+K|cfg.hopper-throughput.label,호퍼 창 출구 색인 및 일괄 이송
+K|cfg.hopper-throughput.tip,호퍼 창의 출구에 색인을 만들고 이송 작업을 묶어 호퍼가 많은 경우의 끊김을 줄입니다.
+K|cfg.closed-window-appearance.label,닫힌 창의 표시 갱신 지연 및 불필요한 레이어 정리
+K|cfg.closed-window-appearance.tip,"창을 닫을 때 화면에 보이지 않는 요소의 갱신을 미루고, 가상 레이어의 불필요한 갱신을 생략합니다."
+K|cfg.day-second-simulation.label,낮 시간의 초 단위 처리: 활성 대상만 확인하고 재사용 대기시간 갱신 지연
+K|cfg.day-second-simulation.tip,작동 중인 대상만 확인하고 재사용 대기시간은 필요한 때에만 처리해 매초 생기는 끊김을 줄입니다.
+K|cfg.save-attach-fastpath.label,저장 시 창 노드 재연결 생략
+K|cfg.save-attach-fastpath.tip,저장 데이터를 직렬화할 때 창 노드의 불필요한 재연결을 생략합니다.
+K|cfg.night-housekeeping.label,밤사이 처리: 아침 보고 중복 확인 및 정지 기계 처리 생략
+K|cfg.night-housekeeping.tip,"아침 보고를 반복해서 확인하지 않고, 밤사이 처리할 때 작동하지 않는 기계는 처리를 조기에 끝냅니다."
+K|cfg.load-startup-trim.label,불러오기 시작 시 중복 사전 로드 및 설정 파일 재기록 방지
+K|cfg.load-startup-trim.tip,저장 파일을 불러오기 시작할 때 같은 리소스를 미리 여러 번 읽거나 설정 파일에 같은 내용을 거듭 쓰지 않습니다.
+K|cfg.load-batch-decode.label,불러올 때 격자 일괄 검사 및 모듈 베이 처리 통합
+K|cfg.load-batch-decode.tip,저장 파일을 불러올 때 격자를 일괄 검사하고 모듈 베이 처리를 묶어서 수행합니다.
+K|cfg.save-json-fastpath.label,저장 데이터 구조 직접 출력 및 부동소수점 태그 일괄 직렬화
+K|cfg.save-json-fastpath.tip,저장 데이터의 기본 구조를 직접 기록하고 부동소수점 태그는 일괄 직렬화합니다.
+K|cfg.ui-raycast-cache.label,같은 프레임의 UI 레이캐스트 결과 재사용
+K|cfg.drag-highlight-dedupe.label,드래그 중 같은 칸의 강조 표시 갱신 생략
+K|cfg.drag-highlight-dedupe.tip,같은 격자 칸 위에서 드래그할 때 강조 표시를 반복해서 갱신하지 않습니다.
+K|cfg.store-ui-raycast-cache.label,가게 UI 레이캐스트 결과 재사용 및 임시 할당 생략
+K|cfg.store-ui-raycast-cache.tip,가게 UI 레이캐스트의 버퍼와 같은 프레임 내 결과를 재사용해 임시 객체를 새로 할당하지 않습니다.
+K|cfg.group-placement-index.label,여러 아이템 드래그 색인 및 같은 칸의 미리 보기 재사용
+K|cfg.group-placement-index.tip,여러 아이템을 함께 드래그할 때 색인을 만들고 커서가 같은 칸에 머물면 배치 미리 보기를 다시 계산하지 않습니다.
+K|cfg.start-drag-fastpath.label,드래그를 시작한 창 추적 및 불필요한 후보 제외
+K|cfg.start-drag-fastpath.tip,"부모 링크를 따라 드래그를 시작한 창을 바로 찾고, 하위 항목이 없는 노드에서는 불필요한 후보를 제외합니다."
+K|cfg.band-select-fastpath.label,영역 선택 시 중복 복사와 불필요한 레이캐스트 생략
+K|cfg.band-select-fastpath.tip,"아이템을 영역 선택할 때 게임의 격자 데이터를 직접 읽고, 앞을 가리는 요소가 없으면 화면 전체에서 레이캐스트하지 않습니다."
+K|cfg.delegate-reduce-fastpath.label,델리게이트 처리: 단일 호출 직접 실행 및 다중 호출 목록 캐시
+K|cfg.delegate-reduce-fastpath.tip,단일 호출 델리게이트는 직접 실행하고 다중 호출 델리게이트의 호출 목록은 재사용해 관리 힙의 메모리 할당을 줄입니다.
+K|cfg.leaf-slot-add-fastpath.label,하위 항목이 없는 아이템은 슬롯 배치 시 하위 트리 순회 생략
+K|cfg.leaf-slot-add-fastpath.tip,하위 항목이 없는 아이템을 슬롯에 넣을 때 하위 트리 전체를 순회하지 않습니다.
+K|cfg.aquaculture-tick-fastpath.label,수조의 주기적 상태 처리 및 먹이 검사 최적화
+K|cfg.aquaculture-tick-fastpath.tip,수조 내용물의 색인을 직접 읽어 주기적 상태 처리와 먹이 검사를 최적화합니다.
+K|cfg.table-sell-fastpath.label,계산대에서 전부 판매·정리 시 목록 전체 복사 생략
+K|cfg.table-sell-fastpath.tip,계산대에서 아이템을 일괄 판매하거나 정리할 때 전체 아이템 목록을 복사하지 않습니다.
+K|cfg.scroll-height-fastpath.label,스크롤 보관함에서 메모리 할당 없이 최소 표시 높이 계산
+K|cfg.scroll-height-fastpath.tip,스크롤 보관함의 최소 표시 높이를 계산할 때 메모리를 새로 할당하지 않아 목록을 자주 복사할 필요가 없습니다.
+K|cfg.showcase-prediction-fastpath.label,진열장 예측용 수량을 한 번만 집계
+K|cfg.showcase-prediction-fastpath.tip,진열장 예측 시 전체 목록을 반복해서 검사하는 대신 한 번 집계한 수량을 재사용합니다.
+K|cfg.husbandry-night-fastpath.label,밤사이 사육장 혼잡도 재사용 및 비트맵 이동 검사
+K|cfg.husbandry-night-fastpath.tip,"밤사이 사육장을 처리할 때 혼잡도 통계를 재사용하고, 칸 점유 상태를 비트맵으로 기록해 이동을 더 빠르게 판정합니다."
+K|cfg.rect-mask-dirty-gate.label,사각형 마스크가 바뀌었을 때만 클리핑 갱신
+K|cfg.rect-mask-dirty-gate.tip,사각형 마스크와 표시할 내용의 형태가 그대로라면 표시 범위를 다시 계산하지 않습니다.
+K|cfg.scrollable-clip-opt.label,스크롤 보관함 표시 범위 최적화 및 중복 검사 생략
+K|cfg.scrollable-clip-opt.tip,스크롤하는 동안 불필요한 전체 검사를 생략하고 화면에 보이는 범위 밖의 배경 그래픽만 잠시 옮깁니다.
+K|cfg.ui-batch-highlight.label,격자 내 강조 표시를 메시 하나로 렌더링
+K|cfg.ui-batch-highlight.tip,같은 격자 창에서 강조 표시된 슬롯을 렌더링 메시 하나로 묶어 제출합니다.
+K|cfg.epo-outline-early-return.label,외곽선이 없는 프레임의 렌더링 준비 생략
+K|cfg.epo-outline-early-return.tip,현재 프레임에 외곽선을 그릴 대상이 없으면 외곽선 렌더링 패스의 준비 작업을 생략합니다.
+K|cfg.ui-machinery-layout.label,복잡한 기계 UI의 레이아웃 검사 통합 및 측정값 재사용
+K|cfg.ui-machinery-layout.tip,복잡한 기계의 창을 열 때 반복되는 레이아웃 검사를 통합하고 숨겨진 탭의 치수 측정값을 재사용합니다.
+K|cfg.ui-storage-coordinator-diff.label,보관 조정기에서 바뀐 카드만 갱신
+K|cfg.ui-storage-coordinator-diff.tip,보관 조정기에서 아이템을 추가하거나 제거하면 목록 전체를 다시 만들지 않고 해당 카드만 갱신합니다.
+K|cfg.ui-tooltip-redundancy.tip,"내용이 같은 툴팁 문구는 다시 쓰지 않고, 비어 있는 장식용 텍스트 레이어는 필요에 따라 끕니다."
+K|cfg.water-add-coalesce.label,물을 채울 때 형태 검사 일괄 처리
+K|cfg.water-add-coalesce.tip,용기에 여러 액체를 채울 때 중간의 형태 및 상태 검사를 통합하고 수질 특성 초기화 전과 작업 종료 시에 한꺼번에 처리합니다.
+K|cfg.chem-feedback-cache.label,화학 아이템 효과 판정 결과 재사용
+K|cfg.chem-feedback-cache.tip,"치사성, 독성, 중독성, 행복감, 피드백, 순도 등급 등 화학 아이템 효과의 조회 결과를 약한 참조로 저장합니다. 태그나 속성이 바뀌면 저장된 결과를 즉시 무효화합니다."
+K|cfg.chem-machine-batch.label,화학 장치 갱신 일괄 처리
+K|cfg.chem-machine-batch.tip,"저어 섞기, 액체 빼내기, 비우기 등 화학 장치를 조작할 때 중복되는 검사와 수질 특성·스프라이트 갱신을 미룹니다. 본편의 단계별 혼합 비율은 그대로 유지합니다."
+K|cfg.tmp-localizer-event-opt.label,TextMeshPro 번역 이벤트 통합
+K|cfg.tmp-localizer-event-opt.tip,"언어 변경 이벤트는 한 번만 구독하고 객체마다 실행되던 빈 Update를 꺼, 매 프레임 수천 번 발생하던 불필요한 호출을 없앱니다."
+K|cfg.input-frame-cache.label,프레임 내 입력 상태 재사용
+K|cfg.input-frame-cache.tip,"입력 처리기마다 읽는 대신, 문자 입력 상태와 마우스 휠의 이동량을 프레임마다 한 번만 읽습니다."
+K|cfg.window-raycast-aabb.label,창 단위 레이캐스트 후보 선별
+K|cfg.window-raycast-aabb.tip,커서 아래에 있는 별도 창만 후보로 고른 뒤 전체 UI 레이캐스트를 실행합니다. 다른 모드의 창을 클릭할 수 없다면 이 옵션을 끄세요.
+K|status.reason.version,현재 게임 어셈블리의 버전 지문이 검증되지 않았습니다.
+K|status.reason.version_rev16_only,현재 버전에서는 기본 동작으로 돌아갔습니다. 게임 버전 1.0.0.16(open_beta)이 필요합니다.
+K|status.reason.il,대상 메서드의 IL 코드 지문이 일치하지 않습니다.
+K|status.reason.target_missing,대상 메서드 또는 멤버가 없습니다.
+K|status.reason.runtime,실행 중 호환성 조건에 따라 기본 동작으로 돌아갔습니다.
+K|status.reason.runtime_fault,실행 중 오류가 발생해 안전하게 기본 동작으로 돌아갔습니다.
+K|status.reason.partial_mods,다른 모드의 패치와 충돌하지 않도록 일부 대상만 기본 동작으로 돌아갔습니다.
