@@ -1,0 +1,55 @@
+{
+  "id": "support_ticket",
+  "title": "Support Point Ticket",
+  "background": "oa.lower_district_florist:oa_document_mat",
+  "width": 752,
+  "height": 540,
+  "designWidth": 376,
+  "designHeight": 270,
+  "posX": 0,
+  "posY": 0,
+  "zoomable": false,
+  "chrome": [
+    {
+      "type": "button", "id": "close", "action": "close",
+      "sprite": "oa.lower_district_florist:oa_paper_close",
+      "x": 344, "y": 3, "w": 24, "h": 24
+    }
+  ],
+  "pages": [
+    {
+      "name": "Ticket",
+      "elements": [
+        {
+          "type": "text", "loc": "book.ticket.title", "style": "label",
+          "fontSize": 9, "valign": "middle", "color": "#eac385",
+          "x": 10, "y": 4, "w": 324, "h": 22
+        },
+        {
+          "type": "image", "id": "ticket_art", "fit": "fit",
+          "sprite": "oa.lower_district_florist:oa_ticket_face",
+          "x": 8, "y": 29, "w": 360, "h": 180
+        },
+        {
+          "type": "line", "color": "#68534a", "thickness": 0.6,
+          "x": 8, "y": 215, "x2": 368, "y2": 215
+        },
+        {
+          "type": "text", "id": "ticket_balance", "preview": "Support points: 4 / 20",
+          "style": "label", "fontSize": 10, "color": "#fff2d6", "valign": "middle",
+          "x": 10, "y": 219, "w": 230, "h": 19
+        },
+        {
+          "type": "text", "id": "ticket_status", "preview": "After redemption: 9 / 20",
+          "style": "button", "fontSize": 8, "color": "#d8c8bb", "wrap": true,
+          "x": 10, "y": 240, "w": 230, "h": 23
+        },
+        {
+          "type": "button", "loc": "book.ticket.button", "action": "redeem", "id": "redeem",
+          "style": "label", "fontSize": 10, "color": "#fff2d6",
+          "x": 248, "y": 225, "w": 120, "h": 29
+        }
+      ]
+    }
+  ]
+}

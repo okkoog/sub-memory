@@ -2,6 +2,8 @@
 
 Ever wonder why the retired traders never actually retire? In Better Merchants, retired traders, suppliers, and some new faces sell their goods after hours at 10 new shops alongside Dr. Jackson.
 
+# Check out my newest mod: [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)!
+
 ### New Night Shops:
 - Retired traders sell from their own shops, after one thank-you visit with a discounted first batch, and keep visiting your store as in the game
 - Suppliers you could only reach by phone open night shops with the Night Shop upgrade; Shareholder adds a discount there
@@ -22,7 +24,7 @@ Ever wonder why the retired traders never actually retire? In Better Merchants, 
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 2.0.6:
+### What's new in 2.0.7:
 - The Greenhouse sells the hatchet
 - Per-trader store visit settings
 - Difficulty markup on every good; Unmarked Stall now +50%
@@ -67,6 +69,7 @@ If you like this mod, a rating is much appreciated.
 + [Grow Rack](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513637)
 + [Fortune Aquarium](https://steamcommunity.com/sharedfiles/filedetails/?id=3834518140)
 + [Unified Transit Hub](https://steamcommunity.com/sharedfiles/filedetails/?id=3836809715): every destination on one screen, these shops included
++ [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)
 + [After Hours Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3832002697): more trips a night make it easy to shop around
 + [Point of No Return](https://steamcommunity.com/sharedfiles/filedetails/?id=3833834455)
 + [Automated Vending](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513599)
