@@ -72,6 +72,7 @@ nightrun.term.item_common_medical,"Medical Supplies (Common)"
 nightrun.term.item_restricted_medical,"Medical Supplies (Restricted)"
 # 小垃圾（看板 178）：空啤酒瓶、碎玻璃、废金属、金属螺丝、垃圾并成一种计数
 nightrun.term.item_junk,"Junk"
+nightrun.term.item_casing,"Casings"
 # 水的六档（WaterGrades.Name，Needs.cs）：界面先用原版本地化，这里是取不到时的备用和日志
 # 原版 mech_condition_pure_water
 nightrun.term.water_pure,"Pure Water"
@@ -257,14 +258,13 @@ nightrun.status.fix_leave_room,"Wears off when you leave this room."
 nightrun.status.fix_leave_next_room,"Wears off when you leave the next room."
 nightrun.status.caffeine,"Caffeine"
 # {0}=多几个行动点 {1}=命中扣多少
-nightrun.status.caffeine_tip_both,"Caffeine: AP +{0} this turn, Hit -{1}."
+nightrun.status.caffeine_tip_both,"Caffeine: AP +{0} this turn, next attack Hit -{1}."
 # {0}=多几个行动点
 nightrun.status.caffeine_tip_now,"Caffeine: AP +{0} this turn."
-# {0}=命中扣多少
-nightrun.status.caffeine_tip_jitter,"Caffeine: Hit -{0} this turn."
-# {0}=命中扣多少
-nightrun.status.caffeine_fix_next,"Hit -{0} next turn. Limit one pill per turn."
-nightrun.status.caffeine_fix_recover,"Wears off next turn."
+nightrun.status.caffeine_fix_end,"Resets when the turn ends. Limit one pill per turn."
+# {0}=每次累减多少命中
+nightrun.status.caffeine_fix_rise,"Once you spend that point, each attack loses {0} more Hit."
+nightrun.status.caffeine_fix_once,"Limit one pill per turn."
 nightrun.status.light_injury,"Minor Wound"
 # {0}=生命低于多少算轻伤
 nightrun.status.light_injury_tip,"Minor Wound: Health has dropped below {0}; counts as an injury after the Night Run."
@@ -513,11 +513,11 @@ nightrun.tip.gun_head,"[Night Run]"
 # 原版在 mod 物品提示框最底下写模组名（manifest 的 Name，全名要占三行）；换成这个短名（ModNameTipPatch，看板 427）
 nightrun.tip.mod_short,"The Long Night"
 nightrun.tip.gun_line,"{0}%  Shots {1}  Damage {2}"
-nightrun.tip.gun_shotgun_falloff,"Damage drops at 1, 2 and 3+ tiles"
+nightrun.tip.gun_shotgun_falloff,"{0} pellets per shot, {1} damage each"
 # {0}=最近 {1}=最远
 nightrun.tip.gun_range,"Range {0} to {1} tiles"
-nightrun.tip.gun_shotgun_spread,"Buckshot = each target in the cone rolls to hit"
-nightrun.tip.gun_shotgun_widen,"The cone widens with distance"
+nightrun.tip.gun_shotgun_spread,"Pellets scatter randomly in the cone; each one that lands counts"
+nightrun.tip.gun_shotgun_widen,"All pellets land when head-on at point-blank; farther targets catch fewer"
 # 别的 mod 的枪，口径不在内置表里、也没人挂数（2026-11-24 夜，用户点头"按 10 毫米计"）。原版写法"10毫米口径"（item_glock_receiver_desc）
 nightrun.tip.gun_caliber_fallback,"Unsupported caliber, treated as 10mm"
 # 玩家在长夜设置里给这把枪换了口径（看板 356）。{0}=口径名（原版 mech_caliber_*，别的用 missing_caliber）
@@ -528,9 +528,9 @@ nightrun.tip.gun_smg_min,"SMGs fire at least {0} rounds"
 # {0}=弹匣发数
 nightrun.tip.gun_shotgun_mag,"Magazine {0}"
 # {0}=保养度百分数 {1}=加的卡壳率（一位小数）
-nightrun.tip.gun_care_jam,"Maintenance {0}% = jam chance +{1}%"
+nightrun.tip.gun_care_jam,"Maintenance {0}% ({1}): jam chance {2}%"
 # {0}=保养度百分数
-nightrun.tip.gun_care,"Maintenance {0}%"
+nightrun.tip.gun_care,"Maintenance {0}% ({1}): will not jam"
 # "分赃"手枪（看板 179，手册 5.1"特色：卡壳变走火"）：提示框"[夜行]"那一行下面。{0}=卡壳率（一位小数）
 nightrun.tip.gun_runaway,"Jam chance {0}%: a jam empties the magazine"
 # 拦路刀（看板 188，手册 5.1"贼窝「转移赃物」→ 拦路刀"）：近战那几行下面
@@ -700,8 +700,9 @@ nightrun.tip.caffeine_head,"[Night Run] +{0} AP this turn"
 nightrun.tip.caffeine_free,"Taking it costs no AP, one per turn"
 # {0}=行动点
 nightrun.tip.caffeine_cost,"Taking it costs {0} AP, one per turn"
-# {0}=命中减多少
-nightrun.tip.caffeine_hit,"Hit -{0} next turn"
+# {0}=每次累减多少命中
+nightrun.tip.caffeine_hit,"Once spent, each attack loses {0} more Hit"
+nightrun.tip.caffeine_clean,"High purity: no Hit penalty"
 nightrun.tip.caffeine_room,"Usable only in a room"
 nightrun.tip.rubbing_alcohol,"[Night Run] Clean wounds: treats one minor wound"
 # {0}=生命
@@ -733,6 +734,9 @@ nightrun.tip.junk_head,"[Night Run] Throw: draws one person's gaze"
 nightrun.tip.junk_who,"The nearest person who hears it within {0} tiles"
 # {0}~{1}=警觉涨幅
 nightrun.tip.junk_alert,"Alert +{0}~{1}; used up when thrown"
+nightrun.tip.casing_head,"[Night Run] Throw: one person investigates"
+nightrun.tip.casing_uses,"Each throw uses {0} casings"
+nightrun.tip.casing_alert,"Alert +{0}~{1}"
 nightrun.tip.phagimycin_head,"[Night Run] Cures Upset Stomach"
 nightrun.tip.phagimycin_note,"No effect on poisoning"
 nightrun.tip.zerochew_head,"[Night Run] Hunger does not affect Hit or AP"
@@ -742,6 +746,7 @@ nightrun.tip.zerochew_rooms_one,"Lasts {0} room, including the current one"
 nightrun.tip.zerochew_fed,"Satiety still decreases; no effect on thirst"
 nightrun.tip.zerochew_again,"Does not stack; another tab resets the count"
 nightrun.tip.gun_part_head,"[Night Run] Clean a gun: Maintenance back to 100%"
+nightrun.tip.gun_part_where,"Click Clean on the results, objective board or route map"
 nightrun.tip.tactical_light_head,"[Night Run] When mounted, the gun works as a Flashlight"
 # 衬垫的两种用法（2026-11-21）。{0}=每件的护甲值，{1}=护甲格最多放几件
 nightrun.tip.armor_head,"[Night Run] In an Armor slot: +{0} Armor Value"
@@ -750,7 +755,7 @@ nightrun.tip.armor_note,"Takes damage before Health; {0} Durability per 10 point
 # {0}=护甲格最多放几件
 nightrun.tip.armor_fixed,"Up to {0} pieces; Kotton Fabric repairs it in a fight"
 # 养鼠人护具（看板 180）：置于护甲格那一段的灰字，没有辅助格那一段
-nightrun.tip.armor_guard_nofix,"Cannot be repaired in a fight"
+nightrun.tip.armor_guard_nofix,"Can only be repaired in the shop, with Kotton Fabric"
 # {0}=每下减几点
 nightrun.tip.armor_head_util,"[Night Run] In a Utility slot: -{0} per hit, each"
 # 看板 355：能放两件的东西写明叠不叠加（原版 item_powerblock_desc"此效果可叠加"、item_furnace_module_blast_desc"不可叠加"）。第三句给目标捕获装置，它上面几行写的是瞄准叠层
@@ -772,6 +777,11 @@ nightrun.tip.armor_wear,"In a Utility slot, every 10 damage blocked costs {0} Du
 nightrun.tip.armor_wear_zero,"At 0 Durability it stops reducing damage"
 nightrun.tip.armor_repair_hint,"[Use Kotton Fabric to Repair]"
 nightrun.tip.armor_repaired,"[Fully Repaired]"
+# 看板 450：韧棉织物拖到护甲上没修时弹的原版提示条。{0}=护甲名（repair_used 里是织物名）
+nightrun.tip.drag_repair_full,"{0} is already fully repaired."
+nightrun.tip.drag_repair_shop,"{0} can only be repaired in the store."
+nightrun.tip.drag_repair_fighting,"Can't repair {0} during combat."
+nightrun.tip.drag_repair_used,"A used {0} can't be used for repairs."
 nightrun.tip.plasma_head,"[Night Run] Can clear cave-in debris"
 # {0}=报废几率
 nightrun.tip.plasma_break,"Always clears it, {0}% chance to break"
@@ -782,6 +792,8 @@ nightrun.tip.give_note,"Can also be given to people who challenge you or wait to
 nightrun.tip.water_premium_head,"[Night Run] Drink: Hydration +{0} ml"
 # {0}=水的档名（原版 mech_condition_*）
 nightrun.tip.water_premium_grade,"Quality: {0} (sealed), drink the whole bottle"
+# {0}=水的档名（原版 mech_condition_*）
+nightrun.tip.water_ration_grade,"Quality: {0} (sealed), drink the whole pack"
 nightrun.tip.drink_can,"Sealed can, drink the whole can"
 # {0}=毫升
 nightrun.tip.water_head,"[Night Run] Drink: up to {0} ml"
@@ -821,6 +833,8 @@ nightrun.item.ammo12_name,"12 Gauge Ammunition"
 nightrun.item.ammo12_desc,"A handful of 12 gauge shells. Devastating at close range, it is the standard round for shotguns."
 nightrun.item.grenade25_name,"25mm Grenade"
 nightrun.item.grenade25_desc,"A single 25mm grenade. Short and stubby, it bursts on impact; made for underbarrel grenade launchers."
+nightrun.item.casing_name,"Spent Casings"
+nightrun.item.casing_desc,"A handful of spent brass casings. They clatter loudly where they fall."
 # 难关房头奖（看板 179、180，手册 5.1"头奖"）。照原版"铁铸10"（item_heavy_handmade_pistol_*）、韧棉衬垫（item_armor_lining_*）的写法
 nightrun.item.divvy_name,"Divvy Pistol"
 nightrun.item.divvy_desc,"A heavy open-sourced pistol chambered in 10mm, pieced together from steel pipe and flat iron."
@@ -864,10 +878,10 @@ nightrun.mentor.page_supply_title,"Mentor's Note: Supplies for the Road"
 nightrun.mentor.page_night_body," After closing the Store, you can take [Night Run] on the transit map to reach dangerous spots in the Lower Levels and loot the goods there. It uses up your night out, like any other trip.\n There are two kinds of locations. [Clear-Out] locations hold vermin and criminals, so you can fight freely. The people in [Infiltration] locations belong to factions: hurting them or taking their things will lower your Reputation with that faction, and the goods you take will carry Heat.\n Each location is made up of several rooms. After finishing a room, you can push deeper or extract right there; once you raise the challenge difficulty, you must head to an extraction point to leave (the other entrances also work, but not the one you came in through).\n Visiting the same location too often raises its Vigilance: there will be fewer goods, and possibly more people. Vigilance drops over time.\n <b>If you go down out there, you will lose everything you were carrying, including your backpack.</b> Night Run Insurance is available through Wild's Network. Smelling Salts in your backpack will get you back on your feet once.\n Wounds you receive out there come back to the Store with you."
 # 第二页正文，偷袭倍数是 2 时用这一句
 # {0}=每回合行动点 {1}=攻击消耗 {2}=其他动作消耗（RulesConfig.ActionPoints / CostAttack / CostOther）
-nightrun.mentor.page_fight_body," Encounters at night are turn-based. At the start of each turn, the other side reveals what they intend to do: where they will move and whom they will attack. Hover over someone to see it, or show everyone's at once.\n You have {0} AP each turn. Attacking costs {1} AP; moving, searching, opening doors, bandaging and the like cost {2} AP.\n People with melee weapons only attack the tiles marked on the floor, so you can dodge by moving away in time. Gunmen are different: if they can still see you when their turn comes, they will shoot. Get behind a wall, stand next to cover, or take them down first.\n A melee sneak attack from behind or the side, before they notice you, deals double damage.\n Gunshots alert people nearby, while melee is silent. Some rooms have alarms; bring a Wire Cutter to cut the wiring first.\n The lower a gun's Maintenance, the more likely it is to jam. After a Night Run or before setting out, clean it under Gun Maintenance: this uses 1 Gun Part and restores Maintenance to 100%."
+nightrun.mentor.page_fight_body," Encounters at night are turn-based. At the start of each turn, the other side reveals what they intend to do: where they will move and whom they will attack. Hover over someone to see it, or show everyone's at once.\n You have {0} AP each turn. Attacking costs {1} AP; moving, searching, opening doors, bandaging and the like cost {2} AP.\n People with melee weapons only attack the tiles marked on the floor, so you can dodge by moving away in time. Gunmen are different: if they can still see you when their turn comes, they will shoot. Get behind a wall, stand next to cover, or take them down first.\n A melee sneak attack from behind or the side, before they notice you, deals double damage.\n Gunshots alert people nearby, while melee is silent. Some rooms have alarms; bring a Wire Cutter to cut the wiring first.\n Guns with Reliability below 70 can jam on their own. Below 70% Maintenance, fouling raises the jam chance, and below 30% even more. Before setting out, during a Night Run or after it, clean a gun under Gun Maintenance: this uses 1 Gun Part and restores Maintenance to 100%."
 # 第二页正文，偷袭倍数不是 2 时用这一句
 # {0}=每回合行动点 {1}=攻击消耗 {2}=其他动作消耗 {3}=偷袭倍数（RulesConfig.SneakMultiplier）
-nightrun.mentor.page_fight_body_mult," Encounters at night are turn-based. At the start of each turn, the other side reveals what they intend to do: where they will move and whom they will attack. Hover over someone to see it, or show everyone's at once.\n You have {0} AP each turn. Attacking costs {1} AP; moving, searching, opening doors, bandaging and the like cost {2} AP.\n People with melee weapons only attack the tiles marked on the floor, so you can dodge by moving away in time. Gunmen are different: if they can still see you when their turn comes, they will shoot. Get behind a wall, stand next to cover, or take them down first.\n A melee sneak attack from behind or the side, before they notice you, deals {3}x damage.\n Gunshots alert people nearby, while melee is silent. Some rooms have alarms; bring a Wire Cutter to cut the wiring first.\n The lower a gun's Maintenance, the more likely it is to jam. After a Night Run or before setting out, clean it under Gun Maintenance: this uses 1 Gun Part and restores Maintenance to 100%."
+nightrun.mentor.page_fight_body_mult," Encounters at night are turn-based. At the start of each turn, the other side reveals what they intend to do: where they will move and whom they will attack. Hover over someone to see it, or show everyone's at once.\n You have {0} AP each turn. Attacking costs {1} AP; moving, searching, opening doors, bandaging and the like cost {2} AP.\n People with melee weapons only attack the tiles marked on the floor, so you can dodge by moving away in time. Gunmen are different: if they can still see you when their turn comes, they will shoot. Get behind a wall, stand next to cover, or take them down first.\n A melee sneak attack from behind or the side, before they notice you, deals {3}x damage.\n Gunshots alert people nearby, while melee is silent. Some rooms have alarms; bring a Wire Cutter to cut the wiring first.\n Guns with Reliability below 70 can jam on their own. Below 70% Maintenance, fouling raises the jam chance, and below 30% even more. Before setting out, during a Night Run or after it, clean a gun under Gun Maintenance: this uses 1 Gun Part and restores Maintenance to 100%."
 # 第三页正文
 # {0}=交火中吃喝的行动点（RulesConfig.CostOther）
 nightrun.mentor.page_supply_body," When heading to more distant locations, you need to keep an eye on your Satiety and Hydration. Entering each room uses up both, and the longer a fight drags on, the more you use.\n Hunger and thirst lower your hit chance; starving slows you down, and dehydration damages your health.\n Double-click food or water in your backpack to eat or drink it; doing so during a fight costs {0} AP. You can also eat and drink your fill before setting out.\n <b>Water of unknown origin may be toxic.</b> It's best to check it with a Water Testing Strip before drinking. See the Water Trading Manual for details.\n Once you've been to the Thieves' Den, you'll need to watch these at other locations too."
@@ -875,15 +889,21 @@ nightrun.mentor.page_supply_body," When heading to more distant locations, you n
 nightrun.mentor.page_stealth_title,"Mentor's Note: Stealth"
 nightrun.mentor.page_witness_title,"Mentor's Note: Witnesses"
 nightrun.mentor.page_mask_title,"Mentor's Note: Headscarf"
-nightrun.mentor.page_stealth_body," Someone who hasn't noticed you can only see a cone in front of them; walls and cover block their sight. With a flashlight on, heavy armor, or a long gun in hand, people will spot you from farther away.\n The mark above each person's head shows their habit: some patrol back and forth, some stand and look around, some wander, and some move unpredictably.\n Lingering beside them, passing close by, picking locks, or simply dragging things out makes the whole room grow more alert; once someone goes down, alertness rises faster. Past the halfway mark, the person nearest to you comes over to check; when it fills, they find you. The alertness caused by getting close falls back once you move away.\n Small junk in your backpack, such as empty bottles, broken glass, or scrap metal, can be thrown to make people nearby turn toward where it lands. A laser pointer on your gun can draw the eye of someone already looking that way. Smoke blocks sight, but anyone who sees the smoke grows suspicious. A piece of Kotton Fabric in a Utility slot makes you quieter up close.\n When someone challenges you, step out of their sight or give them something, and they will let it go.\n Cartel members keep watch over each other's posts, and a missing one is soon noticed; but while their drug machines are roaring, nearby noise is drowned out. If you are heading to a Cartel stash, it is best to bring a few pieces of junk."
+nightrun.mentor.page_stealth_body," Someone who hasn't noticed you can only see a cone in front of them; walls and cover block their sight. With a flashlight on, heavy armor, or a long gun in hand, people will spot you from farther away.\n The mark above each person's head shows their habit: some patrol back and forth, some stand and look around, some wander, and some move unpredictably.\n Lingering beside them, passing close by, picking locks, or simply dragging things out makes the whole room grow more alert; once someone goes down, alertness rises faster. Past the halfway mark, the person nearest to you comes over to check; when it fills, they find you. The alertness caused by getting close falls back once you move away.\n Small junk in your backpack, such as empty bottles, broken glass, or scrap metal, can be thrown to make people nearby turn toward where it lands. Throw ten spent casings, and one person who hears them will walk over to look. A toy laser pointer you carry can draw the eye of someone already looking that way. Smoke blocks sight, but anyone who sees the smoke grows suspicious. A piece of Kotton Fabric in a Utility slot makes you quieter up close.\n When someone challenges you, step out of their sight or give them something, and they will let it go.\n Cartel members keep watch over each other's posts, and a missing one is soon noticed; but while their drug machines are roaring, nearby noise is drowned out. If you are heading to a Cartel stash, it is best to bring a few pieces of junk."
 # {0}=most reputation lost per faction per night (-RulesConfig.RepTripMax)
 nightrun.mentor.page_witness_body," Once someone gets a clear look at your face, the bill will find its way to you sooner or later.\n Anyone in a room who noticed you and is still alive when you leave is a witness: those who fled, those who surrendered, those you knocked out after a fight, those you patched up and saved all count. Those knocked out or killed without ever noticing you do not count, and neither do those you killed. Even so, leaving them alive costs less reputation than killing. Witnesses are marked with an eye above their heads.\n With a witness present, what you do in that room draws suspicion, and anything that goes missing will likely be pinned on you. With no witnesses and no deaths, reputation losses from knocking out or treating people are halved; if anyone in the room died, they are not halved.\n Harming the cartel's people lowers your Black Market reputation. Still, what you can lose in one night is limited: at most {0} per faction. If no one can recognize you for the whole run, at most {1}; but if someone died, a place that belongs to people will stay on highest alert for days."
 nightrun.mentor.page_mask_body," Wear a headscarf and witnesses won't recognize you; but guards won't reason with a masked stranger. They attack on sight and accept nothing. The headscarf wears down in a fight, and a little more for every witness you leave behind; once its durability runs out it no longer works. Back at the shop, you can mend it with Kotton Fabric.\n If no one notices you were ever there, the owners won't notice anything is missing: the goods you bring back carry no heat, the alert there won't rise because of it, and next time you can choose your own entrance."
 # drug page (card 416, placed with the supplies page)
 nightrun.mentor.page_drug_title,"Mentor's Note: Drugs"
 # {0}=Dream Dust safe layers {1}=Oxymore, liquor {2}=Phanta, caffeine, cigarettes
-nightrun.mentor.page_drug_body," People in the Lower District get by on liquor, smokes and drugs. Out there you can use them whether you're hooked or not.\nDream Dust lets you cover more ground; Oxymore takes the edge off every hit; a Phanta Pill keeps you on your feet through two rounds of attacks; a Caffeine Pill buys you an extra action point; liquor makes your blows land harder; cigarettes steady your aim. All of these except cigarettes hurt your accuracy for a while.\nEffects stack in layers, and the purer a drug, the more layers it gives. Safe layers: Dream Dust {0}; Oxymore and liquor {1}; Phanta, caffeine and cigarettes {2}. <b>Go past the safe layers and you lose health on the spot and are mildly poisoned, losing more in every room you enter until you extract.</b> Naloxone clears the drugs, the liquor and that poisoning.\nOnly a Composition Spectrometer can tell you how pure a drug really is. Use them too often and you'll get addicted, and your daytime trade will suffer for it."
+nightrun.mentor.page_drug_body," People in the Lower District get by on liquor, smokes and drugs. Out there you can use them whether you're hooked or not.\nDream Dust lets you cover more ground; Oxymore takes the edge off every hit; a Phanta Pill keeps you on your feet through two rounds of attacks; a Caffeine Pill buys you an extra action point; liquor makes your blows land harder; cigarettes steady your aim. All of these except cigarettes hurt your accuracy for a while.\nEffects stack in layers, and the purer a drug, the more layers it gives, except the Caffeine Pill. Safe layers: Dream Dust {0}; Oxymore and liquor {1}; Phanta, caffeine and cigarettes {2}. <b>Go past the safe layers and you lose health on the spot and are mildly poisoned, losing more in every room you enter until you extract.</b> Naloxone clears the drugs, the liquor and that poisoning.\nOnly a Composition Spectrometer can tell you how pure a drug really is. Use them too often and you'll get addicted, and your daytime trade will suffer for it."
 # ==== END mentor ====
+
+# ==== BEGIN georgio_scarf: Georgio comes to sell the headscarf back (ScarfSeller.cs, board 468) ====
+# Line 1 reuses the vanilla Georgio intro line; these are lines 2 and 3
+nightrun.georgio_scarf.line_2,"Georgio found a headscarf in the dump. Looks like it came from your shop."
+nightrun.georgio_scarf.line_3,"If you still need it, Georgio will part with it. Fair price."
+# ==== END georgio_scarf ====
 
 # ==== BEGIN entry：夜间地图上的入口、菜单（NightRunMod.cs、Ui.cs） ====
 # 夜间地图（交通图）上这个地点的名字
@@ -1129,6 +1149,10 @@ nightrun.run.clean_tip,"Uses 1 Gun Part to restore Maintenance to 100%."
 nightrun.run.no_gun_parts,"No Gun Parts"
 # {0}=枪械零件个数
 nightrun.run.gun_parts_count,"Gun Parts in the Store and carried: {0}."
+# 路线图那一块只算身上带着的。{0}=个数
+nightrun.run.gun_parts_carried,"Gun Parts carried: {0}."
+# 路线图上清理完右栏记录。{0}=枪名
+nightrun.run.cleaned_note,"Cleaned {0} (Gun Parts -1)."
 # 同名的枪后面标位置：{0}=枪名 {1}=在哪（左手、背包……）
 nightrun.run.care_label_at,"{0} ({1})"
 # 结算窗口
@@ -1445,6 +1469,8 @@ nightrun.gear.twohand_label,"Two-Handed"
 nightrun.gear.twohand_other,"Can't insert {0} into {1}: {3} in the {2} is a two-handed weapon."
 # {0}=要放的物品（双手武器），{1}=这只手，{2}=另一只手，{3}=另一只手里的物品
 nightrun.gear.twohand_self,"Can't insert {0} into {1}: {0} is a two-handed weapon. Remove {3} from the {2} first."
+# {0}=要放的物品，{1}=这只手，{2}=这只手里的物品
+nightrun.gear.hand_full,"Can't insert {0} into {1}: remove {2} from the {1} first."
 # 两个辅助格顶上的标签（手册 7.11；取自原版 mech_module_effect_support_node_name"辅助节点"）
 nightrun.gear.utility,"Utility"
 # 辅助格空着时指上去那一行（手册 7.11，2026-11-20；信息句）。{0}=格子名
@@ -1516,6 +1542,8 @@ nightrun.board.missing_medical,"Medical supplies"
 # 原版 calendar_status
 nightrun.route.status,"Status"
 nightrun.route.hp,"Health"
+# {0}=第几页 {1}=共几页
+nightrun.route.care_page,"Next page ({0}/{1})"
 nightrun.route.insured_row,"Insurance"
 nightrun.route.insured_yes,"Insured"
 nightrun.route.insured_no,"Not Insured"
@@ -1659,7 +1687,7 @@ nightrun.battle.help_close,"Click the question mark again to close."
 # "?"说明的"枪械"页（2026-11-27 晚，示意图 05a）。每行"名词：说明"。{0}=单发每少打一发多加百分之几，{1}=扫射最多几个目标，{2}=换目标那一发命中减几，{3}=压制每层少走几格，{4}=压制最少还能走几格，
 # {5}=风格每高出 10 点暴击率加几，{6}=暴击伤害几倍，{7}=穿甲弹多几成伤害，{8}=非致命弹少几成伤害，{9}=可靠性到几就不卡壳
 nightrun.battle.help_guns_title,"Guns"
-nightrun.battle.help_guns,"Single and Burst: Guns that fire several rounds per action can switch between Single and Burst at no AP cost.\nBurst: The first shot has the same Hit chance as a single shot; each later shot adds recoil by caliber, and before the next shot Recoil Control lets part of it recover. The higher the Recoil Control, the more recovers, so each extra shot loses less Hit than the one before.\nSingle: Fires 1 shot, ignores recoil, and deals damage ×(1 + {0}% × shots not fired).\nSweep: SMGs can switch to Sweep, which splits a burst evenly between the target and the enemies next to it (up to {1}); the first shot at each new target has -{2} Hit.\nSuppression: Enemies hit or grazed by a burst are pinned down; each layer cuts their Move next turn by {3} tiles, to a minimum of {4}.\nCritical hits: A weapon whose Style beats the target's Composure can crit; +{5}% critical chance per 10 points above it, and a crit deals ×{6} damage.\nMagazine: How many rounds fit depends on the magazine fitted; when it runs dry, reload.\nRange: Every gun has a maximum range; beyond it, Hit drops for each extra tile, by an amount that depends on the caliber.\nAmmo Type: AP rounds ignore armor and deal +{7}% damage; Non-Lethal rounds deal -{8}% damage and only knock the target out, with no bleeding.\nJams and Maintenance: Guns with Reliability below {9} can jam, and the lower the Maintenance, the more often; a jam must be cleared before the gun fires again."
+nightrun.battle.help_guns,"Single and Burst: Guns that fire several rounds per action can switch between Single and Burst at no AP cost.\nBurst: The first shot has the same Hit chance as a single shot; each later shot adds recoil by caliber, and before the next shot Recoil Control lets part of it recover. The higher the Recoil Control, the more recovers, so each extra shot loses less Hit than the one before.\nSingle: Fires 1 shot, ignores recoil, and deals damage ×(1 + {0}% × shots not fired).\nSweep: SMGs can switch to Sweep, which splits a burst evenly between the target and the enemies next to it (up to {1}); the first shot at each new target has -{2} Hit.\nSuppression: Enemies hit or grazed by a burst are pinned down; each layer cuts their Move next turn by {3} tiles, to a minimum of {4}.\nCritical hits: A weapon whose Style beats the target's Composure can crit; +{5}% critical chance per 10 points above it, and a crit deals ×{6} damage.\nMagazine: How many rounds fit depends on the magazine fitted; when it runs dry, reload.\nRange: Every gun has a maximum range; beyond it, Hit drops for each extra tile, by an amount that depends on the caliber.\nAmmo Type: AP rounds ignore armor and deal +{7}% damage; Non-Lethal rounds deal -{8}% damage and only knock the target out, with no bleeding.\nJams and Maintenance: Guns with Reliability below {9} can jam; below 70% Maintenance, fouling raises the jam chance, and below 30% even more. A jam must be cleared before the gun fires again."
 # 右栏手块右边的模式按钮（连发 / 单发 / 扫射，2026-11-27 晚，示意图 01）：按钮上的字；{0}=点一下换到哪一档
 nightrun.battle.mode_btn_name,"Mode"
 nightrun.battle.mode_label_burst,"Burst"
@@ -1802,6 +1830,7 @@ nightrun.battle.chain_check_in,"Checked in {0} turns"
 nightrun.battle.chain_check_in_one,"Checked in {0} turn"
 # 丢小垃圾、激光点选落点时的说明框（看板 178）。{0}=会转头的人
 nightrun.battle.lure_junk_who,"{0} will turn toward it"
+nightrun.battle.lure_casing_who,"{0} will go to investigate"
 # {0}=会转头的人
 nightrun.battle.lure_laser_who,"{0} will turn toward it"
 nightrun.battle.lure_none,"No one will notice"
@@ -1920,6 +1949,8 @@ nightrun.battle.busy_use,"An animation is playing. Cannot use this right now."
 nightrun.battle.throw_ap,"Not enough AP: throwing requires {0} AP."
 # {0}=物品名，{1}=最远几格，{2}=要花的行动点
 nightrun.battle.throw_pick,"Throw {0}: click a tile within {1} tiles ({2} AP). Right-click to cancel."
+nightrun.battle.casing_pick,"Throw casings ({0}): click a tile within {1} tiles ({2} AP). Right-click to cancel."
+nightrun.battle.casing_few,"Not enough casings: throwing requires {0}."
 # {0}=最远几格
 nightrun.battle.throw_far,"Too far: the throwing range is {0} tiles. Right-click to cancel."
 nightrun.battle.throw_sight,"Line of sight blocked: cannot throw behind walls or closed doors. Right-click to cancel."
@@ -2071,8 +2102,8 @@ nightrun.battle.badge_damage,"Damage {0}"
 # {0}=伤害，{1}=发数
 nightrun.battle.badge_damage_shots,"Damage {0} ×{1} shots"
 # 霰弹枪摆方向（2026-11-23，BattleView.Fan.cs）。{0}=行动点
-nightrun.battle.fan_aim_hint,"Shotgun fire ({0} AP): each target in the spread rolls to hit. Right-click to cancel."
-nightrun.battle.fire_tip_fan,"Attack ({0} AP): fire at a tile; each target in the spread rolls to hit."
+nightrun.battle.fan_aim_hint,"Shotgun fire ({0} AP): pellets scatter in the spread and count on whoever they land on. Right-click to cancel."
+nightrun.battle.fire_tip_fan,"Attack ({0} AP): fire at a tile; pellets scatter in the spread and count on whoever they land on."
 nightrun.battle.badge_fan_none,"No target in the spread"
 nightrun.battle.badge_fan_none_2,"Still uses 1 round"
 # {0}=弹种名
@@ -2128,6 +2159,10 @@ nightrun.battle.badge_pellet_avg,"Damage ~{0}"
 nightrun.battle.badge_pellet_any,"At least 1 pellet hits {0}%"
 # {0}=人，{1}=百分数
 nightrun.battle.name_pct,"{0} {1}%"
+# {0}=名字（拿枪的带命中率 name_pct，榴弹带 name_grenade）
+nightrun.battle.name_grenade,"{0} Grenade"
+# 地图瞄准线小牌子：榴弹（不写百分比）
+nightrun.battle.tag_grenade,"Grenade"
 # 列名字的分隔符
 nightrun.battle.list_sep,", "
 # {0}=前三个名字（用 list_sep 隔开），{1}=一共几个
@@ -2164,6 +2199,8 @@ nightrun.battle.mp_alert_pass,"Alert {0}: passing near someone who has not spott
 nightrun.battle.mp_alert_crowbar,"Alert {0}: someone who has not spotted you will hear the crowbar"
 # 丢小垃圾、扔烟的落点预览（看板 178）。{0}=涨幅
 nightrun.battle.mp_alert_junk,"Alert {0}: it makes a noise when it lands"
+nightrun.battle.mp_alert_casing,"Alert {0}: it makes a noise when it lands"
+nightrun.battle.mp_alert_laser,"Alert {0}"
 # {0}=涨幅
 nightrun.battle.mp_alert_smoke,"Alert {0}: someone who has not spotted you will see the smoke"
 # {0}=现在几格，{1}=涨完几格（"8~12"，代码里拼好），{2}/{3}=概率的分子、分母
@@ -2270,7 +2307,13 @@ nightrun.battle.cell_row,"Insert {0} ({1}): the most charged one is good for {2}
 # {0}=卡壳率（已格式化成"7.4"这样）
 nightrun.battle.jam_rate,"Jam chance {0}%"
 # {0}=卡壳率，{1}=保养度
-nightrun.battle.jam_rate_care,"Jam chance {0}% (Maintenance {1}%)"
+nightrun.battle.jam_rate_care,"Jam chance {0}% (Maintenance {1}%, {2})"
+# 敌人说明框卡壳率后面。{0}=保养度，{1}=档名
+nightrun.battle.care_paren," (Maintenance {0}%, {1})"
+# 保养度三档（手册 7.8）
+nightrun.battle.care_clean,"Clean"
+nightrun.battle.care_fouled,"Fouled"
+nightrun.battle.care_heavy,"Heavily Fouled"
 # "分赃"手枪（看板 179）：命中牌子卡壳那一行。{0}=jam_rate 或 jam_rate_care 那一句
 nightrun.battle.jam_runaway,"{0}: a jam empties the magazine"
 # 攻击按钮的讲解
@@ -2295,6 +2338,15 @@ nightrun.battle.es_hit_shots,"<color=#D14742>Shooting at you: hit {0}%, damage {
 nightrun.battle.es_hit_shots_frame,"<color=#D14742>Shooting at you (from the dashed frame): hit {0}%, damage {1} ×{2} shots</color>"
 # {0}=命中率，{1}=伤害，{2}=发数
 nightrun.battle.es_hit_shots_peek,"<color=#D14742>Shooting at you (peeking from the dashed frame): hit {0}%, damage {1} ×{2} shots</color>"
+# 榴弹预告（看板 356）：标题三句（站着 / 虚线框 / 虚线框探头），下面灰字写落点和伤害，不写命中构成
+nightrun.battle.es_grenade,"<color=#D14742>Firing a grenade at you</color>"
+nightrun.battle.es_grenade_frame,"<color=#D14742>Firing a grenade at you (from the dashed frame)</color>"
+nightrun.battle.es_grenade_peek,"<color=#D14742>Firing a grenade at you (peeking from the dashed frame)</color>"
+# {0}=落点 3×3 周围的人受到的伤害（已减护甲）
+nightrun.battle.es_grenade_blast,"3×3 blast, {0} damage to those around it, no hit roll"
+# {0}=中心伤害（减伤前），{1}=衬垫减掉几点
+nightrun.battle.es_grenade_armor,"Damage: grenade {0}, your lining -{1}"
+nightrun.battle.es_grenade_miss,"Firing a grenade at you: cannot land on your position"
 nightrun.battle.es_at_your_pos,"From your current position"
 # {0}=枪的基础命中；后面接 hit_range、hit_corner、es_your_cover、their_pain
 nightrun.battle.es_calc,"From your current position: gun {0}"
@@ -2569,8 +2621,10 @@ nightrun.log.pain_skip_other,"{0} was overwhelmed by pain and could not act this
 nightrun.log.light_injury,"Received a minor wound."
 nightrun.log.heavy_injury,"Received a major wound."
 nightrun.log.revived,"Used Smelling Salts and got back up."
-# {0}=加几点行动点，{1}=下回合命中减几
-nightrun.log.caffeine_used,"Took a Caffeine Pill: +{0} AP this turn, Hit -{1} next turn."
+# {0}=加几点行动点，{1}=每次累减多少命中
+nightrun.log.caffeine_used,"Took a Caffeine Pill: +{0} AP this turn. Once you spend it, each attack loses {1} more Hit."
+# {0}=加几点行动点
+nightrun.log.caffeine_clean,"Took a Caffeine Pill: +{0} AP this turn."
 # {0}=物品名
 nightrun.log.item_used,"Used {0}."
 # {0}=几个房间（含本房间）
@@ -2613,8 +2667,8 @@ nightrun.log.pain_locked_rounds_one,"Pain will not increase for the next {0} tur
 nightrun.log.pain_locked_room,"Pain will not increase for the rest of this room."
 # {0}=欣快感档名（原版 mech_scanner_euphoria_*），{1}=命中减几
 nightrun.log.dazed,"Dazed ({0}): Hit -{1} in this room."
-# {0}=加几点行动点，{1}=下回合命中减几
-nightrun.log.caffeinated,"Caffeine: +{0} AP this turn, Hit -{1} next turn."
+# {0}=加几点行动点，{1}=每次累减多少命中
+nightrun.log.caffeinated,"Caffeine: +{0} AP this turn. Once you spend it, each attack loses {1} more Hit."
 # {0}=饱食加几
 nightrun.log.nourished,"Satiety +{0}."
 nightrun.log.overdosed,"Overdosed."
@@ -2734,9 +2788,16 @@ nightrun.log.junk_thrown,"Threw {0}."
 nightrun.log.junk_lured_alert,"Threw {0}: {1} turns toward it. Alert +{2} ({3}/{4})."
 # {0}=扔出的物品 {1}=涨几格 {2}=涨完几格 {3}=条长
 nightrun.log.junk_thrown_alert,"Threw {0}: Alert +{1} ({2}/{3})."
+nightrun.log.casing_lured,"{0} goes to investigate the noise."
+nightrun.log.casing_thrown,"Threw casings."
+nightrun.log.casing_lured_alert,"{0} goes to investigate the noise. Alert +{1} ({2}/{3})."
+nightrun.log.casing_none_alert,"Threw casings: Alert +{0} ({1}/{2})."
+nightrun.log.casing_ground,"Casings that did not fit in the backpack or pockets dropped to the ground: {0}."
 # 激光点（看板 178）。{0}=转头的人
 nightrun.log.laser_lured,"Laser Dot: {0} turns toward it."
 nightrun.log.laser_none,"Laser Dot: no one notices."
+nightrun.log.laser_lured_alert,"Laser Dot: {0} turns toward it. Alert +{1} ({2}/{3})."
+nightrun.log.laser_none_alert,"Laser Dot: no one notices. Alert +{0} ({1}/{2})."
 nightrun.log.alert_fell,"Away from anyone unaware of you: Alert -{0} ({1}/{2})."
 # 跨档时接在上面那句后面
 nightrun.log.alert_to_suspect,"Alert rises to suspicion."
@@ -2978,10 +3039,10 @@ nightrun.skill.dazzle_pick,"Dazzle: click someone who is looking at you ({0} AP)
 nightrun.skill.laser,"Laser Dot"
 nightrun.skill.row_laser,"Laser Dot ({0} AP, {1} Stamina)"
 # {0}=行动点 {1}=体力 {2}=格数
-nightrun.skill.laser_tip,"Laser Dot ({0} AP, {1} Stamina): point at a visible tile within {2} tiles; the nearest person who is looking at it turns toward it next turn. Silent; does not make them hostile."
+nightrun.skill.laser_tip,"Laser Dot ({0} AP, {1} Stamina): point at a visible tile within {2} tiles; the nearest person who is looking at it turns toward it next turn. Silent; does not make them hostile. Alert +{3}."
 # {0}=格数 {1}=行动点 {2}=体力
 nightrun.skill.laser_pick,"Laser Dot: click a tile within {0} tiles ({1} AP, {2} Stamina). Right-click to cancel."
-nightrun.skill.why_laser_none,"The gun in hand has no Toy Laser Pointer."
+nightrun.skill.why_laser_none,"You have no usable Toy Laser Pointer."
 # {0}=格数
 nightrun.skill.why_laser_far,"Too far: Laser Dot reaches {0} tiles. Right-click to cancel."
 nightrun.skill.why_laser_sight,"Line of sight is blocked. Right-click to cancel."
@@ -3323,6 +3384,8 @@ nightrun.skill.tip_grip,"In a Utility slot: Aim is kept when hurt"
 nightrun.skill.tip_laser_toy,"Laser Dot: {0} AP, {1} Stamina"
 # {0}=格数
 nightrun.skill.tip_laser_toy_how,"Draws the gaze of one person looking there within {0} tiles"
+nightrun.skill.tip_laser_toy_head,"[Night Run] Laser Dot while carried"
+nightrun.skill.tip_laser_toy_alert,"Alert +{0}"
 # 韧棉织物放辅助格（看板 178）
 nightrun.skill.tip_fabric,"In a Utility slot: Alert from sneaking close is halved"
 nightrun.skill.tip_fabric_note,"Fabric in a Utility slot is not used for repairs"
@@ -3441,6 +3504,13 @@ nightrun.notice.header,"Probably Stolen: The Long Night"
 # 柜台上的册子（物品名、说明；照原版 item_fuel_guide_name "Plasma Cartridge Appraisal Guide"、_desc "A guide for determining the appropriate value of Plasma Cartridges."）
 nightrun.notice.book_name,"The Long Night Update Notes"
 nightrun.notice.book_desc,"A booklet of the main changes in each version of The Long Night."
+nightrun.notice.0_2_2_2.tab,"0.2.2.2"
+nightrun.notice.0_2_2_2.title,"Version 0.2.2.2"
+nightrun.notice.0_2_2_2.1,"Added predecessor remains and shell casings to lure enemies; laser dots now raise suspicion."
+nightrun.notice.0_2_2_2.2,"Guns can be maintained on the road; jams have three tiers and a well-kept gun never jams."
+nightrun.notice.0_2_2_2.3,"Shotgun pellets leave the muzzle; a head-on point-blank shot hits with every pellet."
+nightrun.notice.0_2_2_2.4,"Headscarves have durability, caffeine now stacks a hit penalty, and ration packs can be drunk directly."
+nightrun.notice.0_2_2_2.5,"Armor and support slots can be filled after clearing a room; other issues fixed."
 nightrun.notice.0_2_2_1.tab,"0.2.2.1"
 nightrun.notice.0_2_2_1.title,"Version 0.2.2.1"
 nightrun.notice.0_2_2_1.1,"Your first visit to a rest room refills satiety and hydration."
@@ -3603,6 +3673,9 @@ nightrun.card.line,"{0}: {1}"
 nightrun.card.sep," · "
 nightrun.card.move,"move {0}"
 nightrun.card.damage,"dmg {0}"
+# 榴弹（看板 356）：不打人时写"grenade dmg {0}"，够不着时写"grenade cannot reach"
+nightrun.card.damage_grenade,"grenade dmg {0}"
+nightrun.card.grenade_miss,"grenade cannot reach"
 nightrun.card.shots,"{0} shots"
 nightrun.card.hit,"hit {0}"
 nightrun.card.next_round,"next turn"
@@ -3644,7 +3717,7 @@ nightrun.card.fx_numb,"For {0} turns, each hit it takes -{1} damage, no pain"
 nightrun.card.fx_sweep,"Hits the three tiles in front; allies can be hit too"
 nightrun.card.fx_charge,"Charges in a straight line without turning"
 nightrun.card.fx_spray,"Fires into a {0}° arc up to {1} tiles toward you; each person in it is rolled separately"
-nightrun.card.fx_blast,"Fires a shotgun blast into a {0}° arc up to {1} tiles toward you; each person in it is rolled separately"
+nightrun.card.fx_blast,"Fires a shotgun blast into a {0}° arc up to {1} tiles toward you; pellets count on whoever they land on"
 nightrun.card.fx_double,"Fires {0} times in a row"
 nightrun.card.fx_stab,"Strikes you if you are within {0} rings"
 nightrun.card.fx_shutter,"Goes to the switch and lowers the shutter; does not attack"
@@ -3739,6 +3812,8 @@ nightrun.cartel.row_suggest,"Suggested"
 nightrun.cartel.board_cartel_suggest,"Stealth"
 # 原版 name_cartel_soldier
 nightrun.cartel.unit_cartel,"Cartel Soldier"
+# Board 447: the boss of the Ledger Room
+nightrun.cartel.unit_ledger_boss,"Ledger Boss"
 # 原版 item_heating_plate_name
 nightrun.cartel.machine_heating_plate,"Heating Plate"
 # 原版 item_evaporator_name
@@ -3846,6 +3921,12 @@ nightrun.rep.entry_pick,"Enter here."
 nightrun.rep.pick_entry,"Site scouted. Choose an entrance."
 nightrun.rep.arrived_pick,"Arrived at {0}. Choose an entrance."
 # ==== END rep ====
+# ==== BEGIN tip: headscarf tooltip opening line and durability notes (board 446, GameBridge.Tips.cs) ====
+# headscarf tooltip opening line and durability notes (board 446). wear {0}=durability lost per witness, hit {0}=per hit that hurts you
+nightrun.tip.headscarf_head,"[Night Run] In an Armor slot: no Armor Value"
+nightrun.tip.headscarf_wear,"Per witness: Durability -{0}"
+nightrun.tip.headscarf_hit,"Per wound: Durability -{0}"
+# ==== END tip ====
 # ==== BEGIN card: Expert / Master intent cards (guns, shotguns, cartel; BattleView.HardCards.Gun.cs, BattleView.Cards.cs; board 263) ====
 nightrun.card.gun_suppress,"Suppressing Fire"
 nightrun.card.gun_cross,"Crossfire"
@@ -4021,3 +4102,15 @@ nightrun.status.immune_tip,"Immune to poisoning and Upset Stomach."
 nightrun.status.immune_rooms,"Immune ({0} rooms left)"
 nightrun.status.immune_rooms_one,"Immune ({0} room left)"
 # ==== END status ====
+# ==== BEGIN remains：前辈遗骸（看板 176） ====
+nightrun.remains.title,"Predecessor's Remains"
+nightrun.remains.log_searched,"Searched the remains."
+nightrun.remains.log_empty,"Nothing is left on the remains."
+nightrun.remains.log_left,"{0} items left on the remains."
+nightrun.remains.log_left_one,"{0} item left on the remains."
+nightrun.remains.tip_title,"<b>Predecessor's Remains</b>"
+nightrun.remains.tip_searched_left,"<b>Predecessor's Remains</b>\nSearched; items remain."
+nightrun.remains.tip_emptied,"<b>Predecessor's Remains</b>\nEmpty."
+nightrun.remains.search_empty,"There is nothing left to search."
+nightrun.remains.search_fail,"You must be next to the remains and have 1 AP."
+# ==== END remains ====

@@ -72,6 +72,7 @@ nightrun.term.item_common_medical,"医疗用品（普通）"
 nightrun.term.item_restricted_medical,"医疗用品（管制）"
 # 小垃圾（看板 178）：空啤酒瓶、碎玻璃、废金属、金属螺丝、垃圾并成一种计数
 nightrun.term.item_junk,"小垃圾"
+nightrun.term.item_casing,"弹壳"
 # 水的六档（WaterGrades.Name，Needs.cs）：界面先用原版本地化，这里是取不到时的备用和日志
 # 原版 mech_condition_pure_water
 nightrun.term.water_pure,"纯水"
@@ -252,14 +253,13 @@ nightrun.status.fix_leave_room,"离开本房间后消失。"
 nightrun.status.fix_leave_next_room,"离开下一个房间后消失。"
 nightrun.status.caffeine,"咖啡因"
 # {0}=多几个行动点 {1}=命中扣多少
-nightrun.status.caffeine_tip_both,"咖啡因：本回合行动点 +{0}，命中 -{1}。"
+nightrun.status.caffeine_tip_both,"咖啡因：本回合行动点 +{0}，下一次攻击命中 -{1}。"
 # {0}=多几个行动点
 nightrun.status.caffeine_tip_now,"咖啡因：本回合行动点 +{0}。"
-# {0}=命中扣多少
-nightrun.status.caffeine_tip_jitter,"咖啡因：本回合命中 -{0}。"
-# {0}=命中扣多少
-nightrun.status.caffeine_fix_next,"下一回合命中 -{0}。每回合限服用一片。"
-nightrun.status.caffeine_fix_recover,"下一回合恢复。"
+nightrun.status.caffeine_fix_end,"回合结束清零。每回合限服用一片。"
+# {0}=每次累减多少命中
+nightrun.status.caffeine_fix_rise,"动用该行动点起，每次攻击命中累减 {0}。"
+nightrun.status.caffeine_fix_once,"每回合限服用一片。"
 nightrun.status.light_injury,"轻伤"
 # {0}=生命低于多少算轻伤
 nightrun.status.light_injury_tip,"轻伤：生命曾低于 {0}，夜行结束后计入伤势。"
@@ -506,11 +506,11 @@ nightrun.tip.gun_head,"[夜行]"
 nightrun.tip.mod_short,"深空当铺：长夜"
 # {0}=命中百分数（不瞄准、无距离、无掩体时），{1}=每次射击打几发，{2}=伤害（霰弹枪是近/中/远"60/40/20"）
 nightrun.tip.gun_line,"{0}%　{1} 发　伤害 {2}"
-nightrun.tip.gun_shotgun_falloff,"1 格、2 格、3 格起，伤害递减"
+nightrun.tip.gun_shotgun_falloff,"一枪 {0} 颗铅弹，每颗 {1} 点伤害"
 # {0}=最近 {1}=最远
 nightrun.tip.gun_range,"射程 {0} 至 {1} 格"
-nightrun.tip.gun_shotgun_spread,"霰弹 = 扇形内各自判定命中"
-nightrun.tip.gun_shotgun_widen,"距离越远，扇形越宽"
+nightrun.tip.gun_shotgun_spread,"铅弹在扇形内随机散开，中几颗算几颗"
+nightrun.tip.gun_shotgun_widen,"正面贴脸全中，越远落在同一人身上的越少"
 # 别的 mod 的枪，口径不在内置表里、也没人挂数（2026-11-24 夜，用户点头"按 10 毫米计"）。原版写法"10毫米口径"（item_glock_receiver_desc）
 nightrun.tip.gun_caliber_fallback,"口径未适配，按10毫米口径计"
 # 玩家在长夜设置里给这把枪换了口径（看板 356）。{0}=口径名（原版 mech_caliber_*，别的用 missing_caliber）
@@ -520,10 +520,10 @@ nightrun.tip.gun_smg_min,"冲锋枪至少连发 {0} 发"
 # {0}=发数（看板 349）
 # {0}=弹匣发数
 nightrun.tip.gun_shotgun_mag,"弹匣 {0} 发"
-# {0}=保养度百分数 {1}=加的卡壳率（一位小数）
-nightrun.tip.gun_care_jam,"保养度 {0}% = 卡壳率 +{1}%"
-# {0}=保养度百分数
-nightrun.tip.gun_care,"保养度 {0}%"
+# {0}=保养度百分数 {1}=档名 {2}=这把枪现在的卡壳率（一位小数）
+nightrun.tip.gun_care_jam,"保养度 {0}%（{1}）：卡壳率 {2}%"
+# {0}=保养度百分数 {1}=档名
+nightrun.tip.gun_care,"保养度 {0}%（{1}）：不会卡壳"
 # "分赃"手枪（看板 179，手册 5.1"特色：卡壳变走火"）：提示框"[夜行]"那一行下面。{0}=卡壳率（一位小数）
 nightrun.tip.gun_runaway,"卡壳率 {0}%：卡壳时走火，打空弹匣"
 # 拦路刀（看板 188，手册 5.1"贼窝「转移赃物」→ 拦路刀"）：近战那几行下面
@@ -692,8 +692,9 @@ nightrun.tip.caffeine_head,"[夜行] 本回合 +{0} 行动点"
 nightrun.tip.caffeine_free,"服用不消耗行动点，每回合限一片"
 # {0}=行动点
 nightrun.tip.caffeine_cost,"服用消耗 {0} 行动点，每回合限一片"
-# {0}=命中减多少
-nightrun.tip.caffeine_hit,"下回合命中 -{0}"
+# {0}=每次累减多少命中
+nightrun.tip.caffeine_hit,"动用后每次攻击命中累减 {0}"
+nightrun.tip.caffeine_clean,"高纯度：攻击命中不减"
 nightrun.tip.caffeine_room,"仅在房间内使用"
 nightrun.tip.rubbing_alcohol,"[夜行] 清理伤口：处理一处轻伤"
 # {0}=生命
@@ -724,6 +725,9 @@ nightrun.tip.junk_head,"[夜行] 投掷：引一人转向落点"
 nightrun.tip.junk_who,"落点 {0} 格内听见的最近一人"
 # {0}~{1}=警觉涨幅
 nightrun.tip.junk_alert,"警觉 +{0}~{1}；扔出即消耗"
+nightrun.tip.casing_head,"[夜行] 投掷：引一人前去查看"
+nightrun.tip.casing_uses,"扔一次消耗 {0} 枚"
+nightrun.tip.casing_alert,"警觉 +{0}~{1}"
 nightrun.tip.phagimycin_head,"[夜行] 治疗肠胃不适"
 nightrun.tip.phagimycin_note,"对中毒无效"
 nightrun.tip.zerochew_head,"[夜行] 饥饿不影响命中与行动点"
@@ -732,6 +736,7 @@ nightrun.tip.zerochew_rooms,"持续 {0} 个房间，含所在房间"
 nightrun.tip.zerochew_fed,"饱食照常减少；对口渴无效"
 nightrun.tip.zerochew_again,"再次服用不叠加，房间数重新计算"
 nightrun.tip.gun_part_head,"[夜行] 清理枪械：保养度恢复至 100%"
+nightrun.tip.gun_part_where,"在结算窗口、目标板或路线图中点击“清理”"
 nightrun.tip.tactical_light_head,"[夜行] 装于枪上时，持枪等同手电筒"
 # 衬垫的两种用法（2026-11-21）。{0}=每件的护甲值，{1}=护甲格最多放几件
 # 一行不超过 22 个字（提示框一行约 26 个字符就折行，巡检 TipProblem），所以最多几件、无法更换另起一行
@@ -741,7 +746,7 @@ nightrun.tip.armor_note,"先于生命承受伤害，每 10 点对应耐久度 {0
 # {0}=护甲格最多放几件
 nightrun.tip.armor_fixed,"最多 {0} 件；战斗中可用韧棉织物修理"
 # 养鼠人护具（看板 180）：置于护甲格那一段的灰字，没有辅助格那一段
-nightrun.tip.armor_guard_nofix,"战斗中无法修理"
+nightrun.tip.armor_guard_nofix,"仅能在店内用韧棉织物修理"
 # {0}=每下减几点
 nightrun.tip.armor_head_util,"[夜行] 置于辅助格：每件每下伤害 -{0}"
 # 看板 355：能放两件的东西写明叠不叠加（原版 item_powerblock_desc"此效果可叠加"、item_furnace_module_blast_desc"不可叠加"）。第三句给目标捕获装置，它上面几行写的是瞄准叠层
@@ -763,6 +768,11 @@ nightrun.tip.armor_wear_zero,"耐久度归零后不再减伤"
 # 看板 051：店里拖韧棉织物修衬垫。照原版鼠笼 husbandry_cage_repair_hint "[使用废金属修理]"、husbandry_cage_fully_repaired "[已完全修复]"
 nightrun.tip.armor_repair_hint,"[使用韧棉织物修理]"
 nightrun.tip.armor_repaired,"[已完全修复]"
+# 看板 450：韧棉织物拖到护甲上没修时弹的原版提示条。{0}=护甲名（repair_used 里是织物名）
+nightrun.tip.drag_repair_full,"{0}已完全修复。"
+nightrun.tip.drag_repair_shop,"{0}仅能在店内修理。"
+nightrun.tip.drag_repair_fighting,"战斗中无法修理{0}。"
+nightrun.tip.drag_repair_used,"已使用过的{0}无法用于修理。"
 nightrun.tip.plasma_head,"[夜行] 可清开塌方的废料堆"
 # {0}=报废几率
 nightrun.tip.plasma_break,"必定清开，报废几率 {0}%"
@@ -773,6 +783,8 @@ nightrun.tip.give_note,"亦可给予喝问或等待交易的人"
 nightrun.tip.water_premium_head,"[夜行] 饮用：水分 +{0} 毫升"
 # {0}=水的档名（原版 mech_condition_*）
 nightrun.tip.water_premium_grade,"水质：{0}（密封），整瓶饮用"
+# {0}=水的档名（原版 mech_condition_*）
+nightrun.tip.water_ration_grade,"水质：{0}（密封），整包饮用"
 nightrun.tip.drink_can,"密封罐装，整罐饮用"
 # {0}=毫升
 nightrun.tip.water_head,"[夜行] 饮用：可饮用 {0} 毫升"
@@ -814,6 +826,8 @@ nightrun.item.ammo12_desc,"少量12号口径霰弹。近距离杀伤力极强，
 # 看板 356：下挂榴弹，照原版 item_gl_name"25毫米下挂式榴弹发射器"和"10毫米弹药"的叫法
 nightrun.item.grenade25_name,"25毫米榴弹"
 nightrun.item.grenade25_desc,"一枚25毫米榴弹。弹体短粗，落地即炸，是下挂式榴弹发射器的专用弹药。"
+nightrun.item.casing_name,"弹壳"
+nightrun.item.casing_desc,"一把打空的黄铜弹壳，落在地上叮当作响。"
 # 难关房头奖（看板 179、180，手册 5.1"头奖"）。照原版"铁铸10"（item_heavy_handmade_pistol_*）、韧棉衬垫（item_armor_lining_*）的写法
 nightrun.item.divvy_name,"“分赃”手枪"
 nightrun.item.divvy_desc,"一把采用10毫米弹药的重型开源手枪，由钢管和扁铁拼装而成。"
@@ -858,10 +872,10 @@ nightrun.mentor.page_supply_title,"导师笔记：远行补给"
 nightrun.mentor.page_night_body," 打烊之后，你可以经由交通图上的[夜行]前往下层区的几处危险地点，搜刮那里的货物。这同样会占用当晚的外出机会。\n地点分为两类。[清剿]地点里是害虫和罪犯，可以放手去打；[潜入]地点里的人隶属各自的派系，伤害他们或拿走他们的东西都会降低你在该派系的声望，拿走的货物也会带有热度。\n每个地点由数个房间组成。每完成一个房间，你都可以选择继续深入或就此撤离；提高挑战难度后，离开时需前往撤离点（其他入口也可撤离，进入时的入口除外）。\n频繁造访同一地点会使其戒备升高：货物会减少，里面的人也可能增加。戒备会随时间回落。\n<b>如果在外面倒下，你将失去随身携带的全部物品，包括背包。</b>王尔德的人脉网络中提供夜行保险。背包里若带着嗅盐，倒下时还能撑着站起来一次。\n在外面受的伤会带回店里。"
 # 第二页正文，偷袭倍数是 2 时用这一句
 # {0}=每回合行动点 {1}=攻击消耗 {2}=其他动作消耗（RulesConfig.ActionPoints / CostAttack / CostOther）
-nightrun.mentor.page_fight_body," 夜里的冲突按回合进行。每回合开始时，对方会先显露这一回合的打算：往哪里走、攻击谁。将鼠标移到对方身上即可查看，也可以一次显示全部。\n你每回合有 {0} 点行动点。攻击消耗 {1} 点，移动、搜索、开门、包扎等消耗 {2} 点。\n持近战武器的人只会攻击地面上标出的格子，及时离开就能躲开。持枪的人不同：只要轮到他时还能看见你，他就会开枪。躲到墙后、站到掩体旁，或者抢先把他放倒。\n趁对方尚未发现你，从背后或侧面近战偷袭，伤害加倍。\n枪声会惊动附近的人，近战则悄无声息。有些房间装有报警器；带上剪线钳，可以先剪断线路。\n枪械的保养度越低，越容易卡壳。夜行结束后或出发前，可在“枪械保养”一栏中清理，消耗一个枪械零件，保养度恢复至 100%。"
+nightrun.mentor.page_fight_body," 夜里的冲突按回合进行。每回合开始时，对方会先显露这一回合的打算：往哪里走、攻击谁。将鼠标移到对方身上即可查看，也可以一次显示全部。\n你每回合有 {0} 点行动点。攻击消耗 {1} 点，移动、搜索、开门、包扎等消耗 {2} 点。\n持近战武器的人只会攻击地面上标出的格子，及时离开就能躲开。持枪的人不同：只要轮到他时还能看见你，他就会开枪。躲到墙后、站到掩体旁，或者抢先把他放倒。\n趁对方尚未发现你，从背后或侧面近战偷袭，伤害加倍。\n枪声会惊动附近的人，近战则悄无声息。有些房间装有报警器；带上剪线钳，可以先剪断线路。\n可靠性低于 70 的枪械本身就会卡壳。保养度低于 70% 时积垢使卡壳率上升，低于 30% 更甚。出发前、夜行途中和夜行结束后，可在“枪械保养”一栏中清理，消耗一个枪械零件，保养度恢复至 100%。"
 # 第二页正文，偷袭倍数不是 2 时用这一句
 # {0}=每回合行动点 {1}=攻击消耗 {2}=其他动作消耗 {3}=偷袭倍数（RulesConfig.SneakMultiplier）
-nightrun.mentor.page_fight_body_mult," 夜里的冲突按回合进行。每回合开始时，对方会先显露这一回合的打算：往哪里走、攻击谁。将鼠标移到对方身上即可查看，也可以一次显示全部。\n你每回合有 {0} 点行动点。攻击消耗 {1} 点，移动、搜索、开门、包扎等消耗 {2} 点。\n持近战武器的人只会攻击地面上标出的格子，及时离开就能躲开。持枪的人不同：只要轮到他时还能看见你，他就会开枪。躲到墙后、站到掩体旁，或者抢先把他放倒。\n趁对方尚未发现你，从背后或侧面近战偷袭，伤害变为 {3} 倍。\n枪声会惊动附近的人，近战则悄无声息。有些房间装有报警器；带上剪线钳，可以先剪断线路。\n枪械的保养度越低，越容易卡壳。夜行结束后或出发前，可在“枪械保养”一栏中清理，消耗一个枪械零件，保养度恢复至 100%。"
+nightrun.mentor.page_fight_body_mult," 夜里的冲突按回合进行。每回合开始时，对方会先显露这一回合的打算：往哪里走、攻击谁。将鼠标移到对方身上即可查看，也可以一次显示全部。\n你每回合有 {0} 点行动点。攻击消耗 {1} 点，移动、搜索、开门、包扎等消耗 {2} 点。\n持近战武器的人只会攻击地面上标出的格子，及时离开就能躲开。持枪的人不同：只要轮到他时还能看见你，他就会开枪。躲到墙后、站到掩体旁，或者抢先把他放倒。\n趁对方尚未发现你，从背后或侧面近战偷袭，伤害变为 {3} 倍。\n枪声会惊动附近的人，近战则悄无声息。有些房间装有报警器；带上剪线钳，可以先剪断线路。\n可靠性低于 70 的枪械本身就会卡壳。保养度低于 70% 时积垢使卡壳率上升，低于 30% 更甚。出发前、夜行途中和夜行结束后，可在“枪械保养”一栏中清理，消耗一个枪械零件，保养度恢复至 100%。"
 # 第三页正文
 # {0}=交火中吃喝的行动点（RulesConfig.CostOther）
 nightrun.mentor.page_supply_body," 前往较远的地点时，你需要留意自己的饱食和水分。每进入一个房间都会消耗二者，交火拖得越久，消耗得越多。\n饥饿和口渴会降低命中；饿过了头会行动迟缓，脱水则会损害健康。\n双击背包中的食物或水即可食用、饮用；在交火中这样做需要消耗 {0} 点行动点。出发前也可以先吃饱喝足。\n<b>来路不明的水可能有毒。</b>饮用前最好先用水质检测试纸确认水质，详见《水资源交易手册》。\n去过一次贼窝之后，你在别的地点也得留意这些了。"
@@ -869,15 +883,21 @@ nightrun.mentor.page_supply_body," 前往较远的地点时，你需要留意自
 nightrun.mentor.page_stealth_title,"导师笔记：潜行"
 nightrun.mentor.page_witness_title,"导师笔记：目击者"
 nightrun.mentor.page_mask_title,"导师笔记：头巾"
-nightrun.mentor.page_stealth_body," 没察觉你的人只看得见面前的一片扇形，墙和掩体能挡住视线。开着手电、穿着重甲或手里拿着长枪，别人会从更远处发现你。\n每个人头顶标着他的习惯：有人来回巡逻，有人原地张望，有人四处游荡，也有人行踪不定。\n在他们身旁停留、从近处经过、撬锁，或者一味拖延，都会让整个房间越来越警觉；有人倒下之后，警觉涨得更快。警觉过半，离你最近的人会过来查看；警觉满了，他就会发现你。贴近引起的那部分警觉，走远些会回落。\n背包里的小垃圾，空瓶、碎玻璃、废金属之类，扔出去能让附近的人转头看向落点。枪上装着激光笔，能引开正朝那边看的人的视线。烟雾能挡住视线，但看见烟的人会起疑。辅助格里放一块韧棉织物，贴近时动静更小。\n被人喝问时，退出他的视线，或者给他点东西，他就不再追究。\n卡特尔的人彼此盯着岗位，少了谁很快就会被发现；不过他们的制药机器轰鸣时，近处的动静会被盖住。前往卡特尔的散货点时，最好带上几件小垃圾。"
+nightrun.mentor.page_stealth_body," 没察觉你的人只看得见面前的一片扇形，墙和掩体能挡住视线。开着手电、穿着重甲或手里拿着长枪，别人会从更远处发现你。\n每个人头顶标着他的习惯：有人来回巡逻，有人原地张望，有人四处游荡，也有人行踪不定。\n在他们身旁停留、从近处经过、撬锁，或者一味拖延，都会让整个房间越来越警觉；有人倒下之后，警觉涨得更快。警觉过半，离你最近的人会过来查看；警觉满了，他就会发现你。贴近引起的那部分警觉，走远些会回落。\n背包里的小垃圾，空瓶、碎玻璃、废金属之类，扔出去能让附近的人转头看向落点。弹壳攒够十枚扔出去，能引一个听见的人走过去查看。带着玩具激光笔，能引开正朝那边看的人的视线。烟雾能挡住视线，但看见烟的人会起疑。辅助格里放一块韧棉织物，贴近时动静更小。\n被人喝问时，退出他的视线，或者给他点东西，他就不再追究。\n卡特尔的人彼此盯着岗位，少了谁很快就会被发现；不过他们的制药机器轰鸣时，近处的动静会被盖住。前往卡特尔的散货点时，最好带上几件小垃圾。"
 # {0}=每个派系一晚上至多损失的声望（-RulesConfig.RepTripMax）
 nightrun.mentor.page_witness_body," 被人看清了脸，账迟早会算到你头上。\n在一个房间里察觉过你，而你离开时还活着的人，都是目击者：逃走的、投降的、交过手后被你打昏的、被你包扎救回来的，全都算。从头到尾没察觉你就被打昏或杀掉的人不算，被你杀掉的人也不算。即便如此，留下活口损失的声望也比杀人少。目击者头上会标出一只眼睛。\n有目击者在场，你在这个房间里做的事容易招来怀疑，丢失的东西多半也会算到你头上。没有目击者、也没有死人时，打昏、救治他人造成的声望损失会减半；只要房里死了人，就不会减半。\n伤害卡特尔的人会降低你在黑市的声望。不过一晚上损失的声望总归有限，每个派系至多 {0} 点。整趟没有一个人认得出你时，至多 {1} 点；可要是还出了人命，有主的地方会戒备到顶，好几天都缓不下来。"
 nightrun.mentor.page_mask_body," 戴上头巾，目击者就认不出你；可看守们不会跟蒙着面的人讲道理，见了就动手，给什么都不收。头巾在交火中会磨损，每多留下一个目击者也会磨损一些，耐久度耗尽后不再起作用。回店后可以用韧棉织物补好。\n若从头到尾没人察觉你来过，失主就不会发现东西少了：带回的货物不会带有热度，那里的戒备不会因此升高，下次再去时你也能自己挑选入口。"
 # 药品那一页（看板 416，和远行补给同一时机放）
 nightrun.mentor.page_drug_title,"导师笔记：药品"
 # {0}=梦尘安全层数 {1}=奥克西莫、酒 {2}=芬太片、咖啡因、香烟
-nightrun.mentor.page_drug_body," 下层区的人靠酒、烟和药顶住伤痛。到了外面，不论有没有瘾，你都用得上它们。\n梦尘让你走得更远；奥克西莫让你挨打更轻；芬太片能让你扛过两轮攻击而不倒下；咖啡因药片换来一点额外的行动点；酒让近战更狠；香烟让枪打得更准。除香烟外，这些东西都会在一段时间里拖累你的命中。\n药效按层累加，有纯度的药越纯，层数越多。安全层数：梦尘 {0} 层，奥克西莫和酒 {1} 层，芬太片、咖啡因和香烟 {2} 层。<b>超过安全层数会当场损失生命并轻度中毒，此后每进一个房间都要掉血，直到撤离。</b>纳洛通能清掉药劲、酒劲和这种中毒。\n药的实际纯度要用成分光谱仪才测得出来。用得太勤会成瘾，白天的生意跟着吃亏。"
+nightrun.mentor.page_drug_body," 下层区的人靠酒、烟和药顶住伤痛。到了外面，不论有没有瘾，你都用得上它们。\n梦尘让你走得更远；奥克西莫让你挨打更轻；芬太片能让你扛过两轮攻击而不倒下；咖啡因药片换来一点额外的行动点；酒让近战更狠；香烟让枪打得更准。除香烟外，这些东西都会在一段时间里拖累你的命中。\n药效按层累加，有纯度的药越纯，层数越多，咖啡因药片除外。安全层数：梦尘 {0} 层，奥克西莫和酒 {1} 层，芬太片、咖啡因和香烟 {2} 层。<b>超过安全层数会当场损失生命并轻度中毒，此后每进一个房间都要掉血，直到撤离。</b>纳洛通能清掉药劲、酒劲和这种中毒。\n药的实际纯度要用成分光谱仪才测得出来。用得太勤会成瘾，白天的生意跟着吃亏。"
 # ==== END mentor ====
+
+# ==== BEGIN georgio_scarf：乔治奥上门卖头巾（ScarfSeller.cs，看板 468） ====
+# 三句里第 1 句借原版乔治奥自我介绍那句，这里是第 2、3 句【字待用户看】
+nightrun.georgio_scarf.line_2,"乔治奥在垃圾场捡到一条头巾，看着像是你们店里的。"
+nightrun.georgio_scarf.line_3,"要是还用得着，乔治奥就让给你，价钱公道。"
+# ==== END georgio_scarf ====
 
 # ==== BEGIN entry：夜间地图上的入口、菜单（NightRunMod.cs、Ui.cs） ====
 # 夜间地图（交通图）上这个地点的名字
@@ -1117,6 +1137,10 @@ nightrun.run.clean_tip,"消耗 1 个枪械零件，保养度恢复至 100%。"
 nightrun.run.no_gun_parts,"没有枪械零件"
 # {0}=枪械零件个数
 nightrun.run.gun_parts_count,"店内及携带的枪械零件：{0} 个。"
+# 路线图那一块只算身上带着的。{0}=个数
+nightrun.run.gun_parts_carried,"携带的枪械零件：{0} 个。"
+# 路线图上清理完右栏记录。{0}=枪名
+nightrun.run.cleaned_note,"已清理{0}（枪械零件 -1）。"
 # 同名的枪后面标位置：{0}=枪名 {1}=在哪（左手、背包……）
 nightrun.run.care_label_at,"{0}（{1}）"
 # 结算窗口
@@ -1436,6 +1460,8 @@ nightrun.gear.twohand_label,"双手持握"
 nightrun.gear.twohand_other,"无法将{0}放入{1}：{2}的{3}为双手武器。"
 # {0}=要放的物品（双手武器），{1}=这只手，{2}=另一只手，{3}=另一只手里的物品
 nightrun.gear.twohand_self,"无法将{0}放入{1}：{0}为双手武器，需先取下{2}的{3}。"
+# 能拿在手上的东西拖到占着的手格上弹回时提示行写的原因（看板 452；照 twohand_self 的句式）。{0}=要放的物品，{1}=这只手，{2}=这只手里的物品
+nightrun.gear.hand_full,"无法将{0}放入{1}：需先取下{1}的{2}。"
 # 两个辅助格顶上的标签（手册 7.11；取自原版 mech_module_effect_support_node_name"辅助节点"）
 nightrun.gear.utility,"辅助"
 # 辅助格空着时指上去的提示（手册 7.11：不占手、整趟持续、战斗中不能往里放；可放哪些不列，指路到物品说明里的 tip_utility_head 那一行，两处字要一致）。信息句，不教操作。{0}=格子名；\n 换行，每行不超过 22 个字
@@ -1507,6 +1533,8 @@ nightrun.board.missing_medical,"医疗品"
 # 原版 calendar_status
 nightrun.route.status,"状态"
 nightrun.route.hp,"生命"
+# {0}=第几页 {1}=共几页
+nightrun.route.care_page,"下一页（{0}/{1}）"
 nightrun.route.insured_row,"投保"
 nightrun.route.insured_yes,"已投保"
 nightrun.route.insured_no,"未投保"
@@ -1649,7 +1677,7 @@ nightrun.battle.help_close,"再次点击问号以关闭。"
 # "?"说明的"枪械"页（2026-11-27 晚，示意图 05a）。每行"名词：说明"。{0}=单发每少打一发多加百分之几，{1}=扫射最多几个目标，{2}=换目标那一发命中减几，{3}=压制每层少走几格，{4}=压制最少还能走几格，
 # {5}=风格每高出 10 点暴击率加几，{6}=暴击伤害几倍，{7}=穿甲弹多几成伤害，{8}=非致命弹少几成伤害，{9}=可靠性到几就不卡壳
 nightrun.battle.help_guns_title,"枪械"
-nightrun.battle.help_guns,"单发与连发：一次能射出多发的枪械，可在单发与连发之间切换，不消耗行动点。\n连发：第 1 发命中与单发相同；此后每次开火，后坐力按口径增加，下一发之前按后坐力控制回落其中一部分。后坐力控制越高回落越多，所以每发多下降的命中逐渐减少。\n单发：只打 1 发，不受后坐力影响，伤害为一发 ×（1 + {0}% × 少打出的发数）。\n扫射：冲锋枪可切换为扫射，把一次连发平均分给瞄准的目标及其身旁的敌人（最多 {1} 人），换目标的那一发命中 -{2}。\n压制：连发命中或擦过的敌人被压制，每层下回合移动 -{3} 格，最少移动 {4} 格。\n暴击：风格高出对方定力时才会暴击，每高出 10 点暴击率 +{5}%，暴击伤害 ×{6}。\n弹匣：能装几发取决于装上的弹匣，打空后需要换弹。\n射程：枪有最远射程，超出后每多一格命中下降，口径不同下降的数不同。\n弹种：穿甲弹无视护甲，伤害 +{7}%；非致命弹伤害 -{8}%，打倒的人只是昏迷，不流血。\n卡壳与保养：可靠性低于 {9} 的枪可能卡壳，保养度越低卡壳率越高；卡壳后需排除才能再开枪。"
+nightrun.battle.help_guns,"单发与连发：一次能射出多发的枪械，可在单发与连发之间切换，不消耗行动点。\n连发：第 1 发命中与单发相同；此后每次开火，后坐力按口径增加，下一发之前按后坐力控制回落其中一部分。后坐力控制越高回落越多，所以每发多下降的命中逐渐减少。\n单发：只打 1 发，不受后坐力影响，伤害为一发 ×（1 + {0}% × 少打出的发数）。\n扫射：冲锋枪可切换为扫射，把一次连发平均分给瞄准的目标及其身旁的敌人（最多 {1} 人），换目标的那一发命中 -{2}。\n压制：连发命中或擦过的敌人被压制，每层下回合移动 -{3} 格，最少移动 {4} 格。\n暴击：风格高出对方定力时才会暴击，每高出 10 点暴击率 +{5}%，暴击伤害 ×{6}。\n弹匣：能装几发取决于装上的弹匣，打空后需要换弹。\n射程：枪有最远射程，超出后每多一格命中下降，口径不同下降的数不同。\n弹种：穿甲弹无视护甲，伤害 +{7}%；非致命弹伤害 -{8}%，打倒的人只是昏迷，不流血。\n卡壳与保养：可靠性低于 {9} 的枪可能卡壳；保养度低于 70% 时积垢使卡壳率上升，低于 30% 更甚。卡壳后需排除才能再开枪。"
 # 右栏手块右边的模式按钮（连发 / 单发 / 扫射，2026-11-27 晚，示意图 01）：按钮上竖排两个字；{0}=点一下换到哪一档
 nightrun.battle.mode_btn_name,"模式"
 nightrun.battle.mode_label_burst,"连\n发"
@@ -1785,6 +1813,7 @@ nightrun.battle.chain_watch_away,"{0} 回合后看回来"
 nightrun.battle.chain_check_in,"{0} 回合后查到"
 # 丢小垃圾、激光点选落点时的说明框（看板 178）。{0}=会转头的人
 nightrun.battle.lure_junk_who,"{0}将转向落点"
+nightrun.battle.lure_casing_who,"{0}将前去查看"
 # {0}=会转头的人
 nightrun.battle.lure_laser_who,"{0}将转向该处"
 nightrun.battle.lure_none,"无人察觉"
@@ -1905,6 +1934,8 @@ nightrun.battle.busy_use,"动画播放中，现在无法使用。"
 nightrun.battle.throw_ap,"行动点不足：投掷需要 {0} 行动点。"
 # {0}=物品名，{1}=最远几格，{2}=要花的行动点
 nightrun.battle.throw_pick,"投掷{0}：点击 {1} 格以内的一格（{2} 行动点）。右键取消。"
+nightrun.battle.casing_pick,"投掷弹壳（{0} 枚）：点击 {1} 格以内的一格（{2} 行动点）。右键取消。"
+nightrun.battle.casing_few,"弹壳不足：投掷需要 {0} 枚。"
 # {0}=最远几格
 nightrun.battle.throw_far,"距离过远：投掷距离为 {0} 格。右键取消。"
 nightrun.battle.throw_sight,"视线受阻：无法投掷到墙或关闭的门后。右键取消。"
@@ -2063,8 +2094,8 @@ nightrun.battle.badge_damage,"伤害 {0}"
 # {0}=伤害，{1}=发数
 nightrun.battle.badge_damage_shots,"伤害 {0} ×{1} 发"
 # 霰弹枪摆方向（2026-11-23，BattleView.Fan.cs）。{0}=行动点
-nightrun.battle.fan_aim_hint,"霰弹射击（{0} 行动点）：扇形内的目标各自判定命中。右键取消。"
-nightrun.battle.fire_tip_fan,"攻击（{0} 行动点）：朝一格射击，扇形内的目标各自判定命中。"
+nightrun.battle.fan_aim_hint,"霰弹射击（{0} 行动点）：铅弹在扇形内散开，落在谁身上算谁的。右键取消。"
+nightrun.battle.fire_tip_fan,"攻击（{0} 行动点）：朝一格射击，铅弹在扇形内散开，落在谁身上算谁的。"
 nightrun.battle.badge_fan_none,"扇形内无目标"
 nightrun.battle.badge_fan_none_2,"仍消耗 1 发弹药"
 # {0}=弹种名
@@ -2120,6 +2151,10 @@ nightrun.battle.badge_pellet_avg,"伤害约 {0}"
 nightrun.battle.badge_pellet_any,"至少命中一颗 {0}%"
 # {0}=人，{1}=百分数
 nightrun.battle.name_pct,"{0} {1}%"
+# {0}=名字（拿枪的带命中率 name_pct，榴弹带 name_grenade）
+nightrun.battle.name_grenade,"{0} 榴弹"
+# 地图瞄准线小牌子：榴弹（不写百分比）
+nightrun.battle.tag_grenade,"榴弹"
 # 列名字的分隔符
 nightrun.battle.list_sep,"、"
 # {0}=前三个名字（用 list_sep 隔开），{1}=一共几个
@@ -2156,6 +2191,8 @@ nightrun.battle.mp_alert_pass,"警觉 {0}：经过未察觉你的人附近"
 nightrun.battle.mp_alert_crowbar,"警觉 {0}：撬锁声被未察觉你的人听见"
 # 丢小垃圾、扔烟的落点预览（看板 178）。{0}=涨幅
 nightrun.battle.mp_alert_junk,"警觉 {0}：落地发出声响"
+nightrun.battle.mp_alert_casing,"警觉 {0}：落地发出声响"
+nightrun.battle.mp_alert_laser,"警觉 {0}"
 # {0}=涨幅
 nightrun.battle.mp_alert_smoke,"警觉 {0}：烟雾被未察觉你的人看到"
 # {0}=现在几格，{1}=涨完几格（"8~12"，代码里拼好），{2}/{3}=概率的分子、分母
@@ -2264,8 +2301,14 @@ nightrun.battle.cell_already,"枪中已是{0}，电量已满。"
 nightrun.battle.cell_row,"换上{0}（{1}）：电量最多的一块可射击 {2} 发。"
 # {0}=卡壳率（已格式化成"7.4"这样）
 nightrun.battle.jam_rate,"卡壳率 {0}%"
-# {0}=卡壳率，{1}=保养度
-nightrun.battle.jam_rate_care,"卡壳率 {0}%（保养度 {1}%）"
+# {0}=卡壳率，{1}=保养度，{2}=档名
+nightrun.battle.jam_rate_care,"卡壳率 {0}%（保养度 {1}%，{2}）"
+# 敌人说明框卡壳率后面。{0}=保养度，{1}=档名
+nightrun.battle.care_paren,"（保养度 {0}%，{1}）"
+# 保养度三档（手册 7.8）
+nightrun.battle.care_clean,"清洁"
+nightrun.battle.care_fouled,"积垢"
+nightrun.battle.care_heavy,"严重积垢"
 # "分赃"手枪（看板 179）：命中牌子卡壳那一行。{0}=jam_rate 或 jam_rate_care 那一句
 nightrun.battle.jam_runaway,"{0}：卡壳时走火，打空弹匣"
 # 攻击按钮的讲解
@@ -2290,6 +2333,15 @@ nightrun.battle.es_hit_shots,"<color=#D14742>向你射击：命中 {0}%，伤害
 nightrun.battle.es_hit_shots_frame,"<color=#D14742>向你射击（自虚线框处）：命中 {0}%，伤害 {1} ×{2} 发</color>"
 # {0}=命中率，{1}=伤害，{2}=发数
 nightrun.battle.es_hit_shots_peek,"<color=#D14742>向你射击（自虚线框处探头）：命中 {0}%，伤害 {1} ×{2} 发</color>"
+# 榴弹预告（看板 356）：标题三句（站着 / 虚线框 / 虚线框探头），下面灰字写落点和伤害，不写命中构成
+nightrun.battle.es_grenade,"<color=#D14742>向你发射榴弹</color>"
+nightrun.battle.es_grenade_frame,"<color=#D14742>向你发射榴弹（自虚线框处）</color>"
+nightrun.battle.es_grenade_peek,"<color=#D14742>向你发射榴弹（自虚线框处探头）</color>"
+# {0}=落点 3×3 周围的人受到的伤害（已减护甲）
+nightrun.battle.es_grenade_blast,"落点 3×3，周围的人受到 {0} 点伤害，不掷命中"
+# {0}=中心伤害（减伤前），{1}=衬垫减掉几点
+nightrun.battle.es_grenade_armor,"伤害：榴弹 {0}，衬垫减伤 -{1}"
+nightrun.battle.es_grenade_miss,"向你发射榴弹：无法落到你的位置"
 nightrun.battle.es_at_your_pos,"按你当前的位置"
 # {0}=枪的基础命中；后面接 hit_range、hit_corner、es_your_cover、their_pain
 nightrun.battle.es_calc,"按你当前的位置：枪 {0}"
@@ -2560,8 +2612,10 @@ nightrun.log.pain_skip_other,"{0}疼痛过度，本回合无法行动。"
 nightrun.log.light_injury,"受到轻伤。"
 nightrun.log.heavy_injury,"受到重伤。"
 nightrun.log.revived,"使用嗅盐，重新站起。"
-# {0}=加几点行动点，{1}=下回合命中减几
-nightrun.log.caffeine_used,"服用咖啡因药片：本回合 +{0} 行动点，下回合命中 -{1}。"
+# {0}=加几点行动点，{1}=每次累减多少命中
+nightrun.log.caffeine_used,"服用咖啡因药片：本回合 +{0} 行动点。动用后每次攻击命中累减 {1}。"
+# {0}=加几点行动点
+nightrun.log.caffeine_clean,"服用咖啡因药片：本回合 +{0} 行动点。"
 # {0}=物品名
 nightrun.log.item_used,"使用{0}。"
 # {0}=几个房间（含本房间）
@@ -2602,8 +2656,8 @@ nightrun.log.pain_locked_rounds,"之后 {0} 回合内疼痛不再增加。"
 nightrun.log.pain_locked_room,"本房间内疼痛不再增加。"
 # {0}=欣快感档名（原版 mech_scanner_euphoria_*），{1}=命中减几
 nightrun.log.dazed,"进入恍惚状态（{0}）：本房间命中 -{1}。"
-# {0}=加几点行动点，{1}=下回合命中减几
-nightrun.log.caffeinated,"咖啡因：本回合 +{0} 行动点，下回合命中 -{1}。"
+# {0}=加几点行动点，{1}=每次累减多少命中
+nightrun.log.caffeinated,"咖啡因：本回合 +{0} 行动点。动用后每次攻击命中累减 {1}。"
 # {0}=饱食加几
 nightrun.log.nourished,"饱食 +{0}。"
 nightrun.log.overdosed,"用药过量。"
@@ -2719,9 +2773,16 @@ nightrun.log.junk_thrown,"扔出{0}。"
 nightrun.log.junk_lured_alert,"扔出{0}：{1}转向落点。警觉 +{2}（{3}/{4}）。"
 # {0}=扔出的物品 {1}=涨几格 {2}=涨完几格 {3}=条长
 nightrun.log.junk_thrown_alert,"扔出{0}：警觉 +{1}（{2}/{3}）。"
+nightrun.log.casing_lured,"{0}前去查看声响。"
+nightrun.log.casing_thrown,"扔出弹壳。"
+nightrun.log.casing_lured_alert,"{0}前去查看声响。警觉 +{1}（{2}/{3}）。"
+nightrun.log.casing_none_alert,"扔出弹壳：警觉 +{0}（{1}/{2}）。"
+nightrun.log.casing_ground,"{0} 枚弹壳放不进背包、口袋，落在地面。"
 # 激光点（看板 178）。{0}=转头的人
 nightrun.log.laser_lured,"激光点：{0}转向那里。"
 nightrun.log.laser_none,"激光点：无人察觉。"
+nightrun.log.laser_lured_alert,"激光点：{0}转向那里。警觉 +{1}（{2}/{3}）。"
+nightrun.log.laser_none_alert,"激光点：无人察觉。警觉 +{0}（{1}/{2}）。"
 nightrun.log.alert_fell,"远离未察觉你的人：警觉 -{0}（{1}/{2}）。"
 # 跨档时接在上面那句后面
 nightrun.log.alert_to_suspect,"警觉进入起疑。"
@@ -2963,10 +3024,10 @@ nightrun.skill.dazzle_pick,"晃眼：点击一个看着你的人（{0} 行动点
 nightrun.skill.laser,"激光点"
 nightrun.skill.row_laser,"激光点（{0} 行动点，体力 {1}）"
 # {0}=行动点 {1}=体力 {2}=格数
-nightrun.skill.laser_tip,"激光点（{0} 行动点，体力 {1}）：照向 {2} 格内看得见的一格，正看着那里的人中最近的一人下回合转向该处。不出声，不使其敌对。"
+nightrun.skill.laser_tip,"激光点（{0} 行动点，体力 {1}）：照向 {2} 格内看得见的一格，正看着那里的人中最近的一人下回合转向该处。不出声，不使其敌对。警觉 +{3}。"
 # {0}=格数 {1}=行动点 {2}=体力
 nightrun.skill.laser_pick,"激光点：点击 {0} 格以内的一格（{1} 行动点，体力 {2}）。右键取消。"
-nightrun.skill.why_laser_none,"手中的枪没有装玩具激光笔。"
+nightrun.skill.why_laser_none,"身上没有可用的玩具激光笔。"
 # {0}=格数
 nightrun.skill.why_laser_far,"距离过远：激光点距离为 {0} 格。右键取消。"
 nightrun.skill.why_laser_sight,"视线受阻，无法照到该处。右键取消。"
@@ -3300,6 +3361,8 @@ nightrun.skill.tip_grip,"置于辅助格时：瞄准不因受伤失效"
 nightrun.skill.tip_laser_toy,"激光点 {0} 行动点，体力 {1}"
 # {0}=格数
 nightrun.skill.tip_laser_toy_how,"引 {0} 格内看着该处的一人转向"
+nightrun.skill.tip_laser_toy_head,"[夜行] 携带时可使用激光点"
+nightrun.skill.tip_laser_toy_alert,"警觉 +{0}"
 # 韧棉织物放辅助格（看板 178）
 nightrun.skill.tip_fabric,"置于辅助格时：贴近警觉涨幅减半"
 nightrun.skill.tip_fabric_note,"辅助格中的织物不用于修理衬垫"
@@ -3418,6 +3481,13 @@ nightrun.notice.header,"深空当铺：长夜"
 # 柜台上的册子（物品名、说明；照原版 item_fuel_guide_name "等离子燃料匣鉴定指南"、_desc "用来给等离子燃料匣精准估价的指南。"）
 nightrun.notice.book_name,"长夜更新公告"
 nightrun.notice.book_desc,"记录长夜各个版本主要改动的册子。"
+nightrun.notice.0_2_2_2.tab,"0.2.2.2"
+nightrun.notice.0_2_2_2.title,"版本 0.2.2.2"
+nightrun.notice.0_2_2_2.1,"新增前辈遗骸与引人用的弹壳，激光点也会让人起疑。"
+nightrun.notice.0_2_2_2.2,"路上可保养枪；卡壳分三档，保养好一定不卡。"
+nightrun.notice.0_2_2_2.3,"霰弹枪铅弹从枪口射出，正面贴脸全中。"
+nightrun.notice.0_2_2_2.4,"头巾有耐久，咖啡因改为命中累减，可直接喝配给包。"
+nightrun.notice.0_2_2_2.5,"清场后可装护甲与辅助格，修复了若干问题。"
 nightrun.notice.0_2_2_1.tab,"0.2.2.1"
 nightrun.notice.0_2_2_1.title,"版本 0.2.2.1"
 nightrun.notice.0_2_2_1.1,"首次进入休整房补满饱食与水分。"
@@ -3580,6 +3650,9 @@ nightrun.card.line,"{0}：{1}"
 nightrun.card.sep," · "
 nightrun.card.move,"走 {0}"
 nightrun.card.damage,"打 {0}"
+# 榴弹（看板 356）：不打人时写"榴弹 打 {0}"，够不着时写"榴弹打不到"
+nightrun.card.damage_grenade,"榴弹 打 {0}"
+nightrun.card.grenade_miss,"榴弹打不到"
 nightrun.card.shots,"{0} 发"
 nightrun.card.hit,"命中 {0}"
 nightrun.card.next_round,"下回合"
@@ -3622,7 +3695,7 @@ nightrun.card.fx_numb,"{0} 回合内每次受到的伤害 -{1}，疼痛不增加
 nightrun.card.fx_sweep,"攻击面前三格，同伙也会被击中"
 nightrun.card.fx_charge,"沿直线冲锋，途中不转向"
 nightrun.card.fx_spray,"朝你所在方向 {0} 度、{1} 格内射击，范围内每人各自判定"
-nightrun.card.fx_blast,"朝你所在方向 {0} 度、{1} 格内霰弹射击，范围内每人各自判定"
+nightrun.card.fx_blast,"朝你所在方向 {0} 度、{1} 格内霰弹射击，铅弹落在谁身上算谁的"
 nightrun.card.fx_double,"连续射击 {0} 次"
 nightrun.card.fx_stab,"攻击周围 {0} 圈内的你"
 nightrun.card.fx_shutter,"走到开关旁关闭卷帘门，不攻击"
@@ -3717,6 +3790,8 @@ nightrun.cartel.row_suggest,"建议"
 nightrun.cartel.board_cartel_suggest,"潜行"
 # 原版 name_cartel_soldier
 nightrun.cartel.unit_cartel,"卡特尔士兵"
+# 账房难关房的头目（看板 447）
+nightrun.cartel.unit_ledger_boss,"账房头目"
 # 原版 item_heating_plate_name
 nightrun.cartel.machine_heating_plate,"加热板"
 # 原版 item_evaporator_name
@@ -3824,11 +3899,16 @@ nightrun.rep.entry_pick,"由此进入。"
 nightrun.rep.pick_entry,"已踩点，请选择入口。"
 nightrun.rep.arrived_pick,"已抵达{0}。请选择入口。"
 # ==== END rep ====
+# ==== BEGIN tip：头巾提示框开头行和耐久说明（看板 446，GameBridge.Tips.cs） ====
+# 头巾提示框开头行和耐久说明（看板 446）。wear 的 {0}=每名目击者磨多少，hit 的 {0}=每被击伤一次磨多少；分两行免得折行
+nightrun.tip.headscarf_head,"[夜行] 置于护甲格：不提供护甲值"
+nightrun.tip.headscarf_wear,"每名目击者：耐久度 -{0}"
+nightrun.tip.headscarf_hit,"每次被击伤：耐久度 -{0}"
+# ==== END tip ====
 # ==== BEGIN card：专家、大师新意图卡（拿枪、霰弹、卡特尔；BattleView.HardCards.Gun.cs、BattleView.Cards.cs；手册 7.2"专家、大师的意图卡"，看板 263） ====
 nightrun.card.gun_suppress,"压制射击"
 nightrun.card.gun_cross,"交叉射击"
 nightrun.card.gun_headshot,"瞄准头部"
-# 原版 item_flashbang_grenade_name
 nightrun.card.gun_flash,"投掷闪光弹"
 nightrun.card.shotgun_breach,"轰击掩体"
 nightrun.card.shotgun_slug,"独头弹"
@@ -4004,3 +4084,14 @@ nightrun.status.immune,"免疫"
 nightrun.status.immune_tip,"免疫中毒与肠胃不适。"
 nightrun.status.immune_rooms,"免疫（剩 {0} 个房间）"
 # ==== END status ====
+# ==== BEGIN remains：前辈遗骸（看板 176） ====
+nightrun.remains.title,"前辈遗骸"
+nightrun.remains.log_searched,"搜索遗骸。"
+nightrun.remains.log_empty,"遗骸上的东西已取尽。"
+nightrun.remains.log_left,"遗骸上还有 {0} 件物品。"
+nightrun.remains.tip_title,"<b>前辈遗骸</b>"
+nightrun.remains.tip_searched_left,"<b>前辈遗骸</b>\n已搜索，还有物品。"
+nightrun.remains.tip_emptied,"<b>前辈遗骸</b>\n已空。"
+nightrun.remains.search_empty,"已无可搜的东西。"
+nightrun.remains.search_fail,"需与遗骸相邻，并需要 1 行动点。"
+# ==== END remains ====
