@@ -13,8 +13,14 @@ ui_max,（已满）
 ui_no_points,（无点数）
 ui_reset,重置本属性
 attr_eloquence,口才
+node_elo_speculation,投机倒把
+desc_elo_speculation,涨价事件期间，购买受影响的商品时，实际涨幅为原涨幅的 70%／50%。
 attr_appraisal,鉴赏
 attr_charisma,魅力
+node_cha_sign_stock,招牌揽货
+desc_cha_sign_stock,被霓虹灯牌吸引来的卖家有机会额外带来一批货，供货基础总值平均提高约 25%／50%。
+node_cha_showcase_repeat,接踵而至
+desc_cha_showcase_repeat,展柜中价值最高的商品所属类别吸引到买家后，额外出现一位同类型买家，预算为正常值的 50%／60%。
 attr_ruthless,手腕
 node_elo_bargain,话术
 node_elo_budget,百货
@@ -33,6 +39,8 @@ node_app_aging,烟酒门道
 node_app_extra_aging,窖藏技艺
 node_app_master,名家出手
 node_app_treasure,压箱珍品
+node_app_wine_hospitality,以酒会友
+desc_app_wine_hospitality,每天首次饮用自有、已酿好且评分至少 5 的酒时，按饮用前货值增加当天烟酒买家的预算。上层区增加货值的 2 倍，最多 +600。其他阵营增加货值的 1 倍，最多 +200。当天不叠加，跨日失效。
 node_cha_attract,门庭若市
 node_cha_rep,体面
 node_cha_luck,运气
@@ -50,7 +58,7 @@ node_rut_corrupt,打点
 node_rut_counter,瞒天过海
 node_rut_clean,人间蒸发
 desc_elo_bargain,议价成功率提高 3/6/10 个百分点。
-desc_elo_budget,出售日用品时，售价提升 1/3/5%。满级后，不再有要求「种类多样」的日用品顾客来店。
+desc_elo_budget,出售日用品时，售价提升 1/3/5%。满级后，要求「种类多样」的日用品买家会原位换成普通日用品买家，临时选购日用品的顾客免除多样性要求。
 desc_elo_rep,在下城区完成交易时，获得的声望提升 3/6/10%。
 desc_elo_supply,从供货商（包括博士）处进货时，进价降低 5/10/15%。
 desc_elo_rent,普通客户到店时，携带的预算提升 5/10%。
@@ -59,13 +67,13 @@ desc_elo_tough,卖出加价和买入要求折扣的成功率提高 5/10 个百�
 desc_elo_return,下城区客户到店时，携带的预算提升 20/40%。
 desc_app_fee,鉴定物品时，收取的服务费提升 5/10/15%。
 desc_app_wine,出售有评分的酒类时，根据评分提高售价，最高提升 5/10/15%。
-desc_app_extra,鉴定客户有 33/66/100% 的概率额外携带一件物品。
+desc_app_extra,鉴定客人有机会额外带来一件同类鉴定物。
 desc_app_brew,自酿酒的评分提升 1 点。
 desc_app_premium,交易中包含酒类商品时，本次交易获得的声望提升 5/10/15%。
 desc_app_aging,出售烟草或酒类商品时，售价额外提升 1/3/5%。
 desc_app_extra_aging,夜间结算时，所有酒类商品额外陈化 1/2 次。
 desc_app_master,鉴定服务费额外提升 15/30%。
-desc_app_treasure,鉴定客户额外携带的物品必定价值高于 600。
+desc_app_treasure,额外鉴定物优先达到高价档。若同类物品无法超过设置的目标价，则给该类最高档。
 desc_cha_attract,店铺吸引力提升 30/60/100 点。
 desc_cha_rep,与上层区客户交易时，获得的声望提升 5/10/15%。
 desc_cha_luck,全局幸运值提升 5/10/15 点。
@@ -102,12 +110,12 @@ node_hus_harvest,大丰收
 node_hus_food,饕客
 desc_fab_material,购买制造材料时，进价降低 3/6/10%。
 desc_fab_waterbuy,购买机器时，价格降低 3/6/10%。
-desc_fab_speed,设备效率提升 3/6/10%。
-desc_fab_perf,设备性能提升 25/50%，产品质量提升 10/20%。
+desc_fab_speed,设备效率提升 5/10/15%。
+desc_fab_perf,设备性能提高 15/30%，品质提高 10/20%，效率降低 5/10%。
 desc_fab_gun,3D 打印的枪械部件与枪框属性提升 5/10%。
 desc_fab_chem,出售医疗品时，根据其品质提高售价，最高提升 7/14/20%。
 desc_fab_night,熔炉与 3D 打印机有 15/30% 的概率不消耗材料。
-desc_fab_smelt,熔炉产出的金属锭品质提升 1 档。
+desc_fab_smelt,自有熔炉的机器品质直接 +200 个百分点，与品质模组的加成相加。
 desc_hus_seedbuy,作物所需生长进度减少 5/10/15%。
 desc_hus_waterbuy,出售水资源时，售价提升 3/5%。
 desc_hus_thirst,购买水资源的顾客携带预算提升 3/6/10%。
@@ -116,7 +124,7 @@ desc_hus_seed,作物对水中污染物的敏感度降低 7/15/20%。
 desc_hus_meat,出售肉类时，售价提升 3/5%。
 desc_hus_harvest,每次收获时，产出额外 +1/2。
 desc_hus_food,购买食物的顾客预算提升 20%。
-elo_budget_max_note,满级后，不再有要求「种类多样」的日用品顾客来店。
+elo_budget_max_note,满级后，要求「种类多样」的日用品买家会原位换成普通日用品买家，临时选购日用品的顾客免除多样性要求。
 node_elo_words,无需多言
 desc_elo_words,所有顾客默认按 10% 档议价，可重新议价。以 10% 档成交时，正常获得声望。
 node_cha_guarantee,联名担保
@@ -129,3 +137,43 @@ node_hus_growth,嗷嗷待哺
 desc_hus_growth,所有动物每日增重提高 10/20%。
 rut_clean_notice_1,人间蒸发：调查进度清零！恭喜调查员获得重新整理工作的机会。（冷却时间：{0} 天）
 rut_clean_notice_2,人间蒸发：调查进度已清零。调查员表示自己需要一点时间冷静一下。（冷却时间：{0} 天）
+node_hus_calories,热量炸弹
+desc_hus_calories,自种作物收获时，按基因结算后的热量提高 15%／30%／50%。
+node_hus_hugefruit,是大果！
+desc_hus_hugefruit,营养果全部以巨型规格产出。按原收获的基础总值折算成巨型果数量并四舍五入。原收获全是巨型时额外产出 1 颗。二级新收获的营养果额外添加肉类标签。
+node_hus_calorieprice,卡路里税
+desc_hus_calorieprice,出售食物时，每件每满 200／150 kcal，售价提高 1%。阈值以各级默认值除以设置倍率计算。
+node_rut_complaint,善后
+desc_rut_complaint,当天只有一位顾客买过问题药时，隔夜结算的犯罪累计、声望损失、退款与赔偿减免 50%／100%。同一顾客可分多笔购买。若有第二位顾客也买了问题药，当天所有问题药交易均按原版结算。满级后，投诉纸条进垃圾桶，并可请上门投诉者离开。
+rut_complaint_demand,这事你总得给我个说法吧？
+rut_complaint_leave,谈完了。请你离开。
+rut_complaint_escort,来人，送这位客人出去。
+rut_complaint_leave_shock,什么？你卖了这种东西，还敢赶我走？
+rut_complaint_escort_shock,等等，你们干什么？放开我！我自己会走！
+node_cha_report,匿名检举
+desc_cha_report,成功举报时，目标阵营的声望损失降低 50%／100%。同类型普通顾客 14 天内不会再上门。通缉犯回访沿用原版规则。
+node_rut_dualrep,黑白通吃
+desc_rut_dualrep,获得治安部或黑市声望时，两个阵营分别获得该笔原始声望收益的 50%／60%。
+node_rut_influence,手眼通天
+desc_rut_influence,可通过举报铃举报符合在场条件的顾客。无现成罪证或通缉记录时按二级违禁品处理，赏金和治安部声望按 50%／100% 结算，同时以实发赏金的两倍为基数增加欺诈证据。
+node_fab_adjacent,协同运转
+desc_fab_adjacent,上下左右贴边的自有完好机器，互相获得对方自身正向性能、效率和品质加成的 10%／15%。多个邻居的贡献可相加，收到的加成不会继续传递。
+node_fab_vending_robot,电表倒转
+node_fab_vending_robot_faulty,故障机器人
+desc_fab_vending_robot,一级夜间不耗电，空电池槽也能销售。二级保留一级效果，有货并执行夜间销售时，按原夜间耗电量为槽内可充电电池回充。
+node_fab_talent_amp,设施强化
+desc_fab_talent_amp,功耗优化和设施超频的各项数值提升 50%，含超频的效率代价。
+fab_scav_delivered,售货机拾荒已入舱：{0}。
+fab_scav_waiting,售货机拾荒待交付：{0}。货舱腾出格位后会自动补送。
+fab_scav_unavailable,暂时无法读取的拾荒物
+fab_scav_premium,四级奖励「{0}」
+
+node_elo_pitch,推销
+node_app_counterfeit,火眼金睛
+node_app_first_offer,我说了算
+desc_elo_pitch,每天首次开店时记录展柜商品的名称。当天买家可额外购买名单中的同名商品，按正常报价的 40%／50% 出价，仍受原版拒购条件与预算限制。原本愿买的商品照常定价，后续更换陈列不更新名单。
+desc_app_counterfeit,顾客向你出售商品时，自动揭穿可识别的假货与假水并质疑成功。问题商品按原版规则获得 −15% 市场价格修正，同批其他商品的收购报价降低 5%，同批只降一次。
+desc_app_first_offer,每位鉴定顾客本次到店的首次正式报价，在真实鉴定价的 50%～200%／50%～250% 内（含端点）直接接受，并按你的报价和完美鉴定费率结算。首报超界或后续报价沿用原版判定。
+app_counterfeit_found,识破假货：{0}。同批其他商品降价 5%。
+node_elo_dismissal,磨刀霍霍
+desc_elo_dismissal,主动赶走尚未交易或消费的顾客后获得 1 层，最多 10 层。每层使卖价提高 2%／3%，买价降低 1%／2%。成交、鉴定收费、指定付款或过夜时清空。

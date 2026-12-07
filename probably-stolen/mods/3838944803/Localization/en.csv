@@ -101,6 +101,7 @@ faction_helios_desc,The megacorp that controls the station's water, power and hy
 faction_vanderlin_name,House Vanderlin
 faction_vanderlin_desc,One of the founding families: they financed the station's construction and inherited its oldest property rights and water and air quotas. They collect what cannot be printed: natural materials, physical originals, light-field works with unique certification.
 faction_rev_name,Infiltration Bureau
+faction_lanze_name,House Lanze
 faction_rev_desc,Revolutionary agents working as servers, drivers and cleaners in the Upper Levels. The elite don't notice them. They notice everything.
 rep_council_name,Victor Harlow
 rep_council_title,Secretary-General of the Council
@@ -459,6 +460,15 @@ rep_perk_ULF_HELIOS_BLACKLIST_name,Consortium Blacklist
 rep_perk_ULF_HELIOS_BLACKLIST_desc,Everyone tied to Helios avoids you: one fewer customer every day.
 rep_perk_ULF_HELIOS_BLACKLIST_flavor,Every Helios subsidiary received the same memo.
 rep_perk_ULF_VANDERLIN_REGULAR_name,Old Money
+rep_perk_ULF_LANZE_PASS_name,Lanze Regular Pass
+rep_perk_ULF_LANZE_PASS_desc,"15% off Underground Auction entry tickets.\nGain: win Underground Auction lots (+2), settle Lanze Broker consignments (+3), or align with House Lanze."
+rep_perk_ULF_LANZE_PASS_flavor,The doorman glances at your face and waves you past the velvet rope.
+rep_perk_ULF_LANZE_VIP_name,Lanze Black-Gold VIP
+rep_perk_ULF_LANZE_VIP_desc,"25% off Underground Auction entry tickets, and Lanze Consignment Broker commission drops from 10% to 8%.\nGain: regular bidding, consignment sales, or House Lanze cooperation."
+rep_perk_ULF_LANZE_VIP_flavor,House Lanze moved your name to the gilded front page of their ledger.
+rep_perk_ULF_LANZE_COLD_name,Lanze Cold Shoulder
+rep_perk_ULF_LANZE_COLD_desc,"Underground Auction entry tickets cost +25% (still 150% if full retaliation is active).\nLoss: going independent or breaking a Lanze sub-house contract."
+rep_perk_ULF_LANZE_COLD_flavor,They'll still take your credits at the door—just don't expect a front-row seat.
 rep_perk_ULF_VANDERLIN_REGULAR_desc,Upper Levels customers who buy luxury goods have 10% more budget.
 rep_perk_ULF_VANDERLIN_REGULAR_flavor,The Vanderlins mentioned you. The other old families trust you now.
 rep_perk_ULF_VANDERLIN_INTRO_name,Family Introductions
@@ -1494,15 +1504,15 @@ appraiser.tip.prov.yes,Provenance: documented
 appraiser.tip.prov.no,Provenance: none
 appraiser.tip.unscanned,Material: not scanned
 appraiser.tip.scan,Material scan: {0}
-appraiser.fake.premium.1.1,A print? The house took it in as an original last week.
-appraiser.fake.premium.1.2,Good thing it's not in the catalogue yet. {0} credits, with the house's thanks.
+appraiser.fake.premium.1.1,A print? I bought it as an original last week.
+appraiser.fake.premium.1.2,"Good thing I brought it to your salon first. {0} credits, with my thanks."
 appraiser.fake.premium.2.1,A forgery. Even the certificate is fake.
 appraiser.fake.premium.2.2,I need a word with the seller. Keep the {0} credits.
 appraiser.fake.normal.1.1,A print? My grandfather said it was an original.
 appraiser.fake.normal.1.2,Better than finding out at auction. Here's {0} credits extra.
 appraiser.fake.normal.2.1,Fake? I paid a lot for that.
 appraiser.fake.normal.2.2,Fine. {0} credits extra. Keep it to yourself.
-appraiser.premium.ok,Original, and a close estimate. The house adds {0} credits.
+appraiser.premium.ok,"Original, and a sharp estimate. Here's {0} credits for the express salon appraisal."
 appraiser.client.name,Upper Levels Resident
 appraiser.client.req.1,Found these sorting through an estate.
 appraiser.client.more.1,The insurer wants an appraisal slip.
@@ -1512,13 +1522,13 @@ appraiser.client.req.3,I'm moving. I want these valued first.
 appraiser.client.more.3,Whatever's cheap stays behind.
 appraiser.client.req.4,A friend says your estimates are good.
 appraiser.client.more.4,Don't make me look stupid at dinner.
-appraiser.visit.auction.name,Auction House Appraiser
-appraiser.visit.auction.1,A lot for next week's sale. We need an independent appraisal.
-appraiser.visit.auction.2,It's priced as an original. Whether it is one is your call.
+appraiser.visit.auction.name,Gallery Acquisitions Buyer
+appraiser.visit.auction.1,"Heard your private salon just earned appraisal accreditation. I brought a piece for your eye."
+appraiser.visit.auction.2,"The seller priced it as an original. True or fake, you make the call."
 appraiser.visit.collector.name,Private Collector
-appraiser.visit.collector.1,Just bought it. The seller says the provenance is complete.
-appraiser.visit.collector.2,I want to hear from someone who isn't on commission.
-appraiser.visit.done,I'll take the slip. See you next week.
+appraiser.visit.collector.1,Just acquired this. The seller claims full provenance.
+appraiser.visit.collector.2,"Your salon has the sharpest eye up here—tell me what I'm really holding."
+appraiser.visit.done,"I'll take the slip. I'll be back when I find more."
 navy.scenario.title,Navy Contractor
 navy.scenario.desc,"You hold a Republic Navy supply permit. The quartermaster drops off weekly requisitions, and you can gear up your crew to salvage outer-sector wrecks. Who ends up with the haul is entirely up to you."
 navy.scenario.with1,Navy Terminal (Contractor Permit) for requisitions and squad dispatches
@@ -1726,6 +1736,12 @@ appraiser.buy.yes,It's yours.
 appraiser.buy.no,Fine. I'll ask around.
 appraiser.buy.short,Looks like you're short. Never mind.
 appraiser.buy.full,You've got no room for it. Another time.
+appraiser.grade.1,Perfect
+appraiser.grade.2,Great
+appraiser.grade.3,Good
+appraiser.buy.offer_auc,"With that {0} appraisal, I'll take off the appraisal fee and sell it for {1}% ({2} cr)—or leave it with your salon to auction on commission."
+appraiser.buy.c_consign,Consign to my salon on commission (0 cost · {0}d)
+appraiser.buy.consign_ok,"Deal—I'll leave it with your salon for {0} days. Take your commission if it sells, or return it if not."
 appraiser.auction.name,Auction House Manager
 appraiser.auction.intro.1,I hear this place is yours now.
 appraiser.auction.intro.2,Our house needs a resident appraiser.
@@ -1776,6 +1792,8 @@ opt_decor_vanilla,Upper Levels shop in normal runs
 opt_decor_vanilla_tip,Use the Upper Levels shop look and blue UI (glass door, desk shelf, console) in normal runs too. The game content stays vanilla. The door, shelf and console show up after you reload a save.
 opt_vanilla_ui,Use vanilla UI
 opt_vanilla_ui_tip,Keep the original look for windows and panels instead of the blue skin. The shop decor stays.
+opt_eye_care,Eye-care mode
+opt_eye_care_tip,Applies a soft vanilla-style matte grey filter to the Upper Levels shop decor and UI to tone down bright cyan glare, while keeping item and character colors untouched. Takes effect immediately.
 ul_cn.supplier,Supplier
 readme.item_name,README.md
 readme.item_desc,A guide to the Upper Levels. Open it to read.
@@ -1903,7 +1921,7 @@ uc.water_resident.2,Got any bottled spring water? The sealed kind.
 uc.water_corp.name,Corporate Procurement Rep
 uc.water_corp.1,Our boardrooms and executive floors need water. High quality only.
 uc.water_corp.2,"If the purity's right, the price isn't a problem. I brought empty jugs—just pour straight in."
-pex.give.smuggler,"Smuggler's bay (5×5; the organ dealer's enlarged bay also works) + 2 bags of ""Blue Blood"" + 2 red-tier items (value ≥ 900)"
+pex.give.smuggler,"Smuggler's bay (5×5; the organ dealer's enlarged bay also works; existing expansion tabs carry over) + 2 bags of ""Blue Blood"" + 2 red-tier items (value ≥ 900)"
 pex.give.smuggler_big,"Large or small smuggler bay + 8 bags of ""Blue Blood"" (expansion kits used on it are returned)"
 pex.get.smuggler,"Modded smuggler's bay (10x10, hidden from inspections)"
 pex.give.junk_card,10 pieces of Upper Levels junk + 1 electronic component
@@ -1937,7 +1955,7 @@ salon_menu_jobs_n,Jobs and fencing ({0})
 test_hotkey_appraisal,Test: magnifier added; the next customer brings one of each appraisal piece
 apguide.header,Appraisal Board · Internal
 apguide.p1.title,How to Appraise
-apguide.p1.body,A customer puts a piece on the counter and asks for a value.\n\n1. Hover the piece: its tooltip shows condition and provenance.\n2. Scan it with the material scanner: original, print, or forgery.\n3. Use the magnifier (or the scanner) to open the estimate panel, enter a number, submit.\n\nValue = base × condition × provenance × material\n\nThe closer your estimate, the faster your Board rating climbs.\nWeekly premium pieces from the auction house and collectors pay a bonus when estimated well.
+apguide.p1.body,"A customer puts a piece on the counter and asks for a value.\n\n1. Hover the piece: its tooltip shows condition and provenance.\n2. Scan it with the material scanner: original, print, or forgery.\n3. Use the magnifier (or the scanner) to open the estimate panel, enter a number, submit.\n\nValue = base × condition × provenance × material\n\nThe closer your estimate, the faster your Board rating climbs.\nWeekly premium pieces from the auction house and collectors pay a bonus when estimated well."
 apguide.p2.title,Pieces (I)
 apguide.p3.title,Pieces (II)
 apguide.kind.painting,Base 2400\nPaint shipped up from Earth. Premium piece.
@@ -1947,11 +1965,11 @@ apguide.kind.watch,Base 1200\nNeeds winding. Up here they call that charm.
 apguide.kind.carving,Base 1000\nCarved from real wood. Smells like it, too.
 apguide.kind.brooch,Base 800\nWhether the gold is real, only a scan will tell.
 apguide.p4.title,Condition & Provenance
-apguide.p4.body,Condition (see tooltip):\n· Mint: ×100%\n· Good: ×85%\n· Fair: ×65%\n· Damaged: ×40%\n\nProvenance:\n· Has collection record: ×120%\n· No record: unchanged\n\nExample: mint watch with a record (original)\n1200 × 100% × 120% = 1440
+apguide.p4.body,"Condition (see tooltip):\n· Mint: ×100%\n· Good: ×85%\n· Fair: ×65%\n· Damaged: ×40%\n\nProvenance:\n· Has collection record: ×120%\n· No record: unchanged\n\nExample: mint watch with a record (original)\n1200 × 100% × 120% = 1440"
 apguide.p5.title,Material Scanner
-apguide.p5.body,Use the scanner on a piece to learn its material:\n· Original: ×100%\n· Print: ×10%\n· Forgery: ×5%\n\nUnscanned pieces show "Material: unscanned".\nScanning a piece also opens the estimate panel.
+apguide.p5.body,"Use the scanner on a piece to learn its material:\n· Original: ×100%\n· Print: ×10%\n· Forgery: ×5%\n\nUnscanned pieces show ""Material: unscanned"".\nScanning a piece also opens the estimate panel."
 apguide.p6.title,House Rules
-apguide.p6.body,· Customers always quote as if the piece were original.\n· Prints and forgeries are worth pennies. Overvalue them and you vouch for fakes.\n· Too far off (high or low) and the customer refuses; two refusals and they walk out.\n· After an estimate, collectors sometimes sell you the piece. Keep originals, or consign them to the auction house.\n\nA printer can copy a shape. It cannot copy four hundred years of oxidation.
+apguide.p6.body,"· Customers always quote as if the piece were original.\n· Prints and forgeries are worth pennies. Overvalue them and you vouch for fakes.\n· Too far off (high or low) and the customer refuses; two refusals and they walk out.\n· After an estimate, collectors sometimes sell you the piece. Keep originals, or consign them to the auction house.\n\nA printer can copy a shape. It cannot copy four hundred years of oxidation."
 opt_vanilla_decor,Use vanilla store decor in Upper Levels runs
 opt_vanilla_decor_tip,When on, the store in Upper Levels runs keeps the vanilla look (walls, glass door, desk shelf and console are not replaced). Upper Levels content stays. Items on the desk shelf move behind the counter. The glass door and console change after reloading the save.
 perk.ul_blacklisted.desc_nosalon,Start with Vanderlin family reputation -30.
@@ -2001,8 +2019,8 @@ item_ul_printed_lung_flavor,Lighter than a real one.
 item_ul_printed_kidney_name,Printed Kidney
 item_ul_printed_kidney_flavor,Faint print lines around the edge.
 printer_mode_heart,"Heart ({0} ink + {1} sample, {2} nights)"
-printer_mode_lung,Lung (1 ink + 1 sample, 1 night)
-printer_mode_kidney,Kidney (1 ink + 1 sample, 1 night)
+printer_mode_lung,"Lung (1 ink + 1 sample, 1 night)"
+printer_mode_kidney,"Kidney (1 ink + 1 sample, 1 night)"
 printer_label_ink,Ink / Samples
 printer_label_mode,Print
 printer_status_need,Ink {0}/{1}
@@ -3257,7 +3275,7 @@ ul_event_op_riot_desc,"Following recent tensions, protests along the Upper Level
 ul_event_op_worker_strike_desc,"Logistics and freight crews serving the Upper Levels have walked off the job, disrupting deliveries of Food and Water across the district."
 ul_event_evidence_locker_desc,"A bold break-in at the Station's Central Evidence Locker has left the Police scrambling. A crate of high-value confiscated contraband is missing, and Upper Levels merchants have been warned to watch for suspicious goods."
 ul_kai_navy_route_title,Outsourced Expedition Permit
-ul_kai_navy_route_desc,"Kai unlocks the full armed expedition network: grants an Outsourced Expedition Permit, an Ammo Press, the reload manual, and armory cases, opening all operatives, all 36 routes, merc companies, and high-budget arms buyers (Reyes/Katya story lines remain exclusive to Navy Contractor)."
+ul_kai_navy_route_desc,"Kai unlocks the full armed expedition & requisition network: grants an Outsourced Expedition Permit, an Ammo Press, the reload manual, and armory cases, opening all operatives, all 36 routes, merc companies, weekly Reyes supply orders, direct ammo depot, and high-budget arms buyers (suspicion/defection story remains exclusive to Navy Contractor)."
 navy.outsource.permit_name,Outsourced Expedition Permit
 navy.outsource.permit_desc,"A full expedition permit arranged by Kai. Open to recruit operatives, hire merc companies, and dispatch across all routes."
 navy.outsource.permit_flavor,"A double-stamped subcontractor pass. No official Navy story immunity, but every route and merc company is open for business."
@@ -4197,13 +4215,13 @@ ul_kai_launder_desc_clean,"Kai's accountants bury your dirty paper trail: costs 
 kai_launder_done,"Kai's backroom wash complete: cleared {0} crime value ({1} remaining), investigation down to {2}/100."
 kai_launder_clean,Your books were already clean; Kai's people signed off on them anyway.
 item_ul_navy_armory_case_name,Navy Standard Armory Case
-item_ul_navy_armory_case_desc,"Exclusive Republic Navy Contractor classified case (10×7, 70 slots). Holds weapons, body armor, and helmets only; exempt from police inspections and usable directly for Navy requisition turn-ins."
+item_ul_navy_armory_case_desc,"Exclusive Republic Navy Contractor classified case (10×7, 70 slots). Holds weapons, ammo, body armor, and helmets only; exempt from police inspections and usable directly for Navy requisition turn-ins. May be discarded in the trashcan once emptied."
 item_ul_navy_armory_case_flavor,"A matte navy-blue hard-shell rifle case lined with dense foam and stamped with a Naval Logistics inspection-waiver seal."
 item_ul_navy_armor_locker_name,Navy Spec-Ops Armor Locker
-item_ul_navy_armor_locker_desc,"Heavy classified equipment locker issued to Rank 3 Navy Contractors (12×8, 96 slots). Holds weapons, body armor, and helmets only; exempt from police inspections and usable directly for Navy requisition turn-ins."
+item_ul_navy_armor_locker_desc,"Heavy classified equipment locker issued to Rank 3 Navy Contractors (12×8, 96 slots). Holds weapons, ammo, body armor, and helmets only; exempt from police inspections and usable directly for Navy requisition turn-ins. May be discarded in the trashcan once emptied."
 item_ul_navy_armor_locker_flavor,"A brass-cornered naval locker embossed with the anchor crest, deep enough for full exo-rigs and heavy firearms."
 item_ul_navy_heavy_case_name,Fleet Strategic Armory Vault
-item_ul_navy_heavy_case_desc,"Flagship-grade classified armory vault for Phase 2 Fleet Contractors (16×9, 144 slots). Holds weapons, body armor, and helmets only; exempt from police inspections and usable directly for Navy requisition turn-ins."
+item_ul_navy_heavy_case_desc,"Flagship-grade classified armory vault for Phase 2 Fleet Contractors (16×9, 144 slots). Holds weapons, ammo, body armor, and helmets only; exempt from police inspections and usable directly for Navy requisition turn-ins. May be discarded in the trashcan once emptied."
 item_ul_navy_heavy_case_flavor,"A twin-bolted armored chest pulled from a fleet armory, shielded so even Security scanners return a blank silhouette."
 navy.armory_case.granted,"Naval Logistics delivered an exclusive classified container: {0} (stored in your warehouse)."
 trait_tabs.general,General
@@ -4355,7 +4373,7 @@ trait.ul_trait_navy_p05.desc,"Up to two of your own operatives can run a separat
 trait.ul_trait_navy_p10.name,Precision Tuner
 trait.ul_trait_navy_p10.desc,"Fully repairing a weapon or armor has a 35% chance to tune it. Tuned gear improves expedition firepower or defense and earns higher offers from the dedicated arms buyers."
 trait.ul_trait_navy_p18.name,Expanded Armory Clearance
-trait.ul_trait_navy_p18.desc,"Navy contractors start with the 70-cell case, with upgrades issued at levels 2 and 4. With expedition access, cases can also hold military ammo, power cells, and tactical gear (non-ammo munitions excluded)."
+trait.ul_trait_navy_p18.desc,"Navy contractors start with the 70-cell case, with upgrades issued at levels 2 and 4. With expedition access, cases can also hold power cells and tactical attachments (explosives excluded)."
 trait.ul_trait_navy_n01.name,No Outsourcing
 trait.ul_trait_navy_n01.desc,"Mercenary dispatch is disabled. Only your own operatives can run expeditions."
 trait.ul_trait_navy_n07.name,Veteran's Medical Discharge
@@ -4488,8 +4506,13 @@ auction.pers.gambler,Blind Gambler
 auction.pers.shill,Lanze Shill
 auction.pers.whale,High Roller
 auction.pers.bandwagon,Bandwagoner
-auction.seats.title,8 Faction Seats (Shared Floor Budgets)
+auction.seats.title,8 Faction Seats · Live Cash
+auction.seats.title_finish,Tonight's Buyer Standings
 auction.seat.cash,Left {0}c · Won {1}
+auction.seat.cash_short,{0} left · {1} won
+auction.seat.fin_won,Won {0}
+auction.seat.fin_none,No Wins
+auction.seat.fin_cash,Spent {0} · Left {1}
 auction.seat.watch,Watching
 auction.seat.ready,Eyeing Lot
 auction.seat.lead,Lead {0}c
@@ -4567,6 +4590,46 @@ auction.ammo_crate.flavor,Stamped with a House Lanze vault serial number.
 auction.ammo_crate.lot_name,Bulk Ammo Crate: {0} (x{1})
 auction.ammo_crate.lot_desc,Lanze bulk arms shipment containing {0} packs of {1} ({2}c each). Delivered sealed to store storage.
 auction.badge.ammo_bulk,Bulk x{0}
+auction.ui.crest,HOUSE LANZE · VAULT
+auction.req.deed_short,Deed · No Cash Min
+auction.lot.counter,Lot {0} / {1}
+auction.btn.pause_seat,Step Out
+auction.btn.forfeit_rest,Forfeit Rest
+auction.btn.bid_open_grab,Open Grab  {0}c\n<size=11><color=#fff2cc>Uncontested Opening Bid</color></size>
+auction.btn.bid_normal_delta,Steady Raise  {0}c\n<size=11><color=#fff2cc>+{1}c</color></size>
+auction.btn.bid_strong_delta,Power Raise  {0}c\n<size=11><color=#ffd6dc>+{1}c · Intimidate</color></size>
+auction.lot.cur_open,Opening {0}c · Uncontested
+auction.lot.cur_you,High Bid {0}c · You Lead
+auction.lot.cur_lead,High Bid {0}c · {1}
+auction.lot.delta_deal_short,-{0}% Deal
+auction.lot.delta_over_short,+{0}% Over
+auction.lot.delta_fair_short,Fair Value
+auction.player_short,You
+auction.stage.closed,FLOOR CLOSED
+auction.stage.won_cnt,{0} WON
+auction.stage.sold,SOLD
+auction.stage.est_total,EST. HAUL
+auction.stage.no_crime,0 EVIDENCE
+auction.stage.crime,EVIDENCE +{0}
+auction.stage.hammer,HAMMER
+auction.stage.leader,LEADING
+auction.stage.rivals,~{0} RIVALS
+auction.stage.open_floor,OPEN FLOOR
+auction.stage.est_short,Est. {0}c
+auction.stage.active_cnt,{0} active
+auction.stage.stamp_win,WON · {0}c
+auction.stage.stamp_sold,SOLD · {0}c
+auction.finish.stats_rich,Won {0} lot(s) · Paid {1}c · Est. Value {2}c ({3}c) · Evidence +{4}
+auction.finish.stats_empty,No lots purchased tonight · 0c spent · 0 contraband evidence.
+auction.finish.empty_haul,Walked away empty-handed — no House Lanze transaction trace left tonight.
+auction.finish.more_items,more crated
+auction.finish.no_delivery,No items to deliver. Return to the entrance or head back to your shop.
+auction.confirm_leave.title,Forfeit Remaining Lots?
+auction.confirm_leave.body,{0} lot(s) remain on the block.\nLeaving early forfeits the rest of tonight's auction and you cannot re-enter any hall tonight ({1} won lot(s) will still be delivered).\nUse 'Step Out' if you plan to return.
+auction.confirm_leave.cancel,Keep Bidding
+auction.confirm_leave.ok,Forfeit & Leave
+auction.cash.wan,{0}0k
+auction.cash.k,{0}k
 wanted.lafleur.escape_1,Security? Please. They'll never put cuffs on me.
 wanted.lafleur.escape_2,Infiltration will remember you pressing that button, shopkeeper.
 wanted.lafleur.escape_notify,Lafleur slipped away! Infiltration reputation -30 (floor -60), and he will not return.
@@ -4630,18 +4693,18 @@ trait.ul_trait_perfume_u02.desc,"You hate watered-down junk. Extrait blending us
 trait.ul_trait_perfume_u03.name,Scent of a Lady
 trait.ul_trait_perfume_u03.desc,"You know exactly what wins their hearts. Each perfume blended after closing adds +5% chance (up to 30%) for a Perfume Socialite to visit next morning and buy all your perfumes at +20% markup. Refuse to sell her even one, and she won't return for a week."
 item_ul_scent_extractor_name,Universal Scent Extractor
-item_ul_scent_extractor_desc,"8x8 intake, overnight distillation only (10P, up to 100% purity). Needs at least 5ml base yield; empty or spent items are refused. Re-distill matching essences. Supports Universal, Hydroponic, and Chem modules."
+item_ul_scent_extractor_desc,"8x8 intake / 6x4 output, overnight distillation (10P, up to 100% purity). Toggle Rectify & Dehydrate (+6P for +18% purity, lifts the 82% cheap-ingredient cap). Supports Universal, Hydroponic, and Chem modules."
 item_ul_scent_extractor_flavor,A copper-coiled vacuum alembic that can wring clean scent notes out of rusted wrenches and old pipes.
 item_ul_scent_extractor_note_name,Scent Extractor Operating Note
-item_ul_scent_extractor_note_flavor,"8x8 intake, overnight distillation only (10P, up to 100% purity). Raw batches need at least 5ml; empty bottles and spent items are refused.\nOutput MUST hold an empty cylinder/bottle to collect essence (no free vessels spawned). Essences are native liquids (solute % = purity); pour freely, scan with Chem Scanner, or concentrate in an Evaporator.\nModules (Universal/Hydroponic/Chem, 2-stage expandable): Efficiency cuts power; Performance scales all raw input yields by percentage; Quality adds up to +25% purity. From Day 25, Adele sells a daytime Rapid Extractor."
-mach_scent_mode_quick,Quick Extract
+item_ul_scent_extractor_note_flavor,"8x8 intake and 6x4 output, overnight distillation (10P, up to 100% purity). Toggle Rectify & Dehydrate (+6P) to gain +18% purity and lift the 82% cheap-ingredient cap—no manual Evaporator trips required. Raw batches need at least 5ml; empty bottles and spent items are refused.\nOutput MUST hold an empty cylinder/bottle to collect essence (no free vessels spawned). Essences are native liquids (solute % = purity); pour freely or scan with a Chem Scanner.\nModules (Universal/Hydroponic/Chem, 2-stage expandable): Efficiency cuts power; Performance scales all raw input yields by percentage; Quality adds up to +25% purity. From Day 25, Adele sells a daytime Rapid Extractor."
+mach_scent_mode_quick,Standard Quick ({0}P)
 mach_scent_mode_night,Night Extract
-mach_scent_btn_quick,Quick Extract (6P)
+mach_scent_btn_quick,Quick Extract
 mach_scent_label_in,Intake
 mach_scent_label_out,Essence Out
 mach_scent_label_ctrl,Distill Ctrl
 mach_scent_empty,Intake is empty. Load extractable items first.
-mach_scent_no_power,Not enough battery power for Quick Extract.
+mach_scent_no_power,Not enough battery power (need at least {0}P).
 mach_scent_out_full,Output and store inventory are full. Clear some space first.
 mach_scent_quick_done,Quick extract complete: {0}
 mach_log_scent,Scent Extractor finished overnight: {0}.
@@ -5021,7 +5084,7 @@ perfguide.p8.body,"Drop whitelisted items into the extractor to distill their ma
 perfguide.p9.title,Item-to-Note Extraction Guide (II)
 perfguide.p9.body,"• Ozone: High-quality or purer water (≥50ml, e.g. filtered/spring/pure water), Sea-Salt Mint Liqueur, Gin & Tonic, Champagne, Tonic Water.\n• Metallic: Aluminum/copper/magnet mats, brass casings, titanium billet, storm lighter, gilded compass, metal nuts, crowbar, hatchet, kitchen/combat knife, pipe weapon, gambler's coin.\n• Clean: Shampoo, dry shampoo, toothpaste, mouthwash, petal soap, laundry liquid, cotton pads/wipes, beeswax candle/wrap, Earth/Romance perfumes.\n• Clinical: Disinfectant spray/wipes, hemostatic gel, gauze, pain patch, rubbing alcohol, salve, smelling salts, topical bandage.\n• Addictive (Dark · Illegal): Ghost Orchid, blood bags (small/medium/large/standard), Samurai perfume.\n• Hallucinogen (Dark · Illegal): Blue Datura, Dream/Nightmare caps & dust, Neuroactive perfume.\n\nNote: Guns, ammo, machines, containers, seeds, empty items, and low-purity water cannot be extracted. Matching essences can be re-distilled to concentrate."
 perfguide.p10.title,Harmony Rules & Practical Tips
-perfguide.p10.body,"• Perfect Harmony (×1.22): Any of the 17 signature recipes is always Perfect; otherwise use Wood, Resin, Ozone, or Smoke as the Base note with three distinct notes.\n• Clash (×0.90): Three identical notes, Clean top + Smoke/Addictive heart, Gourmand top + Clinical heart, or Citrus + Metallic + Gourmand.\n• Universal Fix: Using Resin as the Base note resolves all clashes (even three identical notes become Harmonious).\n\nQuick Ingredient Check:\n• With the Perfumer route active, hovering any extractable item (even on a seller's counter) displays ""Extractable: <Note>"" at the bottom of its tooltip.\n\nTerrarium Tip:\n• +50% total Performance modules cuts growth by 1 night (max -1 night); Quality modules add a percentage chance for +1 bonus harvest."
+perfguide.p10.body,"• Perfect Harmony (×1.22 · +6% Purity): Any of the 17 signature recipes, or Wood/Resin/Ozone/Smoke Base with 3 distinct notes. All other free blends (including 3 identical notes) have zero clash penalty.\n• Weekly Scent Trend: Rotates every Monday—blends hitting the trending notes gain ×1.35 value and +1 bonus Fame.\n• Rare Catalysts & Collector Editions: Terrarium harvests can mutate Rare Catalysts (boosted by Quality modules), and Adele/Kristin carry limited stock. Slot one into the 4th Catalyst slot to forge a ★ Collector Edition with a Legendary Affix.\n• Blind-Bid Salon & Auto-Merge: Use Auto-Merge in the Blending Table to consolidate scattered essences with exact solute conservation. Use the Blind Bid tab twice per week for 3-way sealed offers (Cash / Rep + Rare Gift / High-Risk Payout).\n• Extraction & Daily Stock: Adele brings 3 daily 10ml essences each visit; Extractors feature 6x4 output grids and Rectify & Dehydrate mode (+6P for +18% purity, lifting the 82% cap)."
 perfume.tip.extractable,Extractable: {0}
 perfume.route.pending_delivery,Any supplies that didn't fit will arrive on a later morning when there's room.
 mach_scent_low_yield,Less than 5ml of base yield. Add another matching ingredient.
@@ -5044,7 +5107,7 @@ perfume.addict.barter_ask,I've got one thing left at home. Will it cover a bottl
 perfume.addict.c_barter_even,Trade {0} for a sealed bottle
 perfume.addict.barter_failed,This trade won't go through. Let's talk again.
 item_ul_empty_perfume_bottle_name,Empty Perfume Bottle
-item_ul_empty_perfume_bottle_desc,"Consumed (1) when bottling custom perfume. Print on a Bottle Printer for 8 power, or buy from Adele (junk perfume bottles also work)."
+item_ul_empty_perfume_bottle_desc,"Bottling consumable only (not for resale); 1 consumed when bottling custom perfume. Print on a Bottle Printer for 8 power, or buy from Adele (junk perfume bottles also work)."
 item_ul_empty_perfume_bottle_flavor,A heavy clear glass atomizer bottle ready for a fresh custom blend.
 mach_bottle_printer_btn_perfume,Print Perfume Bottle ({0}P)
 mach_bottle_printer_no_power,"Not enough power—printing an empty perfume bottle costs {0}P."
@@ -5068,7 +5131,7 @@ perfume.tip.note.gourmand,"Buyer budget +{0}%; food & daily goods +{1}% post-sal
 perfume.tip.note.metallic,Refunds {0}% of what you pay when buying items
 perfume.tip.note.smoke,"Luxury & drinks +{0}% post-sale bonus (beyond budget); stolen item detection -{1}%"
 perfume.tip.note.ozone,"Luxury/rare +{0}% post-sale bonus (beyond budget); softens police raid & {1}% chance to mask scent"
-perfume.tip.note.clean,{0}% chance for +1 Upper/Police rep on legal deals
+perfume.tip.note.clean,{0}% chance for +1 Upper/Police rep on legal deals (value ≥ 100c; max +2/day)
 perfume.tip.note.clinical,"Medical & chem +{0}% post-sale bonus (beyond budget); once/day {1}% chance to calm a police raid"
 perfume.tip.note.clinical_night,"Medical & chem +{0}% post-sale bonus (beyond budget); {1}% calm raid; protects against minor night wounds & downgrades heavy ones"
 perfume.tip.note.addictive,"[Dark] Refunds {0}% on purchases; buyers get hooked and return to reorder"
@@ -5107,10 +5170,10 @@ perfume.order.tier_ok,Match: Close enough (x1.50)
 perfume.order.tier_miss,Match: Off-brief (x0.80)
 perfume.order.place_hint,Place a sealed custom perfume on the counter
 item_ul_quick_extractor_name,Rapid Scent Extractor
-item_ul_quick_extractor_desc,"8x8 intake, instant daytime extraction only (6P, full 100% purity standard matching overnight distillation). Sealed unit—no module slots."
+item_ul_quick_extractor_desc,"8x8 intake / 6x4 output, instant daytime extraction (6P Standard / 12P Rectify for +18% purity and no 82% cap, up to 100%). Sealed unit—no module slots."
 item_ul_quick_extractor_flavor,A high-pressure centrifugal extractor Adele sourced from an Upper Levels lab. Press once for instant essence; its casing has no module bays.
 item_ul_quick_extractor_note_name,Rapid Extractor Operating Note
-item_ul_quick_extractor_note_flavor,"8x8 intake built for instant daytime extraction: uses 6P per run and matches overnight distillation's full 100% purity ceiling with no quick-extract impurity penalty.\nOutput MUST hold an empty cylinder/bottle to collect essence (no free vessels spawned).\nSealed chassis: cannot install modules and does not run overnight."
+item_ul_quick_extractor_note_flavor,"8x8 intake and 6x4 output built for instant daytime extraction: 6P Standard, or 12P Rectify & Dehydrate (+18% purity and lifts the 82% cheap-ingredient cap), matching overnight distillation's full 100% ceiling.\nOutput MUST hold an empty cylinder/bottle to collect essence (no free vessels spawned).\nSealed chassis: cannot install modules and does not run overnight."
 mach_scent_need_vessel,Place an empty cylinder in Essence Out first.
 mach_scent_vessel_small,"Not enough space in output cylinders (need {0}ml, only {1}ml free)."
 mach_log_scent_no_vessel,Scent Extractor had no usable cylinder in Output; inputs were kept.
@@ -5200,11 +5263,12 @@ act2.oscar4.6,"I'll come back for it later—don't you dare sell it!"
 act2.seraphina1.1,"I'm Seraphina, Director at Helios. Aurora recommended you."
 act2.seraphina1.2,I'm her mother.
 act2.seraphina1.3,"I need to see what you're capable of. Up here, patronage matters."
-act2.seraphina1.4,"I've already had ten bottles of Samurai pheromone perfume placed in your shop."
+act2.seraphina1.4,"I've already had ten bottles of ""Samurai"" Experimental Pheromone Extract placed straight into your shop."
 act2.seraphina1.5,"Sell them all within five days, and I might consider you."
-act2.seraphina1.p1,Is this perfume from Weight's warehouse?
+act2.seraphina1.p1,Is this extract from Weight's warehouse?
 act2.seraphina1.6,"Do your job first. Next time I'll tell you what you want to know."
 act2.seraphina1.7,Until next time.
+act2.seraphina1.given_notify,"Seraphina delivered {0} bottles of ""Samurai"" Experimental Pheromone Extract to your shop (sell within 5 days)."
 act2.arthur4.1,"Boss, how's it going?"
 act2.arthur4.2,"Losing my mind lately—fighting a war and still hunting for guns."
 act2.arthur4.3,Got any decent weapons? No contraband.
@@ -5531,7 +5595,7 @@ navy.term.busy_visitor,A Navy visitor is at the counter—finish dealing with th
 navy.nlog.return_defected_evac,"Expedition discharged: {0} returned from ""{1}"" and left your roster; {2} piece(s) of gear and loot were returned to your warehouse."
 navy.rebel.sabotaged_clean,"We'll pull it out tonight and file it as an outer-ring raid loss. {0} cr stipend, Readiness +{1}. Clean job—no loose ends."
 ammo_press_status_ready_nights,Ready: {0} x{1} ({2} nights)
-navy.armory_case.expanded_tip,"Expedition access active: also stores military ammo, power cells, and tactical gear"
+navy.armory_case.expanded_tip,"Expanded clearance active: also stores power cells and tactical attachments"
 perfume.replica.hidden_row_rose,"Hidden ({0}) match: revealed on delivery (+{1}c hit, no miss penalty via Sniff the Rose)"
 scenario.challenger.title,Challenger
 scenario.challenger.desc,"You need nothing else to prove yourself, for you are the Sovereign—one and only."
@@ -5641,37 +5705,37 @@ perfume.wear.rebate_notify,Perfume rebate +{0}c
 scenario.auctioneer.title,Private Auctioneer
 scenario.auctioneer.desc,"Scout loose pieces from daytime walk-ins, frame or bundle Set Lots overnight at the Curation Bench, and host private evening auctions for Upper Levels collectors."
 scenario.auctioneer.with1,Curation Workbench + 4-Pedestal Showcase + Ivory Gavel
-scenario.auctioneer.with2,Energy Credit + 2 Velvet Boxes + 2 Warm-up Lots + Handbook
-scenario.auctioneer.with3,Private Salon night venue (no next-day client penalty) +5 Vanderlin
+scenario.auctioneer.with2,Energy Credit + 2 Velvet Boxes + 2 Warm-up Lots + Luxury Dealer Hotline (68240)
+scenario.auctioneer.with3,Private Salon night venue (no next-day client penalty) +25 House Lanze Rep
 scenario.auctioneer.tag,Upper Levels · Private Salon
 trait_tabs.auctioneer,Auctioneer
 ul_kai_auctioneer_route_title,Private Consignment Access
 ul_kai_auctioneer_route_desc,Grants the Private Consignment Letter: consign up to 2 items (>=500c) per week for 135%-155% hammer value minus 15% fee (55% crime on contraband).
 trait.ul_trait_auctioneer_p01.name,Poker-Face Shills
-trait.ul_trait_auctioneer_p01.desc,"Marco's shill bids add 30% less suspicion, and your first shill per auction costs 0 Energy."
+trait.ul_trait_auctioneer_p01.desc,"Marco's shill bids add 30% less Suspicion, and your first Shill each auction costs 0 Energy."
 trait.ul_trait_auctioneer_p02.name,Master Framer
-trait.ul_trait_auctioneer_p02.desc,35% independent chance to save Velvet Box or Set Case at the Curation Bench; curated lots grant +1 extra Rep on sale.
+trait.ul_trait_auctioneer_p02.desc,"35% chance to save the Velvet Box or Set Case when framing or bundling at the Curation Bench; framed lots grant +1 extra Rep on sale."
 trait.ul_trait_auctioneer_p03.name,Set Hunter
-trait.ul_trait_auctioneer_p03.desc,Set Lots gain +8% additive bonus before global hard cap.
+trait.ul_trait_auctioneer_p03.desc,Bundled themed sets gain an extra +8% auction price bonus (subject to the hall's max price cap).
 trait.ul_trait_auctioneer_p04.name,Salon Insider
-trait.ul_trait_auctioneer_p04.desc,Marco grants 3 free guest probes per auction (up from 2) and paid probe drops from 250c to 150c.
+trait.ul_trait_auctioneer_p04.desc,"Probing guests via Marco before an auction: 3 free probes per run (up from 2), and the 1 extra paid probe drops from 250c to 150c."
 trait.ul_trait_auctioneer_p05.name,Rival Matchmaker
-trait.ul_trait_auctioneer_p05.desc,"Provoke jump rises from +15% to +20% (capped), and misjudging a broke rival no longer drops Heat."
+trait.ul_trait_auctioneer_p05.desc,"Provoking rivals raises the bid jump from +15% to +20%, and targeting a broke guest no longer drops Heat."
 trait.ul_trait_auctioneer_p06.name,Old Money Endorsement
-trait.ul_trait_auctioneer_p06.desc,Permanent +5% consignment commission; Old Money Butler may offer a scarce Set Lot component at 85% value.
+trait.ul_trait_auctioneer_p06.desc,Permanent +5% commission on consigned lots; House Lanze Steward and Estate Liquidator visits may offer a scarce set piece at 15% off.
 trait.ul_trait_auctioneer_p07.name,Rapid Curation
-trait.ul_trait_auctioneer_p07.desc,Normal Private Salon cooldown reduced from 3 days to 2 days.
+trait.ul_trait_auctioneer_p07.desc,"+1 Energy per auction (4 -> 5), Curation Bench frames up to 3 items per click (up from 2), and Century Autumn cooldown drops from 7 to 5 days."
 trait.ul_trait_auctioneer_u01.name,White-Glove House
-trait.ul_trait_auctioneer_u01.desc,"Permanently bans Shady Forging and Black Hall. Legal auctions gain +8% pre-cap, -20% venue fee, and 195% hard cap."
+trait.ul_trait_auctioneer_u01.desc,"Legit route only: permanently bans Forging and Black Hall. Legal auctions gain +6% price, -20% venue fee, and raise max price cap from 165% to 175%."
 trait.ul_trait_auctioneer_u02.name,Sealed-Bid Salon
-trait.ul_trait_auctioneer_u02.desc,Fast single-round sealed-bid mode (disables Shill & Provoke). Setting reserve within 90%-100% of top bid triggers +10% Sniper Bonus.
+trait.ul_trait_auctioneer_u02.desc,"Switch to single-round sealed bids (disables Shill & Provoke). Set a reserve within 90%-100% of the top bid for +8% bonus; set too high and it goes unsold."
 trait.ul_trait_auctioneer_u03.name,Buyout Tycoon
-trait.ul_trait_auctioneer_u03.desc,Buy out 1 Lv.1-4 consigned lot per cycle at 75% cash (no Set Lots) and unlock 195% Black Hall cap; +25% base venue fee.
+trait.ul_trait_auctioneer_u03.desc,"Once per auction cycle, buy out 1 Lv.1-4 consigned lot at 75% value to own outright (cannot join sets), and raise Black Hall's max price cap to 175%. Downside: +25% venue fee."
 item_ul_curation_bench_name,Curation Workbench
-item_ul_curation_bench_desc,"10P/night curation bench: White Framing, 2-3 piece Set Lots, or Shady Forging. Not turbo-eligible."
+item_ul_curation_bench_desc,"Instant click-to-run (10P per use, no overnight wait): White Framing, 2-3 piece Themed Sets, or Shady Forging."
 item_ul_curation_bench_flavor,"Walnut slab, emerald velvet pad, and brass loupe lamp. Turns loose store finds into auction headliners."
 item_ul_curation_bench_note_name,Curation Bench Note
-item_ul_curation_bench_note_flavor,"Put lots in Input, boxes/cases/kits in Supply. White Framing is box-free for consigned items. Set Lots require self-owned pieces only."
+item_ul_curation_bench_note_flavor,"Put lots in Input, boxes/cases/kits in Supply, pick a mode, and click [Curate Now] for instant results. Consigned & certified pieces frame box-free."
 item_ul_auction_showcase_name,4-Pedestal Auction Showcase
 item_ul_auction_showcase_desc,2x2 four-pedestal showcase holding up to 4 lots in stage order. Police still inspect contraband inside.
 item_ul_auction_showcase_flavor,Four emerald velvet pedestals—order your warm-up lot and finale with care.
@@ -5682,28 +5746,30 @@ item_ul_auction_set_lot_name,Curated Set Lot Chest
 item_ul_auction_set_lot_desc,Sealed 2-3 piece collector Set Lot. Right-click to unbox all pieces back into your store.
 item_ul_auction_set_lot_flavor,Emerald ribbon and brass wax seal—collectors pay dearly for a complete story.
 item_ul_curation_box_name,Velvet Framing Box
-item_ul_curation_box_desc,"Curation Bench supply (80c) for White Framing: +12% salon bonus, neutralizes condition penalty, +1 Rep."
+item_ul_curation_box_desc,"Curation Bench supply (80c) for instant White Framing (up to 2 per click): +10% salon bonus (free for consigned & certified pieces)."
 item_ul_curation_box_flavor,"On emerald velvet, even a dusty heirloom reads like museum provenance."
 item_ul_set_case_name,Custom Set Lot Case
-item_ul_set_case_desc,Curation Bench supply (120c) to seal 2-3 self-owned pieces into a high-premium Set Lot.
+item_ul_set_case_desc,Curation Bench supply (120c) to seal 2-3 self-owned pieces into a themed Set Lot (up to +24%).
 item_ul_set_case_flavor,Custom-milled walnut tray lined in velvet.
 item_ul_forge_kit_name,Shady Forging Kit
-item_ul_forge_kit_desc,"Low-tier contraband (120c, Lv.2+). Shady Forging adds +20% (+28% vs vain buyers) with detection risk."
+item_ul_forge_kit_desc,"Low-tier contraband (120c, Lv.2+). Shady Forging adds +22% (+32% vs vain buyers) with detection risk."
 item_ul_forge_kit_flavor,"Aging acid, counterfeit wax stamps, and half a forged Vanderlin invitation."
 item_ul_side_consign_letter_name,Private Consignment Letter
 item_ul_side_consign_letter_desc,Click to consign up to 2 items (>=500c) per week. Settles next morning at 135%-155% minus 15% fee.
 item_ul_side_consign_letter_flavor,Kai Wilde's private consignment pass—clears bulky high-value stock without haggling.
 aucguide.item_name,Private Auction Handbook
-aucguide.item_desc,"4-page plain-English Auctioneer guide: how to run a salon, frame & bundle lots, work the bidding floor, and handle VIPs & House Lanze."
+aucguide.item_desc,"5-page plain-English Auctioneer guide: running your salon, framing & bundling lots, bidding floor tactics, VIPs & House Lanze, and Lv.2 appraisal."
 aucguide.header,PRIVATE AUCTIONEER · QUICK GUIDE
 aucguide.p1.title,1. How to Run an Auction
-aucguide.p1.body,"Your main income comes from hosting private evening auctions every few days:\n\n1. Stock & Consign: Buy good pieces by day. Every 2-3 days, consignors drop off items for 7 days at zero cash cost (you take commission on sale).\n2. Prep Overnight: Put items and boxes into the Curation Workbench (10 power) overnight to frame or bundle into high-value sets.\n3. Plan with the Gavel: Click the Ivory Gavel to pick a theme, seat guests, have Marco scout their cash, and buy supplies.\n4. Stage & Open: Put 1-4 lots into the 4-Pedestal Showcase, then visit [Private Salon] on the night map—hosting here never reduces next-day customers!"
+aucguide.p1.body,"Your main income comes from hosting private evening auctions every few days:\n\n1. Stock & Consign: Buy pieces by day (you start with Moreau's luxury hotline 68240, and Dr. Miller sells Luxury/Rare neon signs to attract sellers). Consignors also drop off 7-day lots every 2-3 days.\n2. Instant Curation: Put items & boxes into the Curation Workbench (10P), pick a mode, and click [Curate Now]—instant framing or set-packing with zero overnight wait!\n3. Plan with the Gavel: Click the Ivory Gavel to pick a theme, seat guests, probe cash via Marco, and buy supplies.\n4. Stage & Open: Put 1-4 lots in the 4-Pedestal Showcase, then visit [Private Salon] at night—no next-day customer penalty, and leaving without starting refunds your outing!"
 aucguide.p2.title,2. Making Lots Worth More
-aucguide.p2.body,"Put items on the left, boxes in the middle, pick a mode, add power, and sleep:\n\n• White Framing (Safest): 1 legal item + 1 Velvet Box (free for consigned items). +12% price, ignores worn condition, +1 Rep.\n• Set Lot (Highest Profit): 2-3 self-owned items + 1 Set Case for +25%-35%! Works best when pieces have similar values. Right-click anytime to unbox safely.\n• Shady Forging (Lv.2+, Risky): 1 self-owned item + Forge Kit for +20%-28%, but sharp-eyed guests can bust you on stage.\n\nModules help: Efficiency saves power, Quality lowers flaw risk, Performance can save your box."
+aucguide.p2.body,"Put items on the left, boxes in the middle, pick a mode, add power, and click [Curate Now]:\n\n• White Framing (Safest): 1-2 legal items + Velvet Boxes (free for consigned/certified items). +10% price, ignores worn condition.\n• Set Lot (Highest Profit): 2-3 self-owned items + 1 Set Case for +18%-24%! Works best when pieces have similar values. Right-click anytime to unbox safely.\n• Shady Forging (Lv.2+, Risky): 1 self-owned item + Forge Kit for +22%-32%, but sharp-eyed guests can bust you on stage."
 aucguide.p3.title,3. Working the Bidding Floor
-aucguide.p3.body,Lots go up in pedestal order 1 to 4. Put an easy warm-up piece in Slot 1 to heat up the room for your big headliners!\n\nYou share 4 Energy across the night (5 Patience per lot):\n• Hype (1E): Heats up the room and nudges vain buyers to bid higher.\n• Shill (1E): Marco fakes a bid to push real buyers up. Watch Suspicion—at 100 you get busted!\n• Provoke (1E): Pit rival circles against each other for a huge jump; backfires if they are broke.\n• Hammer (0E): Lock in the sale! Lv.3+ finales can trigger a high-bid Hotline call.
+aucguide.p3.body,"Lots go up in pedestal order 1 to 4. Put an easy warm-up piece in Slot 1 to heat up the room for your big headliners!\n\nYou share 4 Energy across the night (lots open at 1/10 value with 9 Patience rounds):\n• Hype (1E): Heats up the room and nudges vain buyers to bid higher.\n• Shill (1E): Marco fakes a bid to push real buyers up. Watch Suspicion—at 100 you get busted!\n• Provoke (1E): Pit rival circles against each other for a huge jump; backfires if they are broke.\n• Hammer (0E): Lock in the sale! Lv.3+ finales can trigger a high-bid Hotline call."
 aucguide.p4.title,4. VIP Regulars & House Lanze
 aucguide.p4.body,"[VIP Regulars]\nSatisfied buyers gain Trust (up to 3 stars).\n3-star VIPs permanently reveal their cash & tastes, can be guaranteed seats, and send lucrative Set Lot requests!\n\n[House Lanze (Day 15 or Lv.2)]\nLanze's steward offers two paths:\n• Join Sub-House: Pay 15% net cut for weekly vault exclusives, safer Black Halls, and zero hostility.\n• Go Independent: Keep 100% profit! High hostility brings ticket markups, targeted bids, and salon sabotage. Buy your shop and beat 3 sabotages to force a Truce and unlock Century Autumn!"
+aucguide.p5.title,5. Lv.2 Unlock: Salon Appraisal
+aucguide.p5.body,"The morning after reaching Lv.2, all 3 vanilla appraisal categories (Bionic Hand / Vintage Ribwich / Plasma Fuel) unlock at once—no Board grind needed. Your Senior Certificate goes into the showcase, with a Magnifier and all 3 illustrated guides delivered:\n\n• Vanilla Magnifier Flow: Upper Levels heirs, stewards, and yacht engineers bring items for appraisal. Inspect against the guides and earn standard appraisal fees.\n• Buyout or 0-Cost Consign: Accurate estimates let clients offer the piece at a fee-deducted price—[Perfect] 50% (90% chance), [Excellent] 75% (60%), [Good] 90% (25%)—or leave it for 7-day private salon consignment at 0 upfront cost!\n• Tradeable & Auctionable: Acquired or consigned items become full tradeable lots at true value—sell at the counter or stage in your Private Salon with [Certified Authentic] (free velvet box on White Framing +5% salon value)!"
 mach_curation_mode_white,White Framing
 mach_curation_mode_set,Set Lot Bundle
 mach_curation_mode_forge,Shady Forging (Lv.2+)
@@ -5716,8 +5782,11 @@ mach_curation_err_contraband,White Framing rejects contraband
 mach_curation_err_conflict,Already has conflicting curation
 mach_curation_already,Already white-framed
 mach_curation_need_box,Need Velvet Framing Box
-mach_curation_ready_white,Ready: White Frame overnight
-mach_curation_ready_white_free,Ready: Free Consignment Framing
+mach_curation_ready_white,Ready: Click to Frame Now (1 box · 10P)
+mach_curation_ready_white_batch,"Ready: Click to Batch Frame {0} items ({1} box · 10P)"
+mach_curation_batch_limit,White Framing supports up to {0} items per click.
+mach_curation_ready_white_free,Ready: Free Consignment Framing (10P)
+mach_curation_ready_white_certified,Ready: Free Certified Framing (10P)
 mach_curation_err_set_consign,Set Lots forbid consigned/buyout items
 mach_curation_need_case,Need Custom Set Lot Case
 mach_curation_ready_set,"Ready: {0} (+{1}%, V0 {2}c)"
@@ -5817,14 +5886,46 @@ auc.guest.g_app_silas.name,Appraiser Silas
 auc.guest.g_app_elena.name,Expert Elena
 auc.tip.consign,Consigned Lot (No retail/use/networth · {0}d left)
 auc.tip.buyout,Bought-Out Lot (Excluded from Set Lots)
-auc.tip.curated,White Framed (+12% Private Salon · No condition penalty · +1 Rep)
-auc.tip.forged,Shady Forged (+20% / +28% vs Vain · Flaw {0})
+auc.tip.curated,White Framed (+10% Private Salon · No condition penalty)
+auc.tip.certified,Certified Authentic (+5% Private Salon · Free Velvet Box on White Framing)
+auc.tip.forged,Shady Forged (+22% / +32% vs Vain · Flaw {0})
 auc.tip.set_lot,Set Lot: {0} (+{1}% effective · Right-click to unbox)
+auc.tip.set_lot_contraband,Contains Contraband x{0} (not concealed from police inspection—store in a hidden bay before raids)
 auc.tip.unsold,Unsold Mark (-15% cap next run; clears after run or re-framing)
 auc.tip.blind_bag,Blind Bag Mode (+60c fee; 80%-135% of own V0)
 auc.badge.consign,Consigned
 auc.badge.self,Self-Owned
-auc.badge.curated,Framed +12%
+auc.badge.curated,Framed +10%
+auc.badge.certified,Certified +5%
+auc.appraisal.unlocked,"Private salon reached Lv.2! Full appraisal accreditation unlocked: Senior Certificate placed in showcase, plus Magnifier and all 3 appraisal guides (Hand / Ribwich / Plasma Fuel)."
+auc.log.lv2_appraisal_soon,"★ Salon reached Lv.2! Tomorrow morning unlocks all appraisal items (Hand / Ribwich / Plasma Fuel) with Magnifier & guides—start appraising, buying out, and consigning!"
+auc.apr.buy.offer.1,"Spot-on estimate. Your salon really knows its stuff."
+auc.apr.client.1.name,Estate Probate Lawyer
+auc.apr.client.1.req,"An old client passed. I need the estate items valued first."
+auc.apr.client.1.more,"Give me honest numbers—the heirs are waiting to sign."
+auc.apr.client.2.name,Upper Levels Socialite
+auc.apr.client.2.req,"My ex left a few things in the safe when he moved out."
+auc.apr.client.2.more,"Tell me what they're worth. If they're cheap, I'm tossing them."
+auc.apr.client.3.name,Private Yacht Engineer
+auc.apr.client.3.req,"The boss upgraded his yacht. Found these cleaning out the old hold."
+auc.apr.client.3.more,"Heard your auction house has sharp eyes. Give me a straight figure."
+auc.apr.client.4.name,Salon Regular
+auc.apr.client.4.req,"Took these as markers at last night's card table. Not sure what I'm holding."
+auc.apr.client.4.more,"Give me a floor price so I don't embarrass myself at dinner."
+auc.apr.client.5.name,Estate Steward
+auc.apr.client.5.req,"The young master went spending again and dragged all this home."
+auc.apr.client.5.more,"His father asked me to check if he got fleeced."
+auc.apr.client.6.name,Retired Officer
+auc.apr.client.6.req,"Clearing storage before moving uptown. Can't haul all this along."
+auc.apr.client.6.more,"Price them out for me—if the numbers look right, I might offload them."
+auc.apr.client.done,"Good, I've got the slips. See you around."
+auc.apr.vip.gallery.name,Gallery Acquisitions Broker
+auc.apr.vip.gallery.1,"Heard your private salon runs senior appraisals now. Brought something worth a look."
+auc.apr.vip.gallery.2,"Street quotes are all over the place—give me a clean valuation."
+auc.apr.vip.collector.name,Upper Levels Collector
+auc.apr.vip.collector.1,"Picked up a rare piece from an acquaintance, want a second opinion."
+auc.apr.vip.collector.2,"Put your magnifier on it and tell me if I overpaid."
+auc.apr.vip.done,"Thanks, I'll take the slip. I'll be back when I turn up more."
 auc.badge.set,Set +{0}%
 auc.badge.forged,Forged({0})
 auc.badge.unsold,Unsold -15%
@@ -5832,6 +5933,9 @@ auc.badge.blind,Blind Bag
 auc.badge.plain,Uncurated (frame or bundle overnight)
 auc.ui.prep_title,Private Salon · Daytime Prep Desk
 auc.ui.lv_rep,Lv.{0} · Rep {1}/100
+auc.ui.lanze_rep_pill,Lanze Rep {0}
+auction.lobby.lanze_rep,House Lanze Rep {0}
+auction.lobby.lanze_rep_disc,House Lanze Rep {0} (-{1}% Tickets)
 auc.ui.cash_pill,Cash {0}c
 auc.ui.cd_wait,Cooldown: {0}d
 auc.ui.cd_ready,Ready Tonight
@@ -5844,24 +5948,36 @@ auc.ui.theme_pick,Select Tonight's Theme (Venue Fee {0}c · Up to {1} Pedestals)
 auc.ui.patron_ready,"Lv.4 Patron Naming (+3 Faction Rep on sale, +20% cash for matching guests):"
 auc.ui.patron_lock,Reach Lv.4 (75 Rep) to unlock Pedestal 4 and Faction Patron Naming.
 auc.ui.slot_lv4_lock,(Lv.4 Lock)
-auc.ui.slot_empty,Empty. Place a lot into the 4-Pedestal Showcase in your shop.
+auc.ui.slot_empty,Empty. Drag into Showcase or click Quick Stage below.
+auc.ui.btn_pick_lot,+ Quick Stage
+auc.ui.btn_unstage,Remove
+auc.ui.picker_title,Select Lot for [{0}]
+auc.ui.picker_empty,No eligible lots in store (need self-owned ≥{0}c, consigned, or certified items).
+auc.ui.picker_cancel,Back
 auc.ui.lot_val,Base V0: {0}c
 auc.ui.btn_blind_on,Enable Blind Bag (+{0}c)
 auc.ui.btn_blind_off,Disable Blind Bag
 auc.ui.go_night_ready,"All set! After closing, visit [Private Salon] on the night map to open bidding (no next-day client penalty)."
 auc.ui.go_night_block,Not ready: {0} (Live auctions open exclusively at [Private Salon] on the night map)
-auc.ui.marco_probe_bar,Seated: {0}/{1} · Marco Probes Left: {2} Free / {3} Paid ({4}c)
-auc.ui.guest_probed,Cash: {0}c · Prefs: {1} / {2}\nRival: {3} · Vanity {4} · Eye {5}
-auc.ui.guest_hidden,Public Pref: {0} · Vanity {1} · Eye {2}\n(Cash & hidden pref unknown—probe with Marco or raise Trust to 3)
+auc.ui.marco_probe_bar,Seated: {0}/{1} · Marco Probes: {2} Free / {3} Paid ({4}c)
+auc.ui.guest_legend,Vanity = easily hyped/provoked · Eye = spots forgeries
+auc.ui.guest_stats,Vanity {0}   Eye {1}
+auc.ui.guest_probed,Cash {0}c · Prefs {1} / {2} · Rival {3}
+auc.ui.guest_hidden,Public: {0} · Cash & hidden pref unprobed
+auc.shop.lv2_badge,Lv.2 Lock
+auc.codex.match_ok,Ready!
+auc.codex.match_part,Stock {0}/{1}
+auc.summary.net_hero,Net Profit {0}c
+auc.summary.rep_pill,Salon Rep {0} ({1}/100)
 auc.ui.btn_seat,Seat Guest
 auc.ui.btn_unseat,Seated ✓
 auc.ui.btn_probe_free,Free Probe
 auc.ui.btn_probe_paid,Probe {0}c
 auc.marco.title,Floor Assistant · Marco
 auc.marco.greeting,"""Boss, we line up the lots, guests, and boxes by day—tonight at the Private Salon, just give me the nod and I'll light up the floor!"""
-auc.shop.box_desc,"Used for White Framing (+12%, no condition drop, +1 Rep). Free for consigned items."
-auc.shop.case_desc,Used to bundle 2-3 self-owned pieces into a Set Lot (up to +35% bonus).
-auc.shop.forge_desc,"Low-tier contraband. Shady Forging adds +20% (+28% vs vain buyers), with bust risk."
+auc.shop.box_desc,"Used for instant White Framing (up to 2 per click): +10% bonus (free for consigned/certified)."
+auc.shop.case_desc,Used to bundle 2-3 self-owned pieces into a Set Lot (up to +24% bonus).
+auc.shop.forge_desc,"Low-tier contraband. Shady Forging adds +22% (+32% vs vain buyers); playable in White/Old Money/Black halls (-40% bust risk in Black Hall)."
 auc.shop.forge_locked,Unlocks at Lv.2 (permanently banned by White-Glove House).
 auc.shop.btn_buy,Buy ({0}c)
 auc.shop.bought,Bought [{0}] from Marco (-{1}c).
@@ -5875,8 +5991,8 @@ auc.ui.vip_title,VIP Collectors (Trust Lv.3)
 auc.ui.vip_none,None yet (sell authentic lots to build Trust to 3)
 auc.ui.vip_list,Current VIPs: {0}
 auc.ui.vip_wanted_none,Active VIP Wanted: None
-auc.ui.vip_wanted_active,"VIP Wanted: {0} seeks [{1}] (+12% bonus, +2 Rep on sale)!"
-auc.ui.codex_intro,8 Universal Set Lots (smooth barrel rule rewards balanced component values):
+auc.ui.vip_wanted_active,"VIP Wanted: {0} seeks [{1}] (+10% bonus, +2 Rep on sale)!"
+auc.ui.codex_intro,"8 Signature Set Lots (closer component values earn the full set bonus):"
 auc.loc.title,Private Auction Salon
 auc.loc.desc,Walnut paneling and emerald drapes lit warm.\nRank: Lv.{0} (Rep {1}/100) · Exempt from next-day client penalty.
 auc.loc.ready,Tonight: {0} (Venue Fee {1}c) · Collectors are taking their seats.
@@ -5888,9 +6004,17 @@ auc.live.susp,Suspicion {0}/100
 auc.live.energy,Energy {0}/{1}
 auc.live.patience,Patience {0}/{1}
 auc.live.btn_done,Leave Salon
+auc.live.btn_pause,Lobby
 auc.live.btn_abort,End Early
 auc.live.lot_tag,Lot #{0} · {1}
 auc.live.lot_meta,Base V0: {0}c · Pre-Cap {1}% · Live Cap {2}% (Hard Cap {3}%)
+auc.live.lot_meta_clean,Base Value: {0}c · Demand: {1} ({2} interested{3})
+auc.live.demand_hot,Frenzy
+auc.live.demand_warm,Hot
+auc.live.demand_mild,Lukewarm
+auc.live.demand_cold,Quiet
+auc.live.demand_rival, · Rivals Seated
+auc.live.guest_likes, [Keen]
 auc.live.cur_bid,Current Bid: {0}c
 auc.live.holder_guest,Leading: {0}
 auc.live.holder_marco,Leading: Marco (Shill—Hammer now = Unsold!)
@@ -5898,16 +6022,39 @@ auc.live.holder_none,No bids yet
 auc.live.seats_title,Seated Collectors
 auc.live.cash_known,Cash Left: {0}c
 auc.live.cash_unknown,Cash Left: ???
-auc.live.act_hype,Hype (1E · Heat +15)
-auc.live.act_shill,Shill ({0} · Cap +15%)
-auc.live.act_provoke,Provoke (1E · Rival +{0}%)
-auc.live.act_hammer,Hammer! (0E · Sell Now)
+auc.live.act_call,Call Bid (0E · -1 Pat)
+auc.live.act_hype,Hype (1E · No Pat)
+auc.live.act_shill,Shill ({0} · +15%)
+auc.live.act_provoke,Provoke (1E · +{0}%)
+auc.live.act_hammer,Hammer! (0E)
 auc.live.act_unsold,Pass Unsold (0E)
 auc.live.free,Free
 auc.live.sealed_reserve,Sealed Reserve: {0}% ({1}c)
 auc.live.btn_sealed_go,Unseal Bids Now
+auc.abort.title,End Auction Early?
+auc.abort.desc,"Ending early forfeits the venue fee and returns remaining lots to store. (Use Lobby to pause without forfeiting.)"
+auc.abort.opt_stay,Keep Going
+auc.abort.opt_leave,End & Forfeit
 auc.bark.bid,"""{0}c!"""
 auc.bark.provoked,"""Don't test me—{0}c!"""
+auc.bark.c.vanderlin,"""Vanderlin claims it: {0}c."""
+auc.bark.prov.vanderlin,"""Helios dares compete? {0}c!"""
+auc.bark.c.helios,"""Efficient. {0}c."""
+auc.bark.prov.helios,"""Step aside, relic—{0}c!"""
+auc.bark.c.socialite,"""Simply divine—{0}c!"""
+auc.bark.prov.socialite,"""It MUST be mine—{0}c!"""
+auc.bark.c.noble,"""Properly valued at {0}c."""
+auc.bark.prov.noble,"""Mind your manners—{0}c!"""
+auc.bark.c.arms,"""Fair iron. {0}c."""
+auc.bark.prov.arms,"""Cut the talk—{0}c!"""
+auc.bark.c.rebel,"""We need this. {0}c."""
+auc.bark.prov.rebel,"""Not on your life—{0}c!"""
+auc.bark.c.clinic,"""Clean spec. {0}c."""
+auc.bark.prov.clinic,"""Money is no object—{0}c!"""
+auc.bark.c.nouveau,"""Pocket change! {0}c!"""
+auc.bark.prov.nouveau,"""Wanna flex cash? {0}c!"""
+auc.bark.c.appraiser,"""Authentic piece. {0}c."""
+auc.bark.prov.appraiser,"""Top fair bid—{0}c!"""
 auc.ev.inspector.title,Alert: Undercover Inspector!
 auc.ev.inspector.desc,Marco whispers: an undercover Security agent slipped into the back row eyeing tonight's contraband.
 auc.ev.tipoff.title,Lanze Sabotage: Tip-Off Raid!
@@ -5919,7 +6066,7 @@ auc.ev.assassin.desc,House Lanze hired a hawk-eyed appraiser (1.5x forge bust ra
 auc.ev.opt_pay,Pay {0}c Security Escort
 auc.ev.opt_pull,Pull Priciest Contraband
 auc.ev.opt_push,Push Through (+200 Crime)
-auc.ev.mole_opt_verify,Verify Funds & Eject Mole (+3 Rep)
+auc.ev.mole_opt_verify,Pay 120c Check & Eject Mole (+3 Rep)
 auc.ev.mole_opt_ignore,Ignore (-10 Heat)
 auc.ev.assassin_opt_ok,Bring It On—Start Bidding!
 auc.ev.inspector_paid,Security smoothly escorted the agent out for {0}c.
@@ -5943,6 +6090,12 @@ auc.summary.totals,Gross: {0}c · Venue: -{1}c · Lanze Cut: -{2}c\nNet Profit: 
 auc.summary.btn_close,Collect & Close
 auc.log.open,[{0}] opened with {1} lots (fee {2}c).
 auc.log.lot_start,Lot #{0} [{1}] up (V0 {2}c · Pre-cap {3}%).
+auc.log.lot_start_clean,Lot #{0} [{1}] takes the block (est. {2}c)—paddles are rising!
+auc.log.lot_start_tenth,Lot #{0} [{1}] takes the block (est. {2}c, opening {3}c)—paddles are rising!
+auc.log.call_ok,Call bid: {0} raises the paddle to {1}c!
+auc.log.call_rival,Rivals lock horns! {0} slams the bid up to {1}c!
+auc.log.call_silent,Call bid: the room goes quiet—bids may be near their ceiling.
+auc.log.at_cap,Bidding is already at the live ceiling—shilling won't push it further!
 auc.log.forged_bust,"Busted! [{0}] forgery exposed ({1}% roll)—pulled, -6 Rep!"
 auc.log.blind_bag,Blind Bag [{0}] sparked curiosity: {1}% -> {2}c!
 auc.log.hype_ok,Hype pushed Heat to {0}—crowd jumped to {1}c!
@@ -6046,7 +6199,12 @@ auc.lance.peace_ok,Here's to a record hammer.
 auc.estate.opt_decline,"Pass on this batch, maybe next time."
 auc.gray.opt_decline,"Too hot for me. Hard pass."
 item_ul_seeded_nutrifruit_name,Giant Seeded Nutrifruit
-item_ul_seeded_nutrifruit_flavor,"A giant seeded nutrifruit entrusted to you by Helena. Cannot be sold or discarded."
+item_ul_seeded_nutrifruit_flavor,"A rare heirloom giant seeded nutrifruit gifted by Helena — thick, sweet flesh that can be eaten or sold at a good price."
+item_ul_blue_card_name,Founding Committee Level-1 Pass (Blue)
+item_ul_blue_card_desc,Name: Bruce B. Lanze\nDept: Founding Committee · Structures\nClearance: Level 1 (Station-Wide)\nSerial: 0007\nValid: Permanent
+item_ul_blue_card_flavor,A blue hardcard worn smooth at the edges.\nStamped with "Station Founding Committee" across the front.
+auction.blue_card.lot_desc,"A worn blue hardcard stamped 'Station Founding Committee' (Serial 0007) — likely the personal collateral Bruce pawned with House Lanze."
+auction.badge.rare_legal,Rare · Legal
 act2.name.helena,Helena
 act3.name.mira,Mira
 act2.helena24.1,"Hello, boss. Do you have any daily supplies and food?"
@@ -6188,3 +6346,331 @@ act3.mira34.b3,"Sorry for bothering you so long, boss... damn it, still no?"
 act3.mira34.b4,(sobbing)
 act3.mira34.b5,"Still... I truly hope you never become an accomplice."
 act3.mira34.b6,"Goodbye, boss."
+act3.arthur35.1,"How's business, boss?"
+act3.arthur35.2,"Without me buying smokes and booze, is your stock piling up?"
+act3.arthur35.p1,Are you alright?
+act3.arthur35.3,"Don't even ask. Left arm's broken too."
+act3.arthur35.4,"Those Navy bastards clubbed me cold right at the alley mouth."
+act3.arthur35.5,"Soon as I woke up, they beat me unconscious all over again."
+act3.arthur35.6,"Untie me and make it one-on-one—those sons of bitches wouldn't stand a chance."
+act3.arthur35.p2,Glad you're alive.
+act3.arthur35.7,"At least I confirmed it—the Navy didn't take over that warehouse."
+act3.arthur35.8,It's House Lanze.
+act3.arthur35.9,"Heard them talking—damn Navy's own gear is sitting in that warehouse too."
+act3.arthur35.10,"I knew the place was huge, just didn't think it was that huge."
+act3.arthur35.11,"Well, I have to lay low now. Got suspended."
+act3.arthur35.12,"Damn it, if I'd made District Chief two years ago..."
+act3.arthur35.13,Nobody would've dared beat me like that!
+act3.arthur35.14,Now both Police HQ and the Navy are pressuring House Lanze together.
+act3.arthur35.15,"Maybe we'll get our gear back soon. Once I'm reinstated, I'm back for that booze!"
+act3.katya35.1,"Hey, nice day out."
+act3.katya35.2,"Need some medical supplies—medicine's what we're shortest on right now."
+act3.katya35.3,We've got a big op tonight.
+act3.katya35.4,We're hitting the Upper Levels prison.
+act3.katya35.5,Pastel won a lawsuit against someone who got in the way of their business.
+act3.katya35.6,"That person matters so much to us, they could shake the whole station."
+act3.katya35.7,"If we don't go tonight, they'll rot in there for life."
+act3.katya35.8,Those ceramic armor plates from before were for tonight's raid.
+act3.katya35.9,Time to go head-to-head with Navy service rifles again.
+act3.katya35.bought.1,"Anyway, thanks for everything earlier."
+act3.katya35.bought.2,"If I make it back, we'll try some of that fancy Upper Levels liquor together."
+act3.katya35.bought.3,Read the paper tomorrow.
+act3.katya35.bought.4,Bye.
+act3.news36.title,Upper Levels Daily
+act3.news36.notify,Today's Upper Levels Daily is on the counter
+act3.news36.ok.body,"""Last night, masked armed assailants raided the Upper Levels prison at midnight, causing heavy guard casualties.""\n""Prison officials report one inmate missing.""\n""The Republic Navy has launched an investigation; the warden has been suspended.""\n""Perimeter Navy units suffered severe losses. Survivors report the attackers' armor could not be penetrated."""
+act3.news36.fail.body,"""Last night, a Revolutionary armed squad raided the Upper Levels prison and was wiped out by perimeter Navy forces.""\n""Seven dead, including one wanted female fugitive.""\n""Prison officials confirm no escapes; all inmates accounted for.""\n""The Republic has commended the defending guards."""
+act3.mira36.ok.1,"Boss! Did you read the paper?"
+act3.mira36.ok.2,Every word in it is true!
+act3.mira36.ok.3,Katya sent me over.
+act3.mira36.ok.4,"She took a bullet to the arm, though."
+act3.mira36.ok.5,So she couldn't come with me.
+act3.mira36.ok.6,Everyone said those plates were incredible.
+act3.mira36.ok.7,"Bullets hit them and just bounced right off with a 'ping'."
+act3.mira36.ok.8,"Boss, I'd like to buy something to eat."
+act3.mira36.ok.9,I have money.
+act3.mira36.ok.10,Uncle Lafleur gave it to me.
+act3.mira36.ok.bought,"Heading back now, boss. See you!"
+act3.mira36.fail.1,Boss.
+act3.mira36.fail.2,Did you read the paper?
+act3.mira36.fail.p1,...
+act3.mira36.fail.3,Katya...
+act3.mira36.fail.4,She was right in front.
+act3.mira36.fail.5,"Uncle Lafleur told me to stay back, so I followed them quietly."
+act3.mira36.fail.6,I watched the bullets hit her with my own eyes.
+act3.mira36.fail.7,"They wore the best vests they had, but without those plates..."
+act3.mira36.fail.8,Nothing stopped the rounds.
+act3.mira36.fail.9,I... couldn't pull her out.
+act3.mira36.fail.10,"If only I... (sobbing) Bye?"
+act3.mira36.fail.p2,Bye.
+act3.mira36.fail.11,Bye.
+act3.bruce38.1,"Hey there, boss. How's business lately?"
+act3.bruce38.2,Have you been to House Lanze's underground auction yet?
+act3.bruce38.3,Any luck spotting that item of mine?
+act3.bruce38.p1,"Not yet. Got any more clues?"
+act3.bruce38.4,"It's a blue ID card—very valuable. You'll know it the second you see it."
+act3.bruce38.5,"Check the sealed-bid hall over the next few nights. If you buy it back for me, I'll make it worth your while."
+act3.bruce38.6,"Ah, a few decades back, a million credits was just pocket change to me."
+act3.bruce38.7,"See you around, boss."
+act3.bruce38.notify,Bruce's blue pass card will appear in the Lanze Sealed-Bid Hall within the next 5 nights.
+act3.name.ray,Ray
+act3.name.arthur_chief,Chief Arthur
+act3.name.kevin,Kevin
+act3.ray37.1,"Ahem. Everyone who isn't involved, clear out."
+act3.ray37.2,(Bystanders hurry out of the way.)
+act3.ray37.3,"Sorry to bother you, boss."
+act3.ray37.4,I'm not here to shop.
+act3.ray37.5,"I'm Ray, debt collector for House Lanze."
+act3.ray37.6,"Oscar Vanderlin III owes us twenty thousand."
+act3.ray37.7,It was overdue dozens of days ago.
+act3.ray37.8,The Vanderlins say they haven't seen him lately.
+act3.ray37.9,"But we remember he named you as his guarantor."
+act3.ray37.p1,When did I ever guarantee his debt?
+act3.ray37.10,"The IOU literally says 'Old Pal'."
+act3.ray37.11,"According to our black-market P.I., Oscar only shouts 'Old Pal' when he's shopping at your counter."
+act3.ray37.12,I'm not looking to make your life hard.
+act3.ray37.13,"Pay it off today, and House Lanze won't come knocking again."
+act3.ray37.14,"After all, that stray Vanderlin mutt's the one who deserves the knife—doesn't have to be you."
+act3.ray37.c_pay,"Pay Oscar's debt. (Pay 20,000c)"
+act3.ray37.c_refuse,Refuse to pay.
+act3.ray37.a1,Fine.
+act3.ray37.a2,Better not let him step through your door again.
+act3.ray37.a3,That guy's hopeless without a gamble.
+act3.ray37.b1,Damn profiteer!
+act3.ray37.b2,I guarantee this is the biggest mistake you've ever made!
+act3.ray37.b3,"Suit yourself. You've officially crossed House Lanze."
+act3.oscar37.1,"Hey, hey, hey."
+act3.oscar37.2,"Not like old times anymore, huh?"
+act3.oscar37.3,"Take a look around, pal."
+act3.oscar37.p1,(Several men in black stand scattered outside the shop—Oscar's bodyguards by the look of it.)
+act3.oscar37.4,Feel like I've got a tailwind behind me just walking down the street now.
+act3.oscar37.5,"Old pal, about that debt—my family didn't spot me a single credit. I figure it was actually..."
+act3.oscar37.6,A test.
+act3.oscar37.7,I came by to tell you.
+act3.oscar37.8,I'm entering the family heir selection this time.
+act3.oscar37.9,"I've got a few older brothers—cousins and full brothers both."
+act3.oscar37.10,"They're a good bit older than me and probably got into the family business ages ago."
+act3.oscar37.11,Still—Grandpa likes me best.
+act3.oscar37.p2,Because you're the youngest grandson?
+act3.oscar37.12,And the best-behaved one!
+act3.oscar37.13,"Haha. Not long ago, Grandpa told me something."
+act3.oscar37.14,"Word is there's a joint Navy-Military pass floating around the market right now."
+act3.oscar37.15,Station passes are usually single-person only.
+act3.oscar37.16,"This one lets you bring anyone to any station—even off-station."
+act3.oscar37.17,"Navy or police, nobody can stop you."
+act3.oscar37.18,Though I guess an Admiral still could?
+act3.oscar37.19,"Who knows? That's Grandpa's generation of connections."
+act3.oscar37.20,If I can get my hands on that thing...
+act3.oscar37.21,"Old pal, you catch my drift?"
+act3.oscar37.22,"Old pal, if I end up sitting in that chair—"
+act3.oscar37.23,"Haha, keep an eye out for me. Gotta run!"
+act3.arthur38.1,"Didn't expect this, boss."
+act3.arthur38.2,Meeting again so soon.
+act3.arthur38.3,"Take a look—anything different about me today?"
+act3.arthur38.p1,Looking sharp?
+act3.arthur38.4,"Nice gorilla arm, huh? Hot commodity over at the Syndicate."
+act3.arthur38.5,Still miss my original arm a bit though.
+act3.arthur38.6,"Damn, the pressure from a few days back really worked."
+act3.arthur38.7,"House Lanze caved in the end just to buy themselves some cover."
+act3.arthur38.p2,So you got reinstated too?
+act3.arthur38.8,"Wrong, wrong, wrong—can't you tell from the uniform?"
+act3.arthur38.9,I finally got my damn promotion.
+act3.arthur38.10,"I'm a District Chief now—Chief of Upper Levels District One."
+act3.arthur38.11,"You might not know this, but in the Crossfire Zone we lose over a dozen officers every single day."
+act3.arthur38.12,"Everyone who joined in my batch is either a Chief now or dead in the dirt."
+act3.arthur38.p3,How's Dex doing?
+act3.arthur38.13,"Haven't seen his body yet, so he's probably still out there digging fortifications somewhere."
+act3.arthur38.14,"If he comes back, forget police brass—the Syndicate and the Vanderlins would both gut him."
+act3.arthur38.15,"Watch yourself over the next few days. Word is the Revolutionaries are gearing up for a pitched battle."
+act3.arthur38.16,Saw the paper about the prison break last time?
+act3.arthur38.17,"They're brutal, though I completely get it."
+act3.arthur38.18,Maybe there'll still be a way to talk peace.
+act3.kevin39.1,My private arms dealer just got whacked.
+act3.kevin39.2,Heard your shop carries stuff other places don't.
+act3.kevin39.3,If you've got any heavy-firepower weapons—
+act3.kevin39.4,I'll pay +200% markup for them.
+act3.kevin39.markup,Heavy Firepower Markup
+act3.seraphina39.1,Seraphina.
+act3.seraphina39.2,I'm here to give you a task.
+act3.seraphina39.3,"Here is some Samurai extract. Tomorrow I'll send a water merchant over with high-grade water."
+act3.seraphina39.4,The Syndicate needs you to sell water laced with Samurai extract to the Revolutionary scum sneaking in to buy supplies.
+act3.seraphina39.5,"Young one, I don't expect you to understand these matters."
+act3.seraphina39.6,"I'll be back in three days. If you perform well, I'll let you in on something..."
+act3.seraphina39.7,Something you'll definitely find interesting.
+act3.water.lace_confirm,Mix Samurai perfume into this bottle of water?
+act3.water.laced_done,Mixed Samurai perfume into the water.
+act3.water.laced_tag,Laced with Samurai Extract
+act3.wc.merchant.name,Upper Water Merchant
+act3.wc.pol.name,Police Quartermaster
+act3.wc.rep.name,Republic Soldier
+act3.wc.rev.name,Revolutionary Soldier
+act3.wc.buy_prompt,Here to buy water.
+mach_scent_mode_rectify,Rectify & Dehydrate (+{0}P · +18% Purity)
+mach_scent_mode_quick_rectify,Rectify Quick ({0}P · +18% Purity)
+mach_scent_status_rectify, · Rectify (+{0}P)
+perfume.rank.t1,Tier 1 · Apprentice Perfumer
+perfume.rank.t2,Tier 2 · Artisan Perfumer
+perfume.rank.t3,Tier 3 · Haute Perfumer
+perfume.rank.t4,Tier 4 · Master Perfumer
+perfume.rank.unlock_t2,"4 Tier 2 signature recipes revealed, Adele begins stocking limited Rare Catalysts"
+perfume.rank.unlock_t3,"5 Tier 3 & dark recipes revealed, Brand Lv.2, Haute Blender & full Blind-Bid Salon unlocked"
+perfume.rank.unlock_t4,"All 17 signature recipes revealed, Brand Lv.3 elite buyers & value bonus unlocked"
+perfume.rank.next_t1,Next Tier (Fame 15): 4 Tier 2 recipes · Adele stocks Rare Catalysts
+perfume.rank.next_t2,Next Tier (Fame 35): 5 Tier 3/Dark recipes · Haute Blender & full Blind Bids
+perfume.rank.next_t3,Next Tier (Fame 80): Final 4 Master recipes · Brand Lv.3
+perfume.rank.next_max,All 17 signature recipes revealed · Maximum brand fame bonus active
+perfume.rank.up_notify,Perfumer Rank Up [{0}]: {1}!
+perfume.ui.rank_bar,Fame {0} / {1}
+perfume.ui.rank_max,Fame {0} / 100 · MAX
+perfume.ui.recipe_first_craft,Signature: {0} (First Craft +2 Fame)
+perfume.ui.codex_crafted_tag,Recorded
+perfume.ui.codex_revealed_tag,Revealed · +2 Fame
+perfume.ui.codex_need_fame,Fame {0}
+perfume.ui.btn_load_recipe,Load into Table
+perfume.ui.codex_missing,Missing ({1}ml/slot): {0}
+navy.reyes.act2_order_issued,"Reyes left a requisition order: {0} (due in 7 days)"
+lanze.broker.name,House Lanze Broker
+lanze.broker.intro.1,"Boss. I run field consignments for House Lanze Underground Auction."
+lanze.broker.intro.2,"Got high-ticket pieces, custom perfumes, or rare stock walk-ins can't afford? Hand them to me each week for the auction floor."
+lanze.broker.intro.3,"If it sells, we take 10% and bring your cash next week. If it doesn't, I return the exact item—no fee."
+lanze.broker.greet.1,"I'm back for the weekly pickup. Anything for House Lanze's floor?"
+lanze.broker.greet.2,"House Lanze opens bidding soon. Any high-value stock to consign this week?"
+lanze.broker.bye,"Alright. Same time next week."
+lanze.broker.menu,"Consign single items worth at least {0}c ({1}% commission, up to {2} per week)."
+lanze.broker.menu_open,"Consignment slots open: {0}/{1} (items ≥ {2}c, {3}% commission if sold, returned intact if unsold):"
+lanze.broker.menu_full,"All {0} consignment slots are filled for this week. Let's settle next visit."
+lanze.broker.settle_empty,"Last week's ledger is all squared away."
+lanze.broker.sold_part,{0} (net {1}c)
+lanze.broker.settle_sold,"Hammer fell on last week's lots: {0}. After our cut, that's {1}c—count it."
+lanze.broker.settle_unsold,"No bidders on these last week—returned intact to your store: {0}."
+lanze.broker.settle_unsold_full,"These went unsold, and your store is packed. Free up space and I'll drop them off tomorrow morning: {0}."
+lanze.broker.return_delivered,"Unsold House Lanze consignment returned to store: {0}"
+lanze.broker.c_consign,Consign: {0} (est. {1}c)
+lanze.broker.c_refresh,Refresh store stock
+lanze.broker.c_none,"Nothing high-value to consign right now—next week."
+lanze.broker.c_done,"That's all for today."
+lanze.broker.c_next_page,Show next item ({0}/{1})
+lanze.broker.taken,"Logged '{0}' (est. {1}c) onto House Lanze's sheet. Cash or item back next week."
+lanze.broker.take_failed,"Can't take that item right now—pick another."
+item_ul_essence_cabinet_name,Essence Vault Cabinet
+item_ul_essence_cabinet_desc,"Perfumer's 6x4 climate-controlled vault for essences, cylinders, empty perfume bottles, and Rare Catalysts. Pair with the Blending Table's Auto-Merge button to consolidate same-note bottles cleanly."
+item_ul_essence_cabinet_flavor,"A walnut-and-brass apothecary cabinet with neat glass dividers lined up by scent temperature."
+item_ul_cat_golden_stamen_name,Gilded Mutant Stamen
+item_ul_cat_golden_stamen_desc,"A rare catalyst mutated during Terrarium harvests. Slot into the 4th Blending slot to forge a ★ Collector Edition (×1.35 value, +10% purity) with a Legendary Affix."
+item_ul_cat_golden_stamen_flavor,"Golden filaments mutated under grow lamps, trailing warm pollen at the slightest tilt."
+item_ul_cat_ambergris_name,Deep-Space Ambergris
+item_ul_cat_ambergris_desc,"A prized Upper Levels fixative catalyst. Slot into the 4th Blending slot for a ★ Collector Edition (×1.50 value, +6% purity, +3 sprays) with a Legendary Affix."
+item_ul_cat_ambergris_flavor,"Waxy silver-gold resin traded by the gram in Vanderlin parlors."
+item_ul_cat_starlight_oud_name,Starlight Oud Resin
+item_ul_cat_starlight_oud_desc,"Rare crystalline resin from Tier 3 harvests or Adele's elite stock. Slot into the 4th slot for a ★ Collector Edition (×1.45 value, +12% purity, forced Perfect Harmony) with a Legendary Affix."
+item_ul_cat_starlight_oud_flavor,"Violet-gold tears of ancient heartwood that anchor even the wildest blend."
+item_ul_cat_void_nectar_name,Forbidden Orchid Nectar
+item_ul_cat_void_nectar_desc,"Contraband rare catalyst. Slot into the 4th slot to forge a ★ Collector Dark Perfume (×1.65 value, +10% purity, forced Perfect Harmony) favoring illicit Legendary Affixes."
+item_ul_cat_void_nectar_flavor,"Crimson-glowing nectar whose first breath sends the pulse racing."
+item_ul_cat_cryo_dew_name,Aurora Cryo-Dew
+item_ul_cat_cryo_dew_desc,"Rare catalyst (terrarium mutation / Adele limited stock). Slot into the 4th slot for a ★ Collector Edition (×1.30 value, +16% purity, +1 spray) and a Legendary Affix."
+item_ul_cat_cryo_dew_flavor,"Sub-zero ultrapure frost condensed from orbital towers, locking in the most volatile top notes."
+item_ul_cat_solar_saffron_name,Helios Corona Saffron
+item_ul_cat_solar_saffron_desc,"Rare catalyst (high-tier terrarium / Adele Tier 2+). Slot into the 4th slot for a ★ Collector Edition (×1.42 value, +8% purity, +2 sprays), favoring Social Crest affixes."
+item_ul_cat_solar_saffron_flavor,"Incandescent saffron stigmas forced under Helios artificial corona lamps—prized at Upper Levels galas."
+item_ul_cat_royal_wax_name,Vanderlin Royal Beeswax
+item_ul_cat_royal_wax_desc,"Rare catalyst (high-tier terrarium / Adele Tier 2+). Slot into the 4th slot for a ★ Collector Edition (×1.38 value, +6% purity, +5 sprays), favoring Lingering Aura affixes."
+item_ul_cat_royal_wax_flavor,"Century-aged royal capping wax from Vanderlin estates with unmatched fixative power."
+item_ul_cat_meteor_musk_name,Meteorite Ice-Musk Crystal
+item_ul_cat_meteor_musk_desc,"Rare catalyst (Adele Tier 2+ / Blind-Bid gift). Slot into the 4th slot for a ★ Collector Edition (×1.40 value, +8% purity, +2 sprays, forced Perfect Harmony)."
+item_ul_cat_meteor_musk_flavor,"Cold mineral-musk shards crystallized inside outer-ring iron meteorites, bridging clashing notes effortlessly."
+item_ul_cat_crimson_resin_name,Crimson Dragonblood Resin
+item_ul_cat_crimson_resin_desc,"Contraband rare catalyst (forbidden crops / Kristin stock). Slot into the 4th slot for a ★ Collector Dark Perfume (×1.58 value, +12% purity, +2 sprays), favoring Velvet Trance."
+item_ul_cat_crimson_resin_flavor,"Dark ruby sap bled from mutated blood-trees—metallic, warm, and obsessively chased on the black market."
+item_ul_cat_phantom_salt_name,Mirage Neuro-Salt
+item_ul_cat_phantom_salt_desc,"Contraband rare catalyst (forbidden crops / Kristin stock). Slot into the 4th slot for a ★ Collector Dark Perfume (×1.70 value, +8% purity, +2 sprays, forced Perfect Harmony)."
+item_ul_cat_phantom_salt_flavor,"Pale violet crystals co-distilled from dream-dust and deep-space brine, turning a single scent into a vivid mirage."
+perfume.tip.catalyst,"Rare Catalyst (4th Slot): ×{0} value, upgrades to Collector Edition & rolls a Legendary Affix"
+perfume.tip.trend_match,★ Matches Weekly Upper Levels Scent Trend: ×1.35 Value
+perfume.cabinet.granted,"An Essence Vault Cabinet (6x4 storage for essences, cylinders & catalysts) was delivered to your store."
+mach_log_terr_mutation,Terrarium rare mutation! Bonus Rare Catalyst harvested: {0}!
+perfume.trend.vanderlin_gala,Vanderlin Gala · Warm Opulence
+perfume.trend.cold_minimal,Spire Minimalist · Metallic Chill
+perfume.trend.old_library,Old-Money Study · Smoked Spice
+perfume.trend.morning_terrace,Morning Terrace · Crisp Citrus
+perfume.trend.night_lounge,Midnight Lounge · Roast & Smoke
+perfume.trend.underground_fever,Underground Craze · Illicit Clinical
+perfume.trend.banner,"Weekly Scent Trend [{0}]: Hot Notes '{1}' (×1.35 Value · +1 Bonus Fame on Blend)"
+perfume.trend.notify,"New Weekly Scent Trend [{0}]: Hot Notes '{1}' (×1.35 Value)!"
+perfume.collector.prefix,★ Collector · {0}
+perfume.collector.tag,◆ Infused Rare Catalyst: {0}
+perfume.affix.line,✦ Legendary Affix [{0}]: {1}
+perfume.affix.salon_craze.name,Salon Craze
+perfume.affix.salon_craze.desc,"+25% Blind-Bid offers; fiercely sought by Upper Levels collectors"
+perfume.affix.lingering_aura.name,Lingering Aura
+perfume.affix.lingering_aura.desc,"+4 extra client wear duration and persists across 1 overnight sleep"
+perfume.affix.social_crest.name,Social Crest
+perfume.affix.social_crest.desc,"+3 bonus Fame and +3 Upper Levels reputation on Blind-Bid sale"
+perfume.affix.gilded_essence.name,Gilded Essence
+perfume.affix.gilded_essence.desc,"Permanent +30% base bottle valuation—pure liquid gold"
+perfume.affix.velvet_trance.name,Velvet Trance
+perfume.affix.velvet_trance.desc,"+20% extra payout from Underground Blind-Bid buyers"
+perfume.ui.tab_bid,Blind Bids ({0}/{1})
+perfume.ui.catalyst_stock_title,Owned Rare Catalysts
+perfume.ui.btn_auto_merge,Auto-Merge
+perfume.ui.merge_done,"Consolidated {0} essence merges across {1} notes with exact solute conservation."
+perfume.ui.merge_none,"No loose same-note essences to merge (pinned items and machine contents are untouched)."
+perfume.ui.catalyst_empty,"No Rare Catalysts in store.\nHarvest Terrarium crops for mutation drops, or check Adele/Kristin's limited stock from Tier 2."
+perfume.ui.cat_row,{0} · ×{1} · +{2}% Purity{3}
+perfume.ui.slot_catalyst_role,Rare Catalyst (Optional 4th Slot)
+perfume.ui.slot_remove,Clear
+perfume.ui.cat_slot_val,{0} (×{1} Value · +{2}% Purity · Rolls Legendary Affix)
+perfume.ui.slot_catalyst_empty,Empty (leave blank for standard blending)
+perfume.ui.trend_hit,★ Weekly Trend Match · ×1.35 Value
+perfume.ui.catalyst_hit,"★ Collector Edition · '{0}' (Rolls Legendary Affix)"
+perfume.ui.bottled_collector,"Collector Perfume Crafted: {0}! Rolled Legendary Affix [{1}]!"
+perfume.bid.opt_a,Bid A · Aristocrat Collector (Safe High Cash)
+perfume.bid.opt_b,Bid B · Salon Socialite (Cash + Rep + Rare Gift)
+perfume.bid.opt_c,Bid C · Underground Zealot (Massive Cash · Police Risk)
+perfume.bid.err_limit,"All {0} weekly Blind-Bid auctions used. Resets next Monday."
+perfume.bid.err_bottle,"That bottle is no longer eligible—pick an unopened perfume."
+perfume.bid.done,"Blind Bid Accepted! '{0}' sold for {1}c cash."
+perfume.bid.done_gift,"Blind Bid Accepted! '{0}' sold for {1}c plus a rare gift: {2}!"
+perfume.bid.done_risk,"Underground Bid Accepted! '{0}' fetched {1}c (attracted police scrutiny)."
+perfume.bid.list_title,Eligible High-Tier Perfumes
+perfume.bid.list_desc,"Weekly Blind Bids left: {0}/{1} (accepts sealed Collector Editions, Extraits, or ≥500c sealed bottles from Tier 3)"
+perfume.bid.empty,"No eligible bottles in store.\nForge a Collector Edition with a Rare Catalyst, craft an Extrait, or reach Fame 35 with a sealed ≥{0}c bottle."
+perfume.bid.bottle_row,{0} · Est. {1}c{2}
+perfume.bid.offers_title,Upper Levels Sealed Blind Bids (Pick 1 of 3)
+perfume.bid.wait,"Select a perfume on the left to receive 3 competing sealed bids."
+perfume.bid.selected_info,Selected Lot: {0} (Ref. {1}c)
+perfume.bid.desc_a,"Safe Cash Buyout: Receive {0}c cash + {1} Fame with zero legal risk."
+perfume.bid.desc_b,"Prestige Package: Receive {0}c cash + {1} Upper Rep + {2} Fame, plus a bonus '{3}'!"
+perfume.bid.desc_c,"Underground Gamble: Receive {0}c massive cash, but logs ~{1} criminal value with Police."
+perfume.bid.btn_accept,Accept This Sealed Bid
+perfume.bid.btn_limit,Weekly Bid Quota Reached
+auc.lux.phone.name,Luxury Dealer · Moreau
+auc.lux.npc.name,Moreau (Luxury Dealer)
+auc.lux.phone.ask,"Moreau speaking. Fresh batch of Vanderlin Trust luxury goods and collectibles just cleared—which shipment do you want?"
+auc.lux.phone.opt_small,"Small Shipment (~{0}c list · {1}% wholesale or pick pieces)"
+auc.lux.phone.opt_big,"Grand Shipment (~{0}c list · {1}% wholesale · includes showcase headliners)"
+auc.lux.phone.confirm,"Done. I'll bring them to your counter tomorrow—pick individual pieces or take the whole batch."
+auc.lux.phone.confirm_big,"Noted. I'll pack a few showcase headliners too—see you tomorrow."
+auc.lux.phone.bye,Call anytime your shelves run thin.
+auc.lux.phone.pending,Your shipment is already packed—arriving at your counter tomorrow.
+auc.lux.phone.cool,"Vault is still restocking after your last order. Call back in {0} day(s)."
+auc.lux.visit.greet_small,"All Vanderlin Trust certified pieces. Pick what you need individually, or sweep the entire batch at {0}% of list."
+auc.lux.visit.greet_big,"Full shipment plus showcase headliners on the counter. Pick piece by piece, or take the whole batch at {0}% of list."
+auc.lux.visit.done,"Pleasure doing business. Call me when your stock runs low."
+mach_curation_btn_run,Curate Now (10P)
+mach_curation_done_white_batch,Curation Bench finished batch-framing {0} items!
+auc.loc.outing_refunded,"Left without starting an auction—tonight's outing was refunded."
+item_ul_sign_luxury_name,Luxury Goods Neon Sign
+item_ul_sign_luxury_desc,"Display in your showcase for a 45% daily chance to attract an Upper Levels Luxury Seller (2-4 legal luxury items, individual or 10% off wholesale)."
+item_ul_sign_luxury_flavor,"Champagne-gold diamond neon—tells the whole avenue you're buying fine luxury stock."
+item_ul_sign_rare_name,Rare Collectibles Neon Sign
+item_ul_sign_rare_desc,"Display in your showcase for a 35% daily chance to attract a Rare Collectibles Seller (1-3 high-value art pieces, rare perfumes, or modules, individual or 10% off wholesale)."
+item_ul_sign_rare_flavor,"Ice-blue starlight neon that draws collectors willing to part with prized pieces."
+sign.seller.luxury.name,Upper Luxury Seller
+sign.seller.luxury.greet,"Saw your luxury neon sign in the window—brought a few genuine Upper Levels pieces. Pick what you like or take the lot."
+sign.seller.rare.name,Rare Collectibles Seller
+sign.seller.rare.greet,"That rare-goods sign caught my eye. I've got a few scarce pieces to move—care to take a look?"
+sign.seller.done,"Smooth deal. I'll bring more next time."
+auc.shop.sign_lux_desc,"Display in showcase: 45% daily chance to attract an Upper Luxury Seller (2-4 luxury pieces, 10% off wholesale)."
+auc.shop.sign_rare_desc,"Display in showcase: 35% daily chance to attract a Rare Collectibles Seller (1-3 rare pieces/modules, 10% off wholesale)."
+auc.shop.owned_badge,Owned
