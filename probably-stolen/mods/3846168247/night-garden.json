@@ -1,0 +1,259 @@
+{
+  "locationName": "旧站温室",
+  "merchantChance": 0.35,
+  "collectorMerchantBonusPercent": 50,
+  "nativeTraderChance": 0.08,
+  "nativeFarmChance": 0.04,
+  "supplyUpgradeCosts": [350, 1100],
+  "inventorCollectorWeekdays": [3, 6],
+  "reservationPercent": 125,
+  "floristIntroductionCost": 200,
+  "floristShareCost": 1450,
+  "floristWeeklyGift": [
+    {"item":"frame_{kind}_rare","count":1},
+    {"item":"frame_{kind}_uncommon","count":2},
+    {"item":"album_stock","count":5}
+  ],
+  "contestCashByTenPoints": [10, 20, 35, 60, 110, 190, 320, 510, 800, 1250, 2000],
+  "contestReviewDays": 3,
+  "treeEpisodeWeekday": 6,
+  "filmEpisodeWeekday": 6,
+  "buybackPercent": 65,
+  "dayMerchantInterval": 1,
+  "dayMerchantFirstDay": 1,
+  "dayMerchantLowerPercent": 40,
+  "dayMerchantEstablishedDay": 8,
+  "dayMerchantOpeningLowerBonus": 10,
+  "dayMerchantOpeningUpperScale": 50,
+  "gatherLimit": 2,
+  "basketBonusPercent": 30,
+  "lensBonusPercent": 30,
+  "probeBonusPercent": 20,
+  "fieldToolTiers": [
+    { "id": "common",   "name": "普通", "weight": 55, "basketPercent": 30,  "lensPercent": 30,  "probePercent": 20, "lanternBonus": 1, "basketPrice": 48,  "lensPrice": 72,  "probePrice": 98,  "lanternPrice": 85 },
+    { "id": "uncommon", "name": "精良", "weight": 30, "basketPercent": 50,  "lensPercent": 50,  "probePercent": 35, "lanternBonus": 2, "basketPrice": 110, "lensPrice": 150, "probePrice": 210, "lanternPrice": 180 },
+    { "id": "rare",     "name": "稀有", "weight": 12, "basketPercent": 75,  "lensPercent": 75,  "probePercent": 55, "lanternBonus": 3, "basketPrice": 240, "lensPrice": 310, "probePrice": 420, "lanternPrice": 360 },
+    { "id": "epic",     "name": "典藏", "weight": 3,  "basketPercent": 100, "lensPercent": 100, "probePercent": 80, "lanternBonus": 4, "basketPrice": 480, "lensPrice": 620, "probePrice": 820, "lanternPrice": 720 }
+  ],
+  "dayMerchantUpperScale": 100,
+  "dayMerchantCooldownDays": 5,
+  "dayMerchants": [
+    {
+      "id":"yuchiu","district":"lower","portrait":"yuchiu","name":"下层育苗商 · 羽啾",
+      "greeting":"哔哔哔! 电波信号接收成功!",
+      "introSuffix":"我是育苗商羽啾，今天给店里带来{categories}!",
+      "guideDialogue":"货物全摆在来客柜台啦!\n移进交易区就能按柜台报价单件买或整单全收，今天卖完可不补货哦!!",
+      "repeatDialogue":"老样子还是今天这份货单!\n剩下的都在柜台那儿，单件买整单买都行，卖空不补货!",
+      "acceptDealDialogue":"信号收到! 成交啦，这些归你咯!\n剩下的照旧按今天货单出!",
+      "allDoneDialogue":"今天的小袋子全都售空啦!!\n小啾先回母星充个电Zzz，下次来再见!",
+      "sells":["seed"],"buys":[],"budget":0
+    },
+    {
+      "id":"yuji","district":"lower","portrait":"yuji","name":"下层虫市行商 · 雨纪",
+      "greeting":"*来见你咯",
+      "introSuffix":"我是雨纪，今天带来{categories}~",
+      "guideDialogue":"货物放来客柜台咯，移到交易区就能按柜台报价单件或整单买下\n每盒都是两只同种亲本，打开盒子取出双亲就能配对，今天卖完不再补货喔",
+      "repeatDialogue":"*还是这份当天货单\n在柜台挑剩下的虫盒吧~ 单件或整单都可以，卖掉就不补咯",
+      "acceptDealDialogue":"成交噜~ 虫盒归你，记得打开盒子取出两只亲本配对喔\n剩下的还是按今天货单供应www",
+      "allDoneDialogue":"今天的虫盒全都售空啦~\n下次再来找你，别太想我喔",
+      "sells":["insect"],"buys":[],"budget":0
+    },
+    {
+      "id":"aza","district":"lower","portrait":"pako","name":"下层工坊设备商 · 帕可",
+      "greeting":"你好呀，我是帕可！今天…终于把货搬过来啦。",
+      "introSuffix":"带来的是{categories}哦。",
+      "guideDialogue":"货物已经摆在来客柜台了捏。移到交易区后，按柜台报价单件买或整单收都可以哦。\n当天售出之后就不会再补货啦。",
+      "repeatDialogue":"还是今天这一份货单哦。\n在柜台看看剩下的吧，单件买或整单买都行捏 ^ ^",
+      "acceptDealDialogue":"谢谢照顾生意捏！成交，这些归你啦。\n剩下的还是按今天货单出哦。",
+      "allDoneDialogue":"今天的货物都卖完啦，小帕先回去…整理工坊和写作业咯！\n下次来访再见哦。",
+      "sells":["machine","workshop_module","collector_seed","rare_frame"],"buys":[],"budget":0
+    },
+    {
+      "id":"shaun","district":"lower","portrait":"shaun","name":"下层种苗收购商 · 勺",
+      "greeting":"咩啊——小勺来逛当铺啦！",
+      "introSuffix":"今天要收购的是{categories}捏 :3",
+      "guideDialogue":"把符合类别的宝贝放到交易区先！按柜台报价单件卖或整单卖都行叭~",
+      "repeatDialogue":"小勺还收{categories}捏！预算以柜台剩下的为准，别超了叭 :3",
+      "acceptDealDialogue":"好耶！成交——东西小勺都收下啦，货款按柜台报价结清咯~",
+      "allDoneDialogue":"咩啊——今天的收购预算全花光啦！（？）\n下次攒够预算再来找你叭，拜拜捏 :3",
+      "sells":[],"buys":["seed","plant","insect"],"budget":200
+    },
+    {
+      "id":"miting","district":"lower","portrait":"miting","name":"下层设备回收商 · 米汀",
+      "greeting":"你好 我是米汀",
+      "introSuffix":"今天收购{categories}",
+      "guideDialogue":"请把符合类别的设备放到交易区\n按柜台报价出售单件或整单\n设备需先停机 并清空电池 模组 原料 亲本与产物 附带手册可随设备交付",
+      "repeatDialogue":"我收购{categories}\n以柜台剩余预算为准 装帧台加成已计入报价\n设备请先停机清空",
+      "acceptDealDialogue":"成交\n设备及随附内容已确认收齐 货款按柜台报价结清",
+      "allDoneDialogue":"今天的收购预算用完了\n下次来访再见",
+      "sells":[],"buys":["machine"],"budget":600
+    },
+    {
+      "id":"xiaosonglu","district":"lower","portrait":"xiaosonglu","name":"下层制样装帧商 · 小松绿",
+      "greeting":"素。小松绿来了。没睡够困得麻麻的但还是睁眼出门了。",
+      "introSuffix":"今天带来{categories}。",
+      "guideDialogue":"东西都放来客柜台了。移到交易区按柜台报价买就行，单件整单都可以。当天售出就不补货了。先说好啊。",
+      "repeatDialogue":"还是今天那份货单。xsl没多带。柜台剩下的单件整单都能买。",
+      "acceptDealDialogue":"行。东西归你了。剩下的还是按今天这份货单出。",
+      "allDoneDialogue":"今天带的货全卖空了。大睡特睡去也。下次来访再见。勿念。",
+      "sells":["collection_supply"],"buys":[],"budget":0
+    },
+    {
+      "id":"aza_field","district":"lower","portrait":"aza","name":"下层采集工具商 · 阿萨",
+      "greeting":"朋友们！我是阿萨！！刚忙完就赶过来招呼大家啦啊哈哈哈哈！",
+      "introSuffix":"今天带来{categories}——外出温室记得随身携带，效率拉满！！",
+      "guideDialogue":"全套家伙什都摆在来客柜台啦！移到交易区按柜台报价买就行，单件挑还是整单打包都可以！！当天售出就不补货咯，手慢无！！",
+      "repeatDialogue":"朋友们还在看吗！还是今天这份货单！！柜台剩下的单件整单都能直接拿下！！",
+      "acceptDealDialogue":"搞定！！装备归你啦朋友们！剩下的继续按当天货单供货！！",
+      "allDoneDialogue":"今天带来的全卖光啦！！我先歇会儿去，下次进货再来找朋友们！！",
+      "sells":["field_tool"],"buys":[],"budget":0
+    },
+    {
+      "id":"nanami","district":"upper","portrait":"nanami","name":"上层珍种商 · 七海",
+      "greeting":"哇噻 我是七海！这次搞到超稀罕的宝贝捏",
+      "introSuffix":"今天带来{categories} 成对活虫都是每盒两只同种亲本 打开就能直接取双亲 难道说今天要大起飞了吗吗吗吗！！！！",
+      "guideDialogue":"好东西都摆来客柜台啦 移到交易区按柜台报价单件或整单随便买！当天售出不补货哇 手快有手慢无（",
+      "repeatDialogue":"咋还在看捏 还是今天这份货单啦 柜台剩下的单件整单都能带走 快挑挑！！",
+      "acceptDealDialogue":"好起来了！这单归你啦 买到虫盒记得打开取双亲捏 剩下的还按今天货单出！！",
+      "allDoneDialogue":"哇噻 全卖光啦！今天这波血赚 下次再来找大家玩！！！！",
+      "sells":["rare_seed","rare_insect"],"buys":[],"budget":0
+    },
+    {
+      "id":"zhijin","district":"upper","portrait":"zhijin","name":"上层培育设备商 · 枝堇",
+      "greeting":"咪啊，这里是枝堇。藤藤顺着屋檐下的风找过来啦。【探头】",
+      "introSuffix":"今天带来{categories}。",
+      "guideDialogue":"枝堇把货品都轻轻摆在来客柜台了啊。移到交易区，按柜台报价购买单件或整单都可以。当天售出后就不再补货了捏。)",
+      "repeatDialogue":"还是今天那一份货单呀。藤藤没有藏私货哦，在柜台选剩下的单件或整单带走就好。",
+      "acceptDealDialogue":"咪啊，成交了呢。这些就安心交给小店主啦，剩下的继续按当天货单供应啊。",
+      "allDoneDialogue":"今天带来的东西全卖光啦。枝堇要回去舒舒服服晒会儿月亮了，下次再一起来暖暖手吧。)",
+      "sells":["advanced_machine","hydro_module","collector_seed","rare_frame"],"buys":[],"budget":0
+    },
+    {
+      "id":"nox","district":"upper","portrait":"nox","name":"上层藏品收购商 · 诺莺",
+      "greeting":"我是诺莺…听说你这儿藏货不少，过来逛逛。",
+      "introSuffix":"今天收购{categories}。",
+      "guideDialogue":"把符合类别的放进交易区就行，按柜台报价单件或整单出给nox。整本收藏册会连同标本和饰品一起交付，别忘啦（？",
+      "repeatDialogue":"我收购{categories}，以柜台显示的剩余预算为准。整册内容随册交付，装帧台加成已经算进报价了…快拿出来看看！",
+      "acceptDealDialogue":"行，收下了。东西和随附内容都交付妥当，货款按柜台报价结清。这就挺惬意…",
+      "allDoneDialogue":"我去……今天的收购预算全花完啦；；下次攒出好货再叫我！",
+      "sells":[],"buys":["specimen","album"],"budget":1200
+    },
+    {
+      "id":"eine","district":"upper","portrait":"mizuki","name":"上层珍种收购商 · 弥月",
+      "greeting":"哈！家里蹲小博士弥月来啦！",
+      "introSuffix":"今天专门收购{categories}哟~",
+      "guideDialogue":"快把符合类别的宝贝放到交易区啦！按柜台报价单件卖或整单卖都行哦！",
+      "repeatDialogue":"今天收的是{categories}！以柜台剩余预算为准啦！",
+      "acceptDealDialogue":"哈！成交啦！物品都收齐咯 货款按柜台报价结清哟！",
+      "allDoneDialogue":"哎哟 今天的收购预算全花光啦！！\n家里蹲小博士先撤退咯 下次来访再见哦~",
+      "sells":[],"buys":["rare_seed","rare_plant","rare_insect"],"budget":600
+    },
+    {
+      "id":"hazel","district":"lower","portrait":"hazel","name":"下层种袋摊主 · 灰泽满",
+      "greeting":"半睡状态营业中…今天的两种种子我都贴好标签啦，第一次种挑顺眼的拿就行（ps：都挺好养的哦）",
+      "introSuffix":"今天带来{categories}。",
+      "guideDialogue":"货都放来客柜台了，移入交易区按柜台报价单件或整单买就行～（ps：当天售出不补货，没抢到别怪小满哦）",
+      "repeatDialogue":"还是今天那份货单哦，柜台剩下的单件整单都能买…再犹豫天都要黑啦",
+      "acceptDealDialogue":"成交～种袋归你啦，剩下的照旧按今天货单出（顺手记个账）",
+      "allDoneDialogue":"今天带的种袋全卖空了，灰泽满先溜回去补觉了哦～下次再来",
+      "sells":["common_seed"],"speciesCounts":[2],"buys":[],"budget":0
+    },
+    {
+      "id":"liko","district":"lower","portrait":"liko","name":"下层寻种商 · 莉蔻",
+      "greeting":"胡萝卜下午好呀!! liko出门走走溜溜的时候在调查途中收了四种不常见的种子!\n袋口全都扎紧啦嘿嘿 你想先看哪种哟～",
+      "introSuffix":"今天带来的可是{categories}!!",
+      "guideDialogue":"种子全放来客柜台啦! 移进交易区就能按柜台报价单件买或者整单全收哟～\n今天卖完就不会再补货了叭!!",
+      "repeatDialogue":"还是今天这一份货单呀! 剩下的种子都在柜台里摆着呢～\n单件买还是整单买都可以 卖光就不补咯!!",
+      "acceptDealDialogue":"嘿嘿成交啦!! 这些种子就归大萝卜你咯～\n剩下的还照今天货单继续出呀!",
+      "allDoneDialogue":"哇呜今天的种子全卖空啦!! liko这就回去甜蜜被窝碎觉觉咯……\n下次再见哟胡萝卜!!",
+      "sells":["uncommon_seed"],"speciesCounts":[4],"buys":[],"budget":0
+    },
+    {
+      "id":"mofu","district":"lower","portrait":"mofu","name":"下层虫盒摊主 · 犬绒",
+      "greeting":"knock knock～绒绒民你的货送到咯！\n听，木盒里有动静来乐！挑一盒带回去，打开就能取出两只同种亲本的说 030",
+      "introSuffix":"小狗今天带来的是{categories}～",
+      "guideDialogue":"虫盒都放来客柜台啦！移到交易区后，按柜台报价单件或整单购买都可以哟～\n记住每盒都是两只同种亲本，打开盒子取出双亲就能配对，当天售出不再补货的说！",
+      "repeatDialogue":"还是本小狗今天带来的那份货单呀～\n在柜台挑剩下的虫盒叭，单件整单都能买，卖完就不补咯 030",
+      "acceptDealDialogue":"哇塞哇塞成交的说！虫盒归人类你啦，记得打开盒子取出两只同种亲本配对哟 (￣3￣)\n剩下的还按当天货单供应！",
+      "allDoneDialogue":"今天的小虫盒全卖光来乐！小狗要回去迷迷糊糊睡觉咯～\n绒绒民下次来访再见呀 030",
+      "sells":["common_insect"],"speciesCounts":[2],"buys":[],"budget":0
+    },
+    {
+      "id":"izayoi","district":"lower","portrait":"izayoi","name":"下层育虫商 · 十六萤",
+      "greeting":"人，你好！这里是客服小浣，昨晚调查清单上有四种少见活虫哦！\n16给每一对都留了小盒子，带回家就能配对的说捏～",
+      "introSuffix":"今天带来{categories}！",
+      "guideDialogue":"虫盒全放在来客柜台啦！移到交易区就能按柜台报价单件或整单买下哦～\n每盒装了两只同种亲本，打开盒子取出双亲就能配对！当天售出不补货的说，没抢到可就大失败ohno！",
+      "repeatDialogue":"吼吼还是今天这份货单捏！\n小宝请在柜台选剩下的虫盒吧，单件或整单都可以，售出不补的说！",
+      "acceptDealDialogue":"成交的说！虫盒归你啦，记得开盒取出双亲配对哦！\n剩下的还按今天货单供应，16喜浣你———",
+      "allDoneDialogue":"哇今天全卖空了吗！辛苦人了，浣要去趴趴了！\n大家晚安的说，下次来访再见面———",
+      "sells":["uncommon_insect"],"speciesCounts":[4],"buys":[],"budget":0
+    },
+    {
+      "id":"kioi","district":"upper","portrait":"kioi","name":"上层珍种巡商 · 柚雨",
+      "greeting":"柚雨kioi刚啃完点心溜达过来…你知不道吗，今天的珍种清单更新了！三款稀有或典藏种子之外，我还替养虫的雨烛灵留了一盒成对活虫（每盒两只同种亲本，打开盒子取出双亲就能配对哦）。",
+      "introSuffix":"今天带来{categories}。",
+      "guideDialogue":"货都摆在来客柜台了哇…把货物移到交易区按原版柜台报价买单件或者整单都行！p.s. 当天售出后不再补货哦，手慢的雨烛灵只能看别人香香带走（）",
+      "repeatDialogue":"还是今天那份货单哦！柜台剩下的单件整单都能买…再不挑一会儿柚雨kioi也要去觅食了",
+      "acceptDealDialogue":"好耶，成交！货归你了雨烛灵，买到虫盒记得打开取出双亲配对哦！剩下的继续按当天货单供货（）",
+      "allDoneDialogue":"今天带的货全卖空啦…柚雨kioi宣布暂时停服维修去吃点香香的！下次来访再见哦雨烛灵",
+      "sells":["rare_seed","rare_insect"],"speciesCounts":[3,1],"buys":[],"budget":0
+    },
+    {
+      "id":"kloa","district":"upper","portrait":"kloa","name":"上层珍虫商 · 克罗雅",
+      "greeting":"早安～小雅把三盒香香的稀有或典藏虫匣背过来啦！每盒都是两只同种亲本，打开盒子取出双亲就能配对，呼呼呼～还有一份珍稀种子是特地替种花的大家带的噢！",
+      "introSuffix":"今天带来{categories}。",
+      "guideDialogue":"雅雅把虫匣和种子都放来客柜台啦～把货物移到交易区，按原版柜台报价买单件或整单都行！当天售出后不再补货哦，晚了就没货了2333",
+      "repeatDialogue":"还是今天这份货单噢～在柜台里选剩下的单件或整单都可以买！大家要选哪一盒呢，桀桀桀～",
+      "acceptDealDialogue":"好耶～成交啦！货物归大家咯，虫匣打开取出两只同种双亲就能配对！剩下的继续按当天货单供应哦！",
+      "allDoneDialogue":"呼呼呼…今天带来的宝贝全卖完啦！小雅要溜回去躲进被窝睡香香咯～大家加油，下次来访再见啦！",
+      "sells":["rare_seed","rare_insect"],"speciesCounts":[1,3],"buys":[],"budget":0
+    },
+    {
+      "id":"joi","district":"lower","portrait":"joi","name":"下层活株收购商 · 轴伊",
+      "greeting":"你好，我是轴伊。花房刚清出一排架子，今天想带些长好的植株回去。",
+      "introSuffix":"今天只收{categories}。",
+      "guideDialogue":"有成株就放到交易区吧。先看看柜台上的报价和剩余预算，再决定卖几盆。",
+      "sells":[],"buys":["plant"],"budget":200
+    },
+    {
+      "id":"opal","district":"lower","portrait":"opal","name":"下层活虫收购商 · 欧珀",
+      "greeting":"你好，我是欧珀。刚给观察箱换了枝叶，想来看看你店里养了什么。",
+      "introSuffix":"今天只收{categories}。",
+      "guideDialogue":"虫盒里的虫可以先取出来，再把活虫放进交易区。柜台会显示每只的报价。",
+      "sells":[],"buys":["insect"],"budget":200
+    },
+    {
+      "id":"shiori","district":"lower","portrait":"shiori","name":"下层成株商 · 栞栞",
+      "greeting":"我是栞栞，今天把育苗架上长好的几盆带来啦。",
+      "introSuffix":"来客柜台上摆的是{categories}。",
+      "guideDialogue":"喜欢哪盆就把它放到交易区吧。带回去可以登记图鉴、做标本，也可以摆上展示柜。",
+      "sells":["plant"],"speciesCounts":[3],"buys":[],"budget":0
+    },
+    {
+      "id":"chiharu","district":"lower","portrait":"chiharu","name":"下层活虫商 · 若月千春",
+      "greeting":"你好，我是若月千春。听见盒子里的动静了吗？今天带来的几对都挺精神。",
+      "introSuffix":"来客柜台上摆的是{categories}。",
+      "guideDialogue":"每盒有两只同种亲本，按整对出售。带走后打开盒子，就能分别取出来配对。",
+      "sells":["insect"],"speciesCounts":[3],"buys":[],"budget":0
+    }
+  ],
+  "merchants": [
+    {"id":"xiaosonglu","title":"小松绿 · 温室行脚商","intro":"大半夜没睡全在这儿。今晚每件一份。","stock":["plant","insect","supply"]},
+    {"id":"yuji","title":"雨纪 · 昆虫行商","intro":"*今晚悄悄带来的货，每件只有一份喔~","stock":["insect","insect","plant"]},
+    {"id":"yuchiu","title":"羽啾 · 育苗商人","intro":"哔哔! 今晚偷偷带来的货，每件只有一份!","stock":["plant","plant","supply"]},
+    {"id":"zhijin","title":"枝堇 · 装帧用品商","intro":"咪啊，夜风好轻。今晚每件只有一份哦。)","stock":["supply","supply","plant"]},
+    {"id":"miting","title":"米汀 · 采集用品商","intro":"晚上好\n今晚的货 每件一份","stock":["field_tool","field_tool","insect"]},
+    {"id":"aza","title":"阿萨 · 夜市设备商","intro":"朋友们！今晚夜市摆摊，每件一份！！","stock":["machine","equipment_special","equipment_special"]},
+    {"id":"eine","title":"艾因 · 珍品商","intro":"扶正礼帽，货单是在——\n每件一份哦！挑挑看吧~","stock":["rare_supply","rare_supply","supply"]},
+    {"id":"nanami","title":"七海 · 珍稀物种商","intro":"哇噻 晚上好捏！今晚珍稀货每件一份！！","stock":["rare_plant","rare_insect","rare_plant"]},
+    {"id":"nox","title":"诺莺 · 收藏收购商","intro":"夜里也来看看…带着藏品我给你报价（？","stock":[],"buys":["specimen","album"]},
+    {"id":"shaun","title":"勺 · 活体收购商","intro":"咩啊~ 带了随身藏品吗？小勺可以给你报价捏 :3","stock":[],"buys":["plant","insect"]}
+  ],
+  "plantPool": [],
+  "insectPool": [],
+  "rarePlantPool": ["glasshouse_banner_f","glasshouse_vine_f","glasshouse_fernstar_c","glasshouse_stone_g"],
+  "rareInsectPool": ["insects_new_012_opal_dragon","insects_new_012_pearl_damsel","insects_new_012_tent_caddis","insects_new_012_taper_lace"],
+  "machinePool": ["twin_hydro","insect_nursery","charm_maker"],
+  "rareSupplyPool": ["frame_plant_rare","frame_insect_rare","frame_plant_epic","frame_insect_epic","album_archive"],
+  "supplyPool": ["album_field", "album_label", "album_pin", "album_board", "album_stock"]
+}

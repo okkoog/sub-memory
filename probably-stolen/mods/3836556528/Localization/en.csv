@@ -8,6 +8,11 @@ debug_care_mood_locked,A fully controlled assistant's mood is fixed at 60.
 debug_care_cancel,Cancel
 debug_care_apply,Apply
 debug_care_applied,{0} set to {1}. Save the game as usual to keep the change.
+debug_faction_title,"Faction Stats"
+debug_faction_research,"Sapience Institute Contribution"
+debug_faction_affinity,"Mutual Aid Reputation"
+debug_faction_range,"{0} ({1} to {2})"
+debug_faction_invalid,"Enter a whole number from {1} to {2} for {0}."
 debug_exercises,"Storage and Delivery Exercises"
 debug_exercises_back,"Back to Assistant Debug"
 debug_furniture_lounge,"Test Button Lounge Chair"
@@ -352,9 +357,57 @@ encounter_researcher_chip_no_space,"Clear one slot on the outer counter. The res
 lab_institute_name,"Sapience Institute"
 lab_research_rank,"Research Lv. {0}/{1}"
 lab_research_points,"{0}/{1} pts"
-lab_research_complete,"Maximum level"
-lab_research_rewards,"Sapience Institute · Research Rewards"
-lab_research_rewards_empty,"No research rewards yet."
+lab_research_perk_sales,"Assistant Sales (Research Lv. {0})"
+lab_research_perk_sales_locked,"On the day after you reach research level 2, an Institute member will visit with a custom order sign and refer buyers to your shop."
+lab_research_perk_sales_claim,"An Institute member will visit with a custom order sign and refer buyers to your shop."
+lab_research_perk_sales_claimed,"The custom order sign has been delivered."
+mutual_aid_perk_commissions_locked,"Reach this requirement and Mutual Aid will send a USB drive the next day. Use it to install Commissions on your Smart Terminal."
+mutual_aid_perk_commissions_pending,"Delivery of the commission drive is scheduled. Use the drive to install Commissions on your Smart Terminal."
+mutual_aid_perk_commissions_delivered,"The commission drive has arrived. Drag it onto your Smart Terminal to install the app."
+mutual_aid_perk_commissions_installed,"Commissions is installed on your Smart Terminal."
+mutual_aid_perk_commissions_hint,"Open your Smart Terminal to browse jobs and dispatch eligible assistants."
+lab_sales_sign,"Sapience Institute order sign"
+lab_sales_sign_hint,"Place the sign in the showcase to attract upper-district customers looking to buy an assistant."
+lab_showcase_buyer,"{0}: {1} (buyer, {2}%)"
+lab_showcase_seller,"{0}: {1} (seller, {2}%)"
+lab_sales_no_room,"Make a 2×2 space in the shop. The Institute member will bring the sign back the next day you open."
+lab_sales_visit_intro,"Several clients have asked us where they can buy Sapient Humanoids."
+lab_sales_visit_referral,"The Sapience Institute is a research organization. We don't handle sales of that kind, so I told them about your shop."
+lab_sales_visit_sign,"If you have a humanoid to sell, put this sign in your showcase. Interested clients will know to come in and ask."
+lab_order_plain1,"I'm looking to buy a little assistant, nothing fancy required. Do you have one available?"
+lab_order_plain2,"Heard you sell little assistants here. I just want to pick one up to help around the place."
+lab_order_family1,"My kid gets lonely at home, so I want someone warm and lively to keep him company."
+lab_order_family2,"My parents are bored stiff at home, so I'm hoping for a thoughtful little assistant who can actually chat with them."
+lab_order_work1,"My lab is short a pair of hands, and I need someone who follows every step to the letter without improvising."
+lab_order_work2,"We need an extra hand on the production line, someone who does strictly what they're told and nothing else."
+lab_order_rush1,"Skip the questions about what it's for. I'm in a hurry, just give me one I can take right now."
+lab_order_rush2,"Never mind why I need one, I'm pressed for time today. Just name your price and wrap this up."
+lab_order_custom1,"I'm here for my custom order. Please bring out a little assistant that matches everything on the slip."
+lab_order_reaction1,"Huh? Why did you put me up on the counter? Do you need me to wipe this spot?"
+lab_order_reaction2,"Boss, that customer keeps staring at me... can I get down now?"
+lab_order_reaction3,"Why aren't you saying anything... I've been really good, please don't give me away."
+lab_order_note_family_text,"We brought her home yesterday. Everyone tried talking to her, but she just stood waiting for orders. The chair we saved for her at supper stayed empty.\nAn upper-district customer"
+lab_order_note_work_text,"She keeps asking questions and making her own calls mid-task. It really holds up precision work. This isn't what we asked for.\nAn upper-district customer"
+lab_order_note_name,"A buyer's letter"
+lab_order_title,"Assistant purchase order"
+lab_order_drag,"Place an assistant on the inner counter for a quote. Lift them away to withdraw."
+lab_order_free,"Liberated"
+lab_order_control,"Fully controlled"
+lab_order_skill,"{0} level {1} or higher"
+lab_order_price,"Base {0}   Skills +{1}   Parts +{2}   ×{3}%"
+lab_order_offer,"Offer"
+lab_order_sell,"Sell selected assistant"
+lab_order_wait,"All right. I'll wait at the counter."
+lab_order_see,"View order"
+lab_order_injured_patient,"{0}   Injury care · Nights completed: {1} of {2} · Clinic care only, no sponsorship"
+lab_sales_buyer,"Upper-district customer"
+lab_sales_order_free,"Shopkeeper, I'd like to buy a little assistant with control lifted. My offer is {0}."
+lab_sales_order_controlled,"I'm looking to buy a fully controlled little assistant who strictly follows orders. I'm offering {0}."
+lab_sales_confirm,"Sell {0} for {1} credits? She will leave the pawnshop when you confirm."
+lab_sales_deliver,"Hand over and collect payment"
+lab_sales_back,"Choose again"
+lab_sales_decline,"Decline order"
+lab_sales_end,"Order closed"
 equipment_not_owned,"Buy this item before equipping it."
 encounter_researcher_offer,"Take a quick look, I barely scraped these off the disposal list and priced them rock bottom. Help me out and grab one or two so I can pay my utility bills this month."
 encounter_researcher_no_stock,"Tch, security checked every pocket at the gate today. Couldn’t sneak out a single screw."
@@ -402,11 +455,32 @@ encounter_notice_ok,OK
 encounter_box_name,Mystery Box
 encounter_box_description,The lid shifted a little. Open the box to meet your little assistant.
 encounter_handbook_name,Smart Terminal
-encounter_handbook_description,A smart terminal supplied with the Sapience Institute case. Browse the built-in illustrated handbook by chapter.
+encounter_handbook_description,"The Sapience Institute terminal comes with an illustrated user manual. Drag an app USB drive onto the terminal to install it."
 encounter_box_talk_first,The Sapience Institute Member brought this box. Speak with them first.
 encounter_watch_name,Sapience Pocket Watch
 encounter_watch_description,"Click to select, then click a blue item, container, or counter to set work rules. Double-click the watch for Storage, Workflows, Assistants, Skills, and Settings. Right-click to cancel. Fits in the Toolbox."
 guide_title,"Handbook"
+terminal_manual,User Manual
+terminal_home,Home
+terminal_commissions,Community Commissions
+commission_usb_name,Community Commissions USB
+commission_usb_description,"A drive from Midnight Mutual Aid. Drag it onto your Smart Terminal to install Community Commissions. Consumed on installation."
+commission_supplies,Deliver supplies
+commission_supplies_brief,"A shipment of household supplies just arrived. The association needs someone to deliver the parcels to their doors."
+commission_appraise,Inspect used tools
+commission_appraise_brief,"The shop has taken in a batch of secondhand tools. Help the keeper identify which ones need repair."
+commission_workshop,Service the workshop
+commission_workshop_brief,"The training center is taking its machines offline one at a time. Send an experienced operator to help with maintenance."
+commission_terms,"{0} · {1} day(s)\nReward: {2} credits / +{3} Mutual Aid reputation"
+commission_no_skill,No skill required
+commission_skill,"{0} level {1} or higher"
+commission_open,Open
+commission_away,In progress
+commission_due,"{0} is away and will return on the morning of day {1}."
+commission_choose,Choose an assistant to send
+commission_no_workers,No resident assistant in the shop is ready and meets the requirements.
+commission_send,"Send {0}"
+commission_return,"{0} returned from a commission. Earned {1} credits and +{2} Mutual Aid reputation."
 guide_contents,"Contents"
 guide_page_number,"{0} / {1}"
 guide_page_first,"First Meeting"
@@ -660,6 +734,7 @@ profile_pose_frightened,Startled
 profile_pose_point,Pointing
 profile_pose_head_touch,Covering Head
 profile_pose_look_front,Facing Forward
+profile_pose_sales_sit,Curled-Up Display Sit
 profile_pose_prone,Lying Down
 profile_pose_lift,Being Picked Up
 profile_animation_entry,{0} · {1} frame(s)
@@ -907,6 +982,7 @@ signal_disable,"Shut down the control center"
 signal_restart_core,"Restart the control core"
 signal_target_name,"Target: {0}"
 signal_confirm_title,"Confirm Action"
+signal_route_warning,"Updating the protocol leads to full control. Shutting down the control core leads to liberation. Choose carefully."
 signal_confirm_disable,"Are you sure you want to release control? There is no going back."
 signal_confirm_update,"Are you sure you want to upgrade control? The way back hasn't been implemented yet."
 signal_confirm_restart_core,"Restart the control core?"
@@ -975,9 +1051,9 @@ item_unfinished,"[Unfinished]"
 augmentation_fault_full,"No room for delivery · {0}"
 augmentation_fault_route,"Cannot reach work position · {0}"
 used_surgery_kit_name,"Used Surgical Tools"
-used_surgery_kit_description,"Drag a container onto these tools to sterilize them. It needs at least 100 mL of liquid with an alcohol concentration of 75% or higher."
+used_surgery_kit_description,"Drag a container onto these tools to sterilize them. It needs at least 100 mL of liquid with an alcohol concentration of 70% or higher."
 used_surgery_kit_insufficient_volume,"Sterilization requires at least 100 mL of liquid."
-used_surgery_kit_diluted_alcohol,"Sterilization requires an alcohol concentration of at least 75%."
+used_surgery_kit_diluted_alcohol,"Sterilization requires an alcohol concentration of at least 70%."
 used_surgery_kit_replace_failed,"Move the tools to a storage area with room and try again."
 guide_page_signal,"Signal Generator"
 guide_signal_use,"<b>[Institute Addendum] Right-click the Signal Generator and select Use to initialize portable control-signal transmission.</b>"
@@ -1015,7 +1091,7 @@ guide_equipment_slots,"Drag handy tools into a Tool slot on the Equipment tab to
 guide_equipment_core,"<b>[Control Core Management] Hover over the core slot to inspect installed firmware and operational state.\nHalted release cores require the Signal Generator to reboot. Warning: Installing an Advanced Control Core permanently severs original neural signals.</b>"
 guide_equipment_core_original,"(USB Note: Cores can always be swapped, but once an Advanced Core goes in, she’s never coming back.)"
 guide_equipment_core_revised,"<b>Advanced Control Cores permanently eradicate independent decision-making for zero-deviation compliance.</b>"
-guide_equipment_surgery,"<b>[Surgical Protocol] Drag a Surgery Toolset onto an occupied slot to extract an implanted core or augmentation.\nSterilize residual Used Surgery Tools by dragging a container holding at least 100 mL of liquid at 75% alcohol or higher.</b>"
+guide_equipment_surgery,"<b>[Surgical Protocol] Drag a Surgery Toolset onto an occupied slot to extract an implanted core or augmentation.\nSterilize residual Used Surgery Tools by dragging a container holding at least 100 mL of liquid at 70% alcohol or higher.</b>"
 guide_equipment_augments,"<b>[Augmentation Series] Leg mobility drives increase transit speed (averaged when paired); cranial, torso, and arm modules provide expanded carry load, reach, and climbing throughput.\nTasks prioritize units already carrying matching tools, with fallback borrowing from idle stock.</b>"
 guide_equipment_specialization,"<b>[Specialization Chips] Fitting a specialization chip into a universal slot locks a fixed level-8 job skill on a Full Control unit.\nWhile active, the unit accepts only matching job classes; verify supported tasks in the chip’s specification.</b>"
 guide_equipment_specialization_original,"(USB Note: Don’t let a piece of silicon decide the only thing she’ll ever do.)"
@@ -1191,7 +1267,9 @@ workflow_graph_add_branch,Add decision
 workflow_graph_add_end,Add end
 workflow_graph_remove_node,Delete selected node
 workflow_graph_reset_view,Reset view
-workflow_graph_controls,"Drag from the library to add a node. Drag an existing node to move it, or drop a new node onto an exit to insert it. Right-click an exit to disconnect. Ctrl-scroll to zoom."
+workflow_graph_controls,"Drag from an exit to connect, or drop on empty space to choose a new node. Pull a wire from an input and drop on empty space to disconnect or on another input to reconnect. Right-click an exit to disconnect. Ctrl-scroll to zoom."
+workflow_graph_choose_link,Choose the wire to pull
+workflow_graph_link_choice,"{0}. {1} · {2}"
 workflow_graph_back,Back to graph
 workflow_node_start,Start
 workflow_node_end,End
@@ -1305,10 +1383,10 @@ clinic_registration_no_credit,"Insufficient credits."
 clinic_registration_no_debt,"No fees are outstanding."
 clinic_registration_ineligible,"This action is unavailable for this assistant."
 clinic_return_worker,"Aid Station Attendant"
-clinic_return_greeting,"Receive assistants from the Aid Station"
-clinic_return_cured,"Home safe. They're free now and can make their own choices."
-clinic_return_unpaid,"Payment's overdue, so we sent them home. Cores off for now. Controls still in place."
-clinic_return_mixed,"They're all home. Some are free. Treatment stopped for the overdue ones. Cores off, locks still on."
+clinic_return_greeting,"Give me a little room to steady the stretcher. Glad I got them back here safe and sound."
+clinic_return_cured,"Give me a hand here. The controls are gone! Even the cart felt lighter on the way back."
+clinic_return_unpaid,"The payment didn't come through, so we had to stop treatment and switch the core off. Hurts seeing her like this."
+clinic_return_mixed,"Could you make some room? Some are free now. We had to switch the others' cores off when the treatment money ran out."
 mutual_aid_venue_bookshop,"“Burning the Midnight Oil” Bookshop"
 mutual_aid_bookseller_visitor,"Burning the Midnight Oil bookseller"
 mutual_aid_venue_cafeteria_gather,"Everyone comes here to catch up at mealtimes."
@@ -1321,6 +1399,14 @@ mutual_aid_player_balance,"Balance {0:N0} credits"
 mutual_aid_venue_unavailable,"Not open yet..."
 mutual_aid_base_description,"The smell of supper drifts from the cafeteria."
 mutual_aid_ground_bag,"Ground and bag"
+mutual_aid_collection_box,"Supply Collection Box"
+mutual_aid_collection_hint,"Drag to donate · 1000 value = 10 rep"
+mutual_aid_collection_received,"Donated supplies worth {0}. Mutual Aid reputation +{1}."
+mutual_aid_collection_accrued,"Donated supplies worth {0}. Donate {1} more in value for +1 reputation."
+mutual_aid_collection_ineligible,"Donate items you own and can move."
+mutual_aid_collection_empty_first,"Empty the container before donating it."
+mutual_aid_collection_no_value,"The collection box only accepts items with value."
+mutual_aid_collection_full,"Mutual Aid reputation is at its maximum. You kept the item."
 mutual_aid_base_residents,"You run into {0} here."
 mutual_aid_liberated_thanks,"I want to stay here—not because of that watch, but because I want to keep tending the shop with you."
 mutual_aid_return,"Return to the Pawnshop"

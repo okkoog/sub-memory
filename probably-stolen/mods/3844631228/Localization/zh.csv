@@ -284,6 +284,7 @@ nightrun.status.util_armor_broken,"衬垫损坏"
 nightrun.status.util_armor_broken_tip,"衬垫损坏：耐久度归零，不再减伤；仍按重甲计，移动 {0} 格。"
 # {0}=剩余耐久度（各层合计），{1}=满耐久度（各层合计）
 nightrun.status.armor_dur_only,"耐久度：{0}/{1}。"
+nightrun.status.armor_reinforced,"\n已加固：无法冲刺。"
 nightrun.status.aimed,"已瞄准"
 nightrun.status.aimed_left,"已瞄准（左手）"
 nightrun.status.aimed_right,"已瞄准（右手）"
@@ -772,7 +773,20 @@ nightrun.tip.armor_repaired,"[已完全修复]"
 nightrun.tip.drag_repair_full,"{0}已完全修复。"
 nightrun.tip.drag_repair_shop,"{0}仅能在店内修理。"
 nightrun.tip.drag_repair_fighting,"战斗中无法修理{0}。"
+# 看板 490：子弹、弹壳拖到同种上合并，目标已经满了时弹的提示条。{0}=目标名
+nightrun.tip.drag_merge_full,"{0}已经装满了。"
 nightrun.tip.drag_repair_used,"已使用过的{0}无法用于修理。"
+# 看板 494：稀有金属矿石拖到衬垫、护具上加固，拖到利器上磨利。{0}=目标名。提示框末尾的几行（蓝字是能做、青字或白字是已做）；{0}=伤害加成百分比
+nightrun.tip.drag_reinforce_shop,"{0}仅能在店内加固。"
+nightrun.tip.drag_reinforce_done,"{0}已经加固过了。"
+nightrun.tip.drag_hone_shop,"{0}仅能在店内磨利。"
+nightrun.tip.drag_hone_done,"{0}已经磨利过了。"
+nightrun.tip.reinforce_hint,"[使用稀有金属矿石加固]"
+nightrun.tip.reinforced,"[夜行] 已加固：中甲，无法冲刺"
+nightrun.tip.hone_hint,"[使用稀有金属矿石磨利]"
+nightrun.tip.honed,"[夜行] 已磨利：下次夜行伤害 +{0}%"
+nightrun.tip.ore_reinforce,"[夜行] 店内拖到护甲衬垫、养鼠人护具上加固：满耐久提高到 {0}%，算作中甲，无法冲刺"
+nightrun.tip.ore_hone,"[夜行] 店内拖到刀上磨利：下次夜行伤害 +{0}%"
 nightrun.tip.plasma_head,"[夜行] 可清开塌方的废料堆"
 # {0}=报废几率
 nightrun.tip.plasma_break,"必定清开，报废几率 {0}%"
@@ -964,20 +978,22 @@ nightrun.run.ins_no_money,"信用点不足"
 nightrun.run.preset_label,"上次的装备"
 nightrun.run.preset_none,"尚无记录"
 # {0}=共几件
-nightrun.run.preset_all,"共 {0} 件，已全部带上"
+nightrun.run.preset_all,"共 {0} 样，已全部带上"
 # {0}=共几件 {1}=缺几件
-nightrun.run.preset_lack,"共 {0} 件，尚缺 {1} 件"
+nightrun.run.preset_lack,"共 {0} 样，尚缺 {1} 样"
 nightrun.run.preset_pull,"补齐装备"
-nightrun.run.preset_pull_tip,"从店内取出上次携带而本次未带的物品，放在地面上。离开时仍在地面上的，将送回店内。"
-nightrun.run.preset_clear_first,"请先清空装备格。"
+nightrun.run.preset_pull_tip,"从库存取出上次携带而本次未带的物品，放回原来的装备格，其余放入背包和口袋。放不下时停止。"
 nightrun.run.shelf_open,"库存"
 nightrun.run.shelf_open_tip,"打开你的库存。其中的物品可放入装备格、口袋和背包，不能放到地面。出发时自动收起，留在地面上的物品送回店内。"
 nightrun.run.shelf_close,"关闭库存"
 # {0}=物品名
 nightrun.run.shelf_refuse,"无法将{0}放到地面：库存中的物品不能放到地面。"
 # {0}=取出几件
-nightrun.run.preset_got,"已取出 {0} 件。"
-nightrun.run.preset_short,"店内不足，见记录。"
+nightrun.run.preset_got,"已带上 {0} 样。"
+nightrun.run.preset_short,"库存中没有：{0}。"
+# {0}=没带上的物品名
+nightrun.run.preset_full,"空间不足，未能带上：{0}。"
+nightrun.run.preset_nothing,"没有需要补齐的物品。"
 nightrun.run.board_needs_off,"出发前的食用、饮用不计入。"
 nightrun.run.board_needs_skip,"所选地点无需饱食和水分，出发前无需进食。"
 # 吃喝
@@ -1600,7 +1616,7 @@ nightrun.battle.hud_ap,"行动"
 nightrun.battle.hud_hp,"生命"
 # 地图上方的警觉条（看板 074，手册 7.7"警觉条"）：左边的字、右边的时钟。{0}=这一档每回合涨几格
 nightrun.battle.alert_label,"警觉"
-nightrun.battle.alert_clock,"每回合 +{0}"
+nightrun.battle.alert_clock,"每回合 +{0}（原地不动减半）"
 nightrun.battle.alert_clock_downed,"有人倒下：每回合 +{0}"
 nightrun.battle.alert_clock_grace,"有人倒下：{0} 回合后每回合 +{1}"
 nightrun.battle.alert_clock_combat,"正在交战：每回合 +{0}"
@@ -1644,7 +1660,7 @@ nightrun.battle.end_fast_tip,"快进：点击以加快敌人行动的播放。�
 nightrun.battle.end_armed_tip,"再次点击以结束回合。"
 # {0}=结束回合的键名（玩家可在原版选项窗口里改，KeyBinds.Name）
 nightrun.battle.end_tip,"结束回合（{0} 键）。敌人行动时，此按钮用于快进。"
-nightrun.battle.leave_tip,"离开房间。任务未完成或仍有敌人时，须先走到入口。"
+nightrun.battle.leave_tip,"离开房间（{0} 键）。任务未完成或仍有敌人时，须先走到入口。"
 # 提示行：移动、结束回合、撤销、选目标
 nightrun.battle.move_fail,"无法到达。"
 nightrun.battle.move_mode_hint,"移动：点击地板以选定位置，再次点击该位置以确认。"
@@ -1957,6 +1973,7 @@ nightrun.battle.float_sneak,"偷袭 {0}"
 # 看板 272：回合切换的横幅（手册 7.12"回合和按钮"）
 nightrun.battle.banner_you,"你的回合"
 nightrun.battle.banner_enemy,"敌人回合"
+nightrun.battle.intro_hint,"左键继续　右键跳过"
 nightrun.battle.float_aim_lost,"瞄准失效"
 nightrun.battle.float_bleed,"流血"
 nightrun.battle.float_flashed,"震晕"
@@ -2012,7 +2029,7 @@ nightrun.battle.obj_trade,"给予食物或水以换取通行"
 nightrun.battle.obj_clear,"击倒房间内的所有敌人"
 # 过道房（看板 112 截住）：两头都是出入口。顶栏、离开按钮说明、离开不了的提示、两头格子的说明
 nightrun.battle.obj_corridor,"抵达任意一端的出入口"
-nightrun.battle.leave_tip_corridor,"离开房间。须站在任意一端的出入口：由对面离开即通过，由来时一端离开即退回。"
+nightrun.battle.leave_tip_corridor,"离开房间（{0} 键）。须站在任意一端的出入口：由对面离开即通过，由来时一端离开即退回。"
 nightrun.battle.leave_fail_corridor,"无法离开：需走到任意一端的出入口。"
 nightrun.battle.tip_corridor_back,"<b>入口</b>\n由此离开即退回原处。"
 nightrun.battle.tip_corridor_on,"<b>出口</b>\n由此离开即视为通过。"
@@ -2125,6 +2142,8 @@ nightrun.battle.hit_smoke,"，香烟 +{0}"
 # 原版的运气（HealthData.GetLuck）给命中的加减（手册 7.8"运气"）。{0}=加几 / 减几
 nightrun.battle.hit_luck_up,"，运气 +{0}"
 nightrun.battle.hit_luck_down,"，运气 -{0}"
+# 命中加成算完超出 100 的那截，被封顶砍掉（看板 502）。{0}=砍掉几
+nightrun.battle.hit_cap,"，上限 -{0}"
 # 敌人打你的命中构成里，挑战"下手更狠"加的命中（看板 043）。{0}=加几
 nightrun.battle.hit_fierce,"，下手更狠 +{0}"
 # {0}=瞄准让命中多出几点，{1}=命中倍数（瞄了几层就是几次方）
@@ -2434,7 +2453,7 @@ nightrun.battle.tip_door_help,"阻挡通行和视线。打开 <nobr>1 行动点<
 nightrun.battle.tip_hole_pending,"<b>鼠洞</b>\n<color=#D14742>下回合将钻出一只老鼠。</color>"
 nightrun.battle.tip_hole,"<b>鼠洞</b>\n老鼠由此逐只钻出"
 # {0}=命中减几
-nightrun.battle.tip_half_cover,"<b>掩体</b>\n不可进入。紧挨其站立时，从另一侧向你射击的命中 -{0}（射手与你相邻时不计）。"
+nightrun.battle.tip_half_cover,"<b>掩体</b>\n不可进入。紧挨其旁的人会蹲下，落在掩体上的子弹被挡下。"
 nightrun.battle.tip_wall,"<b>墙</b>\n不可进入，阻挡子弹和视线。"
 nightrun.battle.tip_entry,"<b>入口</b>\n任务未完成时，需返回此处才能离开。"
 nightrun.battle.tip_exit,"<b>出口</b>\n抵达此处即视为通过，可由此离开。"
@@ -2536,7 +2555,7 @@ nightrun.learn.challenge_title,"喝问与给予"
 nightrun.learn.challenge_body,"护地盘的人发现你后先喝问，不立即动手，头顶的数字为剩余回合。\n期间你退出其视野，其即不再追究；到期时你仍在其视野内，或被喝问后继续深入，其即转为敌对。\n交易房里的人看见你后不动手，等你上前。\n点击对方并选择“给予”，再双击所携带的食物或水，即可交给对方（需相邻，1 行动点）。喝问的人收下后放行；交易房里的人收下后，同伙一并让路。"
 # {0}=半掩体扣多少命中（RulesConfig.HalfCoverPenalty）
 nightrun.learn.cover_title,"掩体"
-nightrun.learn.cover_body,"半掩体（箱子、矮墙）紧挨着挨打的一方、挡在子弹射来的方向上时，命中 -{0}；从侧面射来则不计。\n挨打的一方上下左右紧挨着墙时，视线擦过这处墙角同样计为掩体。\n掩体只护挨打的一方，躲在掩体后向外射击不受影响；双方相邻时不计掩体。"
+nightrun.learn.cover_body,"子弹落在从射手看过去的一个圆圈内。挨打的一方身边的箱子、墙挡住其身体的一部分，落在上面的子弹被挡下。\n紧挨箱子的人蹲下，紧挨墙的人贴向墙。射击角度越偏，掩体挡住的越少；距离越近、瞄准层数越多，圆圈越小，挡住的也越少。\n掩体只护挨打的一方，躲在掩体后向外射击不受影响。"
 # {0}=剪断线路几个行动点（RulesConfig.AlarmCutCost × CostOther）
 nightrun.learn.alarm_title,"报警器"
 nightrun.learn.alarm_body,"有人发现你后，会有一人冲向报警器，到达后触发警报：此处所有人转为敌对，并有增援到达；本次夜行之后的房间人数增加。\n携带剪线钳时，点击相邻的报警器并选择“剪断”，即可切断线路（{0} 行动点，无声，会被看见）。"
@@ -2760,7 +2779,8 @@ nightrun.log.alert_rose_stop,"停在{0}身旁：警觉 +{1}（{2}/{3}）。"
 nightrun.log.alert_rose_pass,"途经未察觉你的人附近：警觉 +{0}（{1}/{2}）。"
 nightrun.log.alert_rose_crowbar,"撬锁：警觉 +{0}（{1}/{2}）。"
 nightrun.log.alert_rose_miss,"攻击落空：警觉 +{0}（{1}/{2}）。"
-nightrun.log.alert_rose_clock,"回合结束：警觉 +{0}（{1}/{2}）。"
+nightrun.log.alert_rose_clock,"回合开始：警觉 +{0}（{1}/{2}）。"
+nightrun.log.alert_idle,"回合开始：原地未动，警觉不变（{0}/{1}）。"
 # 视野链发现少了人（看板 177）。{0}=发现的人 {1}=不见了的人 {2}=涨几格 {3}=涨完几格 {4}=条长
 nightrun.log.missing_found,"{0}发现{1}不见了：警觉 +{2}（{3}/{4}）。"
 # 看到烟起疑（看板 178）。{0}=看到的人 {1}=涨几格 {2}=涨完几格 {3}=条长
@@ -3320,6 +3340,7 @@ nightrun.skill.row_sprint,"冲刺（{0} 行动点，体力 {1}）"
 # {0}=行动点，{1}=体力，{2}=接下来几次移动不花行动点
 nightrun.skill.sprint_tip,"冲刺（{0} 行动点，体力 {1}）：本回合接下来 {2} 次移动不消耗行动点。辅助格中放有韧棉衬垫时不可用。"
 nightrun.skill.why_sprint_armor,"辅助格中放有韧棉衬垫时无法冲刺。"
+nightrun.skill.why_sprint_reinforced,"穿着加固护甲时无法冲刺。"
 # {0}=还剩几次
 nightrun.skill.why_sprint_already,"冲刺尚余 {0} 次移动。"
 # {0}=接下来几次移动不花行动点
@@ -3370,6 +3391,12 @@ nightrun.skill.tip_fabric_note,"辅助格中的织物不用于修理衬垫"
 nightrun.skill.tip_pillbox,"药劲：在房间里使用成瘾品不消耗行动点"
 nightrun.skill.tip_pillbox_note,"并恢复全部体力（每回合一次）"
 nightrun.skill.tip_pillbox_dep,"依赖增长翻倍"
+# 仿生机械手放辅助格（看板 320）：估对价才写效果。{0}=近战命中加减（带正负号）、{1}=每下减的伤害、刀刃 {0}=伤害 {1}=流血百分比
+nightrun.skill.tip_hand_unknown,"效果未知（估价正确后显示）"
+nightrun.skill.tip_hand_none,"无效果"
+nightrun.skill.tip_hand_hit,"近战命中 {0}%"
+nightrun.skill.tip_hand_cut,"每下伤害 -{0}"
+nightrun.skill.tip_hand_blade,"每次近战另砍一下：{0} 点伤害，{1}% 流血"
 # 连发的压制看得见（2026-11-27 晚起所有能连发的枪都写）。{0}=每层少走几格
 nightrun.skill.tip_gun_suppress,"连发 = 命中或擦过即压制（每层下回合移动 -{0} 格）"
 # 右栏手格悬停：冲锋枪那只手。{0}=每层少走几格
@@ -3391,6 +3418,7 @@ nightrun.option.key_switch_hand,"切换所用的手"
 nightrun.option.key_undo,"撤销上一次移动"
 nightrun.option.key_intents,"显示或隐藏全部攻击预告"
 nightrun.option.key_end_turn,"结束回合"
+nightrun.option.key_leave,"离开房间"
 nightrun.option.key_detail,"显示明细（按住此键）"
 nightrun.option.key_fast_forward,"快进敌人行动（按住此键）"
 nightrun.option.key_bag,"显示或隐藏背包"
@@ -3417,6 +3445,8 @@ nightrun.modcfg.night_music,"夜行配乐"
 nightrun.modcfg.night_music_tip,"夜行时播放配乐，随局面变化。关闭后仅保留环境音。"
 nightrun.modcfg.hover_sound,"鼠标指向音效"
 nightrun.modcfg.hover_sound_tip,"指向或选中按钮、地点和图标时发出提示音。关闭后不发声，点击音效保留。"
+nightrun.modcfg.intro_fx,"进房开场动效"
+nightrun.modcfg.intro_fx_tip,"战斗中每回合轮到你时，先逐个展示敌人本回合的行动。关闭后直接开始你的回合。"
 nightrun.modcfg.ground_loss,"地面物品丢失几率（%）"
 nightrun.modcfg.ground_loss_tip,"夜行时，留在某个房间地面上的物品，回到该房间时每件按此几率丢失。设为 0 时不会丢失。"
 nightrun.modcfg.rep_gain,"每趟声望增加上限"
@@ -3481,6 +3511,13 @@ nightrun.notice.header,"深空当铺：长夜"
 # 柜台上的册子（物品名、说明；照原版 item_fuel_guide_name "等离子燃料匣鉴定指南"、_desc "用来给等离子燃料匣精准估价的指南。"）
 nightrun.notice.book_name,"长夜更新公告"
 nightrun.notice.book_desc,"记录长夜各个版本主要改动的册子。"
+nightrun.notice.0_2_2_3.tab,"0.2.2.3"
+nightrun.notice.0_2_2_3.title,"版本 0.2.2.3"
+nightrun.notice.0_2_2_3.1,"箱子和墙按实际位置挡子弹，露出多少打多少。"
+nightrun.notice.0_2_2_3.2,"逐个演示敌人的行动，右键跳过，设置里可关。"
+nightrun.notice.0_2_2_3.3,"矿石能加固护甲、磨利刀具；机械手能放辅助格。"
+nightrun.notice.0_2_2_3.4,"可一键补齐装备；完美潜行后能提前踩点。"
+nightrun.notice.0_2_2_3.5,"离开房间快捷键 L，并修复了若干问题。"
 nightrun.notice.0_2_2_2.tab,"0.2.2.2"
 nightrun.notice.0_2_2_2.title,"版本 0.2.2.2"
 nightrun.notice.0_2_2_2.1,"新增前辈遗骸与引人用的弹壳，激光点也会让人起疑。"
@@ -3887,7 +3924,7 @@ nightrun.rep.sum_ledger_thanks,"卡特尔的代理人转达了谢意：多亏了
 nightrun.rep.sum_perfect,"完美潜行：无人察觉你来过。"
 nightrun.rep.sum_perfect_heat,"货物不带热度。"
 nightrun.rep.sum_perfect_alert,"戒备没有升高。"
-nightrun.rep.sum_perfect_scout,"下次可自选入口。"
+nightrun.rep.sum_perfect_scout,"下次可自选入口，出发前可看到人员和箱内物品。"
 nightrun.rep.headscarf_name,"头巾"
 nightrun.rep.headscarf_desc,"遮住面容。目击者认不出你，但会引起怀疑。"
 # 头巾提示框的效果行（看板 417）
@@ -3960,6 +3997,13 @@ nightrun.card.log_pounce_miss,"{0}扑了个空。"
 # ==== BEGIN run：没抽到的入口也是撤离点（看板 227） ====
 nightrun.run.at_entry_exit_line,"已抵达另一处入口，可由此撤离。"
 # ==== END run ====
+# ==== BEGIN run：撤离点给货（看板 489） ====
+# 结算窗口"结果"里一行：{0}=货类名，{1}=件数
+nightrun.run.sum_exit_goods,"撤离补给"
+nightrun.run.sum_exit_goods_n,"{0}，{1} 件"
+# {0}=没放下的件数
+nightrun.run.sum_exit_goods_lost,"地面已满，{0} 件补给没放下。"
+# ==== END run ====
 # ==== BEGIN cartel：去卡特尔没带小垃圾的提醒（看板 305，手册 5.5"事先说清楚"）。目标板"未携带"一节那行用 nightrun.term.item_junk ====
 # 路线图右栏记录顶上，卡特尔散货点、身上没有小垃圾时
 nightrun.cartel.no_junk,"未携带小垃圾。"
@@ -3970,6 +4014,10 @@ nightrun.guarantee.desc,"乔·王尔德替你在黑市作保。黑市声望低�
 nightrun.guarantee.hint,"双击以使用"
 nightrun.guarantee.no_use,"你在黑市的名声尚可，暂时用不上它。"
 # ==== END guarantee ====
+# ==== BEGIN folder：夜行文件夹（看板 476，Folder.cs；手册 1.1） ====
+nightrun.folder.name,"夜行文件夹"
+nightrun.folder.desc,"导师留下的夜行笔记都夹在这里。"
+# ==== END folder ====
 # ==== BEGIN run：结算窗口伤势一块（看板 306，RunSession.Finish.cs） ====
 nightrun.run.sum_wound_bandage,"伤势稳定后，绷带无法再使用。"
 # ==== END run ====
@@ -4095,3 +4143,15 @@ nightrun.remains.tip_emptied,"<b>前辈遗骸</b>\n已空。"
 nightrun.remains.search_empty,"已无可搜的东西。"
 nightrun.remains.search_fail,"需与遗骸相邻，并需要 1 行动点。"
 # ==== END remains ====
+# ==== BEGIN scout：踩点，完美潜行后下次出发前看到人和箱内物品（看板 402，手册 4.3） ====
+nightrun.scout.times,"{0}×{1}"
+nightrun.scout.sep,"、"
+nightrun.scout.who,"{0}（{1}）"
+nightrun.scout.none,"无"
+nightrun.scout.card_line,"{0} 人，{1} 件"
+nightrun.scout.tip_people,"人员：{0}"
+nightrun.scout.tip_items,"箱内物品：{0}"
+nightrun.scout.board_room,"{0}：{1}；{2}"
+nightrun.scout.board_row,"踩点"
+nightrun.scout.board_value,"共 {0} 人，箱内物品 {1} 件"
+# ==== END scout ====

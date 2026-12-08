@@ -1,0 +1,98 @@
+set_master_label,Enable mod features (master switch)
+set_master_desc,When off, everything about saving and loading is disabled and the game saves and loads as in vanilla: the load optimizations, save compression, quick save and quick load, the new-day autosave switch, night report retention and so on. Not affected: the load monitor (whether it records is decided by its own switch), the save history (number of records per save, delete, bulk delete, rename, retention) and the delete confirmation. With the switch off, compact saves cannot be read. On by default; takes effect after restarting the game.
+set_preload_label,Pre-load shortcut
+set_preload_desc,During a load the game first has Easy Save read the whole save file (possibly tens of MB) into a temporary object just to find out whether 4 upgrades (display case I and II, dossier folder, trash can) are unlocked, then reads the same file again into the real data. When on, the first pass searches the file in segments for the upgrade table and reads those 4 states by hand; if it is not found or the content is unexpected, the original read is used. Only affects load time and never modifies saves. On by default; takes effect after restarting the game.
+set_slim_label,Fast reading of large text on load
+set_slim_desc,While loading, Easy Save reads the two huge texts in the save (main inventory and sold inventory, 31 MB in the author's save) one character at a time, about 0.5 s. When on, it reads a temporary copy of the file in which these two texts are emptied (about 2.5 MB) and this mod reads the two texts in bulk and puts them into the data, using the same rules as Easy Save. The original save is not modified and the temporary copy is deleted after the load. Any problem while reading, checking or writing the copy falls back to the original read. Only affects load time. On by default; takes effect after restarting the game.
+set_lazyshape_label,Lazy item shape/state recalculation on load
+set_lazyshape_desc,"Every tag or shape change makes the game recalculate the item's whole shape and state (about 55,000 times in a load, about 0.2 s). When on, several of this mod's load optimizations (chemical initialization, the temporary bag, birth merging, which has its own switch) no longer recalculate at once but only mark the item as ""to be recalculated"". Anything that reads an item's modified shape or state first checks the mark, recalculates if needed and then returns, and whatever is left is recalculated when the load ends, so the values read match vanilla. It relies on intercepting reads of those properties; this is self-tested at start-up and the feature stays off if the interception does not work. On by default; takes effect after restarting the game."
+set_birth_label,"Merge item shape/state recalculation at item birth on load (needs ""Lazy item shape/state recalculation on load"")"
+set_birth_desc,"While an item is created, the game recalculates its whole shape and state for every tag or shape it sets, more than 20 times per item on average in a load, about 0.2 s in all. When on, no recalculation happens during creation; the item is only marked, recalculated when read (see ""Lazy item shape/state recalculation on load"") and once more when creation ends, so the finished item is the same as before. Only affects load time and never modifies saves. On by default; takes effect after restarting the game."
+set_lazynodes_label,Lazy interface nodes of sold items
+set_lazynodes_desc,"On load the items in the sold inventory get no interface nodes (this mod's ""sold items skip interface refresh""). This makes that safer: if any code reads the interface nodes of such an item, the nodes are created at that moment following the steps of the original constructor and refreshed once, so the reader gets a complete item instead of an empty node; nothing is created when the settlement destroys them. It tests itself at start-up and stays off if the interception does not work, in which case skipping the refresh works as before. On by default; takes effect after restarting the game."
+set_compress_label,Compress saves
+set_compress_desc,Only affects saving. Loading always recognizes the compact format, so you can switch at any time and still read earlier saves; a change takes effect on the next save and needs no restart. The vanilla game cannot read compact saves, so before uninstalling or disabling this mod turn this off and make one manual save.\nOff: the save is written exactly as the vanilla game writes it.\nOn (default): every inventory text is rewritten in a lossless compact format (field-name signatures, identical long values stored once, tag strings replaced by short codes) and the item feature list becomes a hash table plus records; all sold items are kept and the decoded text is byte-for-byte identical to the original. See also “Aggressive compression”.\nThe game's own autosave at the end of the night is not affected and is always in vanilla format.
+set_monitor_label,Load monitor (diagnostics)
+set_monitor_desc,"Read-only diagnostics: measures how long each stage of a load takes (scene start, vanilla load, inventory parsing and rebuilding, item factory, mod callbacks, this mod's hash-table restore and so on). View it after loading with the ""Load monitor"" button at the top left or with F10; the full report is written to ModData/SaveOptimizer/LoadMonitor (in Chinese). The timing itself costs a little time. Off by default; takes effect after restarting the game."
+set_verbose_label,Verbose log
+set_verbose_desc,When on, the optimizations and features that are enabled write their run information to the game log (enabled, load and save statistics, results of quick save and quick load, a copy of the load monitor report and so on). When off only warnings and errors are written. The report files of the load monitor are not affected. Off by default; takes effect immediately.
+hist_delete_tooltip,Delete this save record
+hist_delete_latest_title,Delete the current save
+hist_delete_latest_confirm,Delete the current save of day {0}?\n{1}\nThe most recent save record becomes the new current save and the other records stay.\nThis cannot be undone.
+hist_failed_title,Delete failed
+hist_delete_latest_failed,The current save could not be deleted.\n{0}
+hist_delete_record_title,Delete save record
+hist_delete_record_confirm,Delete this save record of day {0}?\n{1}\nThe current save and the other records are not deleted.
+hist_delete_record_failed,The save record could not be deleted.\n{0}
+bulk_delete_selected,Delete selected ({0})
+bulk_select_all,Select all records
+bulk_clear,Clear selection
+bulk_hint,Tick records to delete them in bulk
+bulk_cannot_title,Cannot delete
+bulk_cannot_text,This would delete every record of this save, leaving nothing to take over as the current save.\nTo delete the whole save, use the delete button on the right of the save.
+bulk_confirm,Delete the {0} selected save record(s)?
+bulk_confirm_latest,This includes the current save: afterwards the most recent record that is not selected becomes the new current save.
+bulk_confirm_keep,The current save and the records that are not selected stay.
+bulk_irreversible,This cannot be undone.
+bulk_title,Delete save records in bulk
+bulk_failed_title,Bulk delete failed
+rename_button,Rename
+rename_failed,Rename failed
+label_latest,Current save
+label_latest_named,Current save · {0}
+hist_size,{0} record(s) · {1}
+slot_day_credit,Day {0} · Credits {1}
+slot_last_saved,Last saved {0}
+slot_records,{0} save record(s)
+slot_warning,The whole save and all its records will be deleted; this cannot be undone
+err_delete_only_current,Only records of the current save slot can be deleted.
+err_record_gone,This save record is no longer in the list; refresh and try again.
+err_record_path,The save record path is not valid.
+err_delete_recover,Deleting failed and restoring also failed; the record files were not discarded on purpose, please check the log.
+err_no_index,The index information of this save could not be found.
+err_no_successor,This save has no earlier record that could take over as the current save. To delete the whole save, use the delete button on the right of the save.
+err_successor_own,Only a record of this save slot itself can take over as the current save.
+err_save_path,The save path is not valid.
+err_current_missing,The current save file does not exist.
+err_successor_missing,The record file that should take over does not exist; refresh and try again.
+err_delete_recover_latest,Deleting failed and restoring also failed; the save files were not discarded on purpose, please check the log.
+set_retained_label,Saves kept per save slot
+set_retained_desc,Type a whole number (default 100), including the current save; there is no lower and no upper limit, and 1 or less keeps only the current save. Each save slot keeps its own. Quick saves and autosaves are no longer told apart and are counted together. Lowering the number trims the records at the next save.
+retained_unit,{0} saves
+set_dayautosave_label,Turn off the new-day autosave
+set_dayautosave_desc,Only turns off the vanilla autosave after the day end brings in the new day. The initial save of a new game and manual saves such as the shortcut keys stay normal.
+qs_phase_closed,after closing
+qs_phase_open,open
+qs_phase_morning,morning
+qs_return_point,Quitting now returns to the save from day {0} at {1}.
+qs_saved,Saved: day {0}, {1} {2}
+qs_saved_waiting,Saved: day {0}, {1} {2}, {3} customer(s) in line
+qs_list_sep,", "
+qs_queue_one,Customer no. {0} in the queue cannot be stored in a save; press {1} again after this customer has been served.
+qs_queue_many,Customers no. {0} in the queue cannot be stored in a save; press {1} again after these customers have been served.
+qs_customer_present,You cannot save while a customer is at the counter; press {0} again after the customer has left.
+qs_temporary,Some items are in temporary places that are not saved; move them back into the shop and press {0} again.
+qs_dragging,Drop the item you are dragging and press {0} again.
+qs_outside,You cannot save outside the shop.
+qs_game_over,The game is over; you cannot save.
+qs_failed,Writing failed, see Player.log.
+qs_save_failed,Save failed: {0}
+qs_queue_restore_failed,Customers or events were not fully restored, so overwriting the save was blocked. Quit the game and load again; see Player.log.
+qs_nothing_to_load,There is no save to load.
+qs_highlight_conflict,"The ""client demand highlight"" mod also uses {0}, so the highlight is toggled at the same time; you can change the key in the options under ""Key bindings""."
+qs_sentence_stop,.
+qs_key_label,Save key
+qs_load_key_label,Load key
+qs_key_tooltip,Type it directly, for example Ctrl+S, Ctrl+Shift+F9 or F5; the modifier keys are Ctrl, Shift and Alt.
+qs_join,{0} {1}
+set_aggressive_label,Aggressive compression (needs “Compress saves”)
+set_aggressive_desc,Only has an effect while “Compress saves” is on. On top of the compact format, the sold-item records also become a hash table plus records and the sold inventory keeps only the tracked sold items (with their child items and all tags); untracked ones are dropped (the settlement never reads them, but they cannot be restored). Off by default; takes effect at the next save.
+set_autosave_label,Auto-save after opening the door and after a customer leaves
+set_autosave_desc,Off by default. When on, the game is saved like a quick save: right after the shop door has been opened and right after a customer has left. The same checks as for the quick save apply; when one of them fails, the save is skipped without a message. Every auto-save is one more entry in the save history, so a busy day fills the history faster: raise “Saves kept per save slot” if you want to keep older saves. The latest auto-save can be loaded with the quick load key. Works only while the quick save is available (the master switch on).
+set_retained_native_desc,Set this number in the mod settings (group “Save History”), where it can be typed: any whole number, default 100. Here it is only shown.
+set_featurelist_label,Compress the item feature list (turn off if another mod stops working)
+set_featurelist_desc,Only has an effect while “Compress saves” is on. On (default): the saved item feature list (the feature data of every item, the largest part of a save after the inventories) is written as a small hash table. Off: the list is saved as the game writes it, which makes the save larger (in a test save with about 2500 features the list was about 2.2 MB and the compact form about 35 KB) but leaves it untouched for other mods that read it. Turn it off if a mod that works with item features stops working with compressed saves. Takes effect at the next save.
+set_nightsave_label,Auto-save before the night settlement
+set_nightsave_desc,Off by default. When on, the game is saved like a quick save the moment “End the day” is clicked, before the night settlement starts: the day is still the same day and the shop is still in its state before the settlement (not morning). The same checks as for the quick save apply; when one of them fails, the save is skipped without a message and the day still ends. Loading it brings you back to that day before the settlement (the shop closed; click “End the day” again). The save is one more entry in the save history, and the latest auto-save can be loaded with the quick load key. Works only while the quick save is available (the master switch on).
+set_compressnative_label,Also compress the vanilla new-day autosave
+set_compressnative_desc,Off by default: the game’s own autosave at the start of a new day always stays in the vanilla format (not compressed). When on, that save is written like every other save, following the current “Compress saves” and “Aggressive compression” settings. Only matters while “Turn off the new-day autosave” is off and “Compress saves” is on. This mod always recognizes compressed saves when loading; before disabling the mod, turn compression off and make one manual save. Takes effect at the next save.

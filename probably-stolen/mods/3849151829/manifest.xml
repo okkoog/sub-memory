@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod>
+  <ID>SaveOptimizer</ID>
+  <Name>Save Optimizer</Name>
+  <Author>zhych</Author>
+  <ModVersion>2.38.0-public</ModVersion>
+  <Description>Faster save loading plus save tools. [Save safety] "Compress saves" is on by default: inventory texts and the item feature list are written in a compact format that the mod reads back automatically; without this mod the vanilla game cannot read such saves. Before uninstalling or disabling the mod, turn "Compress saves" off and make one manual save. "Aggressive compression" (off by default) also drops untracked sold items, which cannot be restored. The game's own end-of-night autosave stays in vanilla format. [Load optimizations] only affect load time and never modify saves: pre-load shortcut, fast reading of large text (a temporary copy is written during the load and deleted afterwards), direct interface-node creation, births in the target grid, deferred machine mounting, lazy shape/state recalculation, sold items skipping interface refresh, merged grid validation, batched settings writes and a garbage-collection pause during the load. [Save tools] quick save (Ctrl+S) and quick load (Ctrl+R) with restoring of counter items and the customer queue, more save history slots with delete, bulk delete and rename; the new-day autosave is skipped by default (can be switched back). [Permission] declares the files capability: the load optimizations read the save file and write a temporary copy, and the save history moves and deletes records in the save folder; only the game's own data folders are touched. Optional load monitor and verbose log (off by default). Translated into the game's 11 languages.
+
+减少存档读档的耗时，并带存档增强功能。【存档安全】“压缩存档”默认开启：保存时库存文本和物品特性列表改写为紧凑格式，读档时自动识别；没装本模组的原版读不了这种存档。卸载或停用本模组前，请先在设置里关闭“压缩存档”，再在游戏里手动存一次档。“激进压缩”（默认关闭）还会舍弃没被追踪的已售物品，无法恢复。夜晚结束时游戏自己的自动存档始终是原版格式。【读档优化】只影响读档耗时，不修改存档。【存档增强】快捷存档（默认 Ctrl+S）和快捷读档（默认 Ctrl+R），存档记录扩展并支持删除、批量删除、改名；默认跳过新一天的原版自动保存。【权限】声明 files 能力：读档加速要读存档文件并临时写副本，存档记录管理要在存档文件夹里移动、删除记录；只读写游戏自己的数据文件夹。支持游戏的 11 种语言。</Description>
+  <GameVersions><Version>0.46D</Version></GameVersions>
+  <Prerequisites />
+  <Assemblies><Assembly>SaveOptimizer.dll</Assembly></Assemblies>
+  <Capabilities><Capability>files</Capability></Capabilities>
+</Mod>

@@ -1,0 +1,98 @@
+set_master_label,Activer les fonctions du mod (interrupteur général)
+set_master_desc,Désactivé, tout ce qui touche à la sauvegarde et au chargement est coupé et le jeu sauvegarde et charge comme la version d'origine : optimisations du chargement, compression des sauvegardes, sauvegarde et chargement rapides, option du nouveau jour sans sauvegarde auto, conservation du rapport de nuit, etc. Non concernés : le moniteur de chargement (son enregistrement dépend de son propre interrupteur), l'historique des sauvegardes (nombre d'enregistrements par sauvegarde, suppression, suppression groupée, renommage, conservation) et la confirmation de suppression. Interrupteur désactivé, les sauvegardes compactes ne peuvent pas être lues. Activé par défaut ; prend effet après le redémarrage du jeu.
+set_preload_label,Raccourci de pré-lecture au chargement
+set_preload_desc,Lors d'un chargement, le jeu demande d'abord à Easy Save de lire tout le fichier de sauvegarde (parfois plusieurs dizaines de Mo) dans un objet temporaire, juste pour savoir si 4 améliorations (vitrine I et II, classeur de dossiers, poubelle) sont débloquées, puis relit le même fichier dans les vraies données. Activé, cette première passe cherche la table des améliorations dans le fichier par segments et lit ces 4 états à la main ; si elle est introuvable ou si le contenu est inattendu, la lecture d'origine est utilisée. N'affecte que la durée du chargement et ne modifie jamais les sauvegardes. Activé par défaut ; prend effet après le redémarrage du jeu.
+set_slim_label,Lecture rapide des gros textes au chargement
+set_slim_desc,Pendant le chargement, Easy Save lit caractère par caractère les deux énormes textes de la sauvegarde (inventaire principal et inventaire des objets vendus, 31 Mo dans la sauvegarde de l'auteur), ce qui prend environ 0,5 s. Activé, il lit une copie temporaire du fichier où ces deux textes sont vidés (environ 2,5 Mo), et ce mod lit les deux textes en bloc et les place dans les données, avec les mêmes règles qu'Easy Save. La sauvegarde d'origine n'est pas modifiée et la copie temporaire est supprimée après le chargement. Tout problème de lecture, de vérification ou d'écriture de la copie fait revenir à la lecture d'origine. N'affecte que la durée du chargement. Activé par défaut ; prend effet après le redémarrage du jeu.
+set_lazyshape_label,Recalcul différé de la forme et de l'état des objets au chargement
+set_lazyshape_desc,"Chaque modification d'étiquette ou de forme fait recalculer au jeu toute la forme et tout l'état de l'objet (environ 55 000 fois dans un chargement, environ 0,2 s). Activé, plusieurs optimisations de chargement de ce mod (initialisation des produits chimiques, sac temporaire, fusion à la naissance, qui a son propre interrupteur) ne recalculent plus aussitôt mais marquent seulement l'objet « à recalculer ». Tout code qui lit la forme ou l'état modifiés d'un objet vérifie d'abord la marque, recalcule si nécessaire puis renvoie la valeur, et ce qui reste est recalculé à la fin du chargement : les valeurs lues sont donc identiques à celles du jeu d'origine. Cela repose sur l'interception de la lecture de ces propriétés ; un autotest a lieu au démarrage et la fonction reste désactivée si l'interception ne fonctionne pas. Activé par défaut ; prend effet après le redémarrage du jeu."
+set_birth_label,Fusionner le recalcul de forme et d'état à la naissance des objets au chargement (nécessite « Recalcul différé de la forme et de l'état des objets au chargement »)
+set_birth_desc,"Pendant la création d'un objet, le jeu recalcule toute sa forme et tout son état pour chaque étiquette ou forme définie, plus de 20 fois par objet en moyenne dans un chargement, environ 0,2 s au total. Activé, aucun recalcul n'a lieu pendant la création ; l'objet est seulement marqué, recalculé à la lecture (voir « Recalcul différé de la forme et de l'état des objets au chargement ») et une dernière fois à la fin de la création, si bien que l'objet terminé est identique à celui d'avant. N'affecte que la durée du chargement et ne modifie jamais les sauvegardes. Activé par défaut ; prend effet après le redémarrage du jeu."
+set_lazynodes_label,Nœuds d'interface différés des objets vendus
+set_lazynodes_desc,"Au chargement, les objets de l'inventaire des objets vendus n'ont aucun nœud d'interface (l'option de ce mod « les objets vendus sautent l'actualisation de l'interface »). Cette option la rend plus sûre : si du code lit les nœuds d'interface d'un tel objet, les nœuds sont créés à ce moment-là en suivant les étapes du constructeur d'origine et actualisés une fois, de sorte que le lecteur obtient un objet complet au lieu d'un nœud vide ; rien n'est créé lorsque le règlement les détruit. Un autotest a lieu au démarrage et la fonction reste désactivée si l'interception ne fonctionne pas ; dans ce cas, le saut de l'actualisation fonctionne comme avant. Activé par défaut ; prend effet après le redémarrage du jeu."
+set_compress_label,Compression des sauvegardes
+set_compress_desc,N'affecte que l'enregistrement. Le chargement reconnaît toujours le format compact : vous pouvez donc changer à tout moment et lire quand même les anciennes sauvegardes ; un changement prend effet à la prochaine sauvegarde et ne demande aucun redémarrage. Le jeu d'origine ne peut pas lire les sauvegardes compactes : avant de désinstaller ou de désactiver ce mod, désactivez cette option et faites une sauvegarde manuelle.\nDésactivé : la sauvegarde est écrite exactement comme le jeu d'origine l'écrit.\nActivé (par défaut) : chaque texte d'inventaire est réécrit dans un format compact sans perte (signatures de noms de champs, longues valeurs identiques stockées une seule fois, chaînes d'étiquettes remplacées par des codes courts) et la liste des caractéristiques des objets devient une table de hachage plus des enregistrements ; tous les objets vendus sont conservés et le texte décodé est identique octet pour octet à l'original. Voir aussi « Compression agressive ».\nLa sauvegarde automatique du jeu à la fin de la nuit n'est pas concernée et est toujours au format d'origine.
+set_monitor_label,Moniteur de chargement (diagnostic)
+set_monitor_desc,"Diagnostic en lecture seule : mesure la durée de chaque étape d'un chargement (démarrage de la scène, chargement d'origine, analyse et reconstruction de l'inventaire, fabrique d'objets, rappels des mods, restauration des tables de hachage de ce mod, etc.). Consultez-le après le chargement avec le bouton « Moniteur de chargement » en haut à gauche ou avec F10 ; le rapport complet est écrit dans ModData/SaveOptimizer/LoadMonitor (en chinois). Le chronométrage lui-même coûte un peu de temps. Désactivé par défaut ; prend effet après le redémarrage du jeu."
+set_verbose_label,Journal détaillé
+set_verbose_desc,Activé, les optimisations et fonctions activées écrivent leurs informations d'exécution dans le journal du jeu (activation, statistiques de chargement et de sauvegarde, résultats de la sauvegarde et du chargement rapides, copie du rapport du moniteur de chargement, etc.). Désactivé, seuls les avertissements et les erreurs sont écrits. Les fichiers de rapport du moniteur de chargement ne sont pas affectés. Désactivé par défaut ; prend effet immédiatement.
+hist_delete_tooltip,Supprimer cet enregistrement de sauvegarde
+hist_delete_latest_title,Supprimer la sauvegarde actuelle
+hist_delete_latest_confirm,Supprimer la sauvegarde actuelle du jour {0} ?\n{1}\nL'enregistrement de sauvegarde le plus récent devient la nouvelle sauvegarde actuelle et les autres enregistrements sont conservés.\nCette action est irréversible.
+hist_failed_title,Échec de la suppression
+hist_delete_latest_failed,La sauvegarde actuelle n'a pas pu être supprimée.\n{0}
+hist_delete_record_title,Supprimer l'enregistrement de sauvegarde
+hist_delete_record_confirm,Supprimer cet enregistrement de sauvegarde du jour {0} ?\n{1}\nLa sauvegarde actuelle et les autres enregistrements ne sont pas supprimés.
+hist_delete_record_failed,L'enregistrement de sauvegarde n'a pas pu être supprimé.\n{0}
+bulk_delete_selected,Supprimer la sélection ({0})
+bulk_select_all,Tout sélectionner
+bulk_clear,Effacer la sélection
+bulk_hint,Cochez des enregistrements pour les supprimer en une fois
+bulk_cannot_title,Suppression impossible
+bulk_cannot_text,Cela supprimerait tous les enregistrements de cette sauvegarde, sans rien pour prendre le relais comme sauvegarde actuelle.\nPour supprimer toute la sauvegarde, utilisez le bouton de suppression à droite de la sauvegarde.
+bulk_confirm,Supprimer les {0} enregistrement(s) de sauvegarde sélectionné(s) ?
+bulk_confirm_latest,La sauvegarde actuelle en fait partie : ensuite, l'enregistrement non sélectionné le plus récent devient la nouvelle sauvegarde actuelle.
+bulk_confirm_keep,La sauvegarde actuelle et les enregistrements non sélectionnés sont conservés.
+bulk_irreversible,Cette action est irréversible.
+bulk_title,Supprimer des enregistrements de sauvegarde en une fois
+bulk_failed_title,Échec de la suppression groupée
+rename_button,Renommer
+rename_failed,Échec du renommage
+label_latest,Sauvegarde actuelle
+label_latest_named,Sauvegarde actuelle · {0}
+hist_size,{0} enregistrement(s) · {1}
+slot_day_credit,Jour {0} · Crédits {1}
+slot_last_saved,Dernière sauvegarde {0}
+slot_records,{0} enregistrement(s) de sauvegarde
+slot_warning,Toute la sauvegarde et tous ses enregistrements seront supprimés ; cette action est irréversible
+err_delete_only_current,Seuls les enregistrements de l'emplacement de sauvegarde actuel peuvent être supprimés.
+err_record_gone,Cet enregistrement de sauvegarde n'est plus dans la liste ; actualisez et réessayez.
+err_record_path,Le chemin de l'enregistrement de sauvegarde n'est pas valide.
+err_delete_recover,La suppression a échoué et la restauration aussi ; les fichiers de l'enregistrement n'ont volontairement pas été jetés, veuillez vérifier le journal.
+err_no_index,Les informations d'index de cette sauvegarde sont introuvables.
+err_no_successor,Cette sauvegarde n'a aucun enregistrement plus ancien pouvant prendre le relais comme sauvegarde actuelle. Pour supprimer toute la sauvegarde, utilisez le bouton de suppression à droite de la sauvegarde.
+err_successor_own,Seul un enregistrement de cet emplacement de sauvegarde lui-même peut prendre le relais comme sauvegarde actuelle.
+err_save_path,Le chemin de la sauvegarde n'est pas valide.
+err_current_missing,Le fichier de la sauvegarde actuelle n'existe pas.
+err_successor_missing,Le fichier d'enregistrement censé prendre le relais n'existe pas ; actualisez et réessayez.
+err_delete_recover_latest,La suppression a échoué et la restauration aussi ; les fichiers de sauvegarde n'ont volontairement pas été jetés, veuillez vérifier le journal.
+set_retained_label,Sauvegardes conservées par emplacement
+set_retained_desc,Saisissez un nombre entier (100 par défaut), sauvegarde actuelle comprise ; il n'y a ni minimum ni maximum, et avec 1 ou moins seule la sauvegarde actuelle est conservée. Chaque emplacement de sauvegarde conserve les siennes. Les sauvegardes rapides et les sauvegardes automatiques ne sont plus distinguées et sont comptées ensemble. Réduire le nombre élague les enregistrements à la prochaine sauvegarde.
+retained_unit,{0} sauvegardes
+set_dayautosave_label,Désactiver la sauvegarde auto du nouveau jour
+set_dayautosave_desc,Ne désactive que la sauvegarde automatique d'origine effectuée quand la fin de journée amène le nouveau jour. La sauvegarde initiale d'une nouvelle partie et les sauvegardes manuelles, comme les raccourcis clavier, restent normales.
+qs_phase_closed,après la fermeture
+qs_phase_open,ouvert
+qs_phase_morning,matin
+qs_return_point,Quitter maintenant vous ramène à la sauvegarde du jour {0} à {1}.
+qs_saved,Sauvegardé : jour {0}, {1} {2}
+qs_saved_waiting,Sauvegardé : jour {0}, {1} {2}, {3} client(s) dans la file
+qs_list_sep,", "
+qs_queue_one,Le client n° {0} de la file ne peut pas être enregistré dans une sauvegarde ; appuyez de nouveau sur {1} une fois ce client servi.
+qs_queue_many,Les clients n° {0} de la file ne peuvent pas être enregistrés dans une sauvegarde ; appuyez de nouveau sur {1} une fois ces clients servis.
+qs_customer_present,Vous ne pouvez pas sauvegarder pendant qu'un client est au comptoir ; appuyez de nouveau sur {0} après son départ.
+qs_temporary,Certains objets sont dans des emplacements temporaires non sauvegardés ; remettez-les dans la boutique et appuyez de nouveau sur {0}.
+qs_dragging,Lâchez l'objet que vous faites glisser et appuyez de nouveau sur {0}.
+qs_outside,Vous ne pouvez pas sauvegarder en dehors de la boutique.
+qs_game_over,La partie est terminée ; vous ne pouvez pas sauvegarder.
+qs_failed,Échec de l'écriture, voir Player.log.
+qs_save_failed,Échec de la sauvegarde : {0}
+qs_queue_restore_failed,Les clients ou les événements n'ont pas été entièrement restaurés, l'écrasement de la sauvegarde a donc été bloqué. Quittez le jeu et rechargez ; voir Player.log.
+qs_nothing_to_load,Il n'y a aucune sauvegarde à charger.
+qs_highlight_conflict,Le mod « mise en évidence des demandes des clients » utilise aussi {0}, la mise en évidence est donc basculée en même temps ; vous pouvez changer la touche dans les options, sous « Touches ».
+qs_sentence_stop,.
+qs_key_label,Touche de sauvegarde
+qs_load_key_label,Touche de chargement
+qs_key_tooltip,Saisissez-la directement, par exemple Ctrl+S, Ctrl+Shift+F9 ou F5 ; les touches de modification sont Ctrl, Shift et Alt.
+qs_join,{0} {1}
+set_aggressive_label,Compression agressive (nécessite « Compression des sauvegardes »)
+set_aggressive_desc,N'a d'effet que si « Compression des sauvegardes » est activé. En plus du format compact, les enregistrements des objets vendus deviennent aussi une table de hachage plus des enregistrements et l'inventaire des objets vendus ne conserve que les objets vendus suivis (avec leurs objets enfants et toutes les étiquettes) ; les objets non suivis sont supprimés (le règlement ne les lit jamais, mais ils ne peuvent pas être restaurés). Désactivé par défaut ; prend effet à la prochaine sauvegarde.
+set_autosave_label,Sauvegarde auto après l'ouverture de la porte et après le départ d'un client
+set_autosave_desc,Désactivé par défaut. Une fois activé, la partie est sauvegardée comme avec une sauvegarde rapide : dès l'ouverture de la porte du magasin et dès qu'un client est parti. Les mêmes vérifications que pour la sauvegarde rapide s'appliquent ; si l'une échoue, la sauvegarde est ignorée sans message. Chaque sauvegarde automatique ajoute une entrée à l'historique des sauvegardes : une journée chargée le remplit plus vite, augmentez donc « Sauvegardes conservées par emplacement » pour garder des sauvegardes plus anciennes. La dernière sauvegarde automatique peut être chargée avec la touche de chargement rapide. Ne fonctionne que si la sauvegarde rapide est disponible (interrupteur général activé).
+set_retained_native_desc,Ce nombre se saisit dans les réglages du mod (groupe « Save History »), où il peut être tapé : n'importe quel nombre entier, 100 par défaut. Ici, il est seulement affiché.
+set_featurelist_label,Compresser la liste des caractéristiques d'objets (à désactiver si un autre mod ne marche plus)
+set_featurelist_desc,N'a d'effet que si « Compression des sauvegardes » est activée. Activé (par défaut) : la liste enregistrée des caractéristiques d'objets (les données de caractéristiques de chaque objet, la plus grosse partie d'une sauvegarde après les inventaires) est écrite sous forme de petite table de hachage. Désactivé : la liste est enregistrée telle que le jeu l'écrit, ce qui alourdit la sauvegarde (dans une sauvegarde de test d'environ 2500 caractéristiques, la liste faisait environ 2,2 Mo, sa forme compacte environ 35 Ko), mais la laisse intacte pour les autres mods qui la lisent. Désactivez-la si un mod qui travaille avec les caractéristiques d'objets cesse de fonctionner avec des sauvegardes compressées. Prend effet à la prochaine sauvegarde.
+set_nightsave_label,Sauvegarde auto avant le bilan de nuit
+set_nightsave_desc,Désactivé par défaut. Une fois activé, la partie est sauvegardée comme avec une sauvegarde rapide dès que l'on clique sur « Terminer la journée », avant le début du bilan de nuit : le jour est encore le même et le magasin est encore dans son état d'avant le bilan (pas le matin). Les mêmes vérifications que pour la sauvegarde rapide s'appliquent ; si l'une échoue, la sauvegarde est ignorée sans message et la journée se termine quand même. En la chargeant, on revient à ce jour avant le bilan (magasin fermé ; cliquer de nouveau sur « Terminer la journée »). Cette sauvegarde ajoute une entrée à l'historique, et la dernière sauvegarde auto peut être chargée avec la touche de chargement rapide. Ne fonctionne que si la sauvegarde rapide est disponible (interrupteur général activé).
+set_compressnative_label,Compresser aussi la sauvegarde auto d'origine du nouveau jour
+set_compressnative_desc,Désactivé par défaut : la sauvegarde automatique du jeu au début d'un nouveau jour reste toujours au format d'origine (non compressé). Une fois activé, elle est écrite comme toute autre sauvegarde, selon les réglages actuels « Compresser les sauvegardes » et « Compression agressive ». N'a d'intérêt que si « Désactiver la sauvegarde auto du nouveau jour » est désactivé et « Compresser les sauvegardes » activé. Ce mod reconnaît toujours les sauvegardes compressées au chargement ; avant de désactiver le mod, désactivez la compression et faites une sauvegarde manuelle. Pris en compte à la prochaine sauvegarde.

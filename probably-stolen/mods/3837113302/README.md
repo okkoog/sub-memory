@@ -1,4 +1,20 @@
+# Snake Ranch 0.8.3 — 护蛋围拢 / Egg guarding actually coils
+
+- 成年蛇现在真的会围住受精蛋：笼里排得下就围，满级 16×30 笼里的大蛇也不会再因为搜索次数用尽而提前放弃。 / Adult snakes now really coil around fertile eggs: they coil whenever the ring fits, and large snakes in a maxed 16×30 cage no longer give up early when the search runs out of tries.
+- 蛋的提示分三态：已围住、暂时没围上、当前蛇种没有围蛋形态；中英说法一致。 / The egg line now tells three states apart — coiled around, not coiled yet, and this species has no guard coil — in both languages.
+- 首选蛇排不下、或位置被游戏拒绝时，换下一条成年蛇继续试，不再整笼放弃；被拒绝的蛇和蛋原地不动。 / If the first snake does not fit, or the game refuses its slot, the next adult is tried instead of giving up on the cage; the refused snake and the eggs stay put.
+
+# Snake Ranch 0.8.2 — 骨酒 T6、蛇夫人回收与双姿态 / T6 bone wine, buy-back channel and two poses
+
+- 骨酒新增第四档 T6「双王骨」：一整瓶 T5 成品酒（琼浆玉液）配两根王蛇骨。基础价 400，陈年每夜仍加 3。四档重新切分：1–3 分 T3、4–5 分 T4、6 分 T5、7 分 T6，所以 T5 至少要有一根王骨，T6 只能是「T5 基酒 + 双王骨」。 / Bone wine gains a fourth tier, T6 “Twin King”: one whole T5 bottle plus two King bones, base value 400 and the same 3 per night of aging. The score split is now 1–3 T3, 4–5 T4, 6 T5, 7 T6, so T5 needs at least one King bone and T6 is only a T5 base with two.
+- 修正 T5 的酒质条件：写进原版的分数改为原生分数（T5 与 T6 都写 6）。此前把档位号当分数写，T5 写 5 会被原版判成 T4（臻品窖藏）。开酿与完成两处都改了。 / Fixed the T5 quality condition: the score written into the native field is now the native score (6 for both T5 and T6). The tier number used to be written as a score, so a T5 read as native T4. Both the start and the finish path now use the native score.
+- 蛇夫人新增固定回收渠道：发酵完成的骨酒 T3–T6 全收，低质按 100 收；发酵中、假标、被揭穿和她自家货架不收。钱包改为 6000 + 每天 50，取消原来的随机额度，后期酒价再高也买得起。 / The Snake Lady now buys finished bone wine as a fixed channel: T3–T6 at full value, low-quality at 100; fermenting, fake-labelled, exposed and her own shelf bottles are refused. Her wallet is 6000 plus 50 per day with no random roll, so the aging price cannot lock the wine out.
+- 普通雌眼镜蛇亚成年新增侧身图。姿态由既有变异种子固定，约各半，只影响外观；读档、进食后回到常态、静养归来都恢复同一条蛇原本的姿态，格位与状态优先级不变。 / The ordinary subadult female cobra gains a side pose. The pose is fixed by the existing mutation seed, roughly half and half, and is cosmetic only; a load, a finished meal or a return from rest restores that same snake's pose, with footprint and state priority unchanged.
+- 兼容：旧版 7 分的 T5 仍按 T5 读取（档位以保存的档位标签为准，不靠分数猜）。**回退到 0.8.1 前请恢复升级前的存档备份**：0.8.1 不认识 T6 的档位值，会走它的旧品质回退并无限递归，读到含 T6 的存档可能直接崩溃，不只是掉档。 / Compatibility: an old 7-score T5 still reads as T5 because the saved grade tag decides the tier, not the score. **Before going back to 0.8.1, restore the backup you made before upgrading**: 0.8.1 does not know the T6 grade value, takes its old quality fallback and recurses forever, so a save containing a T6 bottle can crash instead of merely dropping a tier.
+
 # Snake Ranch 0.8.1 — 偷蛋/成长信息、概率设置与贴图修复 / Clearer theft and growth info, probability settings and sprite fix
+
+- 卸载说明补强，顺序固定为「备份 → 保持启用并疏散 → 另存疏散档 → 关闭游戏并移出模组」：先备份存档与模组目录；模组仍启用时解开交配载体、取出捕蛇夹模块、清空蛇笼/测试箱/内层容器；另存疏散档后再关游戏移出目录；停用后只读副本且不要保存；误停用时在写盘前结束进程、重新启用后读原档。 / Expanded uninstall guidance in a fixed order — back up, evacuate while enabled, save an evacuated slot, quit and move the folder out: back up saves and the mod folder first; release mating carriers, empty catching kits, snake cages and nested containers while the mod is still enabled; save the evacuated slot before quitting; afterwards load only a copy and do not save; if disabled by mistake, kill the process before any write and reload the original with the mod re-enabled.
 
 - 护蛋设置与提示改为“偷蛋鼠成功率”，明确这是老鼠单次挑战的成功率，不是护蛋成功率；蛋的提示新增“剩余孵化期至少一次偷蛋事件”的累计概率，默认 5% 在剩余 8 夜约 34%。 / The egg-guard setting and tooltip now say “egg-thief rat success rate”, making clear it is the rat's per-attempt chance, not the guard's success rate. Egg tooltips add the cumulative chance of at least one theft over the remaining hatch nights: 5% over 8 nights is about 34%.
 - 未成年蛇的成长提示新增“按当前平均进度约还需多少夜”，并保留“生理日”作为成长进度单位；喂食和消化仍会改变实际速度。 / Juvenile growth tooltips add a rough “nights remaining at the current average pace” estimate while keeping physiological days as the progress unit; feeding and digestion still change the real pace.
@@ -87,9 +103,16 @@
 
 ## 卸载 / Uninstall
 
-1. 关闭游戏。
-2. 删除 `Probably Stolen/Mods/snake_ranch` 整个目录；不要删除游戏本体或 `Mods` 下的其他 Mod。
-3. 卸载后读旧档前先复制一份存档测试。本 Mod 的蛇、蛋和自定义物品在移除后可能变成未知物品；这是卸载预期，不是存档损坏。 / Remove the whole mod folder while the game is closed. Test a copy of the save first: custom snakes, eggs and items may become unknown without the mod.
+1. **先备份（模组仍启用时）**：把整个存档目录（`LocalLow\Questing Goose Studio\Probably Stolen`）和当前 `snake_ranch` 目录各复制一份，回滚时两者一起恢复。 / Back up the whole save folder and the whole mod folder first, while the mod is still enabled; restore them together when rolling back.
+2. **保持启用并疏散**：解开交配蛇球/交配载体，让蛇回到笼里；取出捕蛇夹里的模块；清空蛇笼、测试箱、测试夹具及它们的内层容器；把要保留的蛇、蛋、模块移进原版可收纳它们的库存（随身包、原版储藏、原版动物笼）。 / With the mod still enabled: release mating carriers, take modules out of catching kits, empty snake cages, test cases and test fixtures and any nested containers, and move snakes, eggs and modules into native inventories.
+3. **另存“疏散档”**：疏散完成后另存一个新槽位，不要覆盖日常档；这一步必须在关闭游戏之前完成。 / Save the result as a separate "evacuated" slot, never over the daily save, before closing the game.
+4. **关闭游戏，再移出模组**：退出游戏后，把 `Probably Stolen/Mods/snake_ranch` 整个目录移出 `Mods`（改名为 `snake_ranch.disabled` 无效，加载器仍会扫描到）；不要删除游戏本体或 `Mods` 下的其他 Mod。 / Quit the game, then move the whole `snake_ranch` folder out of `Mods` (renaming in place is not enough — the loader still scans it); do not delete the game itself or other mods.
+5. 停用后第一次读档只读**疏散档的副本**，确认对象后直接退出，**不要保存**；不要过夜，不要进入会自动写盘的界面。 / After disabling, load only a copy of the evacuated slot, check the objects, then quit without saving; do not pass a night or open screens that autosave.
+6. 若停用状态下已经手动保存、另存或被自动写入：立即停用该档，从第 1 步的备份恢复。停用期间写过的档，重新启用也找不回容器内的物品。 / If the save was written while disabled (manual save, save-as or autosave), stop using it and restore the step-3 backup; re-enabling cannot bring container contents back.
+7. 误停用读档：在任何保存或过夜之前结束进程（任务管理器结束任务；不要点保存确认），重新启用模组，读没有被写入的原档。 / If the mod was disabled by mistake: kill the process before any save or night (Task Manager; do not confirm a save), re-enable the mod and load the untouched original.
+8. 自定义物品在停用时会显示为未知物品，这是预期现象；容器里的物品能否保住，只取决于停用期间有没有写盘。 / Custom items show as unknown while disabled; whether container contents survive depends only on whether the save was written during that time.
+
+测试停用流程时请只用独立存档副本；不要在日常档上第一次验证停用。 / Always test removal on a separate save copy, never on the daily save.
 
 ## 已知问题 / Known issues
 
@@ -100,8 +123,8 @@
 ## 兼容版本 / Compatibility
 
 - 本包对应 Mod 版本见 `manifest.xml` 的 `ModVersion`；当前发布线为 `0.8.x`。
-- 需要已安装的 ModLoader 加载；本包不附带 `0Harmony.dll`、游戏程序集或任何原生/反射权限声明。
-- `manifest.xml` 的 `GameVersions` 为空表示没有额外锁死游戏小版本；游戏大更新后先跑 F8 `mod-scan`，确认补丁目标仍存在再长期使用。 / The package ships no game assemblies, Harmony DLL or native/reflection permissions. An empty `GameVersions` means no extra patch-version lock; run F8 mod-scan after a game update.
+- 本包使用游戏内置模组加载器与 Harmony，包内为模组自己的程序集和资源，权限声明为空。
+- `manifest.xml` 的 `GameVersions` 声明适用游戏版本 `0.46D`。游戏更新后先在新版本检查补丁绑定和扫描结果。 / The package uses the built-in mod loader and Harmony. The manifest targets game version `0.46D`. Check patch binding and scanner results on an updated game before continuing to use the mod.
 
 ## 范围 / Scope
 

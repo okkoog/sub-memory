@@ -1,0 +1,98 @@
+set_master_label,Activar las funciones del mod (interruptor general)
+set_master_desc,Si está desactivado, todo lo relacionado con guardar y cargar queda deshabilitado y el juego guarda y carga como en la versión original: las optimizaciones de carga, la compresión de partidas, el guardado y la carga rápidos, el interruptor del autoguardado del nuevo día, la conservación del informe nocturno, etc. No se ven afectados: el monitor de carga (que decide por su propio interruptor si registra datos), el historial de partidas (número de registros por partida, borrado, borrado en bloque, renombrado, conservación) y la confirmación de borrado. Con el interruptor desactivado no se pueden leer las partidas compactas. Activado por defecto; se aplica al reiniciar el juego.
+set_preload_label,Atajo de lectura previa
+set_preload_desc,Durante una carga, el juego primero hace que Easy Save lea todo el archivo de la partida (posiblemente decenas de MB) en un objeto temporal solo para saber si 4 mejoras (vitrina I y II, carpeta de expedientes, papelera) están desbloqueadas, y después vuelve a leer el mismo archivo en los datos reales. Si está activado, esa primera pasada busca la tabla de mejoras en el archivo por segmentos y lee esos 4 estados a mano; si no la encuentra o el contenido no es el esperado, se usa la lectura original. Solo afecta al tiempo de carga y nunca modifica las partidas. Activado por defecto; se aplica al reiniciar el juego.
+set_slim_label,Lectura rápida de textos grandes al cargar
+set_slim_desc,Al cargar, Easy Save lee carácter a carácter los dos textos enormes de la partida (inventario principal e inventario de vendidos, 31 MB en la partida del autor), lo que tarda unos 0,5 s. Si está activado, lee una copia temporal del archivo en la que esos dos textos están vacíos (unos 2,5 MB) y este mod lee los dos textos de una vez y los incorpora a los datos, con las mismas reglas que Easy Save. La partida original no se modifica y la copia temporal se elimina tras la carga. Cualquier problema al leer, comprobar o escribir la copia hace que se use la lectura original. Solo afecta al tiempo de carga. Activado por defecto; se aplica al reiniciar el juego.
+set_lazyshape_label,Recálculo diferido de forma/estado de objetos al cargar
+set_lazyshape_desc,Cada cambio de etiqueta o de forma hace que el juego recalcule toda la forma y el estado del objeto (unas 55 000 veces en una carga, unos 0,2 s). Si está activado, varias optimizaciones de carga de este mod (inicialización de químicos, la bolsa temporal, la fusión en el nacimiento, que tiene su propio interruptor) ya no recalculan al momento, sino que solo marcan el objeto como «pendiente de recalcular». Todo lo que lee la forma o el estado modificados de un objeto comprueba antes la marca, recalcula si hace falta y devuelve el valor, y lo que quede pendiente se recalcula al terminar la carga, de modo que los valores leídos coinciden con los del juego original. Depende de interceptar la lectura de esas propiedades; esto se autocomprueba al iniciar y la función queda desactivada si la interceptación no funciona. Activado por defecto; se aplica al reiniciar el juego.
+set_birth_label,Fusionar el recálculo de forma/estado al crear objetos al cargar (requiere «Recálculo diferido de forma/estado de objetos al cargar»)
+set_birth_desc,Mientras se crea un objeto, el juego recalcula toda su forma y estado por cada etiqueta o forma que asigna, más de 20 veces por objeto de media en una carga, unos 0,2 s en total. Si está activado, no se recalcula nada durante la creación; el objeto solo se marca, se recalcula al leerlo (véase «Recálculo diferido de forma/estado de objetos al cargar») y una vez más al terminar la creación, de modo que el objeto terminado es igual que antes. Solo afecta al tiempo de carga y nunca modifica las partidas. Activado por defecto; se aplica al reiniciar el juego.
+set_lazynodes_label,Nodos de interfaz diferidos de los objetos vendidos
+set_lazynodes_desc,Al cargar, los objetos del inventario de vendidos no reciben nodos de interfaz (la función de este mod «los objetos vendidos omiten la actualización de la interfaz»). Esto la hace más segura: si algún código lee los nodos de interfaz de uno de esos objetos, los nodos se crean en ese momento siguiendo los pasos del constructor original y se actualizan una vez, así que quien los lee obtiene un objeto completo y no un nodo vacío; no se crea nada cuando el cierre de cuentas los destruye. Se autocomprueba al iniciar y queda desactivada si la interceptación no funciona; en ese caso, omitir la actualización funciona como antes. Activado por defecto; se aplica al reiniciar el juego.
+set_compress_label,Compresión de partidas
+set_compress_desc,Solo afecta al guardado. La carga siempre reconoce el formato compacto, así que puedes cambiar en cualquier momento y seguir leyendo partidas anteriores; el cambio se aplica en el siguiente guardado y no requiere reiniciar. El juego original no puede leer partidas compactas, así que antes de desinstalar o desactivar este mod desactiva esta opción y haz un guardado manual.\nDesactivado: la partida se escribe exactamente como la escribe el juego original.\nActivado (por defecto): cada texto de inventario se reescribe en un formato compacto sin pérdidas (firmas de nombres de campo, valores largos idénticos almacenados una sola vez, cadenas de etiquetas sustituidas por códigos cortos) y la lista de características de los objetos pasa a ser una tabla hash más registros; se conservan todos los objetos vendidos y el texto decodificado es idéntico byte a byte al original. Véase también «Compresión agresiva».\nEl autoguardado propio del juego al final de la noche no se ve afectado y siempre tiene el formato original.
+set_monitor_label,Monitor de carga (diagnóstico)
+set_monitor_desc,Diagnóstico de solo lectura: mide cuánto dura cada fase de una carga (inicio de la escena, carga original, análisis y reconstrucción del inventario, fábrica de objetos, callbacks de mods, restauración de las tablas hash de este mod, etc.). Consúltalo tras cargar con el botón «Load monitor» de la esquina superior izquierda o con F10; el informe completo se escribe en ModData/SaveOptimizer/LoadMonitor (en chino). La propia medición consume algo de tiempo. Desactivado por defecto; se aplica al reiniciar el juego.
+set_verbose_label,Registro detallado
+set_verbose_desc,Si está activado, las optimizaciones y funciones habilitadas escriben su información de ejecución en el registro del juego (activación, estadísticas de carga y guardado, resultados del guardado y la carga rápidos, una copia del informe del monitor de carga, etc.). Si está desactivado, solo se escriben advertencias y errores. Los archivos de informe del monitor de carga no se ven afectados. Desactivado por defecto; se aplica de inmediato.
+hist_delete_tooltip,Eliminar este registro de partida
+hist_delete_latest_title,Eliminar la partida actual
+hist_delete_latest_confirm,¿Eliminar la partida actual del día {0}?\n{1}\nEl registro de partida más reciente pasa a ser la nueva partida actual y los demás registros se conservan.\nEsta acción no se puede deshacer.
+hist_failed_title,Error al eliminar
+hist_delete_latest_failed,No se pudo eliminar la partida actual.\n{0}
+hist_delete_record_title,Eliminar registro de partida
+hist_delete_record_confirm,¿Eliminar este registro de partida del día {0}?\n{1}\nLa partida actual y los demás registros no se eliminan.
+hist_delete_record_failed,No se pudo eliminar el registro de partida.\n{0}
+bulk_delete_selected,Eliminar seleccionados ({0})
+bulk_select_all,Seleccionar todos los registros
+bulk_clear,Borrar selección
+bulk_hint,Marca registros para eliminarlos en bloque
+bulk_cannot_title,No se puede eliminar
+bulk_cannot_text,Esto eliminaría todos los registros de esta partida y no quedaría ninguno que pudiera pasar a ser la partida actual.\nPara eliminar la partida completa, usa el botón de eliminar a la derecha de la partida.
+bulk_confirm,¿Eliminar los {0} registros de partida seleccionados?
+bulk_confirm_latest,Esto incluye la partida actual: después, el registro más reciente que no esté seleccionado pasará a ser la nueva partida actual.
+bulk_confirm_keep,La partida actual y los registros no seleccionados se conservan.
+bulk_irreversible,Esta acción no se puede deshacer.
+bulk_title,Eliminar registros de partida en bloque
+bulk_failed_title,Error al eliminar en bloque
+rename_button,Renombrar
+rename_failed,Error al renombrar
+label_latest,Partida actual
+label_latest_named,Partida actual · {0}
+hist_size,Registros: {0} · {1}
+slot_day_credit,Día {0} · Créditos {1}
+slot_last_saved,Último guardado: {0}
+slot_records,Registros de partida: {0}
+slot_warning,Se eliminarán la partida completa y todos sus registros; esta acción no se puede deshacer
+err_delete_only_current,Solo se pueden eliminar registros de la ranura de guardado actual.
+err_record_gone,Este registro de partida ya no está en la lista; actualiza e inténtalo de nuevo.
+err_record_path,La ruta del registro de partida no es válida.
+err_delete_recover,Error al eliminar y también al restaurar; los archivos del registro no se descartaron a propósito, revisa el registro del juego.
+err_no_index,No se encontró la información de índice de esta partida.
+err_no_successor,Esta partida no tiene ningún registro anterior que pueda pasar a ser la partida actual. Para eliminar la partida completa, usa el botón de eliminar a la derecha de la partida.
+err_successor_own,Solo un registro de esta misma ranura de guardado puede pasar a ser la partida actual.
+err_save_path,La ruta de la partida no es válida.
+err_current_missing,El archivo de la partida actual no existe.
+err_successor_missing,El archivo de registro que debería pasar a ser la partida actual no existe; actualiza e inténtalo de nuevo.
+err_delete_recover_latest,Error al eliminar y también al restaurar; los archivos de la partida no se descartaron a propósito, revisa el registro del juego.
+set_retained_label,Partidas conservadas por ranura de guardado
+set_retained_desc,Escribe un número entero (por defecto 100), incluida la partida actual; no hay límite inferior ni superior, y con 1 o menos solo se conserva la partida actual. Cada ranura de guardado conserva las suyas. Los guardados rápidos y los autoguardados ya no se distinguen y se cuentan juntos. Al reducir el número, los registros sobrantes se recortan en el siguiente guardado.
+retained_unit,{0} partidas
+set_dayautosave_label,Desactivar el autoguardado del nuevo día
+set_dayautosave_desc,Solo desactiva el autoguardado original que se hace cuando el fin del día da paso al nuevo día. El guardado inicial de una partida nueva y los guardados manuales, como los atajos de teclado, siguen funcionando con normalidad.
+qs_phase_closed,tras el cierre
+qs_phase_open,abierto
+qs_phase_morning,mañana
+qs_return_point,Si sales ahora, volverás a la partida del día {0} ({1}).
+qs_saved,Guardado: día {0}, {1} {2}
+qs_saved_waiting,Guardado: día {0}, {1} {2}, clientes en la cola: {3}
+qs_list_sep,", "
+qs_queue_one,El cliente n.º {0} de la cola no se puede guardar en la partida; pulsa {1} de nuevo cuando este cliente haya sido atendido.
+qs_queue_many,Los clientes n.º {0} de la cola no se pueden guardar en la partida; pulsa {1} de nuevo cuando estos clientes hayan sido atendidos.
+qs_customer_present,No puedes guardar mientras hay un cliente en el mostrador; pulsa {0} de nuevo cuando el cliente se haya ido.
+qs_temporary,Algunos objetos están en lugares temporales que no se guardan; devuélvelos a la tienda y pulsa {0} de nuevo.
+qs_dragging,Suelta el objeto que estás arrastrando y pulsa {0} de nuevo.
+qs_outside,No se puede guardar fuera de la tienda.
+qs_game_over,La partida ha terminado; no se puede guardar.
+qs_failed,Error de escritura, consulta Player.log.
+qs_save_failed,Error al guardar: {0}
+qs_queue_restore_failed,Los clientes o eventos no se restauraron por completo, por lo que se bloqueó la sobrescritura de la partida. Cierra el juego y vuelve a cargar; consulta Player.log.
+qs_nothing_to_load,No hay ninguna partida que cargar.
+qs_highlight_conflict,El mod «client demand highlight» también usa {0}, así que el resaltado se activa o desactiva a la vez; puedes cambiar la tecla en las opciones, en «Key bindings».
+qs_sentence_stop,.
+qs_key_label,Tecla de guardado
+qs_load_key_label,Tecla de carga
+qs_key_tooltip,Escríbela directamente, por ejemplo Ctrl+S, Ctrl+Shift+F9 o F5; las teclas modificadoras son Ctrl, Shift y Alt.
+qs_join,{0} {1}
+set_aggressive_label,Compresión agresiva (requiere «Compresión de partidas»)
+set_aggressive_desc,Solo tiene efecto mientras «Compresión de partidas» está activada. Además del formato compacto, los registros de objetos vendidos también pasan a ser una tabla hash más registros y el inventario de vendidos conserva solo los objetos vendidos rastreados (con sus objetos hijos y todas las etiquetas); los no rastreados se descartan (el cierre de cuentas nunca los lee, pero no se pueden restaurar). Desactivada por defecto; se aplica en el siguiente guardado.
+set_autosave_label,Autoguardar tras abrir la puerta y cuando un cliente se va
+set_autosave_desc,Desactivado por defecto. Si se activa, la partida se guarda como un guardado rápido: nada más abrir la puerta de la tienda y nada más irse un cliente. Se aplican las mismas comprobaciones que en el guardado rápido; si alguna falla, el guardado se omite sin avisar. Cada autoguardado es un registro más en el historial de guardados, así que un día con mucho trabajo lo llena antes: aumenta «Partidas conservadas por ranura de guardado» si quieres conservar guardados más antiguos. El último autoguardado se puede cargar con la tecla de carga rápida. Solo funciona mientras el guardado rápido esté disponible (interruptor general activado).
+set_retained_native_desc,Este número se introduce en los ajustes del mod (grupo «Save History»), donde se puede escribir: cualquier número entero, por defecto 100. Aquí solo se muestra.
+set_featurelist_label,Comprimir la lista de características de objetos (desactívalo si otro mod deja de funcionar)
+set_featurelist_desc,Solo tiene efecto mientras «Compresión de partidas» esté activada. Activado (por defecto): la lista guardada de características de los objetos (los datos de las características de cada objeto, la parte más grande de una partida después de los inventarios) se escribe como una pequeña tabla hash. Desactivado: la lista se guarda tal como la escribe el juego, lo que hace la partida más grande (en una partida de prueba con unas 2500 características la lista ocupaba unos 2,2 MB y la forma compacta unos 35 KB), pero la deja intacta para otros mods que la lean. Desactívalo si un mod que trabaja con características de objetos deja de funcionar con partidas comprimidas. Se aplica en el siguiente guardado.
+set_nightsave_label,Autoguardar antes del balance nocturno
+set_nightsave_desc,Desactivado por defecto. Si se activa, la partida se guarda como un guardado rápido en el momento de hacer clic en «Terminar el día», antes de que empiece el balance nocturno: el día sigue siendo el mismo y la tienda sigue en su estado previo al balance (no por la mañana). Se aplican las mismas comprobaciones que en el guardado rápido; si alguna falla, se omite sin mensaje y el día termina igualmente. Al cargarlo vuelves a ese día antes del balance (tienda cerrada; haz clic de nuevo en «Terminar el día»). El guardado es una entrada más del historial y el último autoguardado se puede cargar con la tecla de carga rápida. Solo funciona mientras el guardado rápido esté disponible (interruptor general activado).
+set_compressnative_label,Comprimir también el autoguardado original del nuevo día
+set_compressnative_desc,Desactivado por defecto: el autoguardado del propio juego al empezar un nuevo día siempre se mantiene en el formato original (sin comprimir). Si se activa, ese guardado se escribe como cualquier otro, según los ajustes actuales de «Comprimir partidas» y «Compresión agresiva». Solo tiene sentido mientras «Desactivar el autoguardado del nuevo día» esté desactivado y «Comprimir partidas» activado. Este mod siempre reconoce las partidas comprimidas al cargar; antes de desactivar el mod, desactiva la compresión y haz un guardado manual. Se aplica en el siguiente guardado.

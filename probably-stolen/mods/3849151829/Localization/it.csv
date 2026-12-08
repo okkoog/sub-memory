@@ -1,0 +1,98 @@
+set_master_label,Attiva le funzioni della mod (interruttore generale)
+set_master_desc,Se è disattivato, tutto ciò che riguarda salvataggio e caricamento viene disabilitato e il gioco salva e carica come nella versione originale: le ottimizzazioni del caricamento, la compressione dei salvataggi, il salvataggio e il caricamento rapidi, l'interruttore del salvataggio automatico del nuovo giorno, la conservazione del rapporto notturno e così via. Non sono interessati: il monitor di caricamento (se registra o meno lo decide un suo interruttore), la cronologia dei salvataggi (numero di registrazioni per salvataggio, eliminazione, eliminazione multipla, rinomina, conservazione) e la conferma di eliminazione. Con l'interruttore disattivato i salvataggi compatti non possono essere letti. Attivo per impostazione predefinita; ha effetto dopo il riavvio del gioco.
+set_preload_label,Scorciatoia di pre-lettura al caricamento
+set_preload_desc,Durante un caricamento il gioco fa prima leggere a Easy Save l'intero file di salvataggio (anche decine di MB) in un oggetto temporaneo solo per scoprire se 4 potenziamenti (vetrina I e II, cartella dei dossier, cestino) sono sbloccati, poi rilegge lo stesso file nei dati veri e propri. Se attivo, il primo passaggio cerca la tabella dei potenziamenti nel file per segmenti e legge a mano questi 4 stati; se non la trova o il contenuto è inatteso, si usa la lettura originale. Influisce solo sul tempo di caricamento e non modifica mai i salvataggi. Attivo per impostazione predefinita; ha effetto dopo il riavvio del gioco.
+set_slim_label,Lettura rapida dei testi grandi al caricamento
+set_slim_desc,Durante il caricamento Easy Save legge un carattere alla volta i due testi enormi del salvataggio (inventario principale e inventario venduto, 31 MB nel salvataggio dell'autore), impiegando circa 0,5 s. Se attivo, legge una copia temporanea del file in cui questi due testi sono svuotati (circa 2,5 MB) e questa mod legge i due testi in blocco e li inserisce nei dati, con le stesse regole di Easy Save. Il salvataggio originale non viene modificato e la copia temporanea viene eliminata dopo il caricamento. Qualsiasi problema nella lettura, nel controllo o nella scrittura della copia riporta alla lettura originale. Influisce solo sul tempo di caricamento. Attivo per impostazione predefinita; ha effetto dopo il riavvio del gioco.
+set_lazyshape_label,Ricalcolo differito di forma/stato degli oggetti al caricamento
+set_lazyshape_desc,"Ogni modifica di un tag o di una forma fa ricalcolare al gioco l'intera forma e lo stato dell'oggetto (circa 55.000 volte in un caricamento, circa 0,2 s). Se attivo, diverse ottimizzazioni di caricamento di questa mod (inizializzazione dei prodotti chimici, borsa temporanea, unione alla nascita, che ha un suo interruttore) non ricalcolano più subito ma si limitano a contrassegnare l'oggetto come «da ricalcolare». Qualsiasi codice che legga la forma o lo stato modificati di un oggetto controlla prima il contrassegno, ricalcola se serve e poi restituisce il valore, e ciò che resta viene ricalcolato alla fine del caricamento, così i valori letti coincidono con quelli del gioco originale. Si basa sull'intercettazione delle letture di quelle proprietà; all'avvio viene eseguito un autotest e la funzione resta disattivata se l'intercettazione non funziona. Attivo per impostazione predefinita; ha effetto dopo il riavvio del gioco."
+set_birth_label,"Unisci il ricalcolo di forma/stato alla nascita degli oggetti al caricamento (richiede «Ricalcolo differito di forma/stato degli oggetti al caricamento»)"
+set_birth_desc,"Mentre un oggetto viene creato, il gioco ricalcola l'intera forma e lo stato per ogni tag o forma che imposta, più di 20 volte per oggetto in media in un caricamento, circa 0,2 s in tutto. Se attivo, durante la creazione non avviene alcun ricalcolo; l'oggetto viene solo contrassegnato, ricalcolato quando viene letto (vedi «Ricalcolo differito di forma/stato degli oggetti al caricamento») e ancora una volta al termine della creazione, così l'oggetto finito è identico a prima. Influisce solo sul tempo di caricamento e non modifica mai i salvataggi. Attivo per impostazione predefinita; ha effetto dopo il riavvio del gioco."
+set_lazynodes_label,Nodi dell'interfaccia differiti degli oggetti venduti
+set_lazynodes_desc,"Al caricamento gli oggetti nell'inventario venduto non ricevono nodi dell'interfaccia (la funzione di questa mod «gli oggetti venduti saltano l'aggiornamento dell'interfaccia»). Questa opzione lo rende più sicuro: se un qualsiasi codice legge i nodi dell'interfaccia di un tale oggetto, i nodi vengono creati in quel momento seguendo i passaggi del costruttore originale e aggiornati una volta, così chi legge ottiene un oggetto completo invece di un nodo vuoto; non viene creato nulla quando la liquidazione li distrugge. Viene eseguito un autotest all'avvio e la funzione resta disattivata se l'intercettazione non funziona; in tal caso il salto dell'aggiornamento funziona come prima. Attivo per impostazione predefinita; ha effetto dopo il riavvio del gioco."
+set_compress_label,Compressione dei salvataggi
+set_compress_desc,Influisce solo sul salvataggio. Il caricamento riconosce sempre il formato compatto, quindi puoi cambiare in qualsiasi momento e leggere comunque i salvataggi precedenti; una modifica ha effetto al salvataggio successivo e non richiede il riavvio. Il gioco originale non può leggere i salvataggi compatti, quindi prima di disinstallare o disattivare questa mod disattiva questa opzione e fai un salvataggio manuale.\nDisattivato: il salvataggio viene scritto esattamente come lo scrive il gioco originale.\nAttivo (predefinito): ogni testo dell'inventario viene riscritto in un formato compatto senza perdite (firme dei nomi dei campi, valori lunghi identici memorizzati una sola volta, stringhe di tag sostituite da codici brevi) e l'elenco delle caratteristiche degli oggetti diventa una tabella hash più registrazioni; tutti gli oggetti venduti vengono conservati e il testo decodificato è identico byte per byte all'originale. Vedi anche «Compressione aggressiva».\nIl salvataggio automatico del gioco a fine notte non è interessato ed è sempre nel formato originale.
+set_monitor_label,Monitor di caricamento (diagnostica)
+set_monitor_desc,"Diagnostica in sola lettura: misura quanto dura ogni fase di un caricamento (avvio della scena, caricamento originale, analisi e ricostruzione dell'inventario, fabbrica di oggetti, callback delle mod, ripristino delle tabelle hash di questa mod e così via). Consultalo dopo il caricamento con il pulsante «Monitor di caricamento» in alto a sinistra o con F10; il rapporto completo viene scritto in ModData/SaveOptimizer/LoadMonitor (in cinese). La misurazione stessa costa un po' di tempo. Disattivato per impostazione predefinita; ha effetto dopo il riavvio del gioco."
+set_verbose_label,Log dettagliato
+set_verbose_desc,Se attivo, le ottimizzazioni e le funzioni abilitate scrivono le loro informazioni di esecuzione nel log del gioco (abilitazione, statistiche di caricamento e salvataggio, risultati di salvataggio e caricamento rapidi, una copia del rapporto del monitor di caricamento e così via). Se disattivato, vengono scritti solo avvisi ed errori. I file di rapporto del monitor di caricamento non sono interessati. Disattivato per impostazione predefinita; ha effetto immediatamente.
+hist_delete_tooltip,Elimina questa registrazione di salvataggio
+hist_delete_latest_title,Elimina il salvataggio attuale
+hist_delete_latest_confirm,Eliminare il salvataggio attuale del giorno {0}?\n{1}\nLa registrazione di salvataggio più recente diventa il nuovo salvataggio attuale e le altre registrazioni restano.\nL'operazione non può essere annullata.
+hist_failed_title,Eliminazione non riuscita
+hist_delete_latest_failed,Non è stato possibile eliminare il salvataggio attuale.\n{0}
+hist_delete_record_title,Elimina registrazione di salvataggio
+hist_delete_record_confirm,Eliminare questa registrazione di salvataggio del giorno {0}?\n{1}\nIl salvataggio attuale e le altre registrazioni non vengono eliminati.
+hist_delete_record_failed,Non è stato possibile eliminare la registrazione di salvataggio.\n{0}
+bulk_delete_selected,Elimina selezionati ({0})
+bulk_select_all,Seleziona tutte le registrazioni
+bulk_clear,Cancella selezione
+bulk_hint,Spunta le registrazioni per eliminarle in blocco
+bulk_cannot_title,Impossibile eliminare
+bulk_cannot_text,Così verrebbero eliminate tutte le registrazioni di questo salvataggio, senza che resti nulla che possa subentrare come salvataggio attuale.\nPer eliminare l'intero salvataggio, usa il pulsante di eliminazione a destra del salvataggio.
+bulk_confirm,Eliminare le {0} registrazioni di salvataggio selezionate?
+bulk_confirm_latest,Tra queste c'è il salvataggio attuale: in seguito la registrazione non selezionata più recente diventa il nuovo salvataggio attuale.
+bulk_confirm_keep,Il salvataggio attuale e le registrazioni non selezionate restano.
+bulk_irreversible,L'operazione non può essere annullata.
+bulk_title,Elimina registrazioni di salvataggio in blocco
+bulk_failed_title,Eliminazione multipla non riuscita
+rename_button,Rinomina
+rename_failed,Rinomina non riuscita
+label_latest,Salvataggio attuale
+label_latest_named,Salvataggio attuale · {0}
+hist_size,{0} registrazioni · {1}
+slot_day_credit,Giorno {0} · Crediti {1}
+slot_last_saved,Ultimo salvataggio {0}
+slot_records,{0} registrazioni di salvataggio
+slot_warning,L'intero salvataggio e tutte le sue registrazioni verranno eliminati; l'operazione non può essere annullata
+err_delete_only_current,È possibile eliminare solo le registrazioni dello slot di salvataggio attuale.
+err_record_gone,Questa registrazione di salvataggio non è più nell'elenco; aggiorna e riprova.
+err_record_path,Il percorso della registrazione di salvataggio non è valido.
+err_delete_recover,L'eliminazione non è riuscita e anche il ripristino è fallito; i file della registrazione non sono stati scartati di proposito, controlla il log.
+err_no_index,Non è stato possibile trovare le informazioni di indice di questo salvataggio.
+err_no_successor,Questo salvataggio non ha una registrazione precedente che possa subentrare come salvataggio attuale. Per eliminare l'intero salvataggio, usa il pulsante di eliminazione a destra del salvataggio.
+err_successor_own,Solo una registrazione di questo stesso slot di salvataggio può subentrare come salvataggio attuale.
+err_save_path,Il percorso del salvataggio non è valido.
+err_current_missing,Il file del salvataggio attuale non esiste.
+err_successor_missing,Il file della registrazione che dovrebbe subentrare non esiste; aggiorna e riprova.
+err_delete_recover_latest,L'eliminazione non è riuscita e anche il ripristino è fallito; i file del salvataggio non sono stati scartati di proposito, controlla il log.
+set_retained_label,Salvataggi conservati per slot di salvataggio
+set_retained_desc,Digita un numero intero (predefinito 100), compreso il salvataggio attuale; non ci sono limiti minimo né massimo, e con 1 o meno viene conservato solo il salvataggio attuale. Ogni slot di salvataggio conserva i propri. Salvataggi rapidi e automatici non sono più distinti e vengono contati insieme. Abbassare il numero riduce le registrazioni al salvataggio successivo.
+retained_unit,{0} salvataggi
+set_dayautosave_label,Disattiva il salvataggio automatico del nuovo giorno
+set_dayautosave_desc,Disattiva solo il salvataggio automatico originale che avviene quando la fine della giornata porta il nuovo giorno. Il salvataggio iniziale di una nuova partita e i salvataggi manuali, come le scorciatoie da tastiera, restano normali.
+qs_phase_closed,dopo la chiusura
+qs_phase_open,aperto
+qs_phase_morning,mattina
+qs_return_point,Se esci ora, torni al salvataggio del giorno {0} alle {1}.
+qs_saved,Salvato: giorno {0}, {1} {2}
+qs_saved_waiting,Salvato: giorno {0}, {1} {2}, {3} cliente/i in coda
+qs_list_sep,", "
+qs_queue_one,Il cliente n. {0} in coda non può essere memorizzato in un salvataggio; premi di nuovo {1} dopo che questo cliente è stato servito.
+qs_queue_many,I clienti n. {0} in coda non possono essere memorizzati in un salvataggio; premi di nuovo {1} dopo che questi clienti sono stati serviti.
+qs_customer_present,Non puoi salvare mentre un cliente è al banco; premi di nuovo {0} dopo che il cliente se n'è andato.
+qs_temporary,Alcuni oggetti si trovano in posizioni temporanee che non vengono salvate; rimettili nel negozio e premi di nuovo {0}.
+qs_dragging,Rilascia l'oggetto che stai trascinando e premi di nuovo {0}.
+qs_outside,Non puoi salvare fuori dal negozio.
+qs_game_over,La partita è finita; non puoi salvare.
+qs_failed,Scrittura non riuscita, vedi Player.log.
+qs_save_failed,Salvataggio non riuscito: {0}
+qs_queue_restore_failed,Clienti o eventi non sono stati ripristinati completamente, quindi la sovrascrittura del salvataggio è stata bloccata. Esci dal gioco e carica di nuovo; vedi Player.log.
+qs_nothing_to_load,Non c'è nessun salvataggio da caricare.
+qs_highlight_conflict,"Anche la mod «evidenziazione richieste dei clienti» usa {0}, quindi l'evidenziazione viene attivata/disattivata contemporaneamente; puoi cambiare il tasto nelle opzioni, sotto «Assegnazione tasti»."
+qs_sentence_stop,.
+qs_key_label,Tasto di salvataggio
+qs_load_key_label,Tasto di caricamento
+qs_key_tooltip,Digitalo direttamente, per esempio Ctrl+S, Ctrl+Shift+F9 o F5; i tasti modificatori sono Ctrl, Shift e Alt.
+qs_join,{0} {1}
+set_aggressive_label,Compressione aggressiva (richiede «Compressione dei salvataggi»)
+set_aggressive_desc,Ha effetto solo mentre «Compressione dei salvataggi» è attivo. Oltre al formato compatto, anche le registrazioni degli oggetti venduti diventano una tabella hash più registrazioni e l'inventario venduto conserva solo gli oggetti venduti tracciati (con i loro oggetti figli e tutti i tag); quelli non tracciati vengono scartati (la liquidazione non li legge mai, ma non possono essere ripristinati). Disattivato per impostazione predefinita; ha effetto al salvataggio successivo.
+set_autosave_label,Salva automaticamente dopo l'apertura della porta e dopo che un cliente se ne va
+set_autosave_desc,Disattivato per impostazione predefinita. Se attivo, la partita viene salvata come con un salvataggio rapido: subito dopo l'apertura della porta del negozio e subito dopo che un cliente se n'è andato. Valgono gli stessi controlli del salvataggio rapido; se uno fallisce, il salvataggio viene saltato senza messaggio. Ogni salvataggio automatico è una voce in più nella cronologia dei salvataggi, quindi una giornata intensa la riempie più in fretta: aumenta «Salvataggi conservati per slot di salvataggio» se vuoi tenere salvataggi più vecchi. L'ultimo salvataggio automatico si può caricare con il tasto di caricamento rapido. Funziona solo se il salvataggio rapido è disponibile (interruttore generale attivo).
+set_retained_native_desc,Questo numero si imposta nelle impostazioni della mod (gruppo «Save History»), dove si può digitare: qualsiasi numero intero, predefinito 100. Qui viene solo mostrato.
+set_featurelist_label,Comprimi l'elenco delle caratteristiche degli oggetti (disattiva se un'altra mod smette di funzionare)
+set_featurelist_desc,Ha effetto solo mentre «Compressione dei salvataggi» è attiva. Attivo (predefinito): l'elenco salvato delle caratteristiche degli oggetti (i dati delle caratteristiche di ogni oggetto, la parte più grande di un salvataggio dopo gli inventari) viene scritto come una piccola tabella hash. Disattivo: l'elenco viene salvato come lo scrive il gioco, il che rende il salvataggio più grande (in un salvataggio di prova con circa 2500 caratteristiche l'elenco occupava circa 2,2 MB, la forma compatta circa 35 KB), ma lo lascia intatto per le altre mod che lo leggono. Disattivalo se una mod che lavora con le caratteristiche degli oggetti smette di funzionare con salvataggi compressi. Ha effetto dal salvataggio successivo.
+set_nightsave_label,Salvataggio automatico prima del resoconto notturno
+set_nightsave_desc,Disattivato per impostazione predefinita. Se attivo, la partita viene salvata come con un salvataggio rapido nel momento in cui si clicca su «Termina la giornata», prima che inizi il resoconto notturno: il giorno è ancora lo stesso e il negozio è ancora nello stato precedente al resoconto (non mattina). Valgono gli stessi controlli del salvataggio rapido; se uno fallisce, il salvataggio viene saltato senza messaggio e la giornata finisce comunque. Caricandolo si torna a quel giorno prima del resoconto (negozio chiuso; clicca di nuovo «Termina la giornata»). Il salvataggio è una voce in più nella cronologia e l'ultimo salvataggio automatico si può caricare con il tasto di caricamento rapido. Funziona solo se il salvataggio rapido è disponibile (interruttore generale attivo).
+set_compressnative_label,Comprimi anche il salvataggio automatico originale del nuovo giorno
+set_compressnative_desc,Disattivato per impostazione predefinita: il salvataggio automatico del gioco all'inizio di un nuovo giorno resta sempre nel formato originale (non compresso). Se attivo, viene scritto come ogni altro salvataggio, secondo le impostazioni attuali «Comprimi i salvataggi» e «Compressione aggressiva». Ha senso solo se «Disattiva il salvataggio automatico del nuovo giorno» è disattivato e «Comprimi i salvataggi» è attivo. Questa mod riconosce sempre i salvataggi compressi al caricamento; prima di disattivare la mod, disattiva la compressione e fai un salvataggio manuale. Ha effetto dal salvataggio successivo.

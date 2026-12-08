@@ -1,0 +1,98 @@
+set_master_label,Włącz funkcje moda (przełącznik główny)
+set_master_desc,Po wyłączeniu wszystko, co dotyczy zapisu i wczytywania, jest nieaktywne, a gra zapisuje i wczytuje tak jak w wersji podstawowej: optymalizacje wczytywania, kompresja zapisów, szybki zapis i szybkie wczytanie, przełącznik autozapisu nowego dnia, zachowywanie nocnego raportu i tak dalej. Nie są objęte: monitor wczytywania (to, czy zapisuje dane, zależy od jego własnego przełącznika), historia zapisów (liczba rekordów na zapis, usuwanie, usuwanie zbiorcze, zmiana nazwy, przechowywanie) oraz potwierdzenie usunięcia. Przy wyłączonym przełączniku zapisów kompaktowych nie można odczytać. Domyślnie włączone; zmiana działa po ponownym uruchomieniu gry.
+set_preload_label,Skrót wstępnego odczytu
+set_preload_desc,Podczas wczytywania gra najpierw każe Easy Save odczytać cały plik zapisu (możliwe, że dziesiątki MB) do tymczasowego obiektu tylko po to, by sprawdzić, czy odblokowane są 4 ulepszenia (gablota I i II, teczka z aktami, kosz na śmieci), a potem czyta ten sam plik jeszcze raz do właściwych danych. Po włączeniu ten pierwszy odczyt przeszukuje plik segmentami w poszukiwaniu tabeli ulepszeń i odczytuje te 4 stany ręcznie; jeśli jej nie znajdzie lub zawartość jest nieoczekiwana, używany jest oryginalny odczyt. Wpływa tylko na czas wczytywania i nigdy nie modyfikuje zapisów. Domyślnie włączone; zmiana działa po ponownym uruchomieniu gry.
+set_slim_label,Szybki odczyt dużych tekstów przy wczytywaniu
+set_slim_desc,Podczas wczytywania Easy Save czyta znak po znaku dwa ogromne teksty w zapisie (główny inwentarz i inwentarz sprzedanych, 31 MB w zapisie autora), co trwa około 0,5 s. Po włączeniu czyta tymczasową kopię pliku, w której te dwa teksty są puste (około 2,5 MB), a ten mod wczytuje oba teksty hurtowo i umieszcza je w danych, według tych samych reguł co Easy Save. Oryginalny zapis nie jest modyfikowany, a tymczasowa kopia jest usuwana po wczytaniu. Każdy problem przy odczycie, sprawdzaniu lub zapisie kopii powoduje powrót do oryginalnego odczytu. Wpływa tylko na czas wczytywania. Domyślnie włączone; zmiana działa po ponownym uruchomieniu gry.
+set_lazyshape_label,Leniwe przeliczanie kształtu/stanu przedmiotów przy wczytywaniu
+set_lazyshape_desc,Każda zmiana tagu lub kształtu powoduje, że gra przelicza cały kształt i stan przedmiotu (około 55 000 razy podczas wczytywania, około 0,2 s). Po włączeniu kilka optymalizacji wczytywania tego moda (inicjalizacja chemikaliów, tymczasowa torba, scalanie przy tworzeniu przedmiotów, które ma własny przełącznik) nie przelicza już od razu, tylko oznacza przedmiot jako „do przeliczenia”. Wszystko, co odczytuje zmodyfikowany kształt lub stan przedmiotu, najpierw sprawdza znacznik, w razie potrzeby przelicza i dopiero potem zwraca wartość, a to, co zostanie, jest przeliczane po zakończeniu wczytywania, więc odczytane wartości są zgodne z wersją podstawową. Opiera się na przechwytywaniu odczytów tych właściwości; jest to samodzielnie testowane przy uruchomieniu, a funkcja pozostaje wyłączona, jeśli przechwytywanie nie działa. Domyślnie włączone; zmiana działa po ponownym uruchomieniu gry.
+set_birth_label,Scalaj przeliczanie kształtu/stanu przy tworzeniu przedmiotów podczas wczytywania (wymaga „Leniwe przeliczanie kształtu/stanu przedmiotów przy wczytywaniu”)
+set_birth_desc,Podczas tworzenia przedmiotu gra przelicza cały jego kształt i stan przy każdym ustawianym tagu lub kształcie, średnio ponad 20 razy na przedmiot podczas wczytywania, łącznie około 0,2 s. Po włączeniu podczas tworzenia nie odbywa się żadne przeliczanie; przedmiot jest tylko oznaczany, przeliczany przy odczycie (zob. „Leniwe przeliczanie kształtu/stanu przedmiotów przy wczytywaniu”) i jeszcze raz po zakończeniu tworzenia, więc gotowy przedmiot jest taki sam jak wcześniej. Wpływa tylko na czas wczytywania i nigdy nie modyfikuje zapisów. Domyślnie włączone; zmiana działa po ponownym uruchomieniu gry.
+set_lazynodes_label,Leniwe węzły interfejsu sprzedanych przedmiotów
+set_lazynodes_desc,Podczas wczytywania przedmioty w inwentarzu sprzedanych nie dostają węzłów interfejsu (funkcja tego moda „sprzedane przedmioty pomijają odświeżanie interfejsu”). Ta opcja czyni to bezpieczniejszym: jeśli jakikolwiek kod odczyta węzły interfejsu takiego przedmiotu, węzły są tworzone w tym momencie według kroków oryginalnego konstruktora i raz odświeżane, dzięki czemu odczytujący dostaje kompletny przedmiot zamiast pustego węzła; nic nie jest tworzone, gdy rozliczenie je niszczy. Sama się testuje przy uruchomieniu i pozostaje wyłączona, jeśli przechwytywanie nie działa; wtedy pomijanie odświeżania działa jak dawniej. Domyślnie włączone; zmiana działa po ponownym uruchomieniu gry.
+set_compress_label,Kompresja zapisów
+set_compress_desc,Wpływa tylko na zapisywanie. Wczytywanie zawsze rozpoznaje format kompaktowy, więc można przełączać w dowolnej chwili i nadal czytać wcześniejsze zapisy; zmiana działa od następnego zapisu i nie wymaga restartu. Gra podstawowa nie potrafi odczytać zapisów kompaktowych, więc przed odinstalowaniem lub wyłączeniem tego moda wyłącz tę opcję i zrób jeden zapis ręczny.\nWyłączone: zapis jest tworzony dokładnie tak, jak robi to gra podstawowa.\nWłączone (domyślnie): każdy tekst inwentarza jest przepisywany do bezstratnego formatu kompaktowego (sygnatury nazw pól, identyczne długie wartości przechowywane raz, ciągi tagów zastąpione krótkimi kodami), a lista cech przedmiotów staje się tablicą haszującą plus rekordami; wszystkie sprzedane przedmioty są zachowane, a zdekodowany tekst jest bajt w bajt identyczny z oryginałem. Zobacz także „Kompresja agresywna”.\nWłasny autozapis gry na koniec nocy nie jest objęty i zawsze ma format podstawowy.
+set_monitor_label,Monitor wczytywania (diagnostyka)
+set_monitor_desc,Diagnostyka tylko do odczytu: mierzy, ile trwa każdy etap wczytywania (start sceny, oryginalne wczytywanie, parsowanie i odtwarzanie inwentarza, fabryka przedmiotów, wywołania zwrotne modów, odtwarzanie tablic haszujących tego moda i tak dalej). Obejrzysz go po wczytaniu przyciskiem „Load monitor” w lewym górnym rogu lub klawiszem F10; pełny raport jest zapisywany w ModData/SaveOptimizer/LoadMonitor (po chińsku). Sam pomiar zajmuje trochę czasu. Domyślnie wyłączone; zmiana działa po ponownym uruchomieniu gry.
+set_verbose_label,Szczegółowy dziennik
+set_verbose_desc,Po włączeniu włączone optymalizacje i funkcje zapisują informacje o swoim działaniu w dzienniku gry (włączenie, statystyki wczytywania i zapisu, wyniki szybkiego zapisu i szybkiego wczytania, kopia raportu monitora wczytywania i tak dalej). Po wyłączeniu zapisywane są tylko ostrzeżenia i błędy. Pliki raportów monitora wczytywania nie są objęte. Domyślnie wyłączone; zmiana działa natychmiast.
+hist_delete_tooltip,Usuń ten rekord zapisu
+hist_delete_latest_title,Usuń bieżący zapis
+hist_delete_latest_confirm,Usunąć bieżący zapis z dnia {0}?\n{1}\nNajnowszy rekord zapisu stanie się nowym bieżącym zapisem, a pozostałe rekordy zostaną zachowane.\nTej operacji nie można cofnąć.
+hist_failed_title,Usuwanie nie powiodło się
+hist_delete_latest_failed,Nie udało się usunąć bieżącego zapisu.\n{0}
+hist_delete_record_title,Usuń rekord zapisu
+hist_delete_record_confirm,Usunąć ten rekord zapisu z dnia {0}?\n{1}\nBieżący zapis i pozostałe rekordy nie zostaną usunięte.
+hist_delete_record_failed,Nie udało się usunąć rekordu zapisu.\n{0}
+bulk_delete_selected,Usuń zaznaczone ({0})
+bulk_select_all,Zaznacz wszystkie rekordy
+bulk_clear,Wyczyść zaznaczenie
+bulk_hint,Zaznacz rekordy, aby usunąć je zbiorczo
+bulk_cannot_title,Nie można usunąć
+bulk_cannot_text,Spowodowałoby to usunięcie wszystkich rekordów tego zapisu i nie zostałby żaden, który mógłby przejąć rolę bieżącego zapisu.\nAby usunąć cały zapis, użyj przycisku usuwania po prawej stronie zapisu.
+bulk_confirm,Usunąć zaznaczone rekordy zapisu? Liczba rekordów: {0}
+bulk_confirm_latest,Obejmuje to bieżący zapis: po usunięciu najnowszy niezaznaczony rekord stanie się nowym bieżącym zapisem.
+bulk_confirm_keep,Bieżący zapis i niezaznaczone rekordy zostaną zachowane.
+bulk_irreversible,Tej operacji nie można cofnąć.
+bulk_title,Usuń rekordy zapisu zbiorczo
+bulk_failed_title,Usuwanie zbiorcze nie powiodło się
+rename_button,Zmień nazwę
+rename_failed,Zmiana nazwy nie powiodła się
+label_latest,Bieżący zapis
+label_latest_named,Bieżący zapis · {0}
+hist_size,Liczba rekordów: {0} · {1}
+slot_day_credit,Dzień {0} · Kredyty {1}
+slot_last_saved,Ostatni zapis: {0}
+slot_records,Liczba rekordów zapisu: {0}
+slot_warning,Cały zapis i wszystkie jego rekordy zostaną usunięte; tej operacji nie można cofnąć
+err_delete_only_current,Można usuwać tylko rekordy bieżącego slotu zapisu.
+err_record_gone,Tego rekordu zapisu nie ma już na liście; odśwież i spróbuj ponownie.
+err_record_path,Ścieżka rekordu zapisu jest nieprawidłowa.
+err_delete_recover,Usuwanie nie powiodło się, a przywracanie również się nie udało; pliki rekordu nie zostały celowo odrzucone, sprawdź dziennik.
+err_no_index,Nie znaleziono informacji indeksu tego zapisu.
+err_no_successor,Ten zapis nie ma wcześniejszego rekordu, który mógłby przejąć rolę bieżącego zapisu. Aby usunąć cały zapis, użyj przycisku usuwania po prawej stronie zapisu.
+err_successor_own,Rolę bieżącego zapisu może przejąć tylko rekord z tego samego slotu zapisu.
+err_save_path,Ścieżka zapisu jest nieprawidłowa.
+err_current_missing,Plik bieżącego zapisu nie istnieje.
+err_successor_missing,Plik rekordu, który miał przejąć rolę bieżącego zapisu, nie istnieje; odśwież i spróbuj ponownie.
+err_delete_recover_latest,Usuwanie nie powiodło się, a przywracanie również się nie udało; pliki zapisu nie zostały celowo odrzucone, sprawdź dziennik.
+set_retained_label,Liczba zapisów przechowywanych na slot zapisu
+set_retained_desc,Wpisz liczbę całkowitą (domyślnie 100), wliczając bieżący zapis; nie ma dolnej ani górnej granicy, a przy 1 lub mniej zostaje tylko bieżący zapis. Każdy slot zapisu przechowuje własne. Szybkie zapisy i autozapisy nie są już rozróżniane i liczą się razem. Zmniejszenie liczby przycina rekordy przy następnym zapisie.
+retained_unit,Zapisy: {0}
+set_dayautosave_label,Wyłącz autozapis nowego dnia
+set_dayautosave_desc,Wyłącza tylko podstawowy autozapis wykonywany, gdy koniec dnia przynosi nowy dzień. Początkowy zapis nowej gry oraz zapisy ręczne, takie jak skróty klawiszowe, działają normalnie.
+qs_phase_closed,po zamknięciu
+qs_phase_open,otwarte
+qs_phase_morning,rano
+qs_return_point,Jeśli wyjdziesz teraz, wrócisz do zapisu z dnia {0} ({1}).
+qs_saved,Zapisano: dzień {0}, {1} {2}
+qs_saved_waiting,Zapisano: dzień {0}, {1} {2}, klientów w kolejce: {3}
+qs_list_sep,", "
+qs_queue_one,Klient nr {0} w kolejce nie może zostać zapisany w zapisie; naciśnij {1} ponownie po obsłużeniu tego klienta.
+qs_queue_many,Klienci nr {0} w kolejce nie mogą zostać zapisani w zapisie; naciśnij {1} ponownie po obsłużeniu tych klientów.
+qs_customer_present,Nie można zapisać, gdy klient jest przy ladzie; naciśnij {0} ponownie po odejściu klienta.
+qs_temporary,Niektóre przedmioty znajdują się w miejscach tymczasowych, które nie są zapisywane; przenieś je z powrotem do sklepu i naciśnij {0} ponownie.
+qs_dragging,Upuść przeciągany przedmiot i naciśnij {0} ponownie.
+qs_outside,Nie można zapisywać poza sklepem.
+qs_game_over,Gra się skończyła; nie można zapisać.
+qs_failed,Zapis nie powiódł się, zobacz Player.log.
+qs_save_failed,Zapis nie powiódł się: {0}
+qs_queue_restore_failed,Klienci lub zdarzenia nie zostali w pełni przywróceni, dlatego zablokowano nadpisanie zapisu. Zamknij grę i wczytaj ponownie; zobacz Player.log.
+qs_nothing_to_load,Nie ma zapisu do wczytania.
+qs_highlight_conflict,Mod „client demand highlight” również używa {0}, więc podświetlenie jest przełączane jednocześnie; klawisz można zmienić w opcjach, w „Key bindings”.
+qs_sentence_stop,.
+qs_key_label,Klawisz zapisu
+qs_load_key_label,Klawisz wczytywania
+qs_key_tooltip,Wpisz bezpośrednio, na przykład Ctrl+S, Ctrl+Shift+F9 lub F5; klawisze modyfikujące to Ctrl, Shift i Alt.
+qs_join,{0} {1}
+set_aggressive_label,Kompresja agresywna (wymaga „Kompresja zapisów”)
+set_aggressive_desc,Działa tylko wtedy, gdy włączona jest opcja „Kompresja zapisów”. Oprócz formatu kompaktowego także rekordy sprzedanych przedmiotów stają się tablicą haszującą plus rekordami, a inwentarz sprzedanych zachowuje tylko śledzone sprzedane przedmioty (wraz z ich przedmiotami podrzędnymi i wszystkimi tagami); nieśledzone są odrzucane (rozliczenie nigdy ich nie czyta, ale nie można ich odtworzyć). Domyślnie wyłączone; działa od następnego zapisu.
+set_autosave_label,Autozapis po otwarciu drzwi i po wyjściu klienta
+set_autosave_desc,Domyślnie wyłączone. Po włączeniu gra zapisuje tak jak przy szybkim zapisie: od razu po otwarciu drzwi sklepu i od razu po wyjściu klienta. Obowiązują te same kontrole co przy szybkim zapisie; jeśli któraś zawiedzie, zapis jest pomijany bez komunikatu. Każdy autozapis to kolejny wpis w historii zapisów, więc pracowity dzień zapełnia ją szybciej: zwiększ „Liczba zapisów przechowywanych na slot zapisu”, jeśli chcesz zachować starsze zapisy. Ostatni autozapis można wczytać klawiszem szybkiego wczytywania. Działa tylko wtedy, gdy dostępny jest szybki zapis (włączony przełącznik główny).
+set_retained_native_desc,Tę liczbę wpisuje się w ustawieniach moda (grupa „Save History”): dowolna liczba całkowita, domyślnie 100. Tutaj jest tylko wyświetlana.
+set_featurelist_label,Kompresuj listę cech przedmiotów (wyłącz, jeśli inny mod przestanie działać)
+set_featurelist_desc,Działa tylko wtedy, gdy włączona jest „Kompresja zapisów”. Włączone (domyślnie): zapisana lista cech przedmiotów (dane cech każdego przedmiotu, po ekwipunku największa część zapisu) jest zapisywana jako mała tablica skrótów. Wyłączone: lista jest zapisywana tak, jak zapisuje ją gra, co powiększa zapis (w zapisie testowym z około 2500 cech lista miała około 2,2 MB, postać zwarta około 35 KB), ale zostawia ją nietkniętą dla innych modów, które ją czytają. Wyłącz, jeśli mod pracujący z cechami przedmiotów przestaje działać ze skompresowanymi zapisami. Działa od następnego zapisu.
+set_nightsave_label,Autozapis przed nocnym rozliczeniem
+set_nightsave_desc,Domyślnie wyłączone. Po włączeniu gra zapisuje tak jak przy szybkim zapisie w chwili kliknięcia „Zakończ dzień”, zanim zacznie się nocne rozliczenie: dzień jest jeszcze ten sam, a sklep nadal w stanie sprzed rozliczenia (nie rano). Obowiązują te same kontrole co przy szybkim zapisie; jeśli któraś nie przejdzie, zapis jest pomijany bez komunikatu, a dzień i tak się kończy. Po wczytaniu wracasz do tego dnia przed rozliczeniem (sklep zamknięty; kliknij „Zakończ dzień” ponownie). Zapis to kolejny wpis w historii zapisów, a ostatni autozapis można wczytać klawiszem szybkiego wczytania. Działa tylko, gdy dostępny jest szybki zapis (włączony przełącznik główny).
+set_compressnative_label,Kompresuj także podstawowy autozapis nowego dnia
+set_compressnative_desc,Domyślnie wyłączone: własny autozapis gry na początku nowego dnia zawsze pozostaje w formacie podstawowym (bez kompresji). Po włączeniu jest zapisywany jak każdy inny zapis, zgodnie z bieżącymi ustawieniami „Kompresuj zapisy” i „Agresywna kompresja”. Ma sens tylko, gdy „Wyłącz autozapis nowego dnia” jest wyłączone, a „Kompresuj zapisy” włączone. Ten mod zawsze rozpoznaje skompresowane zapisy przy wczytywaniu; przed wyłączeniem moda wyłącz kompresję i zrób jeden zapis ręczny. Działa od następnego zapisu.

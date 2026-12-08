@@ -290,6 +290,7 @@ nightrun.status.util_armor_broken,"Lining Broken"
 nightrun.status.util_armor_broken_tip,"Lining Broken: Durability has reached 0; it no longer reduces damage. Still counts as heavy armor: Move {0} tiles."
 # {0}=剩余耐久度（各层合计），{1}=满耐久度（各层合计）
 nightrun.status.armor_dur_only,"Durability: {0}/{1}."
+nightrun.status.armor_reinforced,"\nReinforced: cannot Sprint."
 nightrun.status.aimed,"Aimed"
 nightrun.status.aimed_left,"Aimed (Left Hand)"
 nightrun.status.aimed_right,"Aimed (Right Hand)"
@@ -781,7 +782,19 @@ nightrun.tip.armor_repaired,"[Fully Repaired]"
 nightrun.tip.drag_repair_full,"{0} is already fully repaired."
 nightrun.tip.drag_repair_shop,"{0} can only be repaired in the store."
 nightrun.tip.drag_repair_fighting,"Can't repair {0} during combat."
+# 看板 490：子弹、弹壳拖到同种上合并，目标已经满了时弹的提示条。{0}=目标名
+nightrun.tip.drag_merge_full,"{0} is already full."
 nightrun.tip.drag_repair_used,"A used {0} can't be used for repairs."
+nightrun.tip.drag_reinforce_shop,"{0} can only be reinforced in the store."
+nightrun.tip.drag_reinforce_done,"{0} is already reinforced."
+nightrun.tip.drag_hone_shop,"{0} can only be honed in the store."
+nightrun.tip.drag_hone_done,"{0} is already honed."
+nightrun.tip.reinforce_hint,"[Use Rare Metal Ore to Reinforce]"
+nightrun.tip.reinforced,"[Night Run] Reinforced: Medium armor, cannot Sprint"
+nightrun.tip.hone_hint,"[Use Rare Metal Ore to Hone]"
+nightrun.tip.honed,"[Night Run] Honed: +{0}% damage next Night Run"
+nightrun.tip.ore_reinforce,"[Night Run] In the store, drag onto an armor lining or Rat Keeper's guard to reinforce: max durability {0}%, counts as medium armor, cannot Sprint"
+nightrun.tip.ore_hone,"[Night Run] In the store, drag onto a blade to hone: +{0}% damage next Night Run"
 nightrun.tip.plasma_head,"[Night Run] Can clear cave-in debris"
 # {0}=报废几率
 nightrun.tip.plasma_break,"Always clears it, {0}% chance to break"
@@ -976,17 +989,19 @@ nightrun.run.preset_all_one,"{0} item, all packed"
 nightrun.run.preset_lack,"{0} items, {1} missing"
 nightrun.run.preset_lack_one,"{0} item, {1} missing"
 nightrun.run.preset_pull,"Restock Loadout"
-nightrun.run.preset_pull_tip,"Takes the items you brought last time but not this time out of the Store and places them on the ground. Items still on the ground when you leave will be returned to the Store."
-nightrun.run.preset_clear_first,"Empty the equipment slots first."
+nightrun.run.preset_pull_tip,"Takes the items you brought last time but not this time out of the Inventory, puts them back in their equipment slots, and the rest in the backpack and pockets. Stops when they no longer fit."
 nightrun.run.shelf_open,"Inventory"
 nightrun.run.shelf_open_tip,"Opens your inventory. Its items can go into equipment slots, pockets and the backpack, but not on the ground. It closes when you depart, and items left on the ground go back to the Store."
 nightrun.run.shelf_close,"Close Inventory"
 # {0}=item name
 nightrun.run.shelf_refuse,"Cannot place {0} on the ground: items from the Inventory cannot go on the ground."
 # {0}=取出几件
-nightrun.run.preset_got,"Retrieved {0} items."
-nightrun.run.preset_got_one,"Retrieved {0} item."
-nightrun.run.preset_short,"Not enough in the Store; see the log."
+nightrun.run.preset_got,"Packed {0} items."
+nightrun.run.preset_got_one,"Packed {0} item."
+nightrun.run.preset_short,"Not in the Inventory: {0}."
+# {0}=item names
+nightrun.run.preset_full,"Not enough space. Could not pack: {0}."
+nightrun.run.preset_nothing,"Nothing to restock."
 nightrun.run.board_needs_off,"Eating and drinking before departure does not count."
 nightrun.run.board_needs_skip,"The selected location does not use Satiety and Hydration; no need to eat before setting out."
 # 吃喝
@@ -1609,7 +1624,7 @@ nightrun.battle.hud_ap,"AP"
 nightrun.battle.hud_hp,"HP"
 # 地图上方的警觉条（看板 074，手册 7.7"警觉条"）：左边的字、右边的时钟。{0}=这一档每回合涨几格
 nightrun.battle.alert_label,"Alert"
-nightrun.battle.alert_clock,"+{0} per turn"
+nightrun.battle.alert_clock,"+{0} per turn (half if standing still)"
 nightrun.battle.alert_clock_downed,"Someone down: +{0} per turn"
 nightrun.battle.alert_clock_grace,"Someone down: +{1} per turn after {0} turns"
 nightrun.battle.alert_clock_grace_one,"Someone down: +{1} per turn after {0} turn"
@@ -1654,7 +1669,7 @@ nightrun.battle.end_fast_tip,"Fast-forward: click to speed up enemy actions. You
 nightrun.battle.end_armed_tip,"Click again to end the turn."
 # {0}=结束回合的键名（玩家可在原版选项窗口里改，KeyBinds.Name）
 nightrun.battle.end_tip,"End Turn ({0}). During enemy actions, this button fast-forwards."
-nightrun.battle.leave_tip,"Leave the room. If the objective is incomplete or enemies remain, you must first return to the entrance."
+nightrun.battle.leave_tip,"Leave the room ({0}). If the objective is incomplete or enemies remain, you must first return to the entrance."
 # 提示行：移动、结束回合、撤销、选目标
 nightrun.battle.move_fail,"Cannot reach that position."
 nightrun.battle.move_mode_hint,"Move: click the floor to select a position, then click it again to confirm."
@@ -1968,6 +1983,7 @@ nightrun.battle.float_aimed,"Aimed"
 nightrun.battle.float_crit,"Critical -{0}"
 nightrun.battle.float_sneak,"Sneak Attack {0}"
 nightrun.battle.banner_you,"Your turn"
+nightrun.battle.intro_hint,"Left-click: continue   Right-click: skip"
 nightrun.battle.banner_enemy,"Enemy turn"
 nightrun.battle.float_aim_lost,"Aim Lost"
 nightrun.battle.float_bleed,"Bleeding"
@@ -2023,7 +2039,7 @@ nightrun.battle.obj_trade,"Give food or water in exchange for passage"
 nightrun.battle.obj_clear,"Take down every enemy in the room"
 # 过道房（看板 112 截住）：两头都是出入口。顶栏、离开按钮说明、离开不了的提示、两头格子的说明
 nightrun.battle.obj_corridor,"Reach the doorway at either end"
-nightrun.battle.leave_tip_corridor,"Leave the room. You must stand at a doorway at either end: leave from the far end to get past, or from the end you came in to fall back."
+nightrun.battle.leave_tip_corridor,"Leave the room ({0}). You must stand at a doorway at either end: leave from the far end to get past, or from the end you came in to fall back."
 nightrun.battle.leave_fail_corridor,"Cannot leave: reach the doorway at either end."
 nightrun.battle.tip_corridor_back,"<b>Entrance</b>\nLeave here to fall back the way you came."
 nightrun.battle.tip_corridor_on,"<b>Exit</b>\nLeave here to get past."
@@ -2133,6 +2149,8 @@ nightrun.battle.hit_smoke,", cigarette +{0}"
 # Vanilla luck (HealthData.GetLuck) applied to hit chance (manual 7.8 "Luck"). {0}=points added / subtracted
 nightrun.battle.hit_luck_up,", luck +{0}"
 nightrun.battle.hit_luck_down,", luck -{0}"
+# The part above 100 that the hit cap cuts off once all bonuses are added (board 502). {0}=points cut
+nightrun.battle.hit_cap,", cap -{0}"
 # Challenge "Heavy-Handed" bonus in the enemy's hit breakdown (board 043). {0}=points added
 nightrun.battle.hit_fierce,", Heavy-Handed +{0}"
 # {0}=加几
@@ -2440,7 +2458,7 @@ nightrun.battle.tip_door_help,"Blocks movement and line of sight. Opening costs 
 nightrun.battle.tip_hole_pending,"<b>Rat Hole</b>\n<color=#D14742>A rat will come out next turn.</color>"
 nightrun.battle.tip_hole,"<b>Rat Hole</b>\nRats come out of here one at a time"
 # {0}=命中减几
-nightrun.battle.tip_half_cover,"<b>Cover</b>\nCannot be entered. While you stand right next to it, shots at you from the other side get Hit -{0} (not counted when the shooter is adjacent to you)."
+nightrun.battle.tip_half_cover,"<b>Cover</b>\nCannot be entered. Anyone right next to it crouches; shots that land on it are stopped."
 nightrun.battle.tip_wall,"<b>Wall</b>\nCannot be entered; blocks bullets and line of sight."
 nightrun.battle.tip_entry,"<b>Entrance</b>\nIf the objective is not complete, you must come back here to leave."
 nightrun.battle.tip_exit,"<b>Exit</b>\nReaching this tile counts as getting through; you can leave from here."
@@ -2544,7 +2562,7 @@ nightrun.learn.challenge_title,"Challenges and Giving"
 nightrun.learn.challenge_body,"People guarding their turf challenge you when they spot you instead of attacking at once; the number above their head is the turns remaining.\nIf you leave their sight in that time, they let it go. If you are still in their sight when time runs out, or you push further in after being challenged, they turn hostile.\nPeople in a trade room see you as soon as you enter but wait for you to approach instead of attacking.\nClick someone and choose ""Give"", then double-click food or water you are carrying to hand it over (must be adjacent, 1 AP). A challenger who accepts lets you pass; in a trade room, the whole group makes way."
 # {0}=半掩体扣多少命中（RulesConfig.HalfCoverPenalty）
 nightrun.learn.cover_title,"Cover"
-nightrun.learn.cover_body,"Half cover (crates, low walls) right next to the target and between them and the shooter gives Hit -{0}; shots from the side ignore it.\nIf the target has a wall directly beside them, a line of sight that only grazes that corner also counts as cover.\nCover only protects the one being shot: shooting out from behind cover is unaffected. Cover does not count when the two are adjacent."
+nightrun.learn.cover_body,"Each shot lands somewhere inside a circle, as seen from the shooter. Crates and walls beside the target hide part of their body, and shots landing on them are stopped.\nAnyone right next to a crate crouches; anyone next to a wall leans into it. The wider the angle, the less cover hides; the closer the shooter and the more aim stacks, the smaller the circle and the less cover blocks.\nCover only protects the one being shot: shooting out from behind cover is unaffected."
 # {0}=剪断线路几个行动点（RulesConfig.AlarmCutCost × CostOther）
 nightrun.learn.alarm_title,"Alarm"
 nightrun.learn.alarm_body,"Once someone spots you, one of them runs to the alarm and sets it off on arrival: everyone here turns hostile and reinforcements arrive, and later rooms on this run hold more people.\nWith a Wire Cutter, click an adjacent alarm and choose ""Cut"" to cut its wiring ({0} AP, silent but visible)."
@@ -2775,7 +2793,8 @@ nightrun.log.alert_rose_stop,"Stopped beside {0}: Alert +{1} ({2}/{3})."
 nightrun.log.alert_rose_pass,"Passed near someone unaware of you: Alert +{0} ({1}/{2})."
 nightrun.log.alert_rose_crowbar,"Lock pried: Alert +{0} ({1}/{2})."
 nightrun.log.alert_rose_miss,"Attack missed: Alert +{0} ({1}/{2})."
-nightrun.log.alert_rose_clock,"Turn ended: Alert +{0} ({1}/{2})."
+nightrun.log.alert_rose_clock,"Turn started: Alert +{0} ({1}/{2})."
+nightrun.log.alert_idle,"Turn started: Stood still, Alert unchanged ({0}/{1})."
 # 视野链发现少了人（看板 177）。{0}=发现的人 {1}=不见了的人 {2}=涨几格 {3}=涨完几格 {4}=条长
 nightrun.log.missing_found,"{0} noticed {1} is missing: Alert +{2} ({3}/{4})."
 # 看到烟起疑（看板 178）。{0}=看到的人 {1}=涨几格 {2}=涨完几格 {3}=条长
@@ -3342,6 +3361,7 @@ nightrun.skill.row_sprint,"Sprint ({0} AP, {1} Stamina)"
 nightrun.skill.sprint_tip,"Sprint ({0} AP, {1} Stamina): your next {2} moves this turn cost no AP. Unavailable with Kotton Lining in a Utility slot."
 nightrun.skill.sprint_tip_one,"Sprint ({0} AP, {1} Stamina): your next {2} move this turn costs no AP. Unavailable with Kotton Lining in a Utility slot."
 nightrun.skill.why_sprint_armor,"Cannot Sprint with Kotton Lining in a Utility slot."
+nightrun.skill.why_sprint_reinforced,"Cannot Sprint while wearing reinforced armor."
 # {0}=还剩几次
 nightrun.skill.why_sprint_already,"Sprint still has {0} moves left."
 # {0}=接下来几次移动不花行动点
@@ -3392,6 +3412,12 @@ nightrun.skill.tip_fabric_note,"Fabric in a Utility slot is not used for repairs
 nightrun.skill.tip_pillbox,"Kick: using an addictive substance in a room costs no AP"
 nightrun.skill.tip_pillbox_note,"and restores all stamina (once per turn)"
 nightrun.skill.tip_pillbox_dep,"Dependence gain doubled"
+# Bionic hand in a Utility slot (board 320): effects shown only once the value is appraised correctly
+nightrun.skill.tip_hand_unknown,"Effect unknown (shown once correctly appraised)"
+nightrun.skill.tip_hand_none,"No effect"
+nightrun.skill.tip_hand_hit,"Melee hit chance {0}%"
+nightrun.skill.tip_hand_cut,"Damage per hit -{0}"
+nightrun.skill.tip_hand_blade,"Each melee attack: extra slash for {0} damage, {1}% bleed"
 # 连发的压制看得见（2026-11-27 晚起所有能连发的枪都写）。{0}=每层少走几格
 nightrun.skill.tip_gun_suppress,"Burst = hits and near misses pin targets down (Move -{0} per layer next turn)"
 # 右栏手格悬停：冲锋枪那只手。{0}=每层少走几格
@@ -3414,6 +3440,7 @@ nightrun.option.key_switch_hand,"Switch hand in use"
 nightrun.option.key_undo,"Undo last move"
 nightrun.option.key_intents,"Show or hide all attack intents"
 nightrun.option.key_end_turn,"End turn"
+nightrun.option.key_leave,"Leave the room"
 nightrun.option.key_detail,"Show breakdown (hold)"
 nightrun.option.key_fast_forward,"Fast-forward enemy actions (hold)"
 nightrun.option.key_bag,"Show or hide backpack"
@@ -3440,6 +3467,8 @@ nightrun.modcfg.night_music,"Night Run music"
 nightrun.modcfg.night_music_tip,"Plays music during the Night Run that changes with the situation. When off, only ambient sound plays."
 nightrun.modcfg.hover_sound,"Hover sounds"
 nightrun.modcfg.hover_sound_tip,"Plays a sound when you point at or select buttons, locations and icons. When off, click sounds still play."
+nightrun.modcfg.intro_fx,"Room intro animation"
+nightrun.modcfg.intro_fx_tip,"At the start of each of your turns in combat, shows each enemy's action for this round in turn. When off, your turn starts right away."
 nightrun.modcfg.ground_loss,"Ground item loss chance (%)"
 nightrun.modcfg.ground_loss_tip,"During Night Runs, each item left on a room's ground has this chance to be lost when you return to that room. Set to 0 to never lose items."
 nightrun.modcfg.rep_gain,"Reputation gain cap per run"
@@ -3504,6 +3533,13 @@ nightrun.notice.header,"Probably Stolen: The Long Night"
 # 柜台上的册子（物品名、说明；照原版 item_fuel_guide_name "Plasma Cartridge Appraisal Guide"、_desc "A guide for determining the appropriate value of Plasma Cartridges."）
 nightrun.notice.book_name,"The Long Night Update Notes"
 nightrun.notice.book_desc,"A booklet of the main changes in each version of The Long Night."
+nightrun.notice.0_2_2_3.tab,"0.2.2.3"
+nightrun.notice.0_2_2_3.title,"Version 0.2.2.3"
+nightrun.notice.0_2_2_3.1,"Crates and walls now block bullets where they stand; you hit only what is exposed."
+nightrun.notice.0_2_2_3.2,"Enemy actions are previewed one by one; right click skips, and it can be turned off."
+nightrun.notice.0_2_2_3.3,"Ore reinforces armor and hones blades; the bionic hand fits a support slot."
+nightrun.notice.0_2_2_3.4,"Restock your loadout in one click; perfect stealth lets you case the next run."
+nightrun.notice.0_2_2_3.5,"Press L to leave a room; various issues fixed."
 nightrun.notice.0_2_2_2.tab,"0.2.2.2"
 nightrun.notice.0_2_2_2.title,"Version 0.2.2.2"
 nightrun.notice.0_2_2_2.1,"Added predecessor remains and shell casings to lure enemies; laser dots now raise suspicion."
@@ -3909,7 +3945,7 @@ nightrun.rep.sum_ledger_thanks,"A Cartel agent passed along their thanks: becaus
 nightrun.rep.sum_perfect,"Perfect stealth: no one knew you were there."
 nightrun.rep.sum_perfect_heat,"Goods carry no heat."
 nightrun.rep.sum_perfect_alert,"Alert level did not rise."
-nightrun.rep.sum_perfect_scout,"Next visit: choose your entrance."
+nightrun.rep.sum_perfect_scout,"Next visit: choose your entrance and see the people and box contents before you leave."
 nightrun.rep.headscarf_name,"Headscarf"
 nightrun.rep.headscarf_desc,"Covers the face. Witnesses cannot recognize you, but it draws suspicion."
 # headscarf tooltip effect line (board 417)
@@ -3978,6 +4014,13 @@ nightrun.card.log_pounce_miss,"{0} pounced and missed."
 # ==== BEGIN run: undrawn entrances are extraction points (board 227) ====
 nightrun.run.at_entry_exit_line,"Reached another entrance. You can extract here."
 # ==== END run ====
+# ==== BEGIN run: extraction point hands out goods (board 489) ====
+# one row in the summary result: {0}=goods class, {1}=count
+nightrun.run.sum_exit_goods,"Extraction supplies"
+nightrun.run.sum_exit_goods_n,"{0} ×{1}"
+# {0}=items that did not fit
+nightrun.run.sum_exit_goods_lost,"The ground is full; {0} supplies were left behind."
+# ==== END run ====
 # ==== BEGIN cartel: junk reminder for the Cartel stash (board 305) ====
 nightrun.cartel.no_junk,"No junk carried."
 # ==== END cartel ====
@@ -3987,6 +4030,10 @@ nightrun.guarantee.desc,"Joe Wild vouches for you on the black market. If your B
 nightrun.guarantee.hint,"Double-click to use."
 nightrun.guarantee.no_use,"Your standing on the black market is decent. You have no use for this yet."
 # ==== END guarantee ====
+# ==== BEGIN folder：夜行文件夹（看板 476，Folder.cs；手册 1.1） ====
+nightrun.folder.name,"Night Run Folder"
+nightrun.folder.desc,"Holds the Night Run notes the Mentor left you."
+# ==== END folder ====
 # ==== BEGIN run: summary wounds block (card 306, RunSession.Finish.cs) ====
 nightrun.run.sum_wound_bandage,"Once wounds are stabilized, bandages can no longer be used."
 # ==== END run ====
@@ -4114,3 +4161,15 @@ nightrun.remains.tip_emptied,"<b>Predecessor's Remains</b>\nEmpty."
 nightrun.remains.search_empty,"There is nothing left to search."
 nightrun.remains.search_fail,"You must be next to the remains and have 1 AP."
 # ==== END remains ====
+# ==== BEGIN scout ====
+nightrun.scout.times,"{0} x{1}"
+nightrun.scout.sep,", "
+nightrun.scout.who,"{0} ({1})"
+nightrun.scout.none,"none"
+nightrun.scout.card_line,"{0} people, {1} items"
+nightrun.scout.tip_people,"People: {0}"
+nightrun.scout.tip_items,"In boxes: {0}"
+nightrun.scout.board_room,"{0}: {1}; {2}"
+nightrun.scout.board_row,"Scouted"
+nightrun.scout.board_value,"{0} people, {1} items in boxes"
+# ==== END scout ====

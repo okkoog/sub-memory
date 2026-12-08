@@ -71,12 +71,14 @@
     <Pose key="frightened" path="Texture/frightened.png" />
     <Pose key="point" path="Texture/point.png" />
     <Pose key="look_front" path="Texture/look_front.png" />
+    <Pose key="sales_sit" path="Texture/sales_sit.png" />
     <Pose key="idle_write" path="Texture/idle_write.png" />
     <Pose key="idle_read" path="Texture/idle_read.png" />
     <Pose key="idle_sweep" path="Texture/idle_sweep" fps="25" start="1,1,1,1,1,1,1,1,2,2,2,2,2,3,3,3,3,4,4,4,4,4" loop="5,5,5,6,6,6,6,5,5,5,7,7,7,7" end="5,5,4,4,4,4,4,3,3,3,3,2,2,2,2,2,8,8,8,8,8,8" />
     <Pose key="fall" path="Texture/fall.png" />
     <Pose key="prone" path="Texture/prone.png" />
     <Pose key="cry" path="Texture/cry.png" />
+    <Pose key="clinic_injured" path="Texture/clinic_injured.png" />
     <Pose key="sleep" path="Texture/sleep.png" />
     <Pose key="wake_up" path="Texture/wake_up" fps="10" />
     <Pose key="get_up" path="Texture/get_up" fps="10" />
@@ -100,280 +102,665 @@
     <Pose key="traverse_land" path="Texture/traverse_land" fps="12" sequence="1,2,3,2,1" />
   </Poses>
   <Dialogue>
-    <Pool key="pose/stand">
-      <Line zh="店里有新玩意儿吗？我正到处瞅呢喵！" en="Anything new in the shop? Looking around!" />
-      <Line zh="有活尽管抛过来，我手脚快得很！" en="Toss chores my way—I'm super quick!" />
-      <Line zh="站着晃晃猫尾，随时准备冲出去帮忙！" en="Tail swishing, ready to dash and help!" />
+    <Pool key="pose/stand" state="initial">
+      <Line zh="店主，我正竖着耳朵留意动静，有事请吩咐。" en="Ears perked and watching closely, call me if needed." />
+      <Line zh="我在这边守着，有跑腿的活儿随时能去办。" en="Standing ready right here whenever errands come up." />
     </Pool>
-    <Pool key="pose/carry">
-      <Line zh="嘿咻！搬货小能手出发啦，快看我！" en="Hup! Super hauler coming through—watch!" />
-      <Line zh="这箱挺轻嘛，一溜烟就能送到地方！" en="Not even heavy! I'll zip this right over!" />
-      <Line zh="抱稳咯喵，绝对不会半路摔着！" en="Got it safe, meow! Zero chance I drop it!" />
+    <Pool key="pose/carry" state="initial">
+      <Line zh="这件东西不算沉，我抱稳当快步送过去。" en="Not heavy at all, holding it steady as I go." />
+      <Line zh="手脚放轻快些，保证平平安安搬到位。" en="Moving briskly on light feet to deliver this safely." />
     </Pool>
-    <Pool key="pose/tired_stand">
-      <Line zh="呼啊……跑太欢了，猫耳都耷拉啦。" en="Phew... zoomed too hard, my ears are drooping." />
-      <Line zh="让我喘两秒，马上满血复活给你看！" en="Two seconds to breathe, then right back up!" />
-      <Line zh="好累哦——夸我一句说不定立刻精神！" en="So tired~ One compliment might recharge me!" />
+    <Pool key="pose/tired_stand" state="initial">
+      <Line zh="稍微跑得急了些，猫耳都有点垂下来了。" en="Moved around quite a bit, even my ears feel droopy." />
+      <Line zh="容我站着喘两秒气，很快就能恢复精神。" en="Just catching my breath two seconds, back at it soon." />
     </Pool>
-    <Pool key="pose/tired_carry">
-      <Line zh="唔呀，这箱后劲好大，胳膊发软啦！" en="Oof, heavier than I thought! Arms are wobbly!" />
-      <Line zh="快到啦快到啦，坚持住就能讨夸奖！" en="Almost there! Hold on for that praise!" />
-      <Line zh="呼呼，放稳前绝不松手，看我的毅力！" en="Phew, not letting go till it's safely down!" />
+    <Pool key="pose/tired_carry" state="initial">
+      <Line zh="这件后劲还挺沉的，不过我抓得很紧。" en="Heavier the longer I hold it, keeping a firm grip." />
+      <Line zh="胳膊稍微有点发酸，放稳之前不会松手。" en="My arms ache slightly, won't let go till placed." />
     </Pool>
-    <Pool key="pose/fall">
-      <Line zh="哇喵！刚才绝对是地板自己歪了！" en="Whoa meow! That floor totally tilted itself!" />
-      <Line zh="才没摔呢——好吧摔了，我马上爬起来！" en="Didn't trip—okay I did, getting right up!" />
-      <Line zh="哎呀呀，差点滚成一团紫色毛球！" en="Whoops! Nearly rolled into a purple fluffball!" />
+    <Pool key="pose/fall" state="initial">
+      <Line zh="呀，脚下拌了一下，幸好反应快没撞着柜子。" en="Oh, tripped underfoot there, glad my reflexes missed the shelf." />
+      <Line zh="抱歉店主，刚走太急了，我马上利索站起来。" en="Sorry shopkeeper, stepped a bit hasty, getting right up." />
     </Pool>
-    <Pool key="pose/cry">
-      <Line zh="呜喵……是不是我太急反而添乱啦……" en="Sniff... did I rush and make a mess again?" />
-      <Line zh="本来想让你夸我的，结果搞砸了啦。" en="Wanted to make you proud, blew it instead..." />
-      <Line zh="擦擦眼泪，我立刻想办法补救回来！" en="Wiping my eyes—gonna fix this right away!" />
+    <Pool key="pose/cry" state="initial">
+      <Line zh="对不起，本来想把事办妥的，心里有点难受。" en="I'm sorry, wanted to handle things cleanly, feeling down." />
+      <Line zh="让我低头擦擦眼泪，马上想办法补救好。" en="Wiping my eyes quickly so I can make things right." />
     </Pool>
-    <Pool key="pose/sleep">
-      <Line zh="喵呜……星星发卡……亮闪闪的……" en="Mrow... star hairpins... so sparkly..." />
-      <Line zh="呼噜噜……这个新货归我看管……" en="Purr... I'm guarding the shiny new find..." />
-      <Line zh="夸我……再摸一下耳朵嘛……" en="Praise me... one more ear scratch..." />
+    <Pool key="pose/sleep" state="initial">
+      <Line zh="唔……星星饰品……擦得亮亮的……" en="Mmh... little star charms... polished nice and bright..." />
+      <Line zh="新来的物件……摆齐了……" en="New arrivals... all lined up neat..." />
     </Pool>
-    <Pool key="pose/wake_up">
-      <Line zh="喵！天亮啦？昨晚睡得超香的！" en="Meow! Morning already? Slept like a rock!" />
-      <Line zh="弹起来！今天一定有超多好玩的新货！" en="Wide awake! Bet we'll see cool stuff today!" />
-      <Line zh="伸个大懒腰，开工开工，我最快！" en="Big cat stretch! First one ready to work!" />
+    <Pool key="pose/wake_up" state="initial">
+      <Line zh="唔，刚睁开眼睛还有点花，眨两下就清楚了。" en="Mmh, vision is still slightly fuzzy, blinking awake now." />
+      <Line zh="已经醒过来了，伸直腰就能听您安排。" en="Awake now, straightening up and ready for your orders." />
     </Pool>
-    <Pool key="pose/confused">
-      <Line zh="咦咦？这玩意儿怎么跟想的不一样喵？" en="Huh? This isn't acting how I expected!" />
-      <Line zh="等等，我好像漏看了一小步，马上查！" en="Wait, missed a tiny step—checking right now!" />
-      <Line zh="歪头盯紧它，总能被我看出门道！" en="Tilting my head... I'll crack this puzzle!" />
+    <Pool key="pose/confused" state="initial">
+      <Line zh="咦，这件东西跟我想的不太一样，我再查查。" en="Huh, this isn't working how I thought, checking closer." />
+      <Line zh="好像漏看了一小步，店主方便提点我一句吗？" en="Might have missed a small step. Could you guide me?" />
     </Pool>
-    <Pool key="pose/operate">
-      <Line zh="咔哒咔哒，按这里灯就亮啦，我超快吧？" en="Click clack—lights are on! Fast, right?" />
-      <Line zh="哇这台机器真好玩，让我把参数调顺！" en="Ooh, fun gadget! Tuning it up super quick!" />
-      <Line zh="搞定啦！运转顺畅，快夸我两句嘛！" en="All set and running smooth! Praise me?" />
+    <Pool key="pose/operate" state="initial">
+      <Line zh="一步一步看准了按，指示反应很顺畅。" en="Pressing each control in turn, responding nice and quick." />
+      <Line zh="手脚麻利把刻度调顺了，运转挺正常的。" en="Tuned the settings briskly and everything runs smoothly now." />
     </Pool>
-    <Pool key="pose/eat">
-      <Line zh="嚼嚼嚼，好好吃呀，尾巴都翘起来啦！" en="Nom nom! So good my tail popped right up!" />
-      <Line zh="香喷喷的，一口气炫完干劲翻倍！" en="Super tasty! Wolfing it down for double zip!" />
-      <Line zh="真好吃喵，谢谢投喂，你最好啦！" en="Yummy meow! Thanks for the snack, best boss!" />
+    <Pool key="pose/eat" state="initial">
+      <Line zh="味道真香，吃下去整个人都轻快了不少。" en="Smells and tastes lovely, perks me right back up." />
+      <Line zh="谢谢店主准备的食物，吃得很合胃口。" en="Thank you for the food, shopkeeper, really hits the spot." />
     </Pool>
-    <Pool key="pose/drink">
-      <Line zh="咕嘟咕嘟，冰凉解渴，太爽啦！" en="Gulp gulp—nice and cool! Hits the spot!" />
-      <Line zh="哈啊，喝完嗓子亮堂堂的，又能唠啦！" en="Ahh, throat's refreshed! Ready to chat again!" />
-      <Line zh="补充水分完成，满电模式启动喵！" en="Hydrated and zooming back to full power!" />
+    <Pool key="pose/drink" state="initial">
+      <Line zh="喝几口润润喉咙，嗓子立马清爽多了。" en="A few sips soothe my throat and feel refreshing." />
+      <Line zh="小口咽下去很解渴，精神也提起来了。" en="Quenches my thirst cleanly and clears my head up." />
     </Pool>
-    <Pool key="pose/frightened">
-      <Line zh="喵哇！！刚才那一声吓得我原地蹦高！" en="Mrow!! That bang made me jump sky-high!" />
-      <Line zh="尾巴炸成鸡毛掸子啦，别吓唬人嘛！" en="Tail puffed up like a duster! Don't scare me!" />
-      <Line zh="心脏扑通扑通的——才、才没被吓哭！" en="Heart's pounding—n-not scared at all!" />
+    <Pool key="pose/frightened" state="initial">
+      <Line zh="呀！刚才那一下太突然，猫尾毛都惊得竖起来了。" en="Oh! That sudden scare made my tail fur bristle up." />
+      <Line zh="心口咚咚跳得挺快，深呼吸两下就缓过来了。" en="Heart is beating fast, taking two breaths to settle." />
     </Pool>
-    <Pool key="pose/point">
-      <Line zh="快看快看！那边有亮闪闪的新鲜东西！" en="Look, look! Something shiny right over there!" />
-      <Line zh="指给你啦，就在那个角角落落里！" en="Pointing right at it—tucked in that corner!" />
-      <Line zh="目标发现喵！第一个找到的是我吧？" en="Target spotted! I found it first, right?!" />
+    <Pool key="pose/point" state="initial">
+      <Line zh="店主请看那边，目标就在那个角落里。" en="Look over there, shopkeeper, tucked right in that corner." />
+      <Line zh="我一眼就瞧见了，顺着我指的方向找就行。" en="Spotted it right away, just follow where I'm pointing." />
     </Pool>
-    <Pool key="pose/head_touch">
-      <Line zh="呼噜噜，好舒服呀，眼睛都眯起来啦！" en="Purr... feels so nice my eyes squint shut!" />
-      <Line zh="哇被摸头了，藏不住笑啦嘿嘿！" en="Yay, head pats! Can't even hide my grin!" />
-      <Line zh="再挠一下耳根嘛，我今天超听话的！" en="Scratch behind my ears too? Been super good!" />
+    <Pool key="pose/head_touch" state="initial">
+      <Line zh="谢谢店主的鼓励，被轻轻摸摸头挺开心的。" en="Thank you for the pat, puts me in good spirits." />
+      <Line zh="耳根旁边稍微有一点痒，我会乖乖站好的。" en="Tickles slightly near my ears, standing nice and still." />
     </Pool>
-    <Pool key="pose/look_front">
-      <Line zh="喵？找我呀，我立刻转过来啦！" en="Meow? Need me? Looking right your way!" />
-      <Line zh="有什么新鲜事快讲，我耳朵竖着呢！" en="Got fun news? My ears are perked right up!" />
-      <Line zh="需要打圆场还是跑腿？统统包给我！" en="Need errands or peacemaking? I'm on it!" />
+    <Pool key="pose/look_front" state="initial">
+      <Line zh="店主找我吗？我已经转过来竖耳听着了。" en="Looking for me, shopkeeper? Ears perked and listening closely." />
+      <Line zh="不管是跑腿还是帮衬场面，您尽管吩咐。" en="Ready for errands or lending a hand wherever needed." />
     </Pool>
-    <Pool key="pose/head_nuzzle">
-      <Line zh="蹭蹭手心，暖烘烘的最喜欢啦喵！" en="Nuzzling your palm! So warm, love this!" />
-      <Line zh="贴贴充个电，待会儿干活更快哦！" en="Quick snuggle recharge for extra speed later!" />
-      <Line zh="呼噜呼噜，你手上有让人安心的味道。" en="Purr purr... your hand feels so comforting!" />
+    <Pool key="pose/head_nuzzle" state="initial">
+      <Line zh="轻轻贴一下您的手背，掌心暖暖的很安心。" en="Leaning lightly against your warm hand feels very reassuring." />
+      <Line zh="多谢平时关照，我靠一秒钟就站直。" en="Thank you for your kindness, resting here just one second." />
     </Pool>
-    <Pool key="pose/prone">
-      <Line zh="趴着打个滚也不错——才不是起不来呢！" en="Floor lounging is fun—totally not stuck!" />
-      <Line zh="呜哇摔平了，快把星星裙摆压皱啦。" en="Splatted flat! Gonna wrinkle my starry skirt!" />
-      <Line zh="让我趴两秒喘口气，马上弹起来！" en="Two seconds flat, then bouncing right back!" />
+    <Pool key="pose/prone" state="initial">
+      <Line zh="趴在地上先缓口气，小心别压皱了星形裙饰。" en="Catching my breath flat here, minding my star skirt charms." />
+      <Line zh="只是摔得稍微有点懵，手脚都没磕伤。" en="Just slightly dazed from the tumble, not hurt anywhere." />
     </Pool>
-    <Pool key="pose/get_up">
-      <Line zh="嗖地站起来啦，猫猫落地从不吃亏！" en="Popped right back up! Cats always bounce back!" />
-      <Line zh="拍拍短裙，看，一点灰都没沾上！" en="Dusting my skirt—look, not a single speck!" />
-      <Line zh="我没事啦！刚刚那下已经补救完毕！" en="All good! Officially recovered in record time!" />
+    <Pool key="pose/get_up" state="initial">
+      <Line zh="嗖地撑起来站稳了，拍掉灰尘就没事了。" en="Popped right back upright and brushed off the dust." />
+      <Line zh="重心找回来了，刚才那点小失误已经补救好。" en="Found my balance again, recovered cleanly from that slip." />
     </Pool>
-    <Pool key="pose/lift">
-      <Line zh="喵哇！突然起飞啦，好高好刺激！" en="Mrow! Sudden liftoff—so high and fun!" />
-      <Line zh="别晃太猛啦，星星饰物都在叮当响！" en="Easy on the swing, my star charms are jingling!" />
-      <Line zh="举高高呀？这视野能把全店看遍呢！" en="Lifted up high? I can see the whole shop!" />
+    <Pool key="pose/lift" state="initial">
+      <Line zh="呀，突然把我抱离地面，星形挂饰都晃响了。" en="Oh, lifted so fast my little star charms jingled." />
+      <Line zh="请您稳住手臂别晃太急，我会收好尾巴的。" en="Please hold your arms steady while I tuck my tail." />
     </Pool>
-    <Pool key="pose/lift_hold">
-      <Line zh="窝在怀里暖洋洋的，尾巴都卷起来啦！" en="Snug in your arms! My tail's curled right up!" />
-      <Line zh="抱得好稳呀，舒服得快打呼噜咯。" en="So steady I'm about to start purring!" />
-      <Line zh="乖乖缩成一小团，绝对不乱蹬腿！" en="Curled up nice and small, zero kicking!" />
+    <Pool key="pose/lift_hold" state="initial">
+      <Line zh="这样托抱在怀里挺稳当的，我乖乖缩好不动。" en="Held nice and steady here, staying still without wiggling." />
+      <Line zh="谢谢您稳稳抱着，要是手酸请随时放我下来。" en="Thank you for the steady hold, set me down anytime." />
     </Pool>
-    <Pool key="pose/lift_seated">
-      <Line zh="坐高高摇小腿，感觉像坐在屋顶看星星！" en="High seat! Feels like stargazing on a roof!" />
-      <Line zh="从这儿能一眼盯住门口来的新客人！" en="Best perch to spot new guests at the door!" />
-      <Line zh="稳稳坐好啦，带我巡店一圈呗！" en="Seated tight! Take me on a shop tour!" />
+    <Pool key="pose/lift_seated" state="initial">
+      <Line zh="坐在高处视野真敞亮，门口动静一眼就瞧见。" en="Bright wide view up here, easy to watch the door." />
+      <Line zh="我已经坐稳保持平衡了，不会乱晃的。" en="Seated tight and balanced so I won't sway around." />
     </Pool>
-    <Pool key="pose/lift_dangle">
-      <Line zh="喵呀！悬空晃悠悠的，像被拎后颈一样！" en="Meow! Swinging mid-air like a scruffed kitten!" />
-      <Line zh="救命，脚尖完全够不着地啦，快放稳！" en="Help, my toes can't reach! Hold me steady!" />
-      <Line zh="再晃我就要用猫尾挠你痒痒咯！" en="Keep swinging and I'll tickle you with my tail!" />
+    <Pool key="pose/lift_dangle" state="initial">
+      <Line zh="双脚悬空晃悠悠的，感觉像被拎住了后颈一样。" en="Feet swinging midair feels like being held by the scruff." />
+      <Line zh="脚尖够不着地有点慌，麻烦换个稳当点的抱法吧。" en="Toes can't reach anything up here, hold me steadier please." />
     </Pool>
-    <Pool key="pose/idle_sweep">
-      <Line zh="刷刷刷！我扫地超快的，一眨眼就亮！" en="Swish swish! Speed-sweeping till it shines!" />
-      <Line zh="灰尘全赶跑啦，你看我干得棒不棒？" en="Dust all gone! Did I do awesome or what?" />
-      <Line zh="把边边角角也扫净，绝不偷工减料喵！" en="Getting every corner clean, zero shortcuts!" />
+    <Pool key="pose/idle_sweep" state="initial">
+      <Line zh="手脚麻利把地面扫一遍，边角灰尘也不漏掉。" en="Sweeping briskly across the floor without missing any corners." />
+      <Line zh="清扫干净看着亮堂多了，走动也更舒心。" en="Clean floors brighten the room and feel nicer underfoot." />
     </Pool>
-    <Pool key="pose/idle_write">
-      <Line zh="刷刷记下来，免得灵感一眨眼飞走！" en="Jotting fast before the bright idea zooms off!" />
-      <Line zh="画颗小星星做标记，看着多精神呀！" en="Adding a tiny star mark! Looks way cuter!" />
-      <Line zh="写错一个字——没事，涂改完照样整齐！" en="Tiny typo—fixed it! Still looks super neat!" />
+    <Pool key="pose/idle_write" state="initial">
+      <Line zh="趁着刚想到赶紧记在本上，免得转头忘了。" en="Jotting this down quickly while it's clear in mind." />
+      <Line zh="刚才写错一笔已经改整齐了，字迹很清楚。" en="Fixed a small slip neatly, handwriting looks clean and clear." />
     </Pool>
-    <Pool key="pose/idle_read">
-      <Line zh="哇，这页讲的东西真稀奇，越看越上头！" en="Ooh, this page is wild! Can't stop reading!" />
-      <Line zh="快速翻翻看，有好玩点子马上分享给你！" en="Skimming fast—I'll share the fun parts!" />
-      <Line zh="学到新知识啦，待会儿肯定派上用场！" en="Learned something cool! Bound to help soon!" />
+    <Pool key="pose/idle_read" state="initial">
+      <Line zh="这页讲的内容真新鲜，我认真多看两行。" en="Interesting details on this page, reading closely to learn." />
+      <Line zh="多学点新门道记在心里，往后帮忙更顺手。" en="Picking up useful know how makes shop work smoother." />
     </Pool>
-    <Pool key="pose/groom_sit">
-      <Line zh="来啦来啦，蓬松猫尾交给你梳顺哦！" en="Ready! Fluffy tail's all yours to brush!" />
-      <Line zh="呼噜噜，梳子划过背脊超舒服的喵！" en="Purr... that brush feels amazing!" />
-      <Line zh="耳朵边轻点梳哦，痒得我想笑啦！" en="Gentle by my ears, makes me giggle!" />
+    <Pool key="pose/groom_sit" state="initial">
+      <Line zh="我已经乖乖坐好了，蓬松猫尾麻烦您轻点梳。" en="Sitting still right here, please brush my fluffy tail gently." />
+      <Line zh="顺着背脊和耳边梳下来，感觉挺放松的。" en="Combing smoothly past my ears feels calm and pleasant." />
     </Pool>
-    <Pool key="pose/groom_brush">
-      <Line zh="别动别动，看我把你头发梳得蓬松好看！" en="Hold still! Making your hair super fluffy!" />
-      <Line zh="打结的小毛团已经解开啦，厉害吧？" en="Got that tiny tangle right out! Pretty good?" />
-      <Line zh="梳完闪亮亮的，快照照镜子夸我！" en="All shiny and smooth! Tell me I nailed it!" />
+    <Pool key="pose/groom_brush" state="initial">
+      <Line zh="请坐稳别动，我轻手轻脚帮您把乱发梳开。" en="Please sit still while I untangle your hair gently." />
+      <Line zh="小小打结的地方已经理顺了，看着清爽不少。" en="Worked that small knot right out, looking much neater." />
     </Pool>
-    <Pool key="pose/traverse_reach">
-      <Line zh="伸爪一够，稳稳扣住边沿啦喵！" en="Paws out—hooked right onto the ledge!" />
-      <Line zh="这高度小意思，猫咪身手可灵活啦！" en="Easy height! Cat agility never fails!" />
-      <Line zh="抓住抓住，下一秒我就翻过去咯！" en="Got a grip! Popping over in a second!" />
+    <Pool key="pose/traverse_reach" state="initial">
+      <Line zh="伸手一够就扣住边沿了，抓得很牢靠。" en="Reached out and hooked the ledge with a solid grip." />
+      <Line zh="这点高度还不算难，先确认着力点不打滑。" en="Manageable height here, making sure my handhold stays firm." />
     </Pool>
-    <Pool key="pose/traverse_hang">
-      <Line zh="吊在半空晃两下，猫尾帮忙找平衡！" en="Dangling a bit, tail balancing me out!" />
-      <Line zh="爪子抓得牢牢的，完全不慌喵！" en="Holding on super tight, zero panic!" />
-      <Line zh="蓄力蓄力，看我一口气拉上去！" en="Charging up to heave myself right over!" />
+    <Pool key="pose/traverse_hang" state="initial">
+      <Line zh="悬在半空稍微晃了两下，靠猫尾帮着稳住平衡。" en="Swayed slightly midair, using my tail to keep balanced." />
+      <Line zh="两手扒得紧紧的，蓄一口气就能往上撑。" en="Holding on tight with both hands, gathering my breath." />
     </Pool>
-    <Pool key="pose/traverse_pull">
-      <Line zh="嘿咻！轻轻松松撑上边沿啦！" en="Hup! Pulled right over the edge easy!" />
-      <Line zh="一鼓作气翻过去，身手超敏捷吧？" en="Up and over in one move! Pretty agile, huh?" />
-      <Line zh="翻上来咯，快给我打个高分！" en="Made it up! Give me high marks for that!" />
+    <Pool key="pose/traverse_pull" state="initial">
+      <Line zh="手脚利索使劲往上一拉，顺畅撑上边沿了。" en="Pulled upward briskly and cleared the edge without trouble." />
+      <Line zh="一鼓作气翻上平台，动作还算干净利落。" en="Climbed onto the platform in one clean, steady motion." />
     </Pool>
-    <Pool key="pose/traverse_dive">
-      <Line zh="瞄准对面，嗖地一跃过去喵！" en="Target locked—leaping straight across!" />
-      <Line zh="看我空中划道弧线，帅不帅呀？" en="Watch this flying arc! Cool, right?!" />
-      <Line zh="跳过去咯，保证稳稳当当落脚！" en="Jumping over! Guaranteed smooth landing!" />
+    <Pool key="pose/traverse_dive" state="initial">
+      <Line zh="瞄准对面的落脚处，轻巧一纵跳过去。" en="Aimed at the spot across and leaped lightly over." />
+      <Line zh="尾巴在身后压稳平衡，干脆跃过这道空隙。" en="Tail steadying my balance midair as I jump across." />
     </Pool>
-    <Pool key="pose/traverse_back_stand">
-      <Line zh="跨过来啦，甩甩尾巴这就转身！" en="Cleared it! Tail flick and turning around!" />
-      <Line zh="站稳咯，马上转回来跟你报喜！" en="Feet steady, spinning back to tell you!" />
-      <Line zh="背对着也没晃一下，厉害吧喵？" en="Not even a wobble! Pretty neat, meow?" />
+    <Pool key="pose/traverse_back_stand" state="initial">
+      <Line zh="顺顺当当跨过来站稳了，半点都没摇晃。" en="Crossed over and planted my feet without any wobble." />
+      <Line zh="两脚落得很扎实，先顺口气再理好裙摆。" en="Standing firm on this side, neatening my purple skirt." />
     </Pool>
-    <Pool key="pose/traverse_land">
-      <Line zh="啪嗒落地！猫咪着陆永远满分！" en="Soft landing! Cat touchdown—ten out of ten!" />
-      <Line zh="稳稳着陆，裙上的星星都在闪呢！" en="Clean touchdown! Even my stars are sparkling!" />
-      <Line zh="完美落地啦，有没有惊艳到你呀？" en="Nailed the landing! Impressed or what?" />
+    <Pool key="pose/traverse_land" state="initial">
+      <Line zh="脚掌轻巧落地缓冲，稳稳当当站住了。" en="Soft landing on my feet, absorbed the drop cleanly." />
+      <Line zh="安全着陆完成，裙上的星形饰物也没碰歪。" en="Touched down safely with my star charms still neat." />
     </Pool>
-    <Pool key="pose/furniture_sit">
-      <Line zh="坐下晃晃猫尾，歇两分钟再接着冲！" en="Sitting a sec, tail swishing before round two!" />
-      <Line zh="软软的椅子最适合蜷一团发呆啦！" en="Comfy chair—perfect spot to curl up a bit!" />
-      <Line zh="你也别太绷着啦，坐会儿聊聊天嘛。" en="Don't stay so tense, come sit and chat!" />
+    <Pool key="pose/furniture_sit" state="initial">
+      <Line zh="坐下来稍微歇两分钟，猫尾也跟着放松卷好。" en="Sitting down briefly to rest with my tail curled neat." />
+      <Line zh="安静落座喘口气，攒足劲头好接着帮忙。" en="Taking a quiet breather on the seat to recharge." />
     </Pool>
-    <Pool key="pose/dining_eat">
-      <Line zh="坐桌边大口开吃，今天饭菜超香喵！" en="Digging in at the table—smells amazing!" />
-      <Line zh="每一口都好满足，吃完我多干两件活！" en="Every bite's awesome! Extra chores after this!" />
-      <Line zh="吃光光啦，盘子亮得像新的一样！" en="Cleaned the whole plate! Sparkling spotless!" />
+    <Pool key="pose/dining_eat" state="initial">
+      <Line zh="端端正正坐桌边吃饭，今天的菜闻着真香。" en="Sitting politely at the table, smells and tastes great." />
+      <Line zh="把盘里干干净净吃完，谢谢店主的关照。" en="Finished my plate cleanly. Thank you for the meal, shopkeeper." />
     </Pool>
-    <Pool key="event/greet">
-      <Line zh="嘿嘿，摸头最开心啦，多摸两下嘛！" en="Hehe, love head pats! Give me a couple more!" />
-      <Line zh="呼噜噜，猫耳都顺着你手心贴过去啦！" en="Purr... my ears leaned right into your hand!" />
-      <Line zh="被夸奖的感觉太棒了，我马上去干活！" en="Feels like praise! Zooming back to chores!" />
+    <Pool key="event/greet" state="initial">
+      <Line zh="谢谢店主摸头鼓励，耳朵顺着您手心贴了一下。" en="Thank you for the pat, my ears leaned in slightly." />
+      <Line zh="被您拍拍头顶肯定一下，做事更有精神了。" en="Your gentle encouragement gives me extra pep for chores." />
     </Pool>
-    <Pool key="event/carry_touch">
-      <Line zh="喵呀，手里正抱着货呢，别把我挠笑啦！" en="Meow, hands are full—don't make me giggle!" />
-      <Line zh="等我放下这箱，再好好给你蹭两下！" en="Once I set this down, full nuzzles coming up!" />
-      <Line zh="抱得超稳，摸两下头反而更有劲啦！" en="Holding steady! Pats actually boost my power!" />
+    <Pool key="event/carry_touch" state="initial">
+      <Line zh="店主请小心，我正抱着货呢，别把我挠痒手滑了。" en="Careful shopkeeper, carrying cargo now so don't tickle me!" />
+      <Line zh="东西我托得很稳，等放妥了再安心听您吩咐。" en="Holding this steady, ready for orders once set down." />
     </Pool>
-    <Pool key="event/wake">
-      <Line zh="喵呜……刚醒，眼睛还有点花花呢。" en="Mrow... just waking up, eyes still fuzzy." />
-      <Line zh="嘿嘿，被你叫醒一点都不会起床气哦！" en="Hehe, never grumpy when it's you waking me!" />
-      <Line zh="醒啦醒啦，今天有什么新鲜事发生没？" en="I'm up! Anything fun happen while I napped?" />
+    <Pool key="event/wake" state="initial">
+      <Line zh="唔，刚被叫醒视线还有点花，容我眨眨眼。" en="Mmh, eyes still slightly blurry waking up, blinking clear." />
+      <Line zh="谢谢您温和叫醒我，店里这会儿有什么新动静吗？" en="Thank you for waking me gently. Anything happening outside?" />
     </Pool>
-    <Pool key="event/put_down">
-      <Line zh="咚！放好啦喵，稳稳当当没歪一点！" en="Plop! Set down nice and straight, meow!" />
-      <Line zh="货搁这儿咯，快夸我放得又快又轻！" en="Right here! Fast and gentle—praise me?" />
-      <Line zh="遵命放下！双手解放，随时冲下一趟！" en="Dropped it off! Hands free for the next run!" />
+    <Pool key="event/put_down" state="initial">
+      <Line zh="好的店主，东西已经又快又稳搁在这儿了。" en="All set shopkeeper, placed it down briskly and straight." />
+      <Line zh="稳稳当当放好没歪半点，双手已经空出来了。" en="Lined up neat on the spot, hands free again." />
     </Pool>
-    <Pool key="event/peek">
-      <Line zh="偷偷探出小脑袋……外面没事啦喵？" en="Poking my head out... all safe now, meow?" />
-      <Line zh="有你陪着就不怕啦，先瞅一眼外面！" en="Braver with you here—taking a quick peek!" />
-      <Line zh="耳朵先冒出来听听，好像安全咯！" en="Ears up first to listen... seems all clear!" />
+    <Pool key="event/peek" state="initial">
+      <Line zh="有您在旁边安抚就不慌了，我先露头看看外头。" en="Calmer with you nearby, peeking out to check safety." />
+      <Line zh="竖着耳朵仔细听了一圈，外面好像安全下来了。" en="Listened closely with perked ears, outside seems clear now." />
     </Pool>
-    <Pool key="event/soothed">
-      <Line zh="吸吸鼻子，被你哄完一下就不委屈啦！" en="Sniff... cheering me up worked super fast!" />
-      <Line zh="嘿嘿，小事一桩嘛，翻篇翻篇！" en="Hehe, no big deal after all! All better!" />
-      <Line zh="谢谢安慰我，待会儿我加倍表现给你看！" en="Thanks for comforting me! I'll shine later!" />
+    <Pool key="event/soothed" state="initial">
+      <Line zh="多谢店主耐心哄我，那点委屈劲儿已经散了。" en="Thank you for comforting me, feeling much better already." />
+      <Line zh="擦干眼角打起精神了，接下来我会更仔细表现。" en="Wiped my eyes dry and ready to do better." />
     </Pool>
-    <Pool key="event/lost">
-      <Line zh="喵咦？我刚抱着的货怎么咻一下没了？" en="Meow?! Where'd my box just poof off to?!" />
-      <Line zh="哎？刚才明明在手里呀，你收走啦？" en="Wait, I just had it! Did you grab it back?" />
-      <Line zh="吓一跳喵！东西不见了，我还以为丢了！" en="Whoa meow! Thought I lost it for a second!" />
+    <Pool key="event/lost" state="initial">
+      <Line zh="咦？我刚才抱在手里的那件货怎么一下没影了？" en="Huh? Where did the item in my arms vanish to?" />
+      <Line zh="手里冷不丁空了吓一跳，是店主您刚收回去了吗？" en="Empty hands startled me! Did you take it back, shopkeeper?" />
     </Pool>
-    <Pool key="event/bed_occupied">
-      <Line zh="呀，有人先窝在床上啦，我轻轻走开！" en="Oh, someone's curled up there! Tiptoeing off!" />
-      <Line zh="床被占满咯，我去椅子上缩一会儿也行！" en="Bed's full! I can curl up on a chair instead!" />
-      <Line zh="先让同伴睡个饱，我晚点再来占窝！" en="Let them snooze! I'll grab the spot later!" />
+    <Pool key="event/bed_occupied" state="initial">
+      <Line zh="床上有同伴已经蜷着睡了，我放轻脚步走开。" en="Someone is curled up asleep there, tiptoeing away quietly." />
+      <Line zh="床铺占着呢，先让同伴好好休息吧。" en="This bed is occupied, letting them rest undisturbed." />
     </Pool>
-    <Pool key="event/bed_refuse">
-      <Line zh="我现在电量爆棚，睡不着啦喵！" en="Way too hyper to sleep right now, meow!" />
-      <Line zh="还早呢，店里好玩的事我还没看够！" en="Too early! Haven't seen enough fun stuff yet!" />
-      <Line zh="精力满格中，让我再帮会儿忙嘛！" en="Full of zip! Let me help out a bit longer!" />
+    <Pool key="event/bed_refuse" state="initial">
+      <Line zh="谢谢店主，我现在精力还很旺盛，一点也不困。" en="Thank you shopkeeper, I'm wide awake and full of energy." />
+      <Line zh="店里还有不少新鲜事没忙完，我暂时躺不住。" en="Still eager to help around here, not sleepy yet." />
     </Pool>
-    <Pool key="event/bed_accept">
-      <Line zh="好嘞，确实玩累啦，我去蜷起来睡！" en="Okay, played myself out! Curling up to nap!" />
-      <Line zh="那我先打个小呼噜，醒了继续找你玩！" en="Taking a quick catnap, then right back to you!" />
-      <Line zh="遵命！钻进被窝充电去咯喵！" en="Gotcha! Diving under the covers to recharge!" />
+    <Pool key="event/bed_accept" state="initial">
+      <Line zh="好的店主，确实有些跑累了，我去安静睡会儿。" en="Alright shopkeeper, ran around plenty so I'll go rest." />
+      <Line zh="多谢准我歇息，那我乖乖去躺下养养神。" en="Thank you for the break, curling up quietly now." />
     </Pool>
-    <Pool key="event/gift_receive">
-      <Line zh="哇是封好的礼盒！我马上打开看看喵！" en="Ooh, a sealed gift box! Opening it right now!" />
-      <Line zh="猜不透里头是啥，我拆开看看好不好！" en="No clue what's inside—let me open and see!" />
-      <Line zh="给我的惊喜吗？迫不及待打开看看啦！" en="A surprise for me?! Opening it to look!" />
+    <Pool key="event/gift_receive" state="initial">
+      <Line zh="封得严严实实的礼盒是给我的吗？我打开看看。" en="A sealed gift box for me? Let me open it!" />
+      <Line zh="猜不透里头装了什么心意，谢谢，我拆开看看。" en="Can't guess what's inside yet, unwrapping it to see." />
     </Pool>
-    <Pool key="event/gift_liked">
-      <Line zh="哇好耶——超戳我心窝的，你太会挑啦！" en="Woohoo~ Love it so much! You picked awesome!" />
-      <Line zh="尾巴甩停不下来啦，谢谢这份大惊喜！" en="My tail won't stop wagging! Best surprise ever!" />
-      <Line zh="太喜欢啦喵！我要摆在最显眼的地方！" en="Adore it, meow! Putting it front and center!" />
+    <Pool key="event/gift_liked" state="initial">
+      <Line zh="哇，这件礼物我特别喜欢，谢谢店主挑得这么准！" en="Oh, I really like this gift! Thank you so much!" />
+      <Line zh="开心得尾巴都想摇了，我会好好摆起来收着的。" en="Makes me genuinely happy, I'll keep it somewhere special." />
     </Pool>
-    <Pool key="event/gift_neutral">
-      <Line zh="嘿嘿挺不错的，留着以后肯定能用上！" en="Hehe, pretty nice! Bound to come in handy!" />
-      <Line zh="谢谢送我礼物，收好啦收好啦！" en="Thanks for the present! Stashing it safe!" />
-      <Line zh="嗯嗯，挺实用哒，开心收下咯！" en="Mm, pretty handy! Happily keeping this!" />
+    <Pool key="event/gift_neutral" state="initial">
+      <Line zh="谢谢店主送的礼物，看着挺不错的，我收好啦。" en="Thank you for the nice present, storing it safely away." />
+      <Line zh="有您惦记着送礼我就很高兴了，会妥善放好的。" en="Happy you thought of me, putting it away neatly." />
     </Pool>
-    <Pool key="event/gift_disliked">
-      <Line zh="咦，这个有点意外呀，不过谢谢心意！" en="Ooh, kinda unexpected! Still appreciate it!" />
-      <Line zh="嗯，不是我常玩的，但收礼物还是开心！" en="Not my usual jam, still happy you thought of me!" />
-      <Line zh="哈哈有点少见呢，我先收起来研究下。" en="Haha, rare pick! I'll tuck it away for now." />
+    <Pool key="event/gift_disliked" state="initial">
+      <Line zh="咦，这件有点出乎意料呢，不太是我常用的，仍谢谢您。" en="Oh, slightly unexpected and not my usual thing, thank you." />
+      <Line zh="虽然不太对我的喜好，这份好意我还是认真收下了。" en="Not quite my style, though I appreciate the kind gesture." />
     </Pool>
-    <Pool key="event/scavenging">
-      <Line zh="我蹦出门搜宝去啦，等我带新奇货回来！" en="Zooming out to scavenge! Bringing cool finds!" />
-      <Line zh="外勤交给我，肯定翻出好玩的东西喵！" en="Scouting's on me—bound to find neat stuff!" />
-      <Line zh="我去外头转一大圈，马上凯旋归来！" en="Heading out for a big sweep, back in a snap!" />
+    <Pool key="event/scavenging" state="initial">
+      <Line zh="店主，我出门麻利搜寻一圈，留意有没有新鲜收获。" en="Heading outside for a brisk search around, back soon!" />
+      <Line zh="我先去外头仔细转一趟，办完了就快步回来。" en="Stepping out to scout carefully, returning before too long." />
     </Pool>
-    <Pool key="event/negotiation_opening">
-      <Line zh="嘿嘿，这份条件还能再聊聊看吗喵？" en="Hey there, any chance to chat over these terms?" />
-      <Line zh="先别定死嘛，条件还有商量余地不？" en="Wait a sec—any wiggle room left on terms?" />
-      <Line zh="商量一下呗，咱们能不能各退一小步？" en="How about a quick chat to meet halfway?" />
+    <Pool key="event/negotiation_opening" state="initial">
+      <Line zh="打扰一下，先别急着定死，这份条件还能商量吗？" en="Pardon me, before locking in, any wiggle room here?" />
+      <Line zh="请问，咱们能不能再温和聊聊，看条件有无余地？" en="Excuse me, could we chat over easing these terms slightly?" />
     </Pool>
-    <Pool key="event/negotiation_success">
-      <Line zh="好耶！谈出超划算的新条件，快夸我喵！" en="Yay! Got way better terms—praise me, meow!" />
-      <Line zh="聊得可投机啦，条件往店里这边大步靠！" en="Hit it off great! Much nicer terms for us!" />
-      <Line zh="搞定搞定！新条件美滋滋，给个摸头呗？" en="Nailed it! Sweet new terms—head pat reward?" />
+    <Pool key="event/negotiation_success" state="initial">
+      <Line zh="店主，顺顺当当打了个圆场，谈出了更划算的条件！" en="Good news shopkeeper, smoothed things over into better terms!" />
+      <Line zh="聊得很投机，对方同意让出更利于店里的条件了。" en="Talks clicked nicely and won a more favorable deal." />
     </Pool>
-    <Pool key="event/negotiation_failure">
-      <Line zh="呜，怎么没谈动呀，条件还是老样子。" en="Aw, didn't budge! Still the exact same terms." />
-      <Line zh="嘴皮子磨半天，对方还是守着原条件。" en="Talked my head off, yet terms stayed put." />
-      <Line zh="没撬开缝呢，不过别急，照旧也行啦。" en="No luck shifting them. Original terms hold." />
+    <Pool key="event/negotiation_failure" state="initial">
+      <Line zh="抱歉店主，磨了半天嘴皮子，对方没松口给更好条件。" en="Sorry shopkeeper, talked carefully yet couldn't improve the terms." />
+      <Line zh="没能撬开松动余地，条件还是维持原来那样。" en="Found no leeway this round, original terms still hold." />
     </Pool>
-    <Pool key="event/negotiation_mishap">
-      <Line zh="才没砸，好吧砸了，条件变差，对不起！" en="Didn't blow it—okay I did! Worse terms, sorry!" />
-      <Line zh="呜我嘴太快说漏了，条件吃亏，认错！" en="Talked too fast and hurt the terms... my bad!" />
-      <Line zh="对不起喵，这轮没帮上忙反而谈糟了。" en="Sorry meow... messed up and worsened the terms." />
+    <Pool key="event/negotiation_mishap" state="initial">
+      <Line zh="对不起店主，我嘴快说漏了话，条件出现偏差变糟了。" en="I'm sorry shopkeeper, spoke too fast and hurt our terms." />
+      <Line zh="实在抱歉，这轮没帮上忙反倒谈吃亏了，是我不好。" en="Truly sorry, my slip threw things off into worse terms." />
+    </Pool>
+    <Pool key="pose/stand" state="liberated">
+      <Line zh="店里刚来了什么新奇玩意儿吗？我正到处瞅呢喵！" en="Anything new in the shop? Looking all around, meow!" />
+      <Line zh="站着晃晃蓬松猫尾，有活儿抛过来我一溜烟就去！" en="Swishing my tail, toss me any job and I'll zip!" />
+    </Pool>
+    <Pool key="pose/carry" state="liberated">
+      <Line zh="嘿咻！搬货小能手出发咯，抱得稳稳当当快看我！" en="Hup! Speedy hauler on the move, watch me go!" />
+      <Line zh="这点分量轻飘飘的喵，眨眼工夫就送到地方！" en="Light as a feather, meow, zipping this right over!" />
+    </Pool>
+    <Pool key="pose/tired_stand" state="liberated">
+      <Line zh="呼啊……刚才跑得太欢实，连猫耳都耷拉下来啦。" en="Phew... zoomed around too hard, my ears are drooping." />
+      <Line zh="好累哦，不过你夸我一句，说不定立马就精神啦！" en="Feeling worn out, though one compliment might perk me up!" />
+    </Pool>
+    <Pool key="pose/tired_carry" state="liberated">
+      <Line zh="唔呀，这件怎么后劲这么沉，胳膊都快发软啦！" en="Oof, heavier every step! My arms are getting wobbly!" />
+      <Line zh="放稳之前绝不松手，等我搬完可得好好夸我喵！" en="Not letting go till it's down, save praise for me!" />
+    </Pool>
+    <Pool key="pose/fall" state="liberated">
+      <Line zh="哇喵！刚才绝对是那块地板自己偷偷歪了一下！" en="Whoa meow! Pretty sure that floorboard tilted on its own!" />
+      <Line zh="才没摔倒呢，好吧摔了，看我一秒钟补救爬起来！" en="Didn't trip, okay I tripped, bouncing right back up!" />
+    </Pool>
+    <Pool key="pose/cry" state="liberated">
+      <Line zh="呜喵……是不是我太心急帮忙，反倒给你添乱啦……" en="Sniff... did I rush in and make a mess again?" />
+      <Line zh="本来想干漂亮点讨句夸的，结果搞砸了，马上补救！" en="Wanted to make you proud, wiping my tears to fix it!" />
+    </Pool>
+    <Pool key="pose/sleep" state="liberated">
+      <Line zh="喵呜……亮闪闪的星星发卡……真好看……" en="Mrow... sparkly little star clips... so pretty..." />
+      <Line zh="呼噜噜……再挠一下耳根嘛……" en="Purr... scratch behind my ears one more time..." />
+    </Pool>
+    <Pool key="pose/wake_up" state="liberated">
+      <Line zh="喵呜，刚睁开眼还花花的，店里没错过好玩的事吧？" en="Mrow, eyes still blurry waking up, did I miss anything?" />
+      <Line zh="弓背伸个大懒腰醒过来啦，再揉两下脸就能跑！" en="Big cat stretch waking up, almost ready to zoom!" />
+    </Pool>
+    <Pool key="pose/confused" state="liberated">
+      <Line zh="咦咦？这玩意儿怎么跟我预想的一点都不一样喵？" en="Huh? Why isn't this acting how I expected, meow?" />
+      <Line zh="歪着脑袋盯紧它，肯定是哪一小步漏看啦，马上查！" en="Tilting my head hard, must've missed one tiny step!" />
+    </Pool>
+    <Pool key="pose/operate" state="liberated">
+      <Line zh="咔哒咔哒，按准这儿一下子就转顺啦，我手超快吧？" en="Click clack, tuned it smooth already! Super quick, right?" />
+      <Line zh="哇这台设备鼓捣起来真好玩，调妥了快夸我两句嘛！" en="Fun gadget to tinker with! Running great, praise me?" />
+    </Pool>
+    <Pool key="pose/eat" state="liberated">
+      <Line zh="嚼嚼嚼，香得猫尾都翘上天啦，一口气全炫光！" en="Nom nom, tastes so good my tail popped straight up!" />
+      <Line zh="太好吃啦喵，吃得肚皮暖洋洋，开心到想打呼噜！" en="Yummy meow! Happy tummy makes me want to purr!" />
+    </Pool>
+    <Pool key="pose/drink" state="liberated">
+      <Line zh="咕嘟咕嘟喝下去，清爽解渴，嗓子一下亮堂堂的！" en="Gulp gulp, refreshing sip! Cleared my throat right up!" />
+      <Line zh="哈啊好顺口，润完嗓子又能热热闹闹陪你聊天啦！" en="Goes down super smooth, ready to chatter away again!" />
+    </Pool>
+    <Pool key="pose/frightened" state="liberated">
+      <Line zh="喵哇！刚才那一下吓得我原地蹦高，尾巴毛全炸啦！" en="Mrow! Jumped sky high and my tail puffed like crazy!" />
+      <Line zh="心口扑通扑通乱跳，才、才没有被吓哭呢，就是大声了点！" en="Heart's pounding fast, totally wasn't scared, just startled!" />
+    </Pool>
+    <Pool key="pose/point" state="liberated">
+      <Line zh="快看快看！那边藏着亮闪闪的东西，是我先发现的吧！" en="Look over there! Spotted something neat first, didn't I?!" />
+      <Line zh="指给你瞧啦喵，就在那个不起眼的角落里！" en="Pointing right at it, meow, tucked in that corner!" />
+    </Pool>
+    <Pool key="pose/head_touch" state="liberated">
+      <Line zh="呼噜噜，摸得太舒服啦，两只异瞳都快眯成一条缝咯！" en="Purr... feels so nice my eyes squint right shut!" />
+      <Line zh="哇被摸头夸奖啦，嘴角根本压不住，再挠挠耳根嘛！" en="Yay, head pats! Can't hide my grin, ear scratch too?" />
+    </Pool>
+    <Pool key="pose/look_front" state="liberated">
+      <Line zh="喵？喊我呀，耳朵早就竖起来转到你这边啦！" en="Meow? Calling me? Ears perked and looking right at you!" />
+      <Line zh="是要跑腿还是帮人打圆场？尽管包在我身上好啦！" en="Need quick errands or peacemaking? Leave it all to me!" />
+    </Pool>
+    <Pool key="pose/head_nuzzle" state="liberated">
+      <Line zh="主动凑过来蹭蹭手心，最喜欢你手上安心的味道啦喵！" en="Nuzzling right into your palm, feels so warm and safe!" />
+      <Line zh="呼噜呼噜贴两秒，跟熟人撒个小娇又怎么啦！" en="Purr purr, leaning close two seconds because I like you!" />
+    </Pool>
+    <Pool key="pose/prone" state="liberated">
+      <Line zh="趴地上顺势滚半圈也不错，才不是摔得起不来呢！" en="Lounging flat on purpose, definitely not stuck down here!" />
+      <Line zh="呜哇摔平啦，快看看紫色裙上的小星星压歪了没！" en="Splatted flat! Hope the stars on my skirt aren't bent!" />
+    </Pool>
+    <Pool key="pose/get_up" state="liberated">
+      <Line zh="嗖地弹起来站好啦，猫咪落地向来不吃亏，零灰尘！" en="Bounced right back up clean, cats always recover fast!" />
+      <Line zh="拍拍短裙补救完毕，刚才那小失误一笔勾销咯喵！" en="Dusted my skirt off, that tiny stumble is ancient history!" />
+    </Pool>
+    <Pool key="pose/lift" state="liberated">
+      <Line zh="喵哇！冷不丁就起飞啦，裙边小星星都晃得叮当响！" en="Mrow! Sudden liftoff set my star charms jingling loud!" />
+      <Line zh="举这么高呀？视野一下子敞亮，全店角落都能瞄遍！" en="Way up high! I can scout the entire shop now!" />
+    </Pool>
+    <Pool key="pose/lift_hold" state="liberated">
+      <Line zh="窝在臂弯里暖烘烘的，大猫尾顺手卷起来，快打呼噜咯。" en="Snug in your arms with my tail curled, almost purring!" />
+      <Line zh="抱得真稳当，我乖乖缩成一小团，保证不乱蹬腿！" en="Such a steady hold, curling up small without kicking!" />
+    </Pool>
+    <Pool key="pose/lift_seated" state="liberated">
+      <Line zh="坐高高晃着小腿，感觉就像蹲在屋顶上看夜空星星！" en="Swinging my legs up high feels like rooftop stargazing!" />
+      <Line zh="从这儿能第一个瞄见进门的客人，带我巡店一圈呗！" en="Best lookout spot for new guests, carry me around!" />
+    </Pool>
+    <Pool key="pose/lift_dangle" state="liberated">
+      <Line zh="喵呀！悬空晃来晃去的，真像小猫被拎住了后脖颈！" en="Meow! Dangling midair like a kitten held by the scruff!" />
+      <Line zh="脚尖完全悬着够不着地啦，再晃我就拿尾巴扫你手腕！" en="Toes floating midair, stop swinging or my tail tickles you!" />
+    </Pool>
+    <Pool key="pose/idle_sweep" state="liberated">
+      <Line zh="刷刷刷一通快扫，边边角角眨眼就亮堂，我超能干吧？" en="Speed sweeping every corner spotless! Did I nail it?!" />
+      <Line zh="灰尘毛球统统赶出门外，干活麻利可从来不偷懒喵！" en="Chased every dust bunny out, zero shortcuts on my watch!" />
+    </Pool>
+    <Pool key="pose/idle_write" state="liberated">
+      <Line zh="刷刷快笔写下来，不然好点子一溜烟就从脑子里跑啦！" en="Jotting fast before this bright idea zooms right away!" />
+      <Line zh="哎呀写错半个字，没事，添颗小星星改完照样好看！" en="Tiny slip of the pen, drew a star over it!" />
+    </Pool>
+    <Pool key="pose/idle_read" state="liberated">
+      <Line zh="哇这页讲的新鲜事真稀奇，越看尾巴越跟着一晃一晃！" en="Ooh this page is wild, my tail's swishing reading it!" />
+      <Line zh="快速翻出好玩的新门道啦，待会儿第一时间讲给你听！" en="Found some super neat tricks here, telling you right after!" />
+    </Pool>
+    <Pool key="pose/groom_sit" state="liberated">
+      <Line zh="来啦来啦，蓬松大猫尾交给你打理，顺着梳超舒服喵！" en="Ready! Fluffy cat tail's all yours, brush nice and soft!" />
+      <Line zh="耳朵根那边轻点碰哦，痒丝丝的害我都快笑出声啦！" en="Careful near my ears, tickles so much I'm giggling!" />
+    </Pool>
+    <Pool key="pose/groom_brush" state="liberated">
+      <Line zh="别乱动哦，看我三两下把你的头发梳得蓬松又顺溜！" en="Hold still, watch me brush your hair smooth and fluffy!" />
+      <Line zh="藏在里头的小毛结解开啦，梳得亮闪闪的快夸我手巧！" en="Got that hidden tangle out, all glossy now, praise me!" />
+    </Pool>
+    <Pool key="pose/traverse_reach" state="liberated">
+      <Line zh="伸爪往上一够，一把死死扣住边沿，猫咪身手灵着呢！" en="Paws out and hooked the rim tight, cat reflexes rock!" />
+      <Line zh="这点高度小意思啦，抓得牢牢的半点都不打滑！" en="Easy reach from here, locked on without slipping a bit!" />
+    </Pool>
+    <Pool key="pose/traverse_hang" state="liberated">
+      <Line zh="吊在半空晃两下也不慌，蓬松猫尾正好帮我稳住重心！" en="Dangling midair with zero panic, my tail balances me fine!" />
+      <Line zh="两手扒得紧紧的，蓄满一口气看我怎么利索翻上去！" en="Gripping super tight, gathering zip to pop right over!" />
+    </Pool>
+    <Pool key="pose/traverse_pull" state="liberated">
+      <Line zh="嘿咻！轻轻松松一撑就上边沿啦，动作超敏捷对不对？" en="Hup! Pulled right over the edge in one agile move!" />
+      <Line zh="一鼓作气翻上来咯，这波漂亮身手不得打个满分喵！" en="Up and over clean! Give that climb top marks, meow!" />
+    </Pool>
+    <Pool key="pose/traverse_dive" state="liberated">
+      <Line zh="盯准对面落点，嗖地划道弧线直接跳过去咯喵！" en="Target locked across, leaping over in one clean arc!" />
+      <Line zh="耳朵往后一贴凌空跃出，帅气程度绝对拉满了吧！" en="Ears flat and flying right across, looked super cool right?!" />
+    </Pool>
+    <Pool key="pose/traverse_back_stand" state="liberated">
+      <Line zh="顺顺当当跨过来站稳啦，背对着连晃都没晃一下哦！" en="Planted solid on this side without a single wobble!" />
+      <Line zh="甩甩猫尾定住神，这趟翻越干脆利落，没得挑吧！" en="Flicked my tail steady, nailed that crossing in one go!" />
+    </Pool>
+    <Pool key="pose/traverse_land" state="liberated">
+      <Line zh="啪嗒轻巧落地！猫咪四平八稳着陆向来都是满分！" en="Soft cat landing right on the mark, ten out of ten!" />
+      <Line zh="安全着陆咯，短裙上的星星挂饰还在亮晶晶闪呢！" en="Clean touchdown and my starry skirt charms still sparkle!" />
+    </Pool>
+    <Pool key="pose/furniture_sit" state="liberated">
+      <Line zh="坐下来晃着猫尾歇两分钟，有好玩的事随时喊我冲！" en="Resting two minutes with my tail swishing, call me anytime!" />
+      <Line zh="你也别老绷着脸忙活啦，坐过来一块儿唠两句嘛。" en="Quit looking so tense, come sit and chat awhile!" />
+    </Pool>
+    <Pool key="pose/dining_eat" state="liberated">
+      <Line zh="坐桌边大口开动，香喷喷的饭菜吃得每一口都超满足喵！" en="Digging in at the table, every single bite tastes amazing!" />
+      <Line zh="吃得盘子干干净净亮闪闪，肚子饱了干劲直接翻倍！" en="Cleaned my whole plate spotless, bursting with energy again!" />
+    </Pool>
+    <Pool key="event/greet" state="liberated">
+      <Line zh="嘿嘿摸头最开心啦，猫耳都顺着你的手心贴过去咯！" en="Hehe love head pats, my ears leaned into your palm!" />
+      <Line zh="被你夸奖似地揉揉脑袋，高兴得尾巴摇成小风车啦！" en="Head pats feel like praise, tail wagging nonstop now!" />
+    </Pool>
+    <Pool key="event/carry_touch" state="liberated">
+      <Line zh="喵呀手里正抱着货呢，别挠我耳朵根，笑手滑了咋办！" en="Meow hands are full, don't tickle me into dropping this!" />
+      <Line zh="等我把这件稳稳搁好，再凑过来让你揉个痛快嘛！" en="Once I set this down safe, pat me all you want!" />
+    </Pool>
+    <Pool key="event/wake" state="liberated">
+      <Line zh="喵呜……刚被摸醒眼睛还迷糊着呢，外头有新鲜事吗？" en="Mrow... still blinking off sleep, anything exciting going on?" />
+      <Line zh="嘿嘿，只要是你过来叫醒我，半点起床气都不会有哦！" en="Never grumpy waking up when you're the one calling me!" />
+    </Pool>
+    <Pool key="event/put_down" state="liberated">
+      <Line zh="咚地放稳当啦喵，又快又准没歪半寸，快夸我一句！" en="Set down fast and straight without a bump, praise me!" />
+      <Line zh="遵命搁好咯，两只手解放出来，随时能冲下一桩活！" en="Placed right here as asked, hands free and ready again!" />
+    </Pool>
+    <Pool key="event/peek" state="liberated">
+      <Line zh="有你在后头陪着我就不怵啦，先探出猫耳听听动静！" en="Braver with you behind me, poking my ears out first!" />
+      <Line zh="悄悄露半个脑袋瞅了一圈，外头好像真安全下来咯喵！" en="Peeked around carefully, looks like outside is safe now!" />
+    </Pool>
+    <Pool key="event/soothed" state="liberated">
+      <Line zh="吸吸鼻子，被你这么热心一哄，那点小委屈早飞没啦！" en="Sniff... your kind words chased my upset mood right off!" />
+      <Line zh="小事一桩翻篇翻篇，待会儿我加倍干漂亮点给你瞧！" en="All better now, watch me bounce back twice as sharp!" />
+    </Pool>
+    <Pool key="event/lost" state="liberated">
+      <Line zh="喵咦？刚才明明抱在我怀里的货，怎么咻一下没影啦？" en="Meow?! Where did the load in my arms poof to?!" />
+      <Line zh="吓我一跳还以为弄丢了呢，原来是你顺手收回去了呀？" en="Startled me thinking I lost it! Did you grab it?" />
+    </Pool>
+    <Pool key="event/bed_occupied" state="liberated">
+      <Line zh="呀，同伴先一步蜷在床上睡着啦，我踮着脚尖溜开！" en="Oh, someone curled up asleep first, tiptoeing off quietly!" />
+      <Line zh="床位占满咯，让睡熟的人安心做梦吧，我不去挤窝。" en="Bed's full already, letting them snooze in cozy peace!" />
+    </Pool>
+    <Pool key="event/bed_refuse" state="liberated">
+      <Line zh="我现在好奇心和干劲都满格着呢，半点睡意都没有喵！" en="Way too curious and lively right now, zero sleepiness!" />
+      <Line zh="店里好玩的新鲜事还没看够，这会儿躺床上肯定翻烙饼！" en="Too much fun stuff happening here to lie down now!" />
+    </Pool>
+    <Pool key="event/bed_accept" state="liberated">
+      <Line zh="好嘞，刚才跑上跑下确实困啦，我去蜷成一团眯一觉！" en="Okay, zoomed around till I got sleepy, curling up now!" />
+      <Line zh="遵命去打个小呼噜养养神，有热闹记得再来叫我哦！" en="Off for a cozy catnap, wake me if fun starts!" />
+    </Pool>
+    <Pool key="event/gift_receive" state="liberated">
+      <Line zh="哇塞是封好的神秘礼盒！我迫不及待马上打开看看喵！" en="Ooh a sealed mystery gift box! Opening it right now!" />
+      <Line zh="完全猜不透里头装了啥惊喜，我这就拆开看看好不好！" en="Can't guess what surprise is inside, unwrapping it to peek!" />
+    </Pool>
+    <Pool key="event/gift_liked" state="liberated">
+      <Line zh="好耶，这礼物超戳我心窝的，你挑东西也太懂我啦！" en="Woohoo, right on the mark! You picked the coolest gift!" />
+      <Line zh="开心得大猫尾甩个不停喵，我要摆在最显眼的地方炫耀！" en="Tail won't stop wagging, meow, putting this front and center!" />
+    </Pool>
+    <Pool key="event/gift_neutral" state="liberated">
+      <Line zh="嘿嘿看着还挺顺眼的嘛，谢谢你想着送我礼物咯！" en="Hehe looks pretty neat, thanks for thinking of me!" />
+      <Line zh="开心收下啦，好好存起来说不定哪天就能派上用场！" en="Happily stashing this away, sure it'll come in handy!" />
+    </Pool>
+    <Pool key="event/gift_disliked" state="liberated">
+      <Line zh="咦，这玩意儿跟我平时爱玩的路子不太搭呢，仍谢谢心意！" en="Huh, kinda far from my usual jam, still appreciate it!" />
+      <Line zh="哈哈有点意外的选择呀，虽然不太习惯，收礼物还是高兴！" en="Unexpected pick honestly, not my style though thanks anyway!" />
+    </Pool>
+    <Pool key="event/scavenging" state="liberated">
+      <Line zh="我蹦出门四处搜宝去啦，睁大异瞳帮你寻好玩的东西喵！" en="Zooming outside to hunt around for neat finds, meow!" />
+      <Line zh="外头找货包在我身上，跑一大圈很快就能回来报信！" en="Leave outdoor scouting to me, zipping back before long!" />
+    </Pool>
+    <Pool key="event/negotiation_opening" state="liberated">
+      <Line zh="嘿嘿先别急着定死嘛，咱们能不能友好聊聊松动下条件？" en="Hey there, before locking in, any wiggle room on terms?" />
+      <Line zh="打个商量呗，和气生财嘛，眼下这条件还能各退半步不？" en="How about a friendly chat to ease these terms slightly?" />
+    </Pool>
+    <Pool key="event/negotiation_success" state="liberated">
+      <Line zh="好耶！热心打了个圆场，谈出超划算的新条件，快夸我喵！" en="Yay! Smoothed things over and won much better terms!" />
+      <Line zh="跟对方聊得可投机啦，条件大步往店里有利这边靠咯！" en="Hit it off great and shifted the deal our way!" />
+    </Pool>
+    <Pool key="event/negotiation_failure" state="liberated">
+      <Line zh="呜，嘴皮子磨半天也没撬开缝，没能谈出更好的条件。" en="Aw, talked up a storm yet couldn't improve the terms." />
+      <Line zh="对方死活守着原话不松口，这轮条件只能维持老样子啦。" en="They clung tight to old terms without budging an inch." />
+    </Pool>
+    <Pool key="event/negotiation_mishap" state="liberated">
+      <Line zh="才没搞砸……好吧砸了，嘴太快说漏话把条件谈差了，认错！" en="Didn't blow it... okay I did, worsened our terms, sorry!" />
+      <Line zh="呜对不起喵，这轮好心办坏事出现偏差，条件反倒吃亏了！" en="So sorry meow, my slip threw the deal against us!" />
+    </Pool>
+    <Pool key="pose/stand" state="full_control">
+      <Line zh="猫耳朝前监听周边，原地站立候命。" en="Ears directed forward listening closely, standing ready for orders." />
+      <Line zh="视线扫视店内无异常，随时可快速行动。" en="Visual sweep shows everything normal, ready to move fast." />
+    </Pool>
+    <Pool key="pose/carry" state="full_control">
+      <Line zh="双手稳托货物，脚步放轻快速前行。" en="Holding the cargo firm while stepping briskly and lightly." />
+      <Line zh="猫尾保持水平配重，搬运途中无颠簸。" en="Tail held level for balance, carrying smoothly ahead." />
+    </Pool>
+    <Pool key="pose/tired_stand" state="full_control">
+      <Line zh="持续走动致小腿酸软，耳尖略微下垂。" en="Calves ache from moving around, ear tips drooping slightly." />
+      <Line zh="呼吸稍显急促，原地静立调匀气息。" en="Breathing is slightly fast, standing still to recover." />
+    </Pool>
+    <Pool key="pose/tired_carry" state="full_control">
+      <Line zh="手臂肌肉发酸发抖，仍紧扣货物边沿。" en="Arm muscles tremble from fatigue, keeping my grip locked." />
+      <Line zh="负重吃力，缩短步幅维持平稳推进。" en="Load feels heavy now, taking shorter steps for control." />
+    </Pool>
+    <Pool key="pose/fall" state="full_control">
+      <Line zh="脚下踏偏失去平衡，手掌与膝部着地微痛。" en="Misstepped and lost balance, palms sting against the floor." />
+      <Line zh="急步绊跌在地，已避开邻近货架。" en="Tripped onto the tiles while keeping clear of shelves." />
+    </Pool>
+    <Pool key="pose/cry" state="full_control">
+      <Line zh="眼眶发热落下泪水，正低头抑制抽泣。" en="Eyes burning with tears, lowering my head to steady breathing." />
+      <Line zh="胸口闷涩难平，擦净眼角后即可复命。" en="Chest feels tight inside, wiping my tears to continue." />
+    </Pool>
+    <Pool key="pose/sleep" state="full_control">
+      <Line zh="星饰收好……尾巴卷拢……" en="Star charms neat... tail curled close..." />
+      <Line zh="呼……脚步放轻……安静睡……" en="Mm... light footsteps... sleeping still..." />
+    </Pool>
+    <Pool key="pose/wake_up" state="full_control">
+      <Line zh="已经睁眼苏醒，视线尚在聚焦清晰中。" en="Eyes open and awake, waiting for vision to sharpen." />
+      <Line zh="睡眠结束转醒，舒展脊背后即可听令。" en="Waking from sleep, stretching my back to stand ready." />
+    </Pool>
+    <Pool key="pose/confused" state="full_control">
+      <Line zh="面前情况与预期不符，暂未看清症结。" en="This differs from what I expected, unclear on why." />
+      <Line zh="步骤出现卡顿，请店主指示处理方式。" en="Stuck at an unclear point here. Awaiting your direction." />
+    </Pool>
+    <Pool key="pose/operate" state="full_control">
+      <Line zh="手指快速按序拨调，面板反应正常。" en="Operating switches briskly in sequence, response looks normal." />
+      <Line zh="刻度已调校到位，设备运行平顺。" en="Settings tuned accurately into place, running without snags." />
+    </Pool>
+    <Pool key="pose/eat" state="full_control">
+      <Line zh="快速咀嚼吞咽，食物香气明显且易饱腹。" en="Eating briskly. Savory flavor and satisfies my hunger well." />
+      <Line zh="温热餐食入腹，身体疲乏感正在消退。" en="Warm food settles nicely inside as fatigue eases off." />
+    </Pool>
+    <Pool key="pose/drink" state="full_control">
+      <Line zh="连续小口饮用，喉部干渴已迅速缓解。" en="Taking quick small sips, relieving my dry throat fast." />
+      <Line zh="口感清爽顺滑，咽下后精神较为清醒。" en="Clean and refreshing drink, leaves my head feeling sharper." />
+    </Pool>
+    <Pool key="pose/frightened" state="full_control">
+      <Line zh="突发响动引发本能惊跳，尾毛短暂炸起。" en="Sudden noise triggered a reflex jump, tail fur bristled." />
+      <Line zh="心率明显加快，正深呼吸压平惊悸。" en="Heart beating rapidly now, breathing deep to calm down." />
+    </Pool>
+    <Pool key="pose/point" state="full_control">
+      <Line zh="抬手直指目标角落，已锁定物品方位。" en="Pointing straight into that corner at the spotted target." />
+      <Line zh="位置明确无误，请顺指尖方向查看。" en="Exact spot marked clearly, please look along my hand." />
+    </Pool>
+    <Pool key="pose/head_touch" state="full_control">
+      <Line zh="头顶与耳根受轻抚，触感温和，保持不动。" en="Light touch across my head and ears, holding still." />
+      <Line zh="掌心暖意清晰，我将继续维持值守状态。" en="Warm palm acknowledged while staying ready at my post." />
+    </Pool>
+    <Pool key="pose/look_front" state="full_control">
+      <Line zh="已迅速转向正面，双耳集中听取指令。" en="Turned quickly to face you, ears focused on commands." />
+      <Line zh="视线锁定前方，请直接交代差遣。" en="Eyes forward and attentive. Please state my next task." />
+    </Pool>
+    <Pool key="pose/head_nuzzle" state="full_control">
+      <Line zh="面颊轻触手心片刻，皮肤温热感平稳。" en="Cheek resting lightly against your warm palm a moment." />
+      <Line zh="短暂贴靠手部，呼吸维持轻缓均匀。" en="Leaning briefly against your hand with quiet, steady breaths." />
+    </Pool>
+    <Pool key="pose/prone" state="full_control">
+      <Line zh="俯卧地面暂缓眩晕，确认星形裙饰未压损。" en="Lying flat while dizziness clears, star charms unharmed." />
+      <Line zh="检查手脚关节无扭伤，稍后即弹身站起。" en="Limbs and joints feel fine, pushing back up shortly." />
+    </Pool>
+    <Pool key="pose/get_up" state="full_control">
+      <Line zh="敏捷撑地站回原位，拍落短裙灰尘。" en="Sprang cleanly back upright and brushed off my skirt." />
+      <Line zh="重心与反应均已复原，可正常走动。" en="Balance and reflexes restored, ready to move smoothly." />
+    </Pool>
+    <Pool key="pose/lift" state="full_control">
+      <Line zh="身体被突然抱起悬空，裙饰轻微晃响。" en="Lifted suddenly off the floor, star charms jingling softly." />
+      <Line zh="离地瞬间正收拢猫尾，请保持托臂平稳。" en="Tucking my tail close midair, please hold your arms steady." />
+    </Pool>
+    <Pool key="pose/lift_hold" state="full_control">
+      <Line zh="被稳妥托抱怀中，猫尾已贴身收好不动。" en="Held securely in your arms with my tail curled neat." />
+      <Line zh="支撑稳定舒适，我将保持蜷缩安静姿势。" en="Support feels steady, keeping still without shifting weight." />
+    </Pool>
+    <Pool key="pose/lift_seated" state="full_control">
+      <Line zh="在高处坐定保持平衡，门口与店内清晰可见。" en="Seated balanced up high with a clear view everywhere." />
+      <Line zh="重心稳固无摇晃，双腿自然垂放。" en="Weight centered firmly on my perch, legs resting still." />
+    </Pool>
+    <Pool key="pose/lift_dangle" state="full_control">
+      <Line zh="被悬空拎持致四肢无着落，类似提握后颈。" en="Dangling midair leaves no footing, feels like scruff lifting." />
+      <Line zh="身体随晃动偏移，请改为平托或放回地面。" en="Swaying off center up here, please hold steady or lower." />
+    </Pool>
+    <Pool key="pose/idle_sweep" state="full_control">
+      <Line zh="快速挥扫地面各处，边角细尘一并清净。" en="Sweeping swiftly across the floor into every corner." />
+      <Line zh="地面毛絮与浮灰已除，环境恢复亮洁。" en="Cleared lint and dust away, floor looks clean again." />
+    </Pool>
+    <Pool key="pose/idle_write" state="full_control">
+      <Line zh="执笔快速记录要点，涂改处已补写工整。" en="Writing key points briskly and correcting slips neatly." />
+      <Line zh="按条记下待办事项，字迹清晰可辨。" en="Logging tasks down in order with clear handwriting." />
+    </Pool>
+    <Pool key="pose/idle_read" state="full_control">
+      <Line zh="目光快速扫读页面，抓取其中关键内容。" en="Scanning the page attentively to take in key details." />
+      <Line zh="安静翻阅章节记录，将可用方法记下。" en="Reading quietly through the text and noting useful methods." />
+    </Pool>
+    <Pool key="pose/groom_sit" state="full_control">
+      <Line zh="已坐定露好猫尾，梳理时耳侧请放轻力道。" en="Seated still for tail brushing, please go light near ears." />
+      <Line zh="梳齿顺背脊与尾毛滑过，触感顺畅舒适。" en="Brush moving smoothly down my tail fur without snagging." />
+    </Pool>
+    <Pool key="pose/groom_brush" state="full_control">
+      <Line zh="正麻利替对方梳理散乱发丝，手法放轻。" en="Brushing out messy hair briskly with light wrist pressure." />
+      <Line zh="已解开细小毛结，头发恢复蓬松整齐。" en="Untangled the small knots cleanly until smooth and neat." />
+    </Pool>
+    <Pool key="pose/traverse_reach" state="full_control">
+      <Line zh="伸手精准扣住边沿，五指抓握牢固不滑。" en="Reached up and hooked the rim with firm fingers." />
+      <Line zh="确认支撑边缘结实，可立即借力上攀。" en="Verified a solid handhold, ready to pull my weight." />
+    </Pool>
+    <Pool key="pose/traverse_hang" state="full_control">
+      <Line zh="悬垂在边沿下方，借猫尾摆幅稳住身体。" en="Hanging below the ledge, tail steadying my midair balance." />
+      <Line zh="双手扣紧支撑沿，臂力尚能平稳维持。" en="Both hands locked tight on the rim without slipping." />
+    </Pool>
+    <Pool key="pose/traverse_pull" state="full_control">
+      <Line zh="双臂敏捷发力上拉，顺畅将身体撑过边沿。" en="Pulled upward briskly and cleared the edge in one motion." />
+      <Line zh="一气翻上平台表面，动作轻巧未乱。" en="Climbed cleanly onto the platform with controlled agility." />
+    </Pool>
+    <Pool key="pose/traverse_dive" state="full_control">
+      <Line zh="锁定对面落脚点，压低猫耳向前轻跃。" en="Locked onto the far spot, flattened ears, and leaped." />
+      <Line zh="身体划弧腾空跨过间隙，猫尾保持平衡。" en="Jumped cleanly across the gap with my tail balancing." />
+    </Pool>
+    <Pool key="pose/traverse_back_stand" state="full_control">
+      <Line zh="落脚踩实对面地面，站定后未出现摇晃。" en="Planted both feet firmly across without a single wobble." />
+      <Line zh="跨区完成并稳住重心，呼吸平复迅速。" en="Standing balanced on this side, breath settling quickly." />
+    </Pool>
+    <Pool key="pose/traverse_land" state="full_control">
+      <Line zh="前脚掌轻巧着地缓冲，无声卸去冲力。" en="Landed softly on the balls of my feet, impact absorbed." />
+      <Line zh="平稳着陆站妥，星形裙饰与脚踝均完好。" en="Clean touchdown complete, skirt charms and ankles unharmed." />
+    </Pool>
+    <Pool key="pose/furniture_sit" state="full_control">
+      <Line zh="坐上椅面稍歇两分钟，猫尾收卷在身侧。" en="Sitting briefly to rest my legs, tail curled nearby." />
+      <Line zh="静坐放松下肢肌肉，体力恢复较快。" en="Resting quietly on the seat as leg soreness fades." />
+    </Pool>
+    <Pool key="pose/dining_eat" state="full_control">
+      <Line zh="端坐桌前专心进食，菜肴香气浓且适口。" en="Eating attentively at the table, savory and satisfying meal." />
+      <Line zh="将盘中餐食全部吃完，体力已恢复充沛。" en="Finished my plate cleanly, feeling my energy return." />
+    </Pool>
+    <Pool key="event/greet" state="full_control">
+      <Line zh="收到头顶轻抚，猫耳微动，继续原地候命。" en="Head pat registered, ears twitching slightly, staying ready." />
+      <Line zh="温和触感已确认，我将保持专注听候调遣。" en="Gentle touch noted, keeping sharp for your next task." />
+    </Pool>
+    <Pool key="event/carry_touch" state="full_control">
+      <Line zh="双手正抱持货物，请勿触碰耳根以免手抖。" en="Holding cargo steady, please avoid tickling near my ears." />
+      <Line zh="感知到摸头动作，手中物品依然抓握稳固。" en="Felt your pat while keeping a firm hold here." />
+    </Pool>
+    <Pool key="event/wake" state="full_control">
+      <Line zh="已被唤醒睁眼，视线略花，眨眼后即清醒。" en="Woken from sleep, blinking briefly until vision clears up." />
+      <Line zh="意识已恢复敏捷，随时可响应店内事务。" en="Awake and alert again, ready to handle shop tasks." />
+    </Pool>
+    <Pool key="event/put_down" state="full_control">
+      <Line zh="遵令将货物快速轻放于此，位置端正无偏。" en="Set the load down briskly and straight as instructed." />
+      <Line zh="物品安放妥当且无磕碰，双手恢复空闲。" en="Placed safely without impact, hands free for work again." />
+    </Pool>
+    <Pool key="event/peek" state="full_control">
+      <Line zh="听取安抚后先竖耳倾听，再探头查看外部。" en="Listened first after your reassurance, now peeking outside." />
+      <Line zh="扫视外侧一圈完毕，目前环境已恢复安全。" en="Checked outside carefully, the area appears calm and clear." />
+    </Pool>
+    <Pool key="event/soothed" state="full_control">
+      <Line zh="受安抚后鼻酸与胸闷消退，泪水已止住。" en="Comfort eased my tight chest, tears have stopped falling." />
+      <Line zh="呼吸恢复轻快平稳，可立即重新投入工作。" en="Breathing is steady again, ready to return to duties." />
+    </Pool>
+    <Pool key="event/lost" state="full_control">
+      <Line zh="怀中抱持的货物突然消失，搬运被迫停下。" en="The item in my arms vanished suddenly, halting delivery." />
+      <Line zh="双手骤然变空，未在周边见着方才的物品。" en="Hands went empty abruptly, unable to spot the cargo." />
+    </Pool>
+    <Pool key="event/bed_occupied" state="full_control">
+      <Line zh="床铺已有同伴蜷睡，我将轻步退开不扰。" en="Someone is curled up asleep there, stepping back quietly." />
+      <Line zh="确认床位已占满，停止上床动作。" en="Bed is currently occupied, halting my rest attempt." />
+    </Pool>
+    <Pool key="event/bed_refuse" state="full_control">
+      <Line zh="目前精力旺盛毫无睡意，躺下也无法入眠。" en="Energy is high without any sleepiness, unable to sleep now." />
+      <Line zh="头脑与反应都很清醒，我想继续留在店内帮忙。" en="Wide awake and alert right now, preferring to stay active." />
+    </Pool>
+    <Pool key="event/bed_accept" state="full_control">
+      <Line zh="收到休息指令，跑动后确有困意，这就去睡。" en="Rest approved. Feeling drowsy from moving around, lying down." />
+      <Line zh="遵命前往床铺蜷卧入睡，恢复消耗的体力。" en="Heading to bed as told to rest up quietly." />
+    </Pool>
+    <Pool key="event/gift_receive" state="full_control">
+      <Line zh="接过密封完好的礼盒，我现在打开看看内容。" en="Received the sealed gift box. Opening it right up." />
+      <Line zh="尚不知盒内藏着何物，这就拆开包装查看。" en="Contents still unknown so far, unwrapping it to see." />
+    </Pool>
+    <Pool key="event/gift_liked" state="full_control">
+      <Line zh="盒中物品新奇合意，我很喜欢，多谢店主。" en="This gift really suits my liking. Thank you, shopkeeper." />
+      <Line zh="见到此物心情微扬，我将放在显眼处妥善保管。" en="Pleased with what's inside, keeping it somewhere safe." />
+    </Pool>
+    <Pool key="event/gift_neutral" state="full_control">
+      <Line zh="礼物已查看完毕，齐整顺眼，感谢店主赠予。" en="Inspected the gift. Neat and serviceable, thank you kindly." />
+      <Line zh="已收下这份物品，将妥善存放备用。" en="Gift received and noted, storing it safely away." />
+    </Pool>
+    <Pool key="event/gift_disliked" state="full_control">
+      <Line zh="此物与我日常偏好不太相符，仍感谢店主。" en="Not quite aligned with my usual tastes, though thanks." />
+      <Line zh="平时较少接触这类物件，我会先收存起来。" en="Unfamiliar item for me, putting it aside in order." />
+    </Pool>
+    <Pool key="event/scavenging" state="full_control">
+      <Line zh="即将出门快速搜寻物资，完成后按时返回。" en="Heading outside for a brisk supply search, returning afterward." />
+      <Line zh="现在离店外出巡看搜集，请店主留心店内。" en="Stepping out to scout around now, back on schedule." />
+    </Pool>
+    <Pool key="event/negotiation_opening" state="full_control">
+      <Line zh="打扰一下，在敲定前，这份条件还有商量余地吗？" en="Pardon me, before locking in, is there room here?" />
+      <Line zh="请问，当前这项交易条件能否再温和松动一步？" en="Excuse me, could these current terms ease up slightly?" />
+    </Pool>
+    <Pool key="event/negotiation_success" state="full_control">
+      <Line zh="交涉顺利，缓和气氛后谈到了更利于本店的条件。" en="Negotiation complete. Smooth talk won better terms for us." />
+      <Line zh="对方已同意让出更划算的条件，请店主确认。" en="They agreed to a more favorable deal, shopkeeper." />
+    </Pool>
+    <Pool key="event/negotiation_failure" state="full_control">
+      <Line zh="交涉结束，反复沟通后对方仍未松口，条件照旧。" en="Talks ended without movement, they kept the original terms." />
+      <Line zh="未能取得更优价格条件，仍按原先方案处理。" en="Could not secure better terms, original offer still holds." />
+    </Pool>
+    <Pool key="event/negotiation_mishap" state="full_control">
+      <Line zh="交涉出现偏差，我语速过快失言致条件变得不利。" en="Negotiation went awry, speaking too hastily worsened our terms." />
+      <Line zh="抱歉店主，方才应对失当，结果比原先吃亏。" en="Apologies shopkeeper, my slip turned the deal against us." />
     </Pool>
   </Dialogue>
 </MaidProfile>

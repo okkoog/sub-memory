@@ -199,8 +199,10 @@ egg_tip_count_tail, (will not hatch)
 egg_tip_hatched,Hatched; waiting to be cleared.
 egg_tip_header,Fertile snake egg · single
 egg_tip_idle,Place in the main grid of an animal cage you own to incubate.
-egg_tip_incubating,Incubating: 
-egg_tip_incubating_tail, nights remaining
+egg_tip_incubating,Incubation progress: 
+egg_tip_incubating_tail, base-night units remaining; heating can speed up hatching
+egg_tip_estimate,About {0} nights at current care levels; keep water supplied and leave room for the hatchling
+egg_tip_waiting_space,Embryo ready; hatching will retry next night. Leave room for the hatchling
 egg_tip_infertile,An unfertilized egg will not hatch.
 egg_tip_parents,Parents: mother 
 egg_tip_parents_mid, / father 
@@ -238,13 +240,13 @@ handbook_feeding_body,Unmarked live rats are the main diet. Snakes eat smallest 
 handbook_feeding_title,Feeding and pauses
 handbook_header,THE SNAKE LADY’S FIELD NOTES
 handbook_name,Snake Handbook
-handbook_products_body,"Eligible adults deliver venom every four production nights. Blocked placement keeps 4/4 awaiting delivery; free space and retry. Only delivery resets it. Sell to the Snake Lady or use native chemical processing; actual contents still determine value, toxicity and legal checks.\nOriginal venom vials cannot be drunk or auto-sipped. Decanted liquid stays toxic: do not sell it as drinking water to ordinary customers.\nButchering a normal adult gives a gallbladder; juveniles and subadults do not. Damaged scavenged carcasses give lower-value meat and no gallbladder. Gallbladders treat injuries. Every three successful player uses of common/King gallbladders permanently add one scavenging/night outing limit respectively; animal treatment does not count or refill uses.\nAn adult king snake earns one essence per 500g of corn snake actually digested. Only corn snakes whose pet protection you disable are prey. Remainders carry across meals; colour adds no yield. Full storage defers delivery. Corn snakes also produce ordinary shed.\nOne whole red beer, Nudka or Gloomberry Wine plus two common cobra bones makes low-quality wine: 100 credits, +3 per night. Bloomberry Wine keeps its recipes.\nLabeling it as snake-bone wine T3 shows a 200-credit estimate; the label does not change the real quality.\nOnce a buyer exposes the label, both relabeling entries stay locked permanently, and the haggle value is already back to 100 when the UI refreshes."
+handbook_products_body,"Eligible adults produce venom every four production nights. When storage is full, progress stays at 4/4 until delivery. Sell it to the Snake Lady or use native chemical processing. Original vials cannot be drunk. Decanted venom stays toxic.\nButcher a normally raised adult for a gallbladder. Juveniles, subadults and damaged scavenged carcasses give none. Gallbladders treat injuries. Every three successful player uses of common or King gallbladders permanently raise the scavenging or night-outing limit by one, respectively. Animal treatment does not count. Uses do not refill immediately.\nAn adult King earns one essence for every 500g of unprotected corn snake actually digested. Remainders carry across meals. Colour does not increase yield. Full storage delays delivery.\nPut two snake bones and one whole finished base drink in an empty fermenting bottle. Start fermentation and wait for the next eligible night. Bloomberry Wine yields T3–T6 based on the base tier and the number of King bones: one T5 bottle with two King bones is the only T6 combination, and King bones only pay off on a T4 or better base. Red beer, Nudka or Gloomberry Wine with two common cobra bones yields low-quality wine worth 100 base credits, plus 3 per night of aging.\nA T3 label shows a 200-credit estimate on low-quality wine. Once a buyer exposes it, haggling uses the real quality and both relabeling options stay locked."
 handbook_products_title,Venom and gallbladders
 handbook_scavenging_body,Carry your Catching Kit to enable this mod’s snake scavenging events; keeping it in back storage does not count. Without it there are no added snake, egg, carcass or bite events.\nEfficiency improves encounters; performance improves capture and reduces bites; quality favors larger snakes. Benefits are capped and multiple kits do not stack. Native two-stage bay expansion is supported.\nFull storage keeps the same catch pending until room is available. Larger snakes are more dangerous; gallbladders can clear the relevant injuries.\nAdults deter burglars, but biting an inspector can kill a common cobra or severely injure a King. Protection has a cost.
 handbook_scavenging_title,Catching and consequences
-handbook_shed_body,One shed is produced at each juvenile→subadult and subadult→adult milestone, based on actual weight. Old saves do not receive historical sheds.\nUse it in a Water Filter slot. Drag onto another bag in the same window to combine remaining material. Used material never refills; direct sale is blocked.\nKeep 60g usable membrane, one Water Filter (depleted durability is fine) and one Chemical Supplies (Restricted) accessible in owned shop inventory. Talk to the Snake Lady and choose the Advanced Water Filter commission—not ordinary selling.\nFree direct delivery on a visit at least seven days later. Full storage keeps the order pending; make room and talk again.
-handbook_shed_title,Sheds and commissions
-handbook_start_body,The Snake Lady gifts a male and female common subadult. Keep snakes and food in the same owned inventory window. Cages, cabinets and openable backpacks work; food in another window or nested container does not.\nA Snake Cage supports expansion, growth and incubation upgrades. Isolation rest requires a cage of its own.\nCheck hunger and current condition, then the meal, reserves and actual nightly cost. Age is not physiological maturity.
+handbook_shed_body,"Snakes shed once when they reach subadult and once when they reach adult. Yield depends on their weight. Old saves do not receive past sheds. Use shed in a slot that accepts a Water Filter or drag one bag onto another to combine what remains.\nSell shed as material for 3 base credits per usable gram. For an Advanced Water Filter, bring 60g of usable shed, one Water Filter (a depleted one is fine) and one Chemical Supplies (Restricted).\nSkin is worth 2 base credits per gram. For a Storage Bay Expansion Kit, bring 200g of snake skin and one perfect ingot.\nKeep the ingredients accessible in owned inventory and talk to the Snake Lady. Both commissions deliver to the counter immediately. A full counter leaves your materials untouched."
+handbook_shed_title,Shed and skin commissions
+handbook_start_body,"In a regular save, unlock Retired Rancher, then buy Snake Ranch for 1,000 credits. The Snake Rancher start already unlocks it. The Snake Lady usually visits the next day and gifts a male and female subadult cobra. Check the main and back stockrooms. Make room and speak to her again if space is tight.\nKeep snakes and food in the same owned inventory window. Cages, cabinets and openable backpacks work. Use a Snake Cage for growth or incubation upgrades. Isolation rest needs a cage of its own.\nNatural visits are usually on Wednesdays. She brings a pair of cobras or corn snakes and buys owned live snakes, eggs, gallbladders, snake meat and eligible venom. Trade through the shop's normal haggling window. Each sale draws on her budget for that visit."
 handbook_start_title,Start with a pair
 hatchling_desc, hatchling. Its birth weight is below the 300 g commercial juvenile; it inherits no adult weight, production progress or rat-meal bonus.
 hatchling_desc_prefix,Hatched from a fertile snake egg: 
@@ -316,7 +318,7 @@ kit_grant_failed,Failed to grant the focused test case:
 kit_grant_failed_tail,. Unplaced temporary items were cleaned up. Free space and retry with {0}, or use the debug menu.
 kit_granted,Granted 
 kit_hatch_due,Kit: egg about to hatch (1)
-kit_hatch_full,Kit: hatching with a full cage (1)
+kit_hatch_full,Kit: hatching (1)
 kit_king_pair,Kit: king pair (2 snakes)
 kit_meal_cage,{0} · {1} · three states
 kit_meal_fed,ordinary rat meal (coiled)
@@ -348,8 +350,8 @@ kit_scene_egg_label,Fertile egg
 kit_scene_feeder_rat,Feeder male rat, initial 
 kit_scene_first_meal_200,First-meal live rat 200 g
 kit_scene_first_meal_50,First-meal live rat 50 g
-kit_scene_hatch_full_cage,Kit: hatching with a full cage (completed state kept)
-kit_scene_hatch_full_cage2,Kit: hatching with a full cage (completed state kept)
+kit_scene_hatch_full_cage,Kit: about to hatch (egg in the cage)
+kit_scene_hatch_full_cage2,Kit: about to hatch (egg in the cage)
 kit_scene_hatch_full_egg,Egg about to hatch
 kit_scene_mutation_cage,Kit: deterministic mutation
 kit_scene_mutation_rat,Mutation-trigger live rat 300 g
@@ -553,8 +555,6 @@ stage_dead,Dead
 stage_juvenile,Juvenile
 stage_old,Old
 stage_subadult,Subadult
-test_blocker_desc,Only occupies a slot to test a full pending-clutch state; remove it to free the slot.
-test_blocker_name,Test blocker (remove to free an output slot)
 test_case_desc,Quick test kit: one max-level snake cage with adult male/female pairs of common and king cobras (4 snakes total), plus 12 live rats and raw meat for adult feeding. Pairs still mate for a full day; food must be available.
 test_case_name,Snake Ranch quick kit (max cage/adults/food)
 test_case_adult_cage,Max-level snake cage (4 adults)
@@ -604,7 +604,7 @@ test_label_f,F Starvation weapon (empty feeder)
 test_label_f_snake,F adult cobra male, low reserve 1 night (20%)
 test_label_father,Test father
 test_label_filter,Water filter (threshold 22)
-test_label_g,G Full cage pending clutch (cobra)
+test_label_g,Scene G: pending clutch (cobra)
 test_label_g_female,G adult female, pending clutch
 test_label_h,H Vanilla rat / sturgeon reference
 test_label_h_rat1,H plain rat 1, 150 g
@@ -636,7 +636,7 @@ upgrade_check,Snake ranch status
 upgrade_check_desc,Shows Snake Lady visit eligibility and snake ranch unlock state.
 upgrade_network,Wilde's Network
 upgrade_service,Snake Ranch
-upgrade_service_desc,Unlock Snake Lady visits and a first male/female common subadult pair. Weekly stock includes snakes, catching kits, cages and Bastard eggs. Hatching your first King Cobra unlocks a one-time opposite-sex juvenile offer.
+upgrade_service_desc,"Unlock Snake Lady visits and receive a male and female subadult cobra on the first visit. Natural visits bring cobras or corn snakes, eggs and supplies. She buys owned live snakes. Once taught her number, dial 8848 to order a catching kit, cage or spray gun. Hatching your first King Cobra unlocks a one-time opposite-sex juvenile offer."
 upgrade_state_buy,Snake Lady visits: purchasable (Wilde's network unlocked)
 upgrade_state_no,Snake Lady visits: locked (unlock the Retired Rancher first)
 upgrade_state_yes,Snake Lady visits: unlocked
@@ -661,9 +661,11 @@ venom_tip_wine,Fixed wine-container value
 venom_tip_wine_mid, / source premium 
 venom_tip_wine_tail, (added); once the source runs out the value returns to the fixed base.
 weapon_prefix,Starving 
-egg_guard_enclosed,An adult snake guards these eggs. Egg-thief rat success rate: {0}%. Failure kills the rat; success eats an egg and grants ascension. Normal cages allow one challenge per night. Snake and eggs move separately.
-egg_guard_pending,An adult snake guards these eggs but has not coiled around them. Egg-thief rat success rate: {0}%. Failure kills the rat; success eats an egg and grants ascension. Normal cages allow one challenge per night.
-egg_guard_cumulative,About {1}% chance of at least one theft event over the remaining {0} nights (based on egg-thief rat success rate)
+egg_guard_enclosed,Coiled around the eggs: an adult snake rings them. Egg-thief rat success rate: {0}%. Failure kills the rat; success eats an egg and grants ascension. Without incense: at most one challenge per cage per night. Snake and eggs move separately.
+egg_guard_pending,An adult snake is guarding this egg. It has not coiled around it. Egg-thief rat success rate: {0}%. Failure kills the rat; success eats an egg and grants ascension. Without incense: at most one challenge per cage per night. Snake and eggs move separately.
+egg_guard_cumulative,If one challenge occurs on each of the next {0} nights, at least one successful theft in the cage is about {1}% (current-care estimate; not this egg's individual risk)
+egg_guard_no_form,This species has no guard coil: an adult snake still watches the egg and will not coil around it. Egg-thief rat success rate: {0}%. Failure kills the rat; success eats an egg and grants ascension. Without incense: at most one challenge per cage per night.
+egg_guard_incense,Incense active: each eligible rat may challenge at most once per night; more rats create more theft opportunities in the cage
 egg_thief_rat_name,Egg Thief Rat
 egg_thief_rat_tooltip,Egg thief: gained {0} g once; base sale value +{1}.
 egg_challenger_rat_name,Challenger Egg Thief
@@ -839,11 +841,13 @@ product_skin_desc,Adult snake hide measured by weight. The snake merchant exchan
 skin_remaining,Remaining: {0} g
 skin_exchange_hint,The snake merchant accepts {0} g of snake skin plus one genuine 100% pure {1} for a storage-bay expansion kit.
 wine_snake_bone_t3_name,Snake-bone wine (T3)
-wine_snake_bone_t3_desc,A clean everyday snake-bone wine. The tier depends on the quality of the base wine and the number of king cobra bones.
+wine_snake_bone_t3_desc,A clean everyday snake-bone wine. The tier depends on the quality of the base wine and the number of king cobra bones; king bones only pay off on a T4 or better base.
 wine_snake_bone_t4_name,Snake-bone wine (T4)
 wine_snake_bone_t4_desc,A fuller snake-bone wine with a mineral finish.
 wine_snake_bone_t5_name,Snake-bone wine (T5)
 wine_snake_bone_t5_desc,"A collector-grade snake-bone wine, golden with a long finish."
+wine_snake_bone_t6_name,Snake-bone wine (T6) · Twin King
+wine_snake_bone_t6_desc,"The top tier: one whole top-grade base wine with two King cobra bones. Golden-crowned, and the only tier where the second king bone pays."
 wine_snake_bone_tip,"Snake-bone wine {0}; base value {1} credits, aging adds 3 per night."
 venom_gun_desc,Cobra venom {0} mL / 20 mL; coats {1} .22 rounds (0.5 mL each) or {2} melee weapon uses (1.0 mL each).
 venom_gun_tip,Cobra venom {0} mL / 20 mL; {1} more .22 rounds or {2} melee weapon uses.
@@ -886,21 +890,20 @@ shed_order_delivered,Delivered {0} {1} item(s) to the counter; please collect.
 test_side_fixture_name,2x2 test fixture
 test_side_fixture_desc,Test-only container proving coated rounds stay in their original slot; not a production item.
 test_side_master_name,Test master crate (first feed + five function groups)
-test_side_master_desc,"Test save only: the first grant creates the first-feed group, five groups of materials and one-time visitors; the first F9 also grants this box, later presses top up materials only.\nAuto-granted only on a new save with test_start_kit explicitly enabled. Loading, switching saves and refills never rebuild the Snake Lady, the old order, the counter blockers or the four material buyers.\nA rancher save's one-time visitors and counter blockers enter automatically after the Snake Lady's first-visit gift is claimed, with no second F9. An ordinary test save gets visitors and counter blockers on its first full grant."
+test_side_master_desc,"Test save only: the first grant creates the first-feed group, five groups of materials and one-time visitors; the first F9 also grants this box, later presses top up materials only.\nAuto-granted only on a new save with test_start_kit explicitly enabled. Loading, switching saves and refills never rebuild the Snake Lady, the old order or the four material buyers.\nA rancher save's one-time visitors enter automatically after the Snake Lady's first-visit gift is claimed, with no second F9. An ordinary test save gets visitors on its first full grant."
 test_side_master_note,"Test master crate. First-feed group: two hungry cobras, each with one 275 g live rat; the other five groups: butchering, bone wine, spray gun and coated rounds, Snake Matron counter and exchange, skin/shed sales and shed remainder. Each side crate is stocked independently; do not borrow materials across groups."
 test_side_note_name,Test note
 test_side_refill_name,Material refill crate
-test_side_refill_desc,"Standalone material refill. Does not create the first-feed group, the Snake Lady, four material buyers, the native arms dealer, the old filter order or six counter blockers."
-test_side_refill_granted,Standalone material refill granted (no first-feed group/visitors/old order/counter blockers).
+test_side_refill_desc,"Standalone material refill. Does not create the first-feed group, the Snake Lady, four material buyers, the native arms dealer or the old filter order."
+test_side_refill_granted,Standalone material refill granted (no first-feed group/visitors/old order).
 test_side_refill_failed,Material refill failed. Check bag space and Player.log.
 test_side_refilled_done,Added one F9 material pouch to the master box; the first-feed group and all one-time content were left untouched.
-test_side_granted,"Test kit granted. F9={0}: first press grants the first-feed group and five groups; later presses top up materials only and never rebuild visitors, the old order or counter blockers."
-test_side_granted_wait_gift,"First-feed group and five groups granted. After the Snake Lady's first-visit gift is claimed, one-time visitors, the old order and counter blockers enter automatically; no second F9 is needed."
+test_side_granted,"Test kit granted. F9={0}: first press grants the first-feed group and five groups; later presses top up materials only and never rebuild visitors or the old order."
+test_side_granted_wait_gift,"First-feed group and five groups granted. After the Snake Lady's first-visit gift is claimed, one-time visitors and the old order enter automatically; no second F9 is needed."
 test_side_granted_existing,Existing kit found and one-time content completed. F9={0} tops up materials only from now on.
 test_side_grant_failed,Test kit grant failed. See Player.log; the per-save seeded flag was not written.
 test_side_missing_master,This save is marked as granted but the master box cannot be found. Check whether it was moved into another container; use the debug entry 'materials only' for supplies. F9={0}.
 test_side_place_failed,Not enough bag space to place the test box.
-test_side_counter_blocker,Counter blocker {0}x{1}
 test_side_pouch_name,F9 material pouch
 test_side_pouch_desc,"F9 top-up only: base wine, bones, a filter and a perfect ingot; does not reset started wine or orders, and never adds the first-feed group, snakes or rats."
 test_side_pouch_note,"T3/T4 base wine, 2 normal bones, 1 king bone, one filter and one perfect ingot; does not touch any in-progress wine or order."
@@ -966,7 +969,7 @@ test_side_g3_coffee,Coffee-bean pigment (one of 2)
 test_side_g3_weak,Weak dye (1)
 test_side_g3_buyer,Native arms dealer (ammo buyer)
 test_side_g4_name,Snake Matron counter and exchange
-test_side_note_g4,"Snake Matron counter: six 6x2 placeholders fill the 18x4 counter. While full, first submit a valid expansion exchange, then submit the new water-filter order; both must fail and keep the materials.\nAfter freeing space, collect the old order's product first, then complete the new filter order and collect it. With counter space free, try a normal ingot, a disguised perfect ingot and 199 g skin one condition at a time; all three must be rejected.\nFinally exchange 200 g skin + a genuine perfect ingot, place the expander on the counter, drag both storage areas out and choose one to use. Repeat dialogue and reload to confirm the old order delivers only once."
+test_side_note_g4,"Snake Matron counter: start from a normal order and walk one accept, one pickup and one exchange through her dialogue. When the counter really is full, follow the prompt and free space first; materials are only called retained when they actually did not fit.\nAfter freeing space, collect the old order's product first, then complete the new filter order and collect it. With counter space free, try a normal ingot, a disguised perfect ingot and 199 g skin one condition at a time; all three must be rejected.\nFinally exchange 200 g skin + a genuine perfect ingot, place the expander on the counter, drag both storage areas out and choose one to use. Repeat dialogue and reload to confirm the old order delivers only once."
 test_side_g4_filter,Water filter {0}
 test_side_g4_chemical,Filter chemical {0}
 test_side_g4_shed,Snake shed {0}g (max {1}g)

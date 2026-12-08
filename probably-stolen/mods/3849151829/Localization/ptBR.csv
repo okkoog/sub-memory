@@ -1,0 +1,98 @@
+set_master_label,Ativar os recursos do mod (chave geral)
+set_master_desc,Quando desativada, tudo o que envolve salvar e carregar fica desabilitado e o jogo salva e carrega como na versão original: as otimizações de carregamento, a compressão de saves, o salvamento rápido e o carregamento rápido, a chave do salvamento automático do novo dia, a retenção do relatório da noite e assim por diante. Não são afetados: o monitor de carregamento (se ele registra ou não é decidido pela chave própria), o histórico de saves (número de registros por save, exclusão, exclusão em massa, renomeação, retenção) e a confirmação de exclusão. Com a chave desativada, saves compactos não podem ser lidos. Ativada por padrão; entra em vigor após reiniciar o jogo.
+set_preload_label,Atalho de pré-leitura
+set_preload_desc,Durante um carregamento, o jogo primeiro faz o Easy Save ler o arquivo de save inteiro (possivelmente dezenas de MB) para um objeto temporário apenas para descobrir se 4 melhorias (vitrine I e II, pasta de dossiês, lixeira) estão desbloqueadas, e depois lê o mesmo arquivo de novo para os dados reais. Quando ativada, essa primeira leitura procura a tabela de melhorias no arquivo por segmentos e lê esses 4 estados manualmente; se não a encontrar ou se o conteúdo for inesperado, a leitura original é usada. Afeta apenas o tempo de carregamento e nunca modifica os saves. Ativada por padrão; entra em vigor após reiniciar o jogo.
+set_slim_label,Leitura rápida de textos grandes ao carregar
+set_slim_desc,Ao carregar, o Easy Save lê os dois textos gigantes do save (inventário principal e inventário de vendidos, 31 MB no save do autor) um caractere por vez, o que leva cerca de 0,5 s. Quando ativada, ele lê uma cópia temporária do arquivo em que esses dois textos estão vazios (cerca de 2,5 MB) e este mod lê os dois textos em bloco e os coloca nos dados, com as mesmas regras do Easy Save. O save original não é modificado e a cópia temporária é apagada após o carregamento. Qualquer problema ao ler, verificar ou gravar a cópia faz voltar à leitura original. Afeta apenas o tempo de carregamento. Ativada por padrão; entra em vigor após reiniciar o jogo.
+set_lazyshape_label,Recálculo tardio de forma/estado dos itens ao carregar
+set_lazyshape_desc,Cada mudança de tag ou de forma faz o jogo recalcular toda a forma e o estado do item (cerca de 55.000 vezes em um carregamento, cerca de 0,2 s). Quando ativada, várias otimizações de carregamento deste mod (inicialização de químicos, a bolsa temporária, a fusão no nascimento, que tem chave própria) deixam de recalcular na hora e apenas marcam o item como «a recalcular». Tudo o que lê a forma ou o estado modificado de um item verifica primeiro a marca, recalcula se for preciso e só então devolve o valor, e o que sobrar é recalculado quando o carregamento termina, de modo que os valores lidos coincidem com os do jogo original. Depende de interceptar a leitura dessas propriedades; isso é autotestado na inicialização e o recurso permanece desativado se a interceptação não funcionar. Ativada por padrão; entra em vigor após reiniciar o jogo.
+set_birth_label,Mesclar o recálculo de forma/estado no nascimento dos itens ao carregar (requer «Recálculo tardio de forma/estado dos itens ao carregar»)
+set_birth_desc,Enquanto um item é criado, o jogo recalcula toda a sua forma e estado para cada tag ou forma que define, mais de 20 vezes por item em média em um carregamento, cerca de 0,2 s no total. Quando ativada, nenhum recálculo acontece durante a criação; o item é apenas marcado, recalculado quando lido (veja «Recálculo tardio de forma/estado dos itens ao carregar») e mais uma vez quando a criação termina, de modo que o item finalizado fica igual ao de antes. Afeta apenas o tempo de carregamento e nunca modifica os saves. Ativada por padrão; entra em vigor após reiniciar o jogo.
+set_lazynodes_label,Nós de interface tardios dos itens vendidos
+set_lazynodes_desc,Ao carregar, os itens do inventário de vendidos não recebem nós de interface (o recurso deste mod «itens vendidos ignoram a atualização da interface»). Isto o torna mais seguro: se algum código ler os nós de interface de um desses itens, os nós são criados naquele momento seguindo os passos do construtor original e atualizados uma vez, de modo que quem lê recebe um item completo em vez de um nó vazio; nada é criado quando o fechamento do dia os destrói. Ele se autotesta na inicialização e permanece desativado se a interceptação não funcionar; nesse caso, ignorar a atualização funciona como antes. Ativada por padrão; entra em vigor após reiniciar o jogo.
+set_compress_label,Compressão de saves
+set_compress_desc,Afeta apenas o salvamento. O carregamento sempre reconhece o formato compacto, então você pode alternar a qualquer momento e continuar lendo saves anteriores; a mudança vale a partir do próximo salvamento e não exige reiniciar. O jogo original não consegue ler saves compactos, então antes de desinstalar ou desativar este mod desligue esta opção e faça um salvamento manual.\nDesligado: o save é gravado exatamente como o jogo original o grava.\nLigado (padrão): cada texto de inventário é reescrito em um formato compacto sem perdas (assinaturas de nomes de campos, valores longos idênticos armazenados uma única vez, strings de tags substituídas por códigos curtos) e a lista de características dos itens vira uma tabela hash mais registros; todos os itens vendidos são mantidos e o texto decodificado é idêntico byte a byte ao original. Veja também “Compressão agressiva”.\nO salvamento automático do próprio jogo no fim da noite não é afetado e sempre usa o formato original.
+set_monitor_label,Monitor de carregamento (diagnóstico)
+set_monitor_desc,Diagnóstico somente leitura: mede quanto tempo leva cada etapa de um carregamento (início da cena, carregamento original, análise e reconstrução do inventário, fábrica de itens, callbacks de mods, restauração das tabelas hash deste mod etc.). Veja-o após carregar com o botão «Load monitor» no canto superior esquerdo ou com F10; o relatório completo é gravado em ModData/SaveOptimizer/LoadMonitor (em chinês). A própria medição consome um pouco de tempo. Desativado por padrão; entra em vigor após reiniciar o jogo.
+set_verbose_label,Log detalhado
+set_verbose_desc,Quando ativado, as otimizações e os recursos habilitados gravam suas informações de execução no log do jogo (ativação, estatísticas de carregamento e salvamento, resultados do salvamento rápido e do carregamento rápido, uma cópia do relatório do monitor de carregamento etc.). Quando desativado, apenas avisos e erros são gravados. Os arquivos de relatório do monitor de carregamento não são afetados. Desativado por padrão; entra em vigor imediatamente.
+hist_delete_tooltip,Excluir este registro de save
+hist_delete_latest_title,Excluir o save atual
+hist_delete_latest_confirm,Excluir o save atual do dia {0}?\n{1}\nO registro de save mais recente passa a ser o novo save atual e os demais registros permanecem.\nIsso não pode ser desfeito.
+hist_failed_title,Falha ao excluir
+hist_delete_latest_failed,Não foi possível excluir o save atual.\n{0}
+hist_delete_record_title,Excluir registro de save
+hist_delete_record_confirm,Excluir este registro de save do dia {0}?\n{1}\nO save atual e os demais registros não são excluídos.
+hist_delete_record_failed,Não foi possível excluir o registro de save.\n{0}
+bulk_delete_selected,Excluir selecionados ({0})
+bulk_select_all,Selecionar todos os registros
+bulk_clear,Limpar seleção
+bulk_hint,Marque registros para excluí-los em massa
+bulk_cannot_title,Não é possível excluir
+bulk_cannot_text,Isso excluiria todos os registros deste save, sem deixar nenhum para assumir como save atual.\nPara excluir o save inteiro, use o botão de excluir à direita do save.
+bulk_confirm,Excluir os {0} registros de save selecionados?
+bulk_confirm_latest,Isso inclui o save atual: depois disso, o registro mais recente que não estiver selecionado passa a ser o novo save atual.
+bulk_confirm_keep,O save atual e os registros não selecionados permanecem.
+bulk_irreversible,Isso não pode ser desfeito.
+bulk_title,Excluir registros de save em massa
+bulk_failed_title,Falha na exclusão em massa
+rename_button,Renomear
+rename_failed,Falha ao renomear
+label_latest,Save atual
+label_latest_named,Save atual · {0}
+hist_size,Registros: {0} · {1}
+slot_day_credit,Dia {0} · Créditos {1}
+slot_last_saved,Último salvamento: {0}
+slot_records,Registros de save: {0}
+slot_warning,O save inteiro e todos os seus registros serão excluídos; isso não pode ser desfeito
+err_delete_only_current,Só é possível excluir registros do slot de save atual.
+err_record_gone,Este registro de save não está mais na lista; atualize e tente novamente.
+err_record_path,O caminho do registro de save não é válido.
+err_delete_recover,A exclusão falhou e a restauração também falhou; os arquivos do registro não foram descartados de propósito, verifique o log.
+err_no_index,Não foi possível encontrar as informações de índice deste save.
+err_no_successor,Este save não tem nenhum registro anterior que possa assumir como save atual. Para excluir o save inteiro, use o botão de excluir à direita do save.
+err_successor_own,Somente um registro deste próprio slot de save pode assumir como save atual.
+err_save_path,O caminho do save não é válido.
+err_current_missing,O arquivo do save atual não existe.
+err_successor_missing,O arquivo de registro que deveria assumir como save atual não existe; atualize e tente novamente.
+err_delete_recover_latest,A exclusão falhou e a restauração também falhou; os arquivos do save não foram descartados de propósito, verifique o log.
+set_retained_label,Saves mantidos por slot de save
+set_retained_desc,Digite um número inteiro (padrão 100), incluindo o save atual; não há limite mínimo nem máximo, e com 1 ou menos só o save atual é mantido. Cada slot de save mantém os seus. Salvamentos rápidos e salvamentos automáticos não são mais diferenciados e são contados juntos. Reduzir o número apara os registros no próximo salvamento.
+retained_unit,{0} saves
+set_dayautosave_label,Desativar o salvamento automático do novo dia
+set_dayautosave_desc,Desativa apenas o salvamento automático original feito quando o fim do dia traz o novo dia. O salvamento inicial de um jogo novo e os salvamentos manuais, como os das teclas de atalho, continuam normais.
+qs_phase_closed,após o fechamento
+qs_phase_open,aberto
+qs_phase_morning,manhã
+qs_return_point,Se sair agora, você voltará ao save do dia {0} ({1}).
+qs_saved,Salvo: dia {0}, {1} {2}
+qs_saved_waiting,Salvo: dia {0}, {1} {2}, clientes na fila: {3}
+qs_list_sep,", "
+qs_queue_one,O cliente n.º {0} da fila não pode ser guardado em um save; pressione {1} novamente depois que esse cliente for atendido.
+qs_queue_many,Os clientes n.º {0} da fila não podem ser guardados em um save; pressione {1} novamente depois que esses clientes forem atendidos.
+qs_customer_present,Não é possível salvar enquanto há um cliente no balcão; pressione {0} novamente depois que o cliente sair.
+qs_temporary,Alguns itens estão em locais temporários que não são salvos; coloque-os de volta na loja e pressione {0} novamente.
+qs_dragging,Solte o item que você está arrastando e pressione {0} novamente.
+qs_outside,Não é possível salvar fora da loja.
+qs_game_over,O jogo acabou; não é possível salvar.
+qs_failed,Falha na gravação, veja Player.log.
+qs_save_failed,Falha ao salvar: {0}
+qs_queue_restore_failed,Clientes ou eventos não foram totalmente restaurados, então a sobrescrita do save foi bloqueada. Saia do jogo e carregue novamente; veja Player.log.
+qs_nothing_to_load,Não há nenhum save para carregar.
+qs_highlight_conflict,O mod «client demand highlight» também usa {0}, então o destaque é alternado ao mesmo tempo; você pode mudar a tecla nas opções, em «Key bindings».
+qs_sentence_stop,.
+qs_key_label,Tecla de salvar
+qs_load_key_label,Tecla de carregar
+qs_key_tooltip,Digite diretamente, por exemplo Ctrl+S, Ctrl+Shift+F9 ou F5; as teclas modificadoras são Ctrl, Shift e Alt.
+qs_join,{0} {1}
+set_aggressive_label,Compressão agressiva (requer “Compressão de saves”)
+set_aggressive_desc,Só tem efeito enquanto “Compressão de saves” estiver ligada. Além do formato compacto, os registros de itens vendidos também viram uma tabela hash mais registros e o inventário de vendidos guarda apenas os itens vendidos rastreados (com seus itens filhos e todas as tags); os não rastreados são descartados (o fechamento do dia nunca os lê, mas eles não podem ser restaurados). Desligada por padrão; vale a partir do próximo salvamento.
+set_autosave_label,Salvar automaticamente depois de abrir a porta e depois que um cliente sai
+set_autosave_desc,Desativado por padrão. Quando ativado, o jogo é salvo como em um salvamento rápido: logo depois de abrir a porta da loja e logo depois de um cliente sair. Valem as mesmas verificações do salvamento rápido; se alguma falhar, o salvamento é ignorado sem aviso. Cada salvamento automático é mais uma entrada no histórico de saves, então um dia movimentado o enche mais rápido: aumente “Saves mantidos por slot de save” se quiser manter saves mais antigos. O último salvamento automático pode ser carregado com a tecla de carregamento rápido. Só funciona enquanto o salvamento rápido estiver disponível (chave geral ligada).
+set_retained_native_desc,Este número é definido nas configurações do mod (grupo “Save History”), onde pode ser digitado: qualquer número inteiro, padrão 100. Aqui ele só é exibido.
+set_featurelist_label,Comprimir a lista de características de itens (desative se outro mod parar de funcionar)
+set_featurelist_desc,Só tem efeito enquanto “Compressão de saves” estiver ativada. Ativado (padrão): a lista salva de características de itens (os dados de características de cada item, a maior parte de um save depois dos inventários) é escrita como uma pequena tabela hash. Desativado: a lista é salva do jeito que o jogo a escreve, o que deixa o save maior (em um save de teste com cerca de 2500 características, a lista tinha cerca de 2,2 MB e a forma compacta cerca de 35 KB), mas a deixa intacta para outros mods que a leem. Desative se um mod que trabalha com características de itens parar de funcionar com saves comprimidos. Vale a partir do próximo salvamento.
+set_nightsave_label,Salvar automaticamente antes do balanço da noite
+set_nightsave_desc,Desativado por padrão. Quando ativado, o jogo é salvo como em um salvamento rápido no momento em que se clica em «Encerrar o dia», antes de o balanço da noite começar: o dia ainda é o mesmo e a loja ainda está no estado anterior ao balanço (não de manhã). Valem as mesmas verificações do salvamento rápido; se alguma falhar, o salvamento é ignorado sem mensagem e o dia termina normalmente. Ao carregá-lo, você volta a esse dia antes do balanço (loja fechada; clique em «Encerrar o dia» de novo). O salvamento é mais uma entrada no histórico de salvamentos, e o último salvamento automático pode ser carregado com a tecla de carregamento rápido. Só funciona enquanto o salvamento rápido estiver disponível (interruptor geral ativado).
+set_compressnative_label,Comprimir também o salvamento automático original do novo dia
+set_compressnative_desc,Desativado por padrão: o salvamento automático do próprio jogo no início de um novo dia sempre mantém o formato original (sem compressão). Quando ativado, ele é gravado como qualquer outro salvamento, conforme as configurações atuais «Comprimir salvamentos» e «Compressão agressiva». Só faz sentido quando «Desativar o salvamento automático do novo dia» está desativado e «Comprimir salvamentos» está ativado. Este mod sempre reconhece salvamentos comprimidos ao carregar; antes de desativar o mod, desligue a compressão e faça um salvamento manual. Vale a partir do próximo salvamento.

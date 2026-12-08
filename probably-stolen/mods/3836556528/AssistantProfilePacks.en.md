@@ -60,6 +60,7 @@ CompanionProfiles/
 - Draw every frame of `lift` (collar pinch), `lift_dangle` (dangle from a finger), `lift_hold` (finger hold), and `lift_seated` (sit on a finger) facing left. The game uses the sprite's original orientation while the assistant is held. To update an older custom pack with right-facing sprites, flip the affected PNGs horizontally within their original canvases and keep the frame order.
 - `lift_dangle` is for Friendly assistants who are not fully controlled. For a custom profile, place the grip at about 33% from the left and 57% from the bottom. Use multiple frames to animate leg swings or ear flicks. For the older `lift_hold` pose, place the grip about 31% from the left and 55% from the bottom.
 - `lift_seated` is for fully controlled assistants sitting on a horizontal finger. For a custom profile, place the seat at about 51% from the left and 34% from the bottom. The game uses the first frame of an animated pose.
+- `sales_sit` is for an assistant waiting on the back counter during a sale. Draw her facing the player with her knees pulled in and her seat and shoes at the standing pose's floor baseline. The pose keeps its original orientation. If absent, the game uses the profile's own forward-facing or standing sprite.
 - `idle_sweep` and `idle_write` are optional idle poses. Include the broom touching the floor in the sweeping art and the notebook and pen in the writing art. Custom profiles can supply looping frames with the props drawn in. Face right and use the standing pose's foot position.
 - Pair grooming uses `groom_sit` and `groom_brush`. Both source poses face right and use the same floor baseline. The seated assistant extends her tail to the left, and her partner reaches to the right with a small comb. A profile needs the corresponding pose to take that role.
 - `head_nuzzle` is the optional expression and ear movement while nuzzling your hand. It falls back to the forward-facing pose. `get_up` is the optional animation after a fall when you let go, and `prone` is the still pose for the story collapse. Both fall back to the falling sprite.
@@ -87,13 +88,18 @@ Add a `Dialogue` element under `MaidProfile` in `profile.xml`. Each `Pool` repre
 ```xml
 <Dialogue>
   <Pool key="event/greet">
-    <Line zh="嗯？我在呢。" en="Hm? I'm here." />
-    <Line zh="手好暖呀。" en="Your hand is so warm." />
+    <Line zh="我在，老板。" en="I'm here, Boss." />
+  </Pool>
+  <Pool key="event/greet" state="liberated">
+    <Line zh="嗯？我在这儿呢。" en="Hm? I'm right here." />
+  </Pool>
+  <Pool key="event/greet" state="full_control">
+    <Line zh="已确认接触。待命。" en="Contact acknowledged. Standing by." />
   </Pool>
 </Dialogue>
 ```
 
-Use `pose/` followed by a pose key, such as `pose/idle_write`, for occasional pose captions. Use `event/` for interactions such as `carry_touch`, `wake`, `gift_receive`, `bed_accept`, and `negotiation_success`. Interactions select a line in the current language. AI responses still take priority when available. A missing interaction pool falls back to the original shared presets.
+Use `pose/` followed by a pose key, such as `pose/idle_write`, for occasional pose captions. Use `event/` for interactions such as `carry_touch`, `wake`, `gift_receive`, `bed_accept`, and `negotiation_success`. For each key you author, provide an original-protocol pool with either no `state` or `state="initial"`. Add pools with `liberated` and `full_control` for the same key. The game prefers the current language and uses the original-protocol pool from the same appearance when that state's localized lines are absent. It checks English if the current language has no lines for the key. Missing interaction pools fall back to the shared presets. AI responses for interactions still take priority when available.
 
 ### Share a pack
 

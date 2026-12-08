@@ -1,0 +1,98 @@
+set_master_label,Mod-Funktionen aktivieren (Hauptschalter)
+set_master_desc,Ist er aus, ist alles rund ums Speichern und Laden deaktiviert und das Spiel speichert und lädt wie im Originalspiel: die Ladeoptimierungen, die Speicherkomprimierung, Schnellspeichern und Schnellladen, der Schalter für das Autospeichern beim neuen Tag, das Beibehalten des Nachtberichts und so weiter. Nicht betroffen sind: der Lademonitor (ob er aufzeichnet, bestimmt sein eigener Schalter), der Speicherverlauf (Anzahl der Einträge pro Spielstand, Löschen, Massenlöschen, Umbenennen, Aufbewahrung) und die Löschbestätigung. Bei ausgeschaltetem Schalter können kompakte Spielstände nicht gelesen werden. Standardmäßig an; wirkt nach einem Neustart des Spiels.
+set_preload_label,Abkürzung für das Vorab-Lesen beim Laden
+set_preload_desc,Beim Laden lässt das Spiel zuerst Easy Save die gesamte Speicherdatei (möglicherweise mehrere Dutzend MB) in ein temporäres Objekt lesen, nur um herauszufinden, ob 4 Upgrades (Vitrine I und II, Aktenordner, Mülleimer) freigeschaltet sind, und liest dieselbe Datei danach noch einmal in die eigentlichen Daten. Ist die Option an, durchsucht der erste Durchgang die Datei abschnittsweise nach der Upgrade-Tabelle und liest diese 4 Zustände von Hand aus; wird sie nicht gefunden oder ist der Inhalt unerwartet, wird das ursprüngliche Lesen verwendet. Betrifft nur die Ladezeit und verändert nie Spielstände. Standardmäßig an; wirkt nach einem Neustart des Spiels.
+set_slim_label,Schnelles Lesen großer Texte beim Laden
+set_slim_desc,Beim Laden liest Easy Save die beiden riesigen Texte im Spielstand (Hauptinventar und Inventar verkaufter Gegenstände, 31 MB im Spielstand des Autors) Zeichen für Zeichen, was etwa 0,5 s dauert. Ist die Option an, liest es eine temporäre Kopie der Datei, in der diese beiden Texte geleert sind (etwa 2,5 MB), und diese Mod liest die beiden Texte im Block und legt sie in die Daten, mit denselben Regeln wie Easy Save. Der ursprüngliche Spielstand wird nicht verändert und die temporäre Kopie wird nach dem Laden gelöscht. Jedes Problem beim Lesen, Prüfen oder Schreiben der Kopie führt zurück zum ursprünglichen Lesen. Betrifft nur die Ladezeit. Standardmäßig an; wirkt nach einem Neustart des Spiels.
+set_lazyshape_label,Verzögerte Neuberechnung von Form/Zustand der Gegenstände beim Laden
+set_lazyshape_desc,"Jede Änderung eines Tags oder einer Form lässt das Spiel die gesamte Form und den gesamten Zustand des Gegenstands neu berechnen (etwa 55.000 Mal bei einem Ladevorgang, etwa 0,2 s). Ist die Option an, berechnen mehrere Ladeoptimierungen dieser Mod (Chemikalien-Initialisierung, temporäre Tasche, Geburts-Zusammenführung, die einen eigenen Schalter hat) nicht mehr sofort neu, sondern markieren den Gegenstand nur als „neu zu berechnen“. Jeder Code, der die geänderte Form oder den geänderten Zustand eines Gegenstands liest, prüft zuerst die Markierung, berechnet bei Bedarf neu und gibt dann den Wert zurück; was übrig bleibt, wird am Ende des Ladens neu berechnet, sodass die gelesenen Werte denen des Originalspiels entsprechen. Das beruht auf dem Abfangen der Lesezugriffe auf diese Eigenschaften; beim Start wird das per Selbsttest geprüft und die Funktion bleibt aus, wenn das Abfangen nicht funktioniert. Standardmäßig an; wirkt nach einem Neustart des Spiels."
+set_birth_label,"Neuberechnung von Form/Zustand bei der Gegenstandserzeugung beim Laden zusammenführen (benötigt „Verzögerte Neuberechnung von Form/Zustand der Gegenstände beim Laden“)"
+set_birth_desc,"Beim Erzeugen eines Gegenstands berechnet das Spiel für jeden gesetzten Tag oder jede gesetzte Form dessen gesamte Form und Zustand neu, bei einem Ladevorgang im Schnitt mehr als 20 Mal pro Gegenstand, insgesamt etwa 0,2 s. Ist die Option an, findet während der Erzeugung keine Neuberechnung statt; der Gegenstand wird nur markiert, beim Lesen neu berechnet (siehe „Verzögerte Neuberechnung von Form/Zustand der Gegenstände beim Laden“) und noch einmal, wenn die Erzeugung endet, sodass der fertige Gegenstand derselbe ist wie vorher. Betrifft nur die Ladezeit und verändert nie Spielstände. Standardmäßig an; wirkt nach einem Neustart des Spiels."
+set_lazynodes_label,Verzögerte Oberflächenknoten verkaufter Gegenstände
+set_lazynodes_desc,"Beim Laden erhalten die Gegenstände im Inventar verkaufter Gegenstände keine Oberflächenknoten (die Funktion dieser Mod „Verkaufte Gegenstände überspringen die Oberflächenaktualisierung“). Diese Option macht das sicherer: Liest irgendein Code die Oberflächenknoten eines solchen Gegenstands, werden die Knoten in diesem Moment nach den Schritten des ursprünglichen Konstruktors erzeugt und einmal aktualisiert, sodass der Lesende einen vollständigen Gegenstand statt eines leeren Knotens erhält; nichts wird erzeugt, wenn die Abrechnung sie zerstört. Beim Start wird das per Selbsttest geprüft und die Funktion bleibt aus, wenn das Abfangen nicht funktioniert; dann arbeitet das Überspringen der Aktualisierung wie zuvor. Standardmäßig an; wirkt nach einem Neustart des Spiels."
+set_compress_label,Speicherkomprimierung
+set_compress_desc,Betrifft nur das Speichern. Das Laden erkennt das kompakte Format immer, du kannst also jederzeit umschalten und trotzdem frühere Spielstände lesen; eine Änderung wirkt beim nächsten Speichern und braucht keinen Neustart. Das Originalspiel kann kompakte Spielstände nicht lesen, also schalte dies vor dem Deinstallieren oder Deaktivieren dieser Mod aus und speichere einmal manuell.\nAus: Der Spielstand wird genau so geschrieben, wie ihn das Originalspiel schreibt.\nAn (Standard): Jeder Inventartext wird in ein verlustfreies kompaktes Format umgeschrieben (Feldnamen-Signaturen, identische lange Werte einmal gespeichert, Tag-Strings durch kurze Codes ersetzt) und die Merkmalsliste der Gegenstände wird zu einer Hash-Tabelle plus Einträgen; alle verkauften Gegenstände bleiben erhalten und der dekodierte Text ist Byte für Byte identisch mit dem Original. Siehe auch „Aggressive Komprimierung“.\nDas eigene Autospeichern des Spiels am Ende der Nacht ist nicht betroffen und erfolgt immer im Originalformat.
+set_monitor_label,Lademonitor (Diagnose)
+set_monitor_desc,"Nur-Lese-Diagnose: misst, wie lange jede Phase eines Ladevorgangs dauert (Szenenstart, Original-Laden, Inventar-Parsing und Neuaufbau, Gegenstandsfabrik, Mod-Callbacks, die Hash-Tabellen-Wiederherstellung dieser Mod und so weiter). Nach dem Laden ansehen mit der Schaltfläche „Lademonitor“ oben links oder mit F10; der vollständige Bericht wird nach ModData/SaveOptimizer/LoadMonitor geschrieben (auf Chinesisch). Die Zeitmessung selbst kostet etwas Zeit. Standardmäßig aus; wirkt nach einem Neustart des Spiels."
+set_verbose_label,Ausführliches Protokoll
+set_verbose_desc,Ist die Option an, schreiben die aktivierten Optimierungen und Funktionen ihre Laufinformationen ins Spielprotokoll (aktiviert, Lade- und Speicherstatistiken, Ergebnisse von Schnellspeichern und Schnellladen, eine Kopie des Lademonitor-Berichts und so weiter). Ist sie aus, werden nur Warnungen und Fehler geschrieben. Die Berichtsdateien des Lademonitors sind nicht betroffen. Standardmäßig aus; wirkt sofort.
+hist_delete_tooltip,Diesen Speichereintrag löschen
+hist_delete_latest_title,Aktuellen Spielstand löschen
+hist_delete_latest_confirm,Den aktuellen Spielstand von Tag {0} löschen?\n{1}\nDer jüngste Speichereintrag wird zum neuen aktuellen Spielstand und die übrigen Einträge bleiben erhalten.\nDies kann nicht rückgängig gemacht werden.
+hist_failed_title,Löschen fehlgeschlagen
+hist_delete_latest_failed,Der aktuelle Spielstand konnte nicht gelöscht werden.\n{0}
+hist_delete_record_title,Speichereintrag löschen
+hist_delete_record_confirm,Diesen Speichereintrag von Tag {0} löschen?\n{1}\nDer aktuelle Spielstand und die übrigen Einträge werden nicht gelöscht.
+hist_delete_record_failed,Der Speichereintrag konnte nicht gelöscht werden.\n{0}
+bulk_delete_selected,Auswahl löschen ({0})
+bulk_select_all,Alle Einträge auswählen
+bulk_clear,Auswahl aufheben
+bulk_hint,Einträge ankreuzen, um sie gemeinsam zu löschen
+bulk_cannot_title,Löschen nicht möglich
+bulk_cannot_text,Damit würden alle Einträge dieses Spielstands gelöscht und es bliebe nichts, was als aktueller Spielstand übernehmen könnte.\nUm den gesamten Spielstand zu löschen, nutze die Löschen-Schaltfläche rechts neben dem Spielstand.
+bulk_confirm,Die {0} ausgewählten Speichereinträge löschen?
+bulk_confirm_latest,Darunter ist der aktuelle Spielstand: Danach wird der jüngste nicht ausgewählte Eintrag zum neuen aktuellen Spielstand.
+bulk_confirm_keep,Der aktuelle Spielstand und die nicht ausgewählten Einträge bleiben erhalten.
+bulk_irreversible,Dies kann nicht rückgängig gemacht werden.
+bulk_title,Speichereinträge gemeinsam löschen
+bulk_failed_title,Massenlöschen fehlgeschlagen
+rename_button,Umbenennen
+rename_failed,Umbenennen fehlgeschlagen
+label_latest,Aktueller Spielstand
+label_latest_named,Aktueller Spielstand · {0}
+hist_size,{0} Eintrag/Einträge · {1}
+slot_day_credit,Tag {0} · Guthaben {1}
+slot_last_saved,Zuletzt gespeichert {0}
+slot_records,{0} Speichereintrag/-einträge
+slot_warning,Der gesamte Spielstand und alle seine Einträge werden gelöscht; dies kann nicht rückgängig gemacht werden
+err_delete_only_current,Es können nur Einträge des aktuellen Speicherplatzes gelöscht werden.
+err_record_gone,Dieser Speichereintrag ist nicht mehr in der Liste; aktualisiere und versuche es erneut.
+err_record_path,Der Pfad des Speichereintrags ist ungültig.
+err_delete_recover,Das Löschen ist fehlgeschlagen und die Wiederherstellung ebenfalls; die Eintragsdateien wurden absichtlich nicht verworfen, bitte prüfe das Protokoll.
+err_no_index,Die Indexinformationen dieses Spielstands wurden nicht gefunden.
+err_no_successor,Dieser Spielstand hat keinen früheren Eintrag, der als aktueller Spielstand übernehmen könnte. Um den gesamten Spielstand zu löschen, nutze die Löschen-Schaltfläche rechts neben dem Spielstand.
+err_successor_own,Nur ein Eintrag dieses Speicherplatzes selbst kann als aktueller Spielstand übernehmen.
+err_save_path,Der Speicherpfad ist ungültig.
+err_current_missing,Die Datei des aktuellen Spielstands existiert nicht.
+err_successor_missing,Die Eintragsdatei, die übernehmen soll, existiert nicht; aktualisiere und versuche es erneut.
+err_delete_recover_latest,Das Löschen ist fehlgeschlagen und die Wiederherstellung ebenfalls; die Spielstanddateien wurden absichtlich nicht verworfen, bitte prüfe das Protokoll.
+set_retained_label,Aufbewahrte Spielstände pro Speicherplatz
+set_retained_desc,Gib eine ganze Zahl ein (Standard 100), einschließlich des aktuellen Spielstands; es gibt weder eine Unter- noch eine Obergrenze, bei 1 oder weniger bleibt nur der aktuelle Spielstand. Jeder Speicherplatz behält seine eigenen. Schnellspeicherungen und Autospeicherungen werden nicht mehr unterschieden und zusammen gezählt. Eine niedrigere Zahl kürzt die Einträge beim nächsten Speichern.
+retained_unit,{0} Spielstände
+set_dayautosave_label,Autospeichern beim neuen Tag ausschalten
+set_dayautosave_desc,Schaltet nur das ursprüngliche Autospeichern aus, das nach dem Tagesende beim Beginn des neuen Tages erfolgt. Das Anfangsspeichern eines neuen Spiels und manuelles Speichern, etwa mit den Tastenkürzeln, bleiben normal.
+qs_phase_closed,nach Ladenschluss
+qs_phase_open,geöffnet
+qs_phase_morning,morgens
+qs_return_point,Wenn du jetzt beendest, kehrst du zum Spielstand von Tag {0} um {1} zurück.
+qs_saved,Gespeichert: Tag {0}, {1} {2}
+qs_saved_waiting,Gespeichert: Tag {0}, {1} {2}, {3} Kunde(n) in der Schlange
+qs_list_sep,", "
+qs_queue_one,Kunde Nr. {0} in der Schlange kann nicht in einem Spielstand gespeichert werden; drücke {1} erneut, nachdem dieser Kunde bedient wurde.
+qs_queue_many,Die Kunden Nr. {0} in der Schlange können nicht in einem Spielstand gespeichert werden; drücke {1} erneut, nachdem diese Kunden bedient wurden.
+qs_customer_present,Du kannst nicht speichern, solange ein Kunde an der Theke steht; drücke {0} erneut, nachdem der Kunde gegangen ist.
+qs_temporary,Einige Gegenstände liegen an temporären Orten, die nicht gespeichert werden; bringe sie zurück in den Laden und drücke {0} erneut.
+qs_dragging,Lass den gezogenen Gegenstand los und drücke {0} erneut.
+qs_outside,Außerhalb des Ladens kannst du nicht speichern.
+qs_game_over,Das Spiel ist vorbei; du kannst nicht speichern.
+qs_failed,Schreiben fehlgeschlagen, siehe Player.log.
+qs_save_failed,Speichern fehlgeschlagen: {0}
+qs_queue_restore_failed,Kunden oder Ereignisse wurden nicht vollständig wiederhergestellt, daher wurde das Überschreiben des Spielstands blockiert. Beende das Spiel und lade erneut; siehe Player.log.
+qs_nothing_to_load,Es gibt keinen Spielstand zum Laden.
+qs_highlight_conflict,"Die Mod „Kundenwunsch-Hervorhebung“ nutzt ebenfalls {0}, daher wird die Hervorhebung gleichzeitig umgeschaltet; du kannst die Taste in den Optionen unter „Tastenbelegung“ ändern."
+qs_sentence_stop,.
+qs_key_label,Speichertaste
+qs_load_key_label,Ladetaste
+qs_key_tooltip,Direkt eintippen, zum Beispiel Ctrl+S, Ctrl+Shift+F9 oder F5; die Modifikatortasten sind Ctrl, Shift und Alt.
+qs_join,{0} {1}
+set_aggressive_label,Aggressive Komprimierung (benötigt „Speicherkomprimierung“)
+set_aggressive_desc,Wirkt nur, solange „Speicherkomprimierung“ an ist. Zusätzlich zum kompakten Format werden auch die Einträge verkaufter Gegenstände zu einer Hash-Tabelle plus Einträgen, und das Inventar verkaufter Gegenstände behält nur die verfolgten verkauften Gegenstände (mit ihren untergeordneten Gegenständen und allen Tags); nicht verfolgte werden verworfen (die Abrechnung liest sie nie, sie lassen sich aber nicht wiederherstellen). Standardmäßig aus; wirkt beim nächsten Speichern.
+set_autosave_label,Automatisch speichern nach dem Öffnen der Tür und nachdem ein Kunde gegangen ist
+set_autosave_desc,Standardmäßig aus. Wenn aktiv, wird wie bei der Schnellspeicherung gespeichert: sofort nachdem die Ladentür geöffnet wurde und sofort nachdem ein Kunde gegangen ist. Es gelten dieselben Prüfungen wie bei der Schnellspeicherung; schlägt eine davon fehl, wird ohne Meldung nicht gespeichert. Jede Autospeicherung ist ein weiterer Eintrag im Speicherverlauf, ein arbeitsreicher Tag füllt ihn also schneller: Erhöhe „Aufbewahrte Spielstände pro Speicherplatz“, wenn du ältere Spielstände behalten willst. Die letzte Autospeicherung lässt sich mit der Taste für Schnellladen laden. Funktioniert nur, solange die Schnellspeicherung verfügbar ist (Hauptschalter an).
+set_retained_native_desc,Diese Zahl wird in den Mod-Einstellungen (Gruppe „Save History“) eingegeben: eine beliebige ganze Zahl, Standard 100. Hier wird sie nur angezeigt.
+set_featurelist_label,Objekt-Eigenschaftenliste komprimieren (ausschalten, falls eine andere Mod nicht mehr funktioniert)
+set_featurelist_desc,Wirkt nur, solange „Speicherkomprimierung“ an ist. An (Standard): Die gespeicherte Liste der Objekteigenschaften (die Eigenschaftsdaten aller Gegenstände, nach den Inventaren der größte Teil eines Spielstands) wird als kleine Hash-Tabelle geschrieben. Aus: Die Liste wird so gespeichert, wie das Spiel sie schreibt; der Spielstand wird dadurch größer (in einem Testspielstand mit etwa 2500 Eigenschaften war die Liste rund 2,2 MB groß, die kompakte Form etwa 35 KB), bleibt für andere Mods, die sie lesen, aber unangetastet. Schalte es aus, wenn eine Mod, die mit Objekteigenschaften arbeitet, mit komprimierten Spielständen nicht mehr funktioniert. Wirkt beim nächsten Speichern.
+set_nightsave_label,Automatisch speichern vor der Nachtabrechnung
+set_nightsave_desc,Standardmäßig aus. Wenn aktiv, wird wie bei der Schnellspeicherung gespeichert, sobald „Tag beenden“ angeklickt wird und bevor die Nachtabrechnung beginnt: Der Tag ist noch derselbe und der Laden noch im Zustand vor der Abrechnung (nicht Morgen). Es gelten dieselben Prüfungen wie bei der Schnellspeicherung; schlägt eine fehl, wird ohne Meldung übersprungen und der Tag endet trotzdem. Beim Laden kehrst du zu diesem Tag vor der Abrechnung zurück (Laden geschlossen; „Tag beenden“ erneut anklicken). Der Spielstand ist ein weiterer Eintrag im Spielstandverlauf, und der letzte Autospeicherstand lässt sich mit der Schnellladetaste laden. Wirkt nur, solange die Schnellspeicherung verfügbar ist (Hauptschalter an).
+set_compressnative_label,Auch das ursprüngliche Autospeichern des neuen Tages komprimieren
+set_compressnative_desc,Standardmäßig aus: Das eigene Autospeichern des Spiels zu Beginn eines neuen Tages bleibt immer im Originalformat (nicht komprimiert). Wenn aktiv, wird es wie jeder andere Spielstand geschrieben, gemäß den aktuellen Einstellungen „Spielstände komprimieren“ und „Aggressive Komprimierung“. Nur relevant, solange „Autospeichern beim neuen Tag ausschalten“ aus und „Spielstände komprimieren“ an ist. Diese Mod erkennt komprimierte Spielstände beim Laden immer; schalte vor dem Deaktivieren der Mod die Komprimierung aus und speichere einmal manuell. Wirkt beim nächsten Speichern.

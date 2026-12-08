@@ -8,6 +8,11 @@ debug_care_mood_locked,全控助理的心情固定为 60。
 debug_care_cancel,取消
 debug_care_apply,应用
 debug_care_applied,已将{0}调整为 {1}。请按游戏的正常流程存档。
+debug_faction_title,"派系数值"
+debug_faction_research,"智慧研究所贡献"
+debug_faction_affinity,"互助会好感"
+debug_faction_range,"{0}（{1} 到 {2}）"
+debug_faction_invalid,"{0}请输入 {1} 到 {2} 之间的整数。"
 debug_exercises,"储存与搬运练习"
 debug_exercises_back,"返回小助理调试"
 debug_furniture_lounge,"测试纽扣躺椅"
@@ -352,9 +357,57 @@ encounter_researcher_chip_no_space,"请给外部柜台腾出一格。研究员�
 lab_institute_name,"智慧研究所"
 lab_research_rank,"研究等级 {0}/{1}"
 lab_research_points,"{0}/{1} 点"
-lab_research_complete,"已满级"
-lab_research_rewards,"智慧研究所 · 研究奖励"
-lab_research_rewards_empty,"暂无研究奖励。"
+lab_research_perk_sales,"小助理销售（研究 {0} 级）"
+lab_research_perk_sales_locked,"升到研究 2 级后，研究所成员会在次日到店介绍买家，并带来定制订单标志。"
+lab_research_perk_sales_claim,"研究所成员将上门介绍买家，并带来定制订单标志。"
+lab_research_perk_sales_claimed,"已收到定制订单标志。"
+mutual_aid_perk_commissions_locked,"达到所需好感后，互助会次日会送来 U 盘。用它给智能终端安装「大家伙委托」。"
+mutual_aid_perk_commissions_pending,"委托 U 盘已安排投递。收到后，用它给智能终端安装「大家伙委托」。"
+mutual_aid_perk_commissions_delivered,"委托 U 盘已送到。把 U 盘拖到智能终端上即可安装。"
+mutual_aid_perk_commissions_installed,"「大家伙委托」已安装到智能终端。"
+mutual_aid_perk_commissions_hint,"打开智能终端查看委托，再从符合条件的小助理中选人派遣。"
+lab_sales_sign,"智慧研究所定制订单标志"
+lab_sales_sign_hint,"将标志摆进展示框，上层区顾客就有机会到店订购小助理。"
+lab_showcase_buyer,"{0}：{1}（买家，{2}%）"
+lab_showcase_seller,"{0}：{1}（卖家，{2}%）"
+lab_sales_no_room,"店里没有 2×2 的空位。研究所成员下次营业时会再带标志过来。"
+lab_sales_visit_intro,"有一批客户向我们打听，哪里能买到智慧人形。"
+lab_sales_visit_referral,"研究所只做研究，不便经手这类买卖。我把您的店介绍给了他们。"
+lab_sales_visit_sign,"您要是有想出手的人形，就把这个标志摆进展示框。有意向的客户看到它，就会上门来问。"
+lab_order_plain1,"我想买一位小助理，没什么特殊要求，店里有现成的吗？"
+lab_order_plain2,"听说你这儿有小助理出手，我想买一位回去搭把手。"
+lab_order_family1,"家里孩子平时太孤单了，我想买一位性子活络些的回去陪陪他。"
+lab_order_family2,"家里老人闷得慌，想挑一位懂人情、能陪着说说话的小助理。"
+lab_order_work1,"实验室缺个打下手的人，我要那种交代一步就做一步、绝不多事的。"
+lab_order_work2,"车间产线上差个人盯工序，口令怎么下就怎么动，越省心越好。"
+lab_order_rush1,"别问买回去干什么，赶时间，随便给我挑一位马上能带走的。"
+lab_order_rush2,"少打听用途，我今天急着用人，你只管开价交货就行。"
+lab_order_custom1,"我是按之前的定制单过来的，麻烦照单子上的要求把人给我吧。"
+lab_order_reaction1,"咦，抱我坐柜台上干嘛呀？是要我帮忙擦这儿吗？"
+lab_order_reaction2,"老板，对面那个人一直在打量我，我能不能先下来呀……"
+lab_order_reaction3,"你干嘛不说话呀……我今天很听话的，别把我卖给别人好不好？"
+lab_order_note_family_text,"昨天带她回家，家里人凑过去搭话，她却一直站着等指令。吃晚饭时还特意给她留了把椅子，结果一直空着。\n上层区顾客"
+lab_order_note_work_text,"安排她盯精细工序时总爱自己拿主意发问，实在耽误进度，和我们预想的差太远了。\n上层区顾客"
+lab_order_note_name,"买家的来信"
+lab_order_title,"小助理收购订单"
+lab_order_drag,"把小助理抱到内柜台查看报价。抱走即可撤下。"
+lab_order_free,"解控型"
+lab_order_control,"全控型"
+lab_order_skill,"{0} ≥ {1} 级"
+lab_order_price,"基础 {0}　技能 +{1}　改造 +{2}　×{3}%"
+lab_order_offer,"收购价"
+lab_order_sell,"出售选中的小助理"
+lab_order_wait,"行，我在柜台这儿等。"
+lab_order_see,"看看订单"
+lab_order_injured_patient,"{0}　创伤护理 · 已住 {1} 晚，疗程 {2} 晚 · 本站照护，不接受承包"
+lab_sales_buyer,"上层区顾客"
+lab_sales_order_free,"店主，我想买一名已经解控的小助理，出价 {0}。"
+lab_sales_order_controlled,"我想买一名全控的小助理，规规矩矩听令就行，我出 {0}。"
+lab_sales_confirm,"确认以 {1} 信用点出售「{0}」？交付后她会离开当铺。"
+lab_sales_deliver,"确认交付并收款"
+lab_sales_back,"重新选择"
+lab_sales_decline,"这单不接"
+lab_sales_end,"订单结束"
 equipment_not_owned,"先买下这件物品，再装到助理身上。"
 encounter_researcher_offer,"快看看，这几批都是我费劲从报废单上抠出来的，价钱压到头了。您搭把手照顾两单吧，我这个月水电费还差一截呢。"
 encounter_researcher_no_stock,"啧，今天门卫查得太严，一样东西没顺出来，白跑一趟。"
@@ -402,11 +455,32 @@ encounter_notice_ok,知道了
 encounter_box_name,神秘盒
 encounter_box_description,盒盖轻轻动了一下。打开盒子，认识你的小助理。
 encounter_handbook_name,智能终端
-encounter_handbook_description,智慧研究所随装置盒交付的智能终端。内置图文手册，可按章查阅。
+encounter_handbook_description,智慧研究所随装置盒交付的智能终端。打开主页可查阅用户手册；将应用U盘拖到终端上即可安装。
 encounter_box_talk_first,这是智慧研究所成员带来的盒子。先和对方谈谈吧。
 encounter_watch_name,智慧怀表
 encounter_watch_description,单击选中，再点击蓝色高亮的物品、容器或柜台设置工作规则。双击打开储存区、流程、小助理、技能和设置总面板。右键取消。可放入工具箱快捷使用。
 guide_title,"随盒手册"
+terminal_manual,用户手册
+terminal_home,主页
+terminal_commissions,大家伙委托
+commission_usb_name,大家伙委托安装U盘
+commission_usb_description,互助会送来的应用U盘。拖到自己的智能终端上安装「大家伙委托」。安装后消耗。
+commission_supplies,分送物资
+commission_supplies_brief,互助会收到了一批日用品，需要一双帮手，按清单把包裹送到各家门口。
+commission_appraise,旧货验收
+commission_appraise_brief,商店收进一批旧工具，请派一位懂鉴定的小助理，帮店主挑出需要返修的几件。
+commission_workshop,设备检修
+commission_workshop_brief,培训中心的几台机器要轮流停机保养，需要一位熟悉操作的小助理协助检修。
+commission_terms,"{0}　·　工期 {1} 天\n报酬　{2} 信用点　／　互助会好感 +{3}"
+commission_no_skill,无需职业技能
+commission_skill,"{0} {1} 级及以上"
+commission_open,可接取
+commission_away,执行中
+commission_due,"{0} 已出发，预计第 {1} 天早上归店。"
+commission_choose,选择要派出的小助理
+commission_no_workers,店内目前没有符合条件且能出发的常驻小助理。
+commission_send,"派出　{0}"
+commission_return,"{0} 完成委托归店了。收入 {1} 信用点，互助会好感 +{2}。"
 guide_contents,"目录"
 guide_page_number,"{0} / {1}"
 guide_page_first,"初次见面"
@@ -660,6 +734,7 @@ profile_pose_frightened,受惊
 profile_pose_point,指向
 profile_pose_head_touch,护头
 profile_pose_look_front,正视
+profile_pose_sales_sit,售卖蜷坐
 profile_pose_prone,趴卧
 profile_pose_lift,被拎起
 profile_animation_entry,{0} · {1} 帧
@@ -907,6 +982,7 @@ signal_disable,"关闭控制中枢"
 signal_restart_core,"重启控制中枢"
 signal_target_name,"目标：{0}"
 signal_confirm_title,"确认操作"
+signal_route_warning,"更新控制协议会进入全控路线，关闭控制中枢会进入解控路线。请慎重选择。"
 signal_confirm_disable,"确定要解除控制吗？此操作没有回头路可走"
 signal_confirm_update,"确定要升级控制吗？此操作的回头路还没做"
 signal_confirm_restart_core,"确定要重新启动控制中枢吗？"
@@ -975,9 +1051,9 @@ item_unfinished,"[未完成]"
 augmentation_fault_full,"目标区放不下货物 · {0}"
 augmentation_fault_route,"无法抵达作业位置 · {0}"
 used_surgery_kit_name,"使用过的手术工具"
-used_surgery_kit_description,"把液体容器拖到工具上消毒。需要至少 100 毫升液体，酒精浓度须达到 75%。"
+used_surgery_kit_description,"把液体容器拖到工具上消毒。需要至少 100 毫升液体，酒精浓度须达到 70%。"
 used_surgery_kit_insufficient_volume,"液体不足 100 毫升，无法消毒。"
-used_surgery_kit_diluted_alcohol,"酒精浓度低于 75%，无法消毒。"
+used_surgery_kit_diluted_alcohol,"酒精浓度低于 70%，无法消毒。"
 used_surgery_kit_replace_failed,"请把工具移到有空位的储存区，再试一次。"
 guide_page_signal,"信号发生器"
 guide_signal_use,"<b>【智慧研究所增补】右键信号发生器并选择「使用」，启动便携控制信号发射。</b>"
@@ -1015,7 +1091,7 @@ guide_equipment_slots,"想给小助理配顺手的小工具，拖进「装备」
 guide_equipment_core,"<b>【控制中枢管理】将指针悬停于中枢槽位，可查看所载控制程序及运行状态。\n正式版中枢停机后须经由信号发生器重启。请注意：装入高级控制中枢将永久切断原有神经电信号，不可逆转。</b>"
 guide_equipment_core_original,"（U盘附注：中枢随时可以换，可装上高级中枢以后，原本的她就再也回不来了。）"
 guide_equipment_core_revised,"<b>高级控制中枢可永久清除自主决策，确保指令零偏差执行。</b>"
-guide_equipment_surgery,"<b>【外科拆装规程】拆除已植入之控制中枢或改造件时，须将外科手术工具套装拖曳至对应槽位。\n若术后残留已使用工具，须以盛有至少 100 毫升、酒精浓度不低于 75% 液体之容器拖曳消毒后方可复用。</b>"
+guide_equipment_surgery,"<b>【外科拆装规程】拆除已植入之控制中枢或改造件时，须将外科手术工具套装拖曳至对应槽位。\n若术后残留已使用工具，须以盛有至少 100 毫升、酒精浓度不低于 70% 液体之容器拖曳消毒后方可复用。</b>"
 guide_equipment_augments,"<b>【改造部件系列】腿部移动装置可提升作业移速，双侧装配时取均值；其余改造件分别提供增载、延展作业半径、快速攀爬等工效增益。\n系统优先派遣已装配适用工具之单位，亦支持借用店内闲置工具。</b>"
 guide_equipment_specialization,"<b>【特化芯片】向通用槽位装入特化芯片，可为全控单位赋予固定 8 级对应作业技能。\n芯片生效期间，该单位仅接取匹配工种的指令，装配前请核对说明中的可用作业范围。</b>"
 guide_equipment_specialization_original,"（U盘附注：别让一枚芯片替她决定往后所有日子只做什么。）"
@@ -1191,7 +1267,9 @@ workflow_graph_add_branch,添加判断
 workflow_graph_add_end,添加结束
 workflow_graph_remove_node,删除选中节点
 workflow_graph_reset_view,重置视图
-workflow_graph_controls,从节点库拖入新节点，拖动已有节点可移动。拖到左侧出口可插入该分支，右键出口可断开。Ctrl＋滚轮缩放。
+workflow_graph_controls,从出口拖线，松到空白处可选新节点。从输入端拖出已有连线，松到空白处断开，松到另一输入端可改接。右键出口可断开，Ctrl＋滚轮缩放。
+workflow_graph_choose_link,选择要拔出的连线
+workflow_graph_link_choice,"{0}. {1} · {2}"
 workflow_graph_back,返回流程图
 workflow_node_start,开始
 workflow_node_end,结束
@@ -1305,10 +1383,10 @@ clinic_registration_no_credit,"信用点不足。"
 clinic_registration_no_debt,"当前没有欠费。"
 clinic_registration_ineligible,"这名小助理目前无法办理该操作。"
 clinic_return_worker,"救助站工作人员"
-clinic_return_greeting,"接收救助站送回的小助理"
-clinic_return_cured,"早啊，小助理平安送回来了。解控成了，往后她们能自己作主啦。"
-clinic_return_unpaid,"补缴期过了，治疗先停。人送回来了，中枢关着，解控还没成。"
-clinic_return_mixed,"小助理都回来了。有的已解控，欠费停治的还没解开，中枢先关着。"
+clinic_return_greeting,"借过一下，我先把担架扶稳。总算平平安安送回你这儿了。"
+clinic_return_cured,"搭把手。控制解开啦！这趟推车回来，我心里都轻快了。"
+clinic_return_unpaid,"唉，治疗费没续上，只能先停了。我们把中枢关了，看她这么趴着，我也心疼。"
+clinic_return_mixed,"店主，帮我腾块地方。这回有人解控了，也有人因为治疗费没续上，只能先关了中枢。"
 mutual_aid_venue_bookshop,"“废寝忘食”书店"
 mutual_aid_bookseller_visitor,"「废寝忘食」书店店主"
 mutual_aid_venue_cafeteria_gather,"到了饭点，大家也会在这儿碰面。"
@@ -1321,6 +1399,14 @@ mutual_aid_player_balance,"玩家余额 {0:N0} 信用点"
 mutual_aid_venue_unavailable,"暂未开放..."
 mutual_aid_base_description,"食堂里飘来一阵饭香。"
 mutual_aid_ground_bag,"地面与随身物品"
+mutual_aid_collection_box,"物资收集箱"
+mutual_aid_collection_hint,"拖入捐赠 · 1000 价值换 10 好感"
+mutual_aid_collection_received,"已捐赠价值 {0} 的物资，互助会好感 +{1}。"
+mutual_aid_collection_accrued,"已捐赠价值 {0} 的物资，再捐 {1} 价值即可增加 1 点好感。"
+mutual_aid_collection_ineligible,"请捐赠自己拥有且可移动的物品。"
+mutual_aid_collection_empty_first,"请取出容器里的物品后再捐赠。"
+mutual_aid_collection_no_value,"收集箱只接收有价值的物品。"
+mutual_aid_collection_full,"互助会好感已达上限，物品已保留。"
 mutual_aid_base_residents,"你在这里见到了 {0}。"
 mutual_aid_liberated_thanks,"我想继续留在这儿——不是因为那块表，是我想跟你一起把店看下去。"
 mutual_aid_return,"返回当铺"
