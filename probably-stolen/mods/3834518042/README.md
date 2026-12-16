@@ -1,6 +1,6 @@
 # Better Merchants
 
-Ever wonder why the retired traders never actually retire? In Better Merchants, retired traders, suppliers, and some new faces sell their goods after hours at 10 new shops alongside Dr. Jackson.
+Better Merchants adds 11 night shops to Probably Stolen, run by the game's retired traders, phone suppliers, and some special dealers, each with their own stock, events, and more.
 
 # Check out my newest mod: [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)!
 
@@ -11,31 +11,28 @@ Ever wonder why the retired traders never actually retire? In Better Merchants, 
 - A setting for each trader stops their store visits
 
 ### Merchants:
-- Greenhouse, Arms & Ammo, Water Shop and Gutter Market
-- Red Imp Brewery, Underground Chemist, Ashvin Clinic and GP Mining
+- Greenhouse, Arms & Ammo, Baseline Water and Gutter Market
+- Red Imp Brewery, Mix & Matter, Ashvin Clinic and GP Mining
 - Unmarked Stall and Hypertech Den
+- New: the junker's Salvage Sale, with scrap, Ruined Machines, 3D printing chips and more!
 
 ### How the shops work:
 - Fire sales, shop specials, troubles, price hikes, thefts and closing days keep you shopping around
 - Stock shows everything before duplicates and favours what you use most
-- Auto-stock: other mods' items sell at the shop that fits their type, with a toggle for each type and each mod
+- Night Market: order shop goods from a tablet, for pickup or delivery
+- Auto-stock: other mods' items sell at the shop that fits their type, with a toggle for each type and for each mod whose items can sell
 - A setting lets Dr. Jackson keep selling his full stock
+- Settings let a trip to the night shops, or to Dr. Jackson, cost none of your trips for the night
 - Prices follow your difficulty's markups
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 2.0.7:
+### What's new in 2.3.1:
+- Mix & Matter trades count toward Lower Levels reputation
+- New Salvage Sale shop: salvage, 3D printing and Ruined Machines
+- Night Market: order shop goods from a tablet, for pickup or delivery
+- Updated for version 1.0.1.5
 - The Greenhouse sells the hatchet
-- Per-trader store visit settings
-- Difficulty markup on every good; Unmarked Stall now +50%
-- New night shops: the Hypertech Den and Gutter Market
-- A facelift for most shops
-
-### Future plans:
-- Thieves who sell what they stole after a robbery
-- New shops
-- More shop art
-- Better stock
 
 ## Mod compatibility
 Should work with these mods:
@@ -46,9 +43,11 @@ Should work with these mods:
 - [Combat Contracts](https://steamcommunity.com/sharedfiles/filedetails/?id=3834364038)
 - [Neon Undertow: Vanilla Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3833095213)
 - [Vanilla Food Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3830798369)
-- [Wilde Network Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3834776998): supplier cells still need the Shareholder, one per row
-- [Black Market Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=3832503109): the guns and chems it gives Dr. Jackson sell at Arms & Ammo and Underground Chemist instead
-- [Seal Fattening Program](https://steamcommunity.com/sharedfiles/filedetails/?id=3833566464): its seal pups sell at the Gutter Market once the aquafarmer's line is open there and you own Aquaculture II
+- [Wilde Network Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3834776998)
+- [Black Market Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=3832503109)
+- [Seal Fattening Program](https://steamcommunity.com/sharedfiles/filedetails/?id=3833566464)
+- [Vanilla Chemistry Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3832077837)
+- [Tech-pipette](https://steamcommunity.com/sharedfiles/filedetails/?id=3829244262)
 
 ### For mod devs:
 Other mods can sell through the shops with a loot table named better_merchants.stock.<slot>.<modId>

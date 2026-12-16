@@ -2,8 +2,6 @@
 
 Move water around your inventory grids automatically, and build a purification setup that supplies any grade.
 
-# Check out my newest mod: [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)!
-
 ### Upgrade your water line:
 - The Faucet keeps a container full from your water line
 - Raise your line to High Quality with three line filters you fit to your store's faucet, sold by the water merchant and the Hypertech Smuggler; the Hypertech Line Filter also lets you pick a lower grade
@@ -20,12 +18,12 @@ Move water around your inventory grids automatically, and build a purification s
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 1.3.0:
+### What's new in 1.4.2:
+- Line selector on every faucet
+- Updated for version 1.0.1.5
 - Splitter Pipe shares water among up to 3 outlets
 - Algae Biofilter feeds any container or pipe, with its own mineral level
 - Upgraded line water carries chemicals and heavy metals
-- Setting to turn off scanners in tanks
-- Works on Shop Expansion shelves
 
 ### Future plans:
 - Glass chemistry pipes

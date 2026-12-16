@@ -99,4 +99,4 @@ A stable, adverse-free full single-effect dose has a base price of 70, 130 or 19
 
 Unfinished ordinary potion orders expire when you actually end the night. If Contact a potion customer is checked, a new order is generated for the next day. Opening the night screen does not refresh orders. Special potion story tasks retain their progress.
 
-When a potion customer arrives, read the request and place one finished syringe on the counter. If you have no suitable potion, choose the refusal dialogue to end the visit and keep your stock.
+When a potion customer arrives, read the request and place one finished syringe on the counter. For fish exclusions, customers check the species listed under Ingredients. A potion with no recorded species is rejected. If you have no suitable potion, choose the refusal dialogue to end the visit and keep your stock.

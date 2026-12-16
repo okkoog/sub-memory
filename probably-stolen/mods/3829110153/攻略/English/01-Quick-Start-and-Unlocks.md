@@ -59,7 +59,7 @@ Fishing Cuisine Expansion provides the cooking gameplay. Its recipes define whic
 | [Deep Space Assembly](https://steamcommunity.com/sharedfiles/filedetails/?id=3829413447) | Maritime salvage adds assembly parts |
 | [Fishing Cuisine Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3830031787) | Cooking station, cookware, 26 recipes, and night reservation diners; see the separate cuisine guide for methods |
 
-Fishing Cuisine Expansion is a declared prerequisite. The other entries add integrations when installed.
+Go Fishing can run on its own. To unlock the cooking business through Willy, enable a matching build of Fishing Cuisine Expansion alongside it.
 
 ## FAQ
 
@@ -105,7 +105,7 @@ Choose the single fish king hand-in option. It checks the desk first, then your 
 | Reagent equipment purchase | 2000 | First-time: reagent manual, Blender, reagent synthesizer ×1, empty syringes ×4; opens later purchases |
 | Cuisine operation | 1000; needs the cuisine expansion installed | The cuisine expansion provides operation and equipment; see the cuisine guide |
 
-The farming system no longer grants the fishing terminal or printer. Old saves that already unlocked or have pending-gift records do not re-grant the whole pack for the new worm box; the actual pending record governs. The current manifest lists Fishing Cuisine Expansion as a prerequisite.
+The farming system no longer grants the fishing terminal or printer. Old saves that already unlocked or have pending-gift records do not re-grant the whole pack for the new worm box; the actual pending record governs.
 
 #### 8.2 Terminal Fish File Research
 

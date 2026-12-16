@@ -1,12 +1,13 @@
 # better_merchants - English strings
 shop_name_farm,Greenhouse
-shop_name_chem,Underground Chemist
+shop_name_chem,Mix & Matter
 shop_name_guns,Arms & Ammo
 shop_name_redimp,Red Imp Brewery
 shop_name_pharma,Ashvin Clinic
 shop_name_mining,GP Mining
-shop_name_water,Water Shop
+shop_name_water,Baseline Water
 shop_name_market,Gutter Market
+shop_name_junker,Salvage Sale
 shop_name_stash,Unmarked Stall
 shop_name_hypertech,Hypertech Den
 config_first_batch_discount,First batch discount
@@ -67,6 +68,19 @@ config_shop_closure,Weekly shop closing
 config_shop_closure_tip,"Each shop is closed one day a week, a different day for each shop, as Dr. Jackson is on Mondays. Off: no new closings; one already running ends with its day."
 config_night_shops_via_intro,Night shops open with the first upgrade
 config_night_shops_via_intro_tip,"On: buying a supplier's first upgrade opens its night shop, and the Night Shop upgrade is not offered. Off: the Night Shop is its own Wild upgrade before Shareholder, and a shop opened by the first upgrade closes until you buy it."
+config_orders_den,Special orders at the Hypertech Den
+config_orders_den_tip,On: the Hypertech Den takes special orders while it is open. Off: it takes none.
+config_orders_stall,Special orders at the Unmarked Stall
+config_orders_stall_tip,On: the Unmarked Stall takes special orders while it is open. Off: it takes none.
+night_market_unlock_shop,Buy this shop's Night Shop upgrade.
+night_market_unlock_den,Buy the Hypertech Smuggler's Wild upgrade.
+night_market_unlock_stall,Buy the Unmarked Stall's Wild upgrade.
+config_free_trip_shops,Night shops cost no trip
+config_free_trip_shops_tip,"On: a trip that visits only Better Merchants night shops (the Unmarked Stall and Hypertech Den included) leaves your trips for the night as they were. A trip that also stops anywhere else costs one as usual. Off: every trip costs one, as in the game. After Hours Options keeps its own trip count and revisit rules."
+config_free_trip_jackson,Dr. Jackson costs no trip
+config_free_trip_jackson_tip,"On: a trip that visits only Dr. Jackson leaves your trips for the night as they were. A trip that also stops anywhere else costs one as usual. Off: every trip costs one, as in the game. After Hours Options keeps its own trip count and revisit rules."
+config_chem_black_market,Mix & Matter deals as black market
+config_chem_black_market_tip,"Off: Mix & Matter belongs to the lower levels, and its trades count toward lower-levels reputation, not black-market (and leave the Thieves Guild mirror). On: it is a black-market shop, as before. Shows from the next arrival."
 config_difficulty_markup,Difficulty markup
 config_difficulty_markup_tip,"Night shops charge the markup your difficulty sets where the game sells the same goods: a retired trader's goods carry his markup, goods that moved off Dr. Jackson's counter carry his. Supplier goods carry none, as on the phone. Off: base prices."
 config_jackson_goods_move,Shops take over Dr. Jackson's goods
@@ -152,6 +166,13 @@ event_cave_in_title,Cave-In
 event_cave_in_desc,The shaft is shut; little ore came up.
 event_cave_in_effect,{0}% less ore
 event_cave_in_effect2,Ore {0}% more expensive
+event_big_haul_title,Big Haul
+event_big_haul_desc,A scrapper crew dumped a whole load on the floor.
+event_big_haul_effect,"{0}% more filament, screws and cullet"
+event_picked_over_title,Picked Over
+event_picked_over_desc,The other scrappers got here first.
+event_picked_over_effect,"{0}% fewer filament, screws and cullet"
+event_picked_over_effect2,"Filament, screws and cullet {0}% more expensive"
 event_heats_on_title,Heat's On
 event_heats_on_desc,The fence left the hot pieces at home.
 event_heats_on_effect,No keycard or module tonight
@@ -167,7 +188,7 @@ config_section_auto_stock_mods,Auto-stock: mods
 config_auto_stock,Sell other mods' items
 config_auto_stock_tip,"Shops also sell one of each fitting item other mods add (guns at Arms & Ammo, seeds at the Greenhouse, fish and animals at the Gutter Market and so on), in room their own stock leaves, a different pick each visit. A mod with its own stock tables keeps its items there. Off: own stock only."
 config_jackson_redirect,Move other mods' Dr. Jackson goods to the shops
-config_jackson_redirect_tip,"What other mods add to Dr. Jackson's counter sells at the shop that fits it instead (guns at Arms & Ammo, chemistry machines at Underground Chemist and so on), once that shop is open; on a day it is shut they stay off his counter and wait for its next night. Goods no shop fits, and those of a mod with its own stock tables, stay with him. Off: nothing of other mods' leaves his counter or store visit."
+config_jackson_redirect_tip,"What other mods add to Dr. Jackson's counter sells at the shop that fits it instead (guns at Arms & Ammo, chemistry machines at Mix & Matter and so on), once that shop is open; on a day it is shut they stay off his counter and wait for its next night. Goods no shop fits, and those of a mod with its own stock tables, stay with him. Black Market Arsenal's goods sell at their shop once it is open and, until then, on his counter; its own adds to his counter are kept off him. Off: nothing of other mods' leaves his counter or store visit."
 config_auto_stock_budget,Other mods' items: counter space (%)
 config_auto_stock_budget_tip,"The most of a shop's counter that other mods' items may take, after the shop's own goods. A theft cuts it like the rest of the stock."
 config_auto_stock_price_cap,Other mods' items: price limit (%)
@@ -208,3 +229,121 @@ item_type_module,modules
 config_section_visits,Trader visits
 config_visit_tip,"On: this trader keeps their weekly store visits as in the game. Off: they stop visiting your store and sell only at their night shop. The thank-you visit after the upgrade always comes."
 config_visit_smuggler_tip,"On: the Hypertech Smuggler visits your store as in the game, with his paid service. Off: his visits stop, his service cannot be used, and he sells only at the Hypertech Den."
+special_order_title,Special order
+special_order_line,{0}x {1}
+special_order_ready,ready
+special_order_ready_day,in {0} days
+special_order_ready_tomorrow,tomorrow
+special_order_ready_two,in two days
+special_order_pickup_line,Items to pick up: {0}
+special_order_delivery_day,delivery in {0} days
+special_order_delivery_tomorrow,delivery tomorrow
+special_order_delivery_two,delivery in two days
+special_order_on_its_way,on its way
+special_order_delivered_title,Delivered goods
+special_order_courier_name,Night Shop Courier
+special_order_courier_line,Delivery from the night shops! Your order goes on the counter.
+special_order_courier_done,That's all of it. Have a good one.
+special_order_pickup_button,Order pickup ({0})
+night_market_tablet_name,Night Market
+night_market_tablet_desc,A dealer's tablet that orders from the night shops. Double-click to open.
+night_market_tablet_jackson_line,"Got this off the Hypertech dealer years back. You'll use it more than me, so half price."
+night_market_home,Home
+night_market_search,Search
+night_market_orders,Orders
+night_market_today,Day {0} ({1})
+night_market_weekday_0,Sun
+night_market_weekday_1,Mon
+night_market_weekday_2,Tue
+night_market_weekday_3,Wed
+night_market_weekday_4,Thu
+night_market_weekday_5,Fri
+night_market_weekday_6,Sat
+night_market_closed_today,Closed today
+night_market_storefronts,Storefronts
+night_market_order_again,Order again
+night_market_nothing_yet,Nothing yet.
+night_market_your_orders,Your orders
+night_market_none_open,None open.
+night_market_item_one,{0} item
+night_market_item_many,{0} items
+night_market_pickup,Pickup
+night_market_delivery,Delivery
+night_market_ready,Ready
+night_market_ready_tomorrow,Ready tomorrow
+night_market_ready_two,Ready in two days
+night_market_ready_in,Ready in {0} days
+night_market_arrives_today,Arrives today
+night_market_arrives_tomorrow,Arrives tomorrow
+night_market_arrives_two,Arrives in two days
+night_market_arrives_in,Arrives in {0} days
+night_market_history,Order history
+night_market_col_day,Day
+night_market_col_item,Item
+night_market_col_shop,Shop
+night_market_col_method,Method
+night_market_col_paid,Paid
+night_market_col_status,Status
+night_market_day_n,Day {0}
+night_market_waiting,Waiting for pickup
+night_market_ready_day,Ready Day {0}
+night_market_arrives_day,Arrives Day {0}
+night_market_cancelled,Cancelled
+night_market_refunded,Refunded
+night_market_collected_day,Collected Day {0}
+night_market_delivered_day,Delivered Day {0}
+night_market_tagline_farm,Grown below the deck
+night_market_tagline_chem,No questions
+night_market_tagline_guns,"Print it, load it"
+night_market_tagline_redimp,"Cold beer, warm prices"
+night_market_tagline_pharma,Walk-ins after dark
+night_market_tagline_mining,Ore by the crate
+night_market_tagline_water,"Clean, mostly"
+night_market_tagline_market,Fresh from the runoff
+night_market_tagline_junker,Stripped for parts
+night_market_tagline_stash,"Here tonight, gone tomorrow"
+night_market_tagline_hypertech,"Off-world parts, no receipts"
+night_market_all,All
+night_market_other,Other
+night_market_matches,{0} for “{1}”
+night_market_no_matches,No matches.
+night_market_locked,Locked
+night_market_opens_with,Opens with {0}
+night_market_on_order,{0} on order
+night_market_closed_weekday,Closed {0}
+night_market_orders_count,Orders {0}/{1}
+night_market_sold_by,Sold by
+night_market_copies,Copies
+night_market_max,Max {0}
+night_market_total,Total
+night_market_order,Order
+night_market_percent,(+{0}%)
+night_market_closed_tomorrow_note,(Closed Tomorrow)
+night_market_closed_day_note,(Closed {0})
+night_market_shop_full,{0}/{1} orders open here
+night_market_max_on_order,Max {0} on order
+night_market_no_item,No item selected
+night_market_this_shop,This shop
+night_market_all_shops,All shops
+night_market_pay_title,Pay {0}?
+night_market_back,Back
+night_market_pay,Pay
+night_market_cash_after,Cash after
+night_market_not_enough,Not enough cash
+night_market_copies_of,{0}x {1}
+night_market_method_line,{0}: {1}
+night_market_cant_order,Can't order this now
+night_market_not_sold,No longer sold here
+night_market_not_taking_orders,Not taking orders
+night_market_toast_ordered,Ordered {0}x {1}. {2}.
+night_market_toast_cancelled,Cancelled. Refunded {0}.
+night_market_step_paid,Paid
+night_market_on_the_way,On the way
+night_market_step_collected,Collected
+night_market_step_delivered,Delivered
+night_market_now,Now
+night_market_day_today,Today
+night_market_day_tomorrow,Tomorrow
+night_market_day_two,In two days
+night_market_day_in,In {0} days
+night_market_cancel,Cancel

@@ -12,7 +12,7 @@ Buy the system for 1,500 credits from the Aquaculture section of the Fisheries T
 
 ## Fish tournaments
 
-- From game day 8, the organizer can visit when you do not have a tournament entry board. Double-click the board to see the event and its prizes. One event opens per day on a 40-day cycle.
+- From game day 8, the organizer can visit to offer a tournament entry board. Choosing “I’m not interested” ends the visit and stops future board offers. Double-click the board to see the event and its prizes. One event opens per day on a 40-day cycle.
 - Place one live adult fish in the entry slot and confirm to enter the eight-player bracket. Start each round manually. Draws go to a rematch. The arena stays open until the tournament ends, and you can watch and advance the remaining matches after elimination.
 - Claim prizes from the board's tournament history. Rewards are recorded when you enter. Credits and items are tracked separately, so you can make room and claim any outstanding items later.
 - At the end, the game returns your fish to its original slot or available inventory first. If neither can accept it, retrieve your fish from the entry board's selection slot. Recordings are loaded when selected.
@@ -27,7 +27,7 @@ Buy the system for 1,500 credits from the Aquaculture section of the Fisheries T
 
 ### Fish tournaments
 
-- From game day 8, the organizer can visit when you do not have a tournament entry board. Double-click the board to see the event and its prizes. One event opens per day on a 40-day cycle.
+- From game day 8, the organizer can visit to offer a tournament entry board. Choosing “I’m not interested” ends the visit and stops future board offers. Double-click the board to see the event and its prizes. One event opens per day on a 40-day cycle.
 - Place one live adult fish in the entry slot and confirm to enter the eight-player bracket. Start each round manually. Draws go to a rematch. The arena stays open until the tournament ends, and you can watch and advance the remaining matches after elimination.
 - Claim prizes from the board's tournament history. Rewards are recorded when you enter. Credits and items are tracked separately, so you can make room and claim any outstanding items later.
 - At the end, the game returns your fish to its original slot or available inventory first. If neither can accept it, retrieve your fish from the entry board's selection slot. Recordings are loaded when selected.

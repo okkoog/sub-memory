@@ -1,5 +1,5 @@
-Probably a Farm Story 2.3.6
-This update fixes wine quality and aging, bottle group selection, livestock butchering, and harvesting ripe crops. See UpdateNotes-2.3.6.txt.
+Probably a Farm Story 2.3.11
+Fixed battery and weapon donations and adjusted the timing of the first visit in the Flower Spirit quest (beta, Simplified Chinese). Click the spirit or press F7 after flowering. See UpdateNotes-2.3.11.txt.
 Unlock Industrial Processing to send dishes directly to farm storage or hire an overnight chef. Choose learned recipes, their order and ingredient reserves in the cooking machine's automation settings. Each ingredient defaults to a reserve of 10 across sizes. One shift costs 100 credits for the entire shop. The shift is skipped if funds are insufficient. Farm storage can discard all stock of a selected entry after confirmation.
 Version 2.0.12 added batch winemaking, starters, keg aging and bottling, fixed milk packing and added toolbox support for Harvest Shears.
 Formerly Agri Expansion. The display name and promotional cover have changed; mod/item IDs, the Workshop item and existing saves are retained.

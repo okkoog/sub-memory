@@ -1,4 +1,32 @@
-# Snake Ranch 0.8.3 — 护蛋围拢 / Egg guarding actually coils
+# Snake Ranch 0.8.5 — 神话变异「巴蛇」与玉米蛇成长外观 / Meet the mythical Bashe and watch corn snakes grow
+
+> **Español:** traducción de la comunidad por **FastWey**, interfaz y manual de Snake Ranch incluidos. / **Spanish:** community translation by **FastWey**, covering the UI and the in-game Snake Ranch handbook.
+>
+> **Русский:** интерфейс и внутриигровой справочник Snake Ranch переведены на русский. Перевод не проверен носителем языка или сообществом; сообщайте о неточностях. / **Russian:** the UI and in-game handbook are translated into Russian. The translation has not been reviewed by a native speaker or the community; please report inaccuracies. / **俄语：** 界面与游戏内手册已接入俄语，尚未经母语或社区审校。
+
+- 巴蛇骨剑改为原版 3D 打印机路线：三档芯片 150 / 300 / 450，每单消耗 1 根巴蛇骨和 1 块任意纯度金属锭；打印机通电后自动开工，主动取消会损失已经投入的骨与锭，成品剑值 600 / 1,000 / 1,600，真完美再 +20%。 / Bashe bone swords now run through the native 3D printer: tier chips cost 150 / 300 / 450 and each order consumes one Bashe bone plus one metal ingot of any purity. A powered printer starts automatically; cancelling loses the bone and ingot already paid in. Sword values are 600 / 1,000 / 1,600, with a further +20% for true perfect purity.
+- 满仓待领：打印输出和溢出口都满时，成品进入待领；芯片锁定并绑定该打印机，腾出位置、重开或再读档后只交付一次。 / Full-storage pending delivery: when both the output and overflow are full, the finished sword waits as a pending claim. The chip stays locked and bound to that printer, and the claim is delivered once after space is freed, the game is reopened, or the save is loaded again.
+- 蛇夫人自然到访时会补三档打印芯片库存，不额外开固定货架；旧柜台骨剑合成入口已退役，已有骨、锭和芯片保留，不需要新开档。 / The Snake Lady restocks all three printer chips on her natural visits without a separate fixed shelf. The old counter bone-sword entry is retired; existing bones, ingots and chips are kept, and no new save is required.
+- 玉米蛇成长外观：幼体 48×16、亚成体 64×16、成体 64×48，按成长进度换图；旧档或目标格被阻塞时保留旧图与旧格，不强行挤占。 / Corn-snake growth art: juvenile 48×16, subadult 64×16 and adult 64×48 swap with growth progress; an old save or a blocked target cell keeps its previous sprite and footprint instead of forcing a move.
+- 蛇胆满仓不再销毁：优先走原版合法落点；全部满时进入待领取，腾出位置、重开或读档后自动补发。每条待领取记录带 claim id，已落位的物品不会被重复补发；产出条件与价格不变。 / Full storage no longer destroys a gallbladder: the original legal slots are tried first, and a full store keeps the item as a pending claim. It is delivered once a slot opens, after reopening, or on load. Each claim carries an id, so an already placed item is not duplicated; yield conditions and values are unchanged.
+- 自动屠宰蛇胆修正：肉、骨、皮先占托盘，蛇胆只使用剩余格子；放不下时转待领，不再因为蛇胆抢走最后一格而导致整次屠宰失败。待领胆只在尸体真正销毁后才可兑现，屠宰失败或重试不会提前发胆或重复发胆。 / Auto-butcher gallbladder fix: meat, bone and skin take the tray first, and the gallbladder uses only a remaining cell; when none is left it becomes pending instead of stealing the last cell and failing the whole butcher. A pending gallbladder can be redeemed only after the carcass is actually destroyed, so a failed or retried butcher cannot deliver early or twice.
+- 同源恢复重试去重：同一具尸体的第一次屠宰已经留下有效待领胆时，用同一 UID 恢复尸体再屠宰不会生成第二枚蛇胆；肉、骨、皮仍按原顺序先落位，旧待领记录只结算一次。 / Same-source retry deduplication: if the first butcher of a carcass already has a valid pending gallbladder, retrying the same UID does not create a second one; meat, bone and skin still place first in their original order, and the old claim settles only once.
+- 战斗效果目录在库存场景尚未加载时先延迟，不再每次刷新都报错；进入战斗或目录可用后重试，成功后只记录一次 resolved 诊断。 / Combat effect directories that are not loaded in inventory scenes are now deferred instead of erroring on every refresh; the effect is retried in combat or when the directory becomes available, with one resolved diagnostic on success.
+- 蛇夫人交换与蛇蜕委托入口改用原版 `$` 与 `cancel` 图标，不再创建不存在的 `yes` 图标。 / The Snake Lady exchange and shed-order entries now use the native `$` and `cancel` icons instead of the missing `yes` icon.
+- 俄语：界面、对话、物品与提示、玉米蛇三阶段、巴蛇、蛇胆待领、芯片打印机和整本《养蛇手册》已接入俄语；保留中英西三语与 FastWey 西语署名。俄语尚未经母语或社区审校。 / Russian: the interface, dialogue, items and tooltips, the three corn-snake growth stages, Bashe, pending gallbladder claims, chip printer and the whole in-game handbook are now available in Russian, alongside Chinese, English and Spanish; the FastWey Spanish credit is kept. The Russian translation has not yet been reviewed by a native speaker or the community.
+- 升级前建议备份存档；0.8.5 保留巴蛇打印机、玉米蛇三阶段和四语内容，已有存档继续使用。 / Back up your save before updating; 0.8.5 keeps the Bashe printer, the three corn-snake growth stages and all four languages, and existing saves continue to work.
+
+## 0.8.4 — 玉米蛇优先投喂与首王保底 / Corn feed priority and the 24th-egg king guarantee
+
+- 玉米蛇优先投喂：解除宠物保护的玉米蛇留在王蛇笼里，开餐时会排在鼠类前面；同笼多只时先吃最轻的，不是随机挑。保护中的玉米蛇不会被吃，王蛇提示会说明没开餐的原因（保护、超重、正在消化、当前没有进食需求等）。 / Corn snakes left in a king's cage with pet protection removed are eaten before rats; among several, the lightest goes first rather than a random pick. Protected corn snakes are never eaten, and the king's tooltip explains why no meal started (protected, overweight, digesting, no demand, and so on).
+- 首王保底修到第 24 枚：每个存档只保底一次；从第 1 枚合格入库蛋开始计数，到第 24 枚先按自然概率判定，没出王蛇蛋才补一枚。蛋真正入库才计数，入库后资格永久消耗，卖掉或丢失也不补发；读档补账按母蛇、窝号和窝内序号定位；满笼或位置被拒不丢配额，会换下一条成年蛇重试。 / The first-king guarantee now runs to the 24th stored egg: once per save, the 24th eligible stored egg first rolls the natural king chance and only then receives the guaranteed king egg. An egg counts only after it actually reaches storage; once stored the guarantee is spent for good, even if the egg is later sold or lost. Reload repair identifies the clutch by mother, clutch number and egg index; a full cage or a refused slot no longer burns the quota and the next adult is tried.
+- 西班牙语：界面和游戏内《养蛇手册》新增西语（社区翻译：FastWey）。 / Spanish: the interface and the in-game handbook now include Spanish (community translation by FastWey).
+- 夜间报告不再显示“夜间结算耗时…”性能诊断行；详细耗时仍记录在 `Player.log`。 / The night report no longer prints the “Night settlement took…” performance diagnostic line; timing details still go to `Player.log`.
+- 升级前建议备份存档；0.8.4 会迁移旧的保底记录，不需要新开档。 / Back up your save before updating; 0.8.4 migrates the old guarantee record, so no new save is required.
+
+## 0.8.3 — 护蛋围拢 / Egg guarding actually coils
+
+> **Español:** traducción de la comunidad por **FastWey**, interfaz y manual de Snake Ranch incluidos. / **Spanish:** community translation by **FastWey**, covering the UI and the in-game Snake Ranch handbook.
 
 - 成年蛇现在真的会围住受精蛋：笼里排得下就围，满级 16×30 笼里的大蛇也不会再因为搜索次数用尽而提前放弃。 / Adult snakes now really coil around fertile eggs: they coil whenever the ring fits, and large snakes in a maxed 16×30 cage no longer give up early when the search runs out of tries.
 - 蛋的提示分三态：已围住、暂时没围上、当前蛇种没有围蛋形态；中英说法一致。 / The egg line now tells three states apart — coiled around, not coiled yet, and this species has no guard coil — in both languages.

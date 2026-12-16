@@ -1,0 +1,231 @@
+# 基因择优屠宰器 - 简体中文
+toggle_label,基因择优
+toggle_desc,开启后每晚按基因评分保留评分最高的母鼠和公鼠（数量见“保留”滑条），其余成年个体送宰。已标记或改名的个体不受影响；“放过怀孕的”等开关照常生效。收割模式和体重、年龄范围不再生效。
+notify_on,基因择优已开启：按当前设置，今晚预计送宰 {0} 只
+notify_on_zero,基因择优已开启：目前没有待宰个体
+notify_off,基因择优已关闭，恢复原版屠宰逻辑
+notify_error,基因择优运行出错，今晚已跳过，详见日志
+machine_on,基因择优：开启
+tip_score,基因评分 {0}
+tip_rank,本笼成年{0}第 {1}/{2}
+tip_breeder,→ 保留为种兽
+tip_cull,→ 今晚送宰
+tip_spared,→ 怀孕，暂缓送宰
+tip_hold,→ 再养 {0} 天，跨更好的分割档后出栏
+tip_young,→ {0} 天后参评
+tip_protected,→ 已保护，不参评
+tip_neutered,已绝育
+sex_female,母
+sex_male,公
+cfg_preset,育种目标
+cfg_preset_tip,各性状在基因评分里的权重。选“自定义”时使用下面的权重滑条。
+cfg_w_growth,权重：生长速度
+cfg_w_hunger,权重：饥饿速度（越低越好）
+cfg_w_fertility,权重：繁殖力
+cfg_w_litter,权重：产仔数
+cfg_w_immunity,权重：免疫力
+cfg_w_health,权重：最大健康
+cfg_w_longevity,权重：寿命
+cfg_start,参评起点
+cfg_start_tip,老鼠长到哪个阶段开始参与择优。成年是第 5 天；性成熟是第 3 天，出肉更多。
+cfg_start_age,自定义参评天数
+cfg_hold,跨档育肥
+cfg_hold_tip,要宰的成年个体先养到体重跨过更好的分割档（如 400 克出大肉）再送宰；关闭后达到参评年龄当晚就宰。
+cfg_pressure,拥挤泄压
+cfg_pressure_tip,机器管理的笼子占用超过泄压线时，先送宰评分最低的幼鼠或待宰鼠。超过原版打架线（70%）时，原版随机的打架咬死改为由机器送宰评分最低的一只（每笼每晚最多一只）；笼子里只有已标记或改名的老鼠时仍是原版规则。
+cfg_release_line,泄压线
+cfg_release_line_tip,机器按这条线安排空间：超过线的笼子先泄压，拥挤的肉笼里够龄的肉鼠当晚直接出栏、不再压栏育肥，分笼时也不会把笼子装过这条线；配种管制按它预留位置。70% 是原版开始打架的线，更能装；55% 没有红字预警，给生长和分娩留的余量更大。
+cfg_mating_gate,配种管制（养殖控制器）
+cfg_mating_gate_tip,通电的养殖控制器只在放得下新一窝时允许交配：所在笼子要留得下已怀孕的和新的一窝，育种笼的幼鼠还要有肉笼接得住。放不下就暂停配种，等有空位再继续；已怀孕的照常分娩。
+cfg_closed_birth,闭环分娩（养殖控制器）
+cfg_closed_birth_tip,机器里的笼子放不下的新生幼鼠不再掉到后仓或店面：先出生到机器里其他有空位的笼子（幼鼠出生即分流时），都没有位置才不出生。关闭后恢复原版。
+cfg_young_cap,幼体上限（每物种）
+cfg_young_cap_tip,0 表示不限。超过上限时送宰评分最低的幼鼠。
+cfg_night_cap,每晚最多送宰
+cfg_night_cap_tip,0 表示不限。
+cfg_tooltip,提示框显示评分
+cfg_tooltip_tip,“始终”显示所有老鼠的评分和排名；“仅基因笼”只在装了开启基因择优的屠宰器的笼子里显示。
+cfg_young_sort,养殖机幼鼠分流时机
+cfg_young_sort_tip,老鼠等位基因在出生时即固定。“出生即分流”可立即把低分幼鼠转入肉笼，避免育种笼过挤或幼鼠混配。
+cfg_repair,自动维修阈值（耐久 %）
+cfg_repair_tip,养殖控制器里的笼子耐久降到该百分比及以下时，每晚自动消耗废金属仓里的 1 块废金属修复（恢复 50% 最大耐久）。废金属仓不需要通电，废金属不够时先修最差的笼子。
+cfg_bin_empty,空瓶丢进垃圾箱（养殖控制器）
+cfg_bin_empty_tip,养殖控制器储药仓里用完的空固醇瓶，每天早上、读档后和点“立即整理”时自动丢进店里的垃圾箱，不需要通电。垃圾箱满了或找不到时空瓶留在仓里。垃圾箱里的东西要雇了清洁服务才会每晚清走。
+rack_name,老鼠养殖控制器
+rack_desc,可放置多个原版笼子或机器区的自动化养殖机架：只需一套原版饲料投喂器与自动屠宰器即可统一管理全机笼子；每日自动将高基因种鼠配对至育种笼、其余个体分流至肉笼育肥并自动绝育；内置储药仓可给肉笼里生长评分最高的肉鼠注射生长固醇、给健康偏低或患病的种鼠注射抗病固醇。放得下新一窝才配种，幼鼠只生在机器的笼子里，不会挤到店里。食物放进原料仓，入夜前自动搅拌成饲料；夜间把各笼粪便吸进清洁机器人，笼子耐久过低时自动用废金属仓里的废金属维修。支持废金属加固/解锁育种位、金属锭扩容肉笼位、电子元件节能升级。
+rack_flavor,退休的老鼠商人攒了一辈子废钢和旧基因仪才焊出来的自动鼠舍。
+rack_on,开
+rack_off,关
+rack_btn_clean,立即清扫
+rack_robot_tip,放入原版清洁机器人：每晚自动把各笼的粪便直接吸进它的内仓，不需要通电（机器人的焚烧升级照常生效）
+rack_robot_status,清洁机器人内仓 {0}/{1} 格
+rack_robot_cells,内仓 {0}/{1} 格
+rack_robot_none,未装清洁机器人，粪便留在笼内
+rack_robot_full,内仓已满
+rack_scrap_caption,废金属 {0} / {1} 块
+rack_feed_caption,原料仓 · {0} 件
+rack_state_ok,运行正常
+rack_state_issues,运行异常
+rack_alert_btn,待处理 {0} 笼
+rack_header_cages,笼位 {0} / {1}
+rack_btn_maintain,立即整理
+rack_btn_maintain_tip,现在分笼、绝育并注射激素，和每天早上自动做的一样。不会推进过夜生长，也不会搅拌原料。
+rack_bay_title,<b>笼位</b>
+rack_card_no,{0} 号笼
+rack_card_locked,未解锁
+rack_card_need_scrap,废金属解锁
+rack_card_need_ingot,金属锭解锁
+rack_card_empty,空笼位
+rack_card_put_cage,放入鼠笼或机器区
+rack_card_stock,{0} · {1}%
+rack_card_stock_bay,{0}·机器区 {1}%
+rack_card_ok,正常
+rack_card_nopower,断电
+rack_card_worn,笼损
+rack_card_escape,逃逸风险
+rack_card_crowded,拥挤
+rack_card_packed,严重拥挤
+rack_summary_title,<b>概况</b>
+rack_sum_power_ok,供电正常 · 耗电 {0}/天
+rack_sum_power_no,断电 · 需要 {0}/天
+rack_sum_feed,饲料 {0} 千卡 · 今夜需 {1} 千卡
+rack_sum_upg,机身加固 {0}/{1} · 肉笼扩容 {2}/{3} · 节能 {4}/{5}
+rack_sum_last,上夜 转笼 {0} · 泄压 {1} · 未出生 {2}
+rack_slot_open_tip,{0} 号笼：放入原版动物笼，或放原版机器区当笼子用。点“N 号笼”选中后，在“规则”页切换角色
+rack_slot_lock_scrap,未解锁育种笼位：拖入废金属升级机身解锁
+rack_slot_lock_ingot,未解锁肉笼位：拖入金属锭扩容解锁
+rack_tab_cage,所选笼位
+rack_tab_rules,全局规则
+rack_tab_feed,饲料
+rack_tab_overview,概览
+rack_tab_role,规则
+rack_sel_title,<b>{0} 号笼</b> · {1}
+rack_sel_none,放入动物笼或机器区后开始养殖
+rack_sel_load,占用 {0} / {1} 格 · {2}%
+rack_sel_crowd_0,拥挤度：宽松
+rack_sel_crowd_1,拥挤度：偏挤（繁殖 -20%，脏笼时患病 +20%）
+rack_sel_crowd_2,拥挤度：拥挤（超过打架线，今夜会打架）
+rack_sel_crowd_3,拥挤度：严重拥挤（打架更多）
+rack_sel_cage,笼子耐久 {0} / {1}（{2}%）
+rack_sel_bay,机器区 {0}×{1} 格 · 不磨损，老鼠不会逃走
+rack_sel_rats,公 {0} · 母 {1} · 怀孕 {2} · 患病 {3}
+rack_sel_dead, · 尸体 {0}
+rack_sel_neutered, · 绝育 {0}
+rack_sel_night,今夜：预计出生 {0} 只 · 进食 {1} 只 · 饲料 {2} 千卡
+rack_sel_warn_escape,耐久低于 20%：老鼠今夜可能逃到店里
+rack_sel_warn_repair,耐久偏低：今夜会自动用一块废金属修复
+rack_sel_warn_noscrap,耐久偏低，但废金属仓是空的，无法自动修复
+rack_sel_warn_crowd,已过泄压线：今夜会泄压或送宰一只
+rack_sel_warn_power,未供电：今夜不整理、不注药、不配种
+rack_sel_warn_quar,隔离笼：不参与自动分笼、配种管制和注药
+rack_btn_open_cage,打开笼子窗口
+rack_role_rule_title,<b>本笼规则</b>
+rack_role_cur,[ {0} ]
+rack_role_hint,点击切换 {0} 号笼的角色
+rack_role_breed_1,育种笼：每天把评分最高的种鼠配对到这里
+rack_role_breed_2,每笼上限：母 {0} 只、公 {1} 只
+rack_role_breed_3,抗病固醇只给这里健康偏低或患病的种鼠
+rack_role_meat_1,肉笼：育肥待宰，多余和低分的幼鼠分流到这里
+rack_role_meat_2,出栏由机器里的屠宰器统一处理
+rack_role_meat_3,开启自动绝育后，这里的老鼠不配种，成年即绝育
+rack_role_quar_1,隔离笼：不参与自动分笼、配种管制和注药
+rack_role_quar_2,适合单独照看病鼠，或留种
+rack_role_quar_3,笼里的老鼠留到你亲手挪走为止
+rack_role_breed_s,育种
+rack_role_meat_s,肉笼
+rack_role_quar_s,隔离
+rack_role_breed,育种笼
+rack_role_meat,肉笼（育肥待宰）
+rack_role_quar,隔离笼（不参与自动）
+rack_serum_red_s,生长固醇
+rack_serum_red_tip,只给肉笼里生长评分最高的前几只肉鼠注射生长固醇，当晚就要送宰的不打。
+rack_serum_green_s,抗病固醇
+rack_serum_green_tip,只给育种笼里的种鼠注射抗病固醇：健康低于设定值，或已经患病的才打，最虚弱的优先。一剂药效 4 天，药效没过不重复注射。
+rack_serum_red_line,生长固醇 {0}
+rack_serum_green_line,抗病固醇 {0}
+rack_doses,<b>{0}</b> 剂
+rack_serum_empty_bottles,<b>空瓶</b> ×{0}
+rack_serum_note,入夜配种前自动注射（需要通电）
+rack_lbl_serum_top_s,前 {0} 只
+rack_lbl_serum_hp_s,健康<{0}%
+rack_auto_sort,每日自动分笼
+rack_auto_sort_tip,每天早上和入夜配种前自动分笼并注射激素。关闭后不挪动老鼠，只绝育肉鼠和注射激素。
+rack_auto_neuter,肉鼠自动绝育
+rack_auto_neuter_tip,打开后肉笼里的老鼠不再配种：每次整理时给肉笼里已经成年、还能配种的老鼠绝育（和原版剪线钳一样：之后不能再交配，提示里显示“已绝育”）。还没成年的幼鼠先留着，期间仍可能被选作种鼠；已标记或改名的老鼠不处理；育种笼和隔离笼不受影响。绝育不能复原。
+rack_quota_caption,每育种笼保留
+rack_lbl_breed_f_s,母 {0}
+rack_lbl_breed_m_s,公 {0}
+rack_sort_title,<b>整理</b>
+rack_gate_ok,配种管制：正常
+rack_gate_cage,配种管制：暂停（笼内放不下一窝）
+rack_gate_meat,配种管制：暂停（肉笼已满）
+rack_gate_off,配种管制：关闭
+rack_auto_repair_s,自动维修
+rack_auto_repair_tip,笼子耐久低于阈值时，每晚用一块废金属仓里的废金属修复。不需要通电。
+rack_repair_title,<b>维修</b>
+rack_repair_line,废金属 {0} / {1} 块 · 笼子耐久降到 {2}% 及以下时每晚修复一次
+rack_repair_blocked,有笼子需要维修，但废金属仓是空的（{0} / {1} 块）
+rack_config_line,泄压线 {0}% · 配种管制 {1} · 闭环分娩 {2}（在模组设置中修改）
+rack_feed_none,未装投喂器
+rack_feed_title,饲料 <b>{0}</b> / {1} 千卡
+rack_feed_comp,肉食 {0} · 其他 {1} 千卡
+rack_feed_pending,待加工 {0} 千卡（原料仓 {1} 件）
+rack_feed_forecast,今夜预估 <b>{0}</b> 千卡 · {1} 只进食
+rack_feed_idle,今夜预估 0 千卡 · 暂无投喂需求
+rack_feed_need_dispenser,没有饲料投喂器，老鼠今夜吃不到饲料
+rack_feed_shortage,缺口：还差 <b>{0}</b> 千卡
+rack_feed_shortage_after,缺口：还差 <b>{0}</b> 千卡，入夜搅拌原料后只差 {1} 千卡
+rack_feed_low,余粮只够 {0} 夜
+rack_feed_ok,今夜饲料充足 · 可撑 {0} 夜
+rack_note_blended,已搅拌 {0} 千卡。
+rack_note_night,入夜前已搅拌 {0} 千卡。
+rack_note_empty,没有可搅拌的原料，或投喂器已满。
+rack_note_wait,食物放入底部原料仓，入夜前会自动搅拌。
+rack_auto_blend_btn,自动搅拌 · {0}
+rack_auto_blend_tip,开启后食物放进原料仓就立即搅拌成饲料；关闭时原料保留实物，入夜前必定搅拌一次。和原版投喂器的自动混合是同一个开关：直接放进投喂器仓里的食物也一样。投喂器装满（40000 千卡）后食物留在原料仓。鼠肉、活体和鱼饲料不会被采用。
+rack_btn_blend_now,立即搅拌
+rack_btn_blend_now_tip,把原料仓和投喂器仓里的食物搅拌成饲料。
+rack_feed_help_1,食物放进底部原料仓，入夜前自动搅拌成饲料。
+rack_feed_help_2,投喂器里的饲料全机笼子共用。
+rack_feed_help_3,鼠肉、活体和鱼饲料不会被采用。
+rack_feed_help_4,自动搅拌关闭时，原料保留到入夜前再搅拌。
+rack_tip_maint,自动维修：{0}（耐久低于 {1}% 时每晚用 1 块废金属恢复 50%）  废金属 {2}/{3} 块  清洁机器人：{4}
+rack_tip_feed,投喂器：饲料 {0}/{1} 千卡  今夜需 {2} 千卡  自动搅拌：{3}
+rack_tip_cage_health,笼子最低耐久：{0}%
+rack_tip_escape,注意：耐久低于 20% 的笼子里的老鼠每晚可能逃到店里。废金属仓放一块废金属，当晚就会自动修复
+rack_tip_no_scrap,注意：有笼子耐久偏低，但废金属仓里没有废金属，无法自动维修
+rack_tip_load,各笼占用：{0}（带 * 的超过泄压线 {1}%）
+rack_tip_cages,已装笼子 {0}/{1}（育种 {2} / 肉笼 {3}）  活鼠 {4} 只
+rack_tip_serum,激素余量：生长固醇 {0} 剂  抗病固醇 {1} 剂
+rack_tip_upgrades,升级：机身加固 {0}/{1}(减磨{2}%)  肉笼扩容 {3}/{4}  节能 {5}/{6}
+rack_tip_overflow,提示：上次分笼有 {0} 只老鼠因肉笼已满未能转出，建议扩容或升级笼子；这些老鼠会留在原笼，配种管制会随之暂停
+rack_tip_relieved,昨晚拥挤泄压：机器在超线的笼子里送宰了 {0} 只（代替原版随机打架）
+rack_tip_birth_lost,昨晚有 {0} 只新生幼鼠因为机器里没有空位未能出生，扩充笼子或肉笼位可避免
+rack_upg_meat_ok,肉笼位已扩容（{0}/{1}）
+rack_upg_frame_ok,养殖机架已加固（{0}/{1}），解锁育种笼位并降低笼子磨损
+rack_upg_power_ok,节能升级完成，当前日耗电 {0}
+rack_notify_no_cages,养殖控制器内尚未放入原版笼子或机器区
+rack_notify_done,整理完成：转笼 {0} 只，注射生长固醇 {1} 剂、抗病固醇 {2} 剂
+rack_notify_neutered,已绝育 {0} 只肉鼠（之后不能再配种）
+rack_notify_spawned,已在后柜台生成一台老鼠养殖控制器
+rack_notify_cleaned,清扫完成：清洁机器人吸收 {0} 件粪便
+rack_notify_no_robot,清洁机器人槽是空的，粪便留在笼内
+rack_notify_no_dispenser,投喂器槽是空的，先放入原版饲料投喂器
+cfg_section,基因择优
+cfg_preset_balanced,均衡
+cfg_preset_meat,产肉
+cfg_preset_breeding,繁殖
+cfg_preset_custom,自定义
+cfg_start_adult,成年(第5天)
+cfg_start_mature,性成熟(第3天)
+cfg_start_custom,自定义天数
+cfg_release_line_standard,70%（原版打架线）
+cfg_release_line_safe,55%（更宽松，留出生长和分娩余量）
+cfg_tooltip_always,始终
+cfg_tooltip_cages,仅基因笼
+cfg_tooltip_never,不显示
+cfg_young_sort_birth,出生即分流
+cfg_young_sort_mature,性成熟(第3天)
+cfg_young_sort_adult,成年(第5天)
+debug_status,基因择优：查看状态
+debug_spawn_rack,基因择优：生成老鼠养殖控制器

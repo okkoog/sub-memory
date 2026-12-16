@@ -40,7 +40,7 @@ node_app_extra_aging,窖藏技艺
 node_app_master,名家出手
 node_app_treasure,压箱珍品
 node_app_wine_hospitality,以酒会友
-desc_app_wine_hospitality,每天首次饮用自有、已酿好且评分至少 5 的酒时，按饮用前货值增加当天烟酒买家的预算。上层区增加货值的 2 倍，最多 +600。其他阵营增加货值的 1 倍，最多 +200。当天不叠加，跨日失效。
+desc_app_wine_hospitality,每日首次饮用臻品窖藏或更高品质的自酿酒时，提高当天有烟酒需求的顾客预算。\n上层区顾客增加酒价的 2 倍（最多 +600），其他顾客增加酒价的 1 倍（最多 +200）。
 node_cha_attract,门庭若市
 node_cha_rep,体面
 node_cha_luck,运气
@@ -91,7 +91,7 @@ desc_rut_corrupt,治安部派出的调查员有 50/100% 的概率属于腐败或
 desc_rut_counter,治安部调查进度每日降低 1/3 点。
 desc_rut_clean,在天赋详情中发动，立即清空调查进度。发动后进入 28/18 天冷却。
 attr_fabrication,工艺
-attr_husbandry,农牧
+attr_husbandry,培育
 node_fab_material,淘料
 node_fab_waterbuy,折价购机
 node_fab_speed,功耗优化
@@ -114,7 +114,7 @@ desc_fab_speed,设备效率提升 5/10/15%。
 desc_fab_perf,设备性能提高 15/30%，品质提高 10/20%，效率降低 5/10%。
 desc_fab_gun,3D 打印的枪械部件与枪框属性提升 5/10%。
 desc_fab_chem,出售医疗品时，根据其品质提高售价，最高提升 7/14/20%。
-desc_fab_night,熔炉与 3D 打印机有 15/30% 的概率不消耗材料。
+desc_fab_night,熔炉和 3D 打印机有 15%／30% 的概率不消耗材料。三级保留 30% 的节材概率，除枪械外，每批产物 +1。
 desc_fab_smelt,自有熔炉的机器品质直接 +200 个百分点，与品质模组的加成相加。
 desc_hus_seedbuy,作物所需生长进度减少 5/10/15%。
 desc_hus_waterbuy,出售水资源时，售价提升 3/5%。
@@ -160,18 +160,14 @@ node_fab_adjacent,协同运转
 desc_fab_adjacent,上下左右贴边的自有完好机器，互相获得对方自身正向性能、效率和品质加成的 10%／15%。多个邻居的贡献可相加，收到的加成不会继续传递。
 node_fab_vending_robot,电表倒转
 node_fab_vending_robot_faulty,故障机器人
-desc_fab_vending_robot,一级夜间不耗电，空电池槽也能销售。二级保留一级效果，有货并执行夜间销售时，按原夜间耗电量为槽内可充电电池回充。
+desc_fab_vending_robot,一级让自动售货机和自动售水机夜间免电销售，空电池槽也能运行。二级起两种机器每晚按原耗电量为槽内可充电电池回充，空货槽或空水槽也能回充。
 node_fab_talent_amp,设施强化
 desc_fab_talent_amp,功耗优化和设施超频的各项数值提升 50%，含超频的效率代价。
-fab_scav_delivered,售货机拾荒已入舱：{0}。
-fab_scav_waiting,售货机拾荒待交付：{0}。货舱腾出格位后会自动补送。
-fab_scav_unavailable,暂时无法读取的拾荒物
-fab_scav_premium,四级奖励「{0}」
 
 node_elo_pitch,推销
 node_app_counterfeit,火眼金睛
 node_app_first_offer,我说了算
-desc_elo_pitch,每天首次开店时记录展柜商品的名称。当天买家可额外购买名单中的同名商品，按正常报价的 40%／50% 出价，仍受原版拒购条件与预算限制。原本愿买的商品照常定价，后续更换陈列不更新名单。
+desc_elo_pitch,每天首次开店时记录展柜商品的名称。当天买家可额外购买名单中的同名商品，按正常报价的 40%／50% 出价，仍受原版拒购条件与预算限制。原本愿买的商品照常定价，后续更换陈列不更新名单。暗灯、鉴定证书和许可证不参与推销。
 desc_app_counterfeit,顾客向你出售商品时，自动揭穿可识别的假货与假水并质疑成功。问题商品按原版规则获得 −15% 市场价格修正，同批其他商品的收购报价降低 5%，同批只降一次。
 desc_app_first_offer,每位鉴定顾客本次到店的首次正式报价，在真实鉴定价的 50%～200%／50%～250% 内（含端点）直接接受，并按你的报价和完美鉴定费率结算。首报超界或后续报价沿用原版判定。
 app_counterfeit_found,识破假货：{0}。同批其他商品降价 5%。
@@ -197,7 +193,7 @@ card_app_brew,提高自酿酒评分
 card_app_premium,提高酒类交易声望
 card_app_aging,提高烟酒售价
 card_app_treasure,提高额外鉴定物品价值
-card_app_wine_hospitality,饮用好酒提高当天烟酒买家预算
+card_app_wine_hospitality,饮用优质自酿酒提高烟酒买家预算
 card_app_extra_aging,加快酒类夜间陈化
 card_app_master,额外提高鉴定服务费
 card_cha_attract,提高店铺吸引力
@@ -229,7 +225,7 @@ card_fab_material,降低制造材料进价
 card_fab_waterbuy,降低机器购价
 card_fab_speed,提高设备效率
 card_fab_perf,提高设备性能与产品质量
-card_fab_night,有概率节省耗材
+card_fab_night,节省耗材，三级增加产量
 card_fab_gun,强化打印的枪械部件
 card_fab_chem,按品质提高医疗品售价
 card_fab_smelt,提高熔炉的品质属性
@@ -249,8 +245,8 @@ card_hus_growth,提高动物每日增重
 card_hus_calories,提高作物热量
 card_hus_hugefruit,收获巨型营养果
 card_hus_calorieprice,按热量提高售价
-card_fab_vending_robot,自动售货机无需耗电
-card_fab_vending_robot_2,自动售货机反向给电池充电
+card_fab_vending_robot,自动售货机和自动售水机免电销售
+card_fab_vending_robot_2,自动售货机和自动售水机回充电池
 card_fab_vending_robot_3,出售后有概率保留商品
 effect_elo_tough_max,满级后，卖出加价成功也不再额外扣减顾客预算。
 effect_rut_complaint_2,投诉纸条丢弃，也可请上门投诉者离开。
@@ -262,7 +258,7 @@ effect_elo_supply,从供货商（包括博士）处进货时，进价降低 {0}%
 effect_elo_rent,普通客户到店时，携带的预算提升 {0}%。
 effect_elo_deal,与客户成交时，最终成交价提升 {0}%。
 effect_elo_dismissal,当前 {0}/{1} 层。主动赶走未交易或消费的顾客 +1 层。每层卖价 +{2}%，买价 −{3}%。成交、鉴定收费、指定付款或过夜清空。
-effect_elo_pitch,每日首次开店锁定展柜名单。买家可按原价的 {0}% 加购同名商品，仍受拒购条件与预算限制。原本愿买的商品照常定价。
+effect_elo_pitch,每日首次开店锁定展柜名单。买家可按原价的 {0}% 加购同名商品，仍受拒购条件与预算限制。原本愿买的商品照常定价。暗灯、鉴定证书和许可证不参与推销。
 effect_elo_tough,卖出加价和买入要求折扣的成功率提高 {0} 个百分点。议价成功后，本次交易的声望收益倍率变为 0×。
 effect_elo_return,下城区客户到店时，携带的预算提升 {0}%。
 effect_app_fee,鉴定物品时，收取的服务费提升 {0}%。
@@ -272,7 +268,7 @@ effect_app_extra,鉴定客户有 {0}% 的概率额外携带一件物品。
 effect_app_premium,交易中包含酒类商品时，本次交易获得的声望提升 {0}%。
 effect_app_aging,出售烟草或酒类商品时，售价额外提升 {0}%。
 effect_app_treasure,额外鉴定物和顾客带来的物品同类，真实鉴定价目标为 {0}。同类达不到时给最高档。
-effect_app_wine_hospitality,每日首次饮用自有的已酿成、评分 ≥5 的酒，按饮用前货值增加当天烟酒买家的预算。\n上层区 ×{0:0.##}（最多 +600），其他阵营 ×{1:0.##}（最多 +200）。
+effect_app_wine_hospitality,每日首次饮用臻品窖藏或更高品质的自酿酒时，提高当天有烟酒需求的顾客预算。\n上层区顾客增加酒价的 {0:0.##} 倍（最多 +600），其他顾客增加酒价的 {1:0.##} 倍（最多 +200）。
 effect_app_extra_aging,夜间结算时，所有酒类商品额外陈化 {0} 次。
 effect_app_master,鉴定服务费额外提升 {0}%。
 effect_cha_attract,店铺吸引力提升 {0} 点。
@@ -303,10 +299,11 @@ effect_fab_material,购买制造材料时，进价降低 {0}%。
 effect_fab_waterbuy,购买机器时，价格降低 {0}%。
 effect_fab_speed,设备效率提升 {0}%。
 effect_fab_perf,设备性能 +{0}%，品质 +{1}%，效率 {2}%。
-effect_fab_vending_robot_1,自动售货机无需用电，没装电池也能出售商品。
-effect_fab_vending_robot_2,夜间不耗电，空电池槽也能销售。有货并执行夜间销售时，按原夜间耗电量的 {0:0.##} 倍为槽内可充电电池回充。
-effect_fab_vending_robot_3,夜间免电销售。有货运行时，以原耗电量的 {0:0.##} 倍回充电池。照常收款，每个已售单位有 {1}% 概率留在货格。
+effect_fab_vending_robot_1,自动售货机和自动售水机夜间免电销售，没装电池也能运行。
+effect_fab_vending_robot_2,两种机器夜间免电销售，每晚按原耗电量的 {0:0.##} 倍为可充电电池回充，空货槽或空水槽也能回充。
+effect_fab_vending_robot_3,两种机器夜间免电销售，每晚按原耗电量的 {0:0.##} 倍回充电池。仅自动售货机的每个已售单位有 {1}% 概率在照常收款后留在货格。
 effect_fab_night,熔炉与 3D 打印机有 {0}% 的概率不消耗材料。
+effect_fab_night_3,熔炉和 3D 打印机有 {0}% 的概率不消耗材料。除枪械外，每批产物 +1。
 effect_fab_gun,3D 打印的枪械部件与枪框属性提升 {0}%。
 effect_fab_chem,出售医疗品时，根据其品质提高售价，最高提升 {0}%。
 effect_fab_smelt,自有熔炉的机器品质直接 +{0} 个百分点，与品质模组的加成相加。
@@ -416,7 +413,7 @@ xp_source_fabrication_1,熔炼、打印等机器完成有效加工，夜间结�
 xp_source_fabrication_2,买入或卖出制造材料、枪械、弹药、水及化学产品。
 overview_husbandry,照看作物和牲畜，让水培、养殖和食物生意一起成长。
 xp_source_husbandry_1,成功收获水培作物，或完成鼠类、鱼类屠宰。
-xp_source_husbandry_2,兼容机器产出可识别的农牧产物，夜间结算。
+xp_source_husbandry_2,兼容机器产出可识别的培育产物，夜间结算。
 xp_source_husbandry_3,买入或卖出食物、种子和水。
 ui_terminal,天赋树终端
 ui_header_level,等级 {0}
@@ -434,12 +431,23 @@ ui_talent_rank,等级 {0} / {1}
 ui_current_effect,当前效果
 ui_next_level,下个等级
 ui_upgrade,升级
+ui_upgrade_prereqs,升级前置
+ui_prereq_hint,需要前置为可升级状态
+config_infinite_cost,升变每级所需技能点
+config_infinite_cost_help,每级消耗 1～5 点本属性技能点，默认 2 点。只影响之后的升级，重置时返还实际投入的点数。
+infinite_cost_one,升级需要 1 点技能点
+infinite_upgrade_one,升级（消耗 1 点）
 ui_activate_talent,发动人间蒸发
 ui_activation_status,发动 · {0}
 ui_night_report,夜间结算 · 剩余技能点 {0}
 ui_level_up,{0}   {1} → {2}   ·   技能点 +{3}
 ui_prereq_rank,{0} {1}{2}
+list_separator,、
+ui_cross_attribute,{0}（{1}）
+ui_prereq_progress,{0}/{1}
+ui_prereq_list,{0} {1}
 ui_activation_locked,未点亮
+ui_activation_unavailable,暂不可用
 ui_activation_cooldown,冷却 {0} 天
 ui_activation_ready,可发动
 ui_activation_no_investigation,暂无调查进度
@@ -450,15 +458,23 @@ config_section_tuning,天赋数值调整
 config_terminal_hotkey,天赋树终端快捷键
 config_terminal_hotkey_help,设置打开和关闭天赋树终端的快捷键。默认 F2，也可选择禁用。
 config_hotkey_disabled,禁用
+config_terminal_classic_layout,使用经典布局
+config_terminal_classic_layout_help,开启后用滚轮或横向滚动条查看天赋，详情显示在右侧。关闭后一次显示四列天赋，详情显示在下方。
 config_terminal_font,天赋树终端字体
 config_terminal_font_help,标准风格沿用原字体。简单风格保留终端标题，其余使用介绍字体。卡片风格保留右侧介绍，其余使用卡片短说明字体。
 config_terminal_font_standard,标准风格
 config_terminal_font_simple,简单风格
 config_terminal_font_card,卡片风格
 config_debug_buttons,显示调试按钮
+config_level_up_notification,显示即时升级提示
+config_level_up_notification_help,属性升级并获得技能点时弹出提示。
+config_night_level_up_notification,显示过夜升级提示
+config_night_level_up_notification_help,过夜结算时弹出属性升级和剩余技能点的汇总。
 config_debug_buttons_help,用于获取天赋并进行快速测试。常规游玩无需开启。
 config_experience,经验系数
 config_experience_help,经验最终倍率，默认 1.0。可拖动或手动输入 0.5 到 5.0。
+config_unlimited_levels,等级无上限
+config_unlimited_levels_help,开启后，18 级以上每升一级需要 3310 经验，并照常获得 1 点技能点。关闭后暂停获取 18 级以上的经验，保留已获得的等级和技能点。
 config_talent_strength,数值强度
 config_talent_strength_help,标准 1.0、较低 0.8、较高 1.2。选预设会应用到所有天赋倍率，固定档位保留。手动改动任一天赋会切换为自定义。
 config_preset_standard,标准
@@ -475,8 +491,32 @@ tooltip_hus_growth_fish,{0}：每日增重 +{1}%
 tooltip_hus_growth_animal,{0}：增重 +{1}%（预计每日体重变化 {2:+0;-0;0} g）
 tooltip_hus_seedbuy,{0}：所需生长进度 −{1}%（当前需求 {2}）
 tooltip_fab_adjacent,{0}：性能 +{1}%，效率 +{2}%，品质 +{3}%
-tooltip_fab_vending_robot_1,自动售货机运行不耗电
-tooltip_fab_vending_robot_recharge,运行不耗电，每晚有货运行时回充 {0} 电力
+tooltip_fab_vending_robot_1,夜间销售不耗电
+tooltip_fab_vending_robot_recharge,不消耗电力且每晚回复机器原本消耗的电力
 notice_app_wine_hospitality,{0}生效。下层区烟酒买家预算 +{1}，上层区 +{2}。
 feature_skilltree,技能树
 ui_night_level_up,{0}    Lv.{1} → Lv.{2}    剩余 {3} 点
+infinite_title,{0} {1}级
+infinite_name_eloquence,升变·慷慨解囊
+infinite_name_appraisal,升变·博闻强识
+infinite_name_charisma,升变·雍容华贵
+infinite_name_ruthless,升变·只手遮天
+infinite_name_husbandry,升变·丰饶之利
+infinite_name_fabrication,升变·登峰造极
+infinite_required,该属性天赋已投入 {0}/{1} 点
+infinite_upgrade,升级（消耗 {1} 点）
+infinite_cost,升级需要 {0} 点技能点
+infinite_locked,{0}级解锁升变无限天赋
+infinite_eloquence,顾客预算 +{0}%
+infinite_appraisal,鉴定费和酒类售价 +{0}%
+infinite_charisma,奢侈品售价 +{0}%
+infinite_ruthless,违禁品或武器售价 +{0}%（不重复）
+infinite_fabrication,机器性能、效率、品质各 +{0}%
+infinite_husbandry,水和食物售价 +{0}%
+infinite_overview_eloquence,你只是帮助顾客重新认识了自己的消费能力。
+infinite_overview_appraisal,你就是权威。
+infinite_overview_charisma,你是店铺最好的招牌。
+infinite_overview_ruthless,你坚信自己是个守法商人，毕竟治安部至今还没有拿出足够的证据。
+infinite_overview_fabrication,机器的设计极限只是参考数字。
+infinite_overview_husbandry,你深知生存所需的一切，也懂得如何让这份保障源源不断。
+price_source_detail,{0} · {1}

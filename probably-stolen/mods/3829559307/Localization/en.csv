@@ -16,11 +16,11 @@ equity.part.cross,Cross debt {0}
 equity.part.fine,Fine debt {0}
 equity.part.misc,Other {0}
 tip.stat_unrealized,P/L on all cash positions at current exit prices, net of exit impact and accrued funding, before fees. Opening fees have been paid. Closing fees apply at exit.
-tip.stat_equity,Cash + order margin + position margin + P/L at current prices + option value + pool deposits − loans − debts.\nDaily positions use current quotes after completed trade impact. Live coin positions use average full-exit prices.
-tip.valuation_gap,Exit impact {0}. Add this to P/L at current quotes to estimate unrealized P/L at the full-exit fill. Closing longs usually lowers the fill, while closing shorts usually raises it.
+tip.stat_equity,Cash + funds reserved for orders + position margin + P/L at current prices + option value + pool deposits − loans − debts.\nDaily positions use quotes reflecting trade impact. Live coin and live stock positions use average full-exit prices.
+tip.valuation_gap,Exit impact {0}. Add it to P/L at current quotes to estimate unrealized P/L at full-exit prices. Long exits usually lower fill prices. Short exits usually raise them.
 tip.equity_sum,Cash + position margin + order margin + unrealized P/L + exit impact added back {0} + the other items = equity. The other items are option value, pool deposits, loans, cross debt and fine debt.
 tip.equity_other,Other items: {0}.
-tip.equity_fine,Fine debt of {0} reduces equity. See rumor fines in Night report and fines and repayments in Cash ledger. Nightly repayments use cash left after reserving the next rent. Repay now via {1}. New positions are blocked until the debt is cleared.
+tip.equity_fine,Fine debt of {0} reduces equity. Rumor fines appear in the Night report of the night they are imposed. Cash ledger lists fines and repayments. Nightly repayments use cash after reserving the next rent. Repay now via {1}: cash first, then usable pool deposits. New positions are blocked until fully repaid.
 tip.margin_mode,Spot: full payment, no leverage or liquidation, and partial sales allowed. A 1x isolated long is spot.\nIsolated: each position risks only its own margin.\nCross: all cross positions share all cash. More cash moves liquidation farther away. Liquidation closes all cross positions and reduces cash to zero, including rent. VOID is isolated only.\nWith Forced liquidation off in the mod settings, cash positions (except 1x longs) are cross only and close together when cross equity falls to zero or below.
 stat.day,Day {0} · Prices: day {1} close · Sleep to settle
 
@@ -1304,7 +1304,11 @@ rumor.state_fined,Investigation confirmed · Fine {0}
 rumor.state_void,"No effect. Refunded"
 rumor.msg_spread,Rumor posted. Takes effect at tonight's settlement. See News tomorrow morning.
 rumor.msg_withdrawn,Withdrawn. Each funding source was refunded in full.
-rumor.msg_repaid,"Paid {0}. Owe {1}."
+rumor.msg_repaid,Paid {0} from cash. Remaining debt {1}.
+rumor.msg_repaid_pool,Paid {0}: {1} from cash, {2} from pool deposits. Remaining debt {3}.
+rumor.msg_repay_rest_unsaved,The rest of this repayment could not be saved and was not charged.
+rumor.err_repay_funds,No available cash or usable pool deposits to repay the fine debt of {0}.
+rumor.err_repay_save,Repayment failed to save. Cash, deposits and debt are unchanged. Try again later.
 rumor.err_off,Rumor spreading is disabled in the mod settings.
 rumor.err_locked,Locked. A private message will arrive on the exchange board when account equity first reaches the threshold.
 rumor.err_debt,Fine debt {0}. Repay it before spreading rumors.
@@ -1334,7 +1338,7 @@ inspector.debt,"The remaining {0} is recorded as debt. The exchange will block n
 inspector.bye,Watch yourself.
 guide.rumor.nav,Spreading rumors
 guide.rumor.title,Spreading rumors: price impact and risk
-guide.rumor.body,"Use Rumor in each zone's right-hand order panel. Rumor log & full rules ▶ opens the panel. Account equity first reaching {0} unlocks rumors and triggers a private message on the exchange board.\n· <color=#a9e3dc>Use</color>: select an asset other than VOID, a direction and tier. Paid promotion is optional. Cash first or Pool first sets payment priority. The other source covers the shortfall. Rumors affect tonight's prices and appear in News the next morning. Limit one per day. Withdraw before sleeping for a full refund to the original sources.\n· <color=#a9e3dc>Five tiers</color>: Whisper, Forum thread, Insider leak, Press release and Forged notice cost 0.2%–1.5% of equity (calculated on at least 50,000). Higher tiers raise base success (50%–90%), price impact and detection risk. Promotion adds up to 20 percentage points. The default success cap is 95%.\n· <color=#a9e3dc>Three outcomes</color>: as intended (guaranteed close in the rumor's direction that night), ignored (little effect on normal price swings) or refuted (opposite move that night). Probabilities appear before posting.\n· <color=#a9e3dc>Detection</color>: one check after settlement. Larger target positions relative to equity and more rumors over 7 days raise risk. Reputation tiers adjust the risk for each rumor (Security ×0.35–×1.50, Upper Level ×0.85–×1.50), leaving the 7-day adjustment unchanged. If detected, Security visits within 1–3 days. It seizes that night's asset profit and imposes a fine: {1}x profit total, minimum {2}. Deducted from cash (next rent reserved), then pool deposits. Debt is collected from cash at nightly settlement and blocks new positions until paid. A fine lowers Security reputation and blocks rumors for 7 days. Observation ends if no penalty is imposed within 3 days.\n· Target asset liquidation that night yields no VOID compensation."
+guide.rumor.body,Use Rumor in the right order panel. Rumor log & full rules ▶ opens the full panel. Rumors unlock when equity first reaches {0}, with a private message on the exchange board.\n· <color=#a9e3dc>Posting</color>: select an asset other than VOID, a bullish or bearish direction, and a tier. Paid promotion is optional. Choose Cash first or Pool first. The other source covers shortfalls. Prices react overnight. See Market news under News next morning. Limit one per day. Withdraw before sleep for a full refund to the original sources.\n· <color=#a9e3dc>Five tiers</color>: Whisper, Forum thread, Insider leak, Press release and Forged notice. Cost: 0.2%–1.5% of equity (50,000 minimum basis). Higher tiers raise base success (50%–90%), price impact and detection risk. Promotion adds up to 20 percentage points. Default success cap: 95%.\n· <color=#a9e3dc>Outcomes</color>: same-direction close, ignored (little impact on normal moves) or refuted (opposite move), all that night. Odds appear before posting.\n· <color=#a9e3dc>Detection</color>: one check after settlement. Risk rises with tier, target exposure relative to equity and rumor count over 7 days. Reputation scales each rumor’s risk (Security ×0.35–×1.50, Upper Level ×0.85–×1.50). The 7-day modifier is unchanged.\n· On detection, Security visits within 1–3 days. It seizes that night’s profit on the target and imposes a fine. Total: {1}× profit, minimum {2}. Deductions use cash (next rent reserved), then pool deposits. Shortfalls become debt. Nightly settlement deducts cash automatically after reserving the next rent. Repay now uses cash first, then usable pool deposits. No new positions until full repayment. Fines reduce Security reputation and bar rumors for 7 days. Observation ends after 3 days without a penalty.\n· No VOID compensation for target liquidation that night.
 rumor.title.pastel.up.0,{0} wins the lower-deck nutrifruit procurement deal
 rumor.title.pastel.up.1,{0}'s new toothpaste sells out station-wide
 rumor.title.pastel.down.0,{0} nutrifruit seeds reportedly moldy in bulk
@@ -1400,6 +1404,11 @@ watch.reset_order,Reset order
 watch.issued,Issued
 watch.issued_tip,"{0} · Current price {1}. Issued token, spot trading only."
 watch.issued_open,Go to issuance ▶
+watch.issued_rep,Reputation
+watch.issued_heat,Regulatory risk
+watch.issued_treasury,Treasury
+watch.issued_pool,Liquidity pool
+watch.issued_rep_change,{0} ({1} since last night)
 watch.issued_chart_blocked,This chart tool is unavailable for issued tokens.
 zone.hold_title,Holdings · {1}
 zone.hold_all,All ▶
@@ -1417,6 +1426,40 @@ zone.item_order_day,Placed day {0}
 zone.item_opt_line,{0} ×{1} · avg {2} · now {3}
 zone.item_opt_expiry,Due day {0} · {1} nights left
 filter.all,All
+mode.hidden_hint.stocks,Stocks mode hides {0} crypto-related holdings. They still settle and count toward equity.
+mode.hidden_hint.crypto,Crypto mode hides {0} stock and commodity holdings. They still settle and count toward equity.
+mode.hidden_tip,Set Terminal mode to Full in the mod settings to view and manage them.
+mode.equity_tip.stocks,Includes crypto-related assets hidden in Stocks mode.
+mode.equity_tip.crypto,Includes stock and commodity holdings hidden in Crypto mode.
+mode.profile_hidden,Assets hidden by terminal mode
+mode.pick_title,Choose a terminal mode
+mode.pick_intro,Choose what the terminal displays. Unavailable entry points are hidden. Existing positions still settle.
+mode.pick_note,Shared by all saves. Change it any time with the Mode button in the title bar or under Terminal mode in the mod settings.
+mode.button,Mode: {0}
+mode.button_tip,Switch between Full, Stocks and Crypto. Synced with Terminal mode in the mod settings across saves. Unavailable while a popup or submenu is open.
+mode.short.0,Full
+mode.short.1,Stocks
+mode.short.2,Crypto
+mode.guide_note.stocks,Stocks mode: parts about crypto, staking, mining and token issuance do not apply.
+mode.guide_note.crypto,Crypto mode: parts about stocks, commodities, shareholder perks and physical delivery do not apply.
+wn.mode.s1.title,Terminal mode
+wn.mode.s1.body,Terminal modes: Full, Stocks and Crypto. Stocks shows only stocks and commodities. Crypto shows only crypto features. Hidden positions still settle and count toward equity. Use Mode in the title bar or Terminal mode in the mod settings. All saves share the setting. Choose a mode on first opening the terminal in a new save. 10U Champion saves always use Full.
+mode.pick_button,Choose
+mode.pick_current,Current
+mode.name.0,Full
+mode.name.1,Stocks
+mode.name.2,Crypto
+mode.tag.0,Every asset and feature
+mode.tag.1,Stocks and commodities
+mode.tag.2,Crypto and live coins
+mode.keep.0,Stocks, crypto and commodities are all shown
+mode.keep.1,Keeps options, loans, shareholder perks and physical delivery
+mode.keep.2,Keeps staking, mining, token issuance, options and loans
+mode.hide.0,Every feature keeps its entry point
+mode.hide.1,Hides crypto, live coins, staking, mining and token issuance
+mode.hide.2,Hides stocks, commodities, shareholder perks and physical delivery
+tour.t.watch.body_two,Select an asset by clicking its row. Hover for a description. Use the top tabs to switch between {0} and {1}.
+tip.stat_equity.stocks,Cash + funds reserved for orders + position margin + P/L at current prices + option value + pool deposits − loans − debts.\nDaily positions use quotes reflecting trade impact. Live stock positions use average full-exit prices.
 filter.mine,Mine
 lt.positions,Positions
 lt.orders,Orders
@@ -2183,8 +2226,8 @@ guide.mining.body.classic,Select Mining ▶ beside Crypto in the price list to b
 guide.mining.body.combined,Select a cryptocurrency to see active rigs and projected output on the Mining card below the chart or toggle rigs together. Open Mining page ▶ to buy rigs, switch them individually or view nightly output.\n· Buy <color=#a9e3dc>rigs</color> on the Mining page. Delivery at the next opening goes to the outside counter, or the backpack if the counter is full. The counter clears nightly. At closing, leftover rigs go into the backpack. If full, the exchange holds them for redelivery to the counter at the next opening. Each rig takes 2×2 slots and runs anywhere in the shop with a built-in converter and no external power.\n{0}\n· Nightly network <color=#a9e3dc>output</color> of {1} CTB is allocated by hashrate. Shop output = {1} × shop hashrate ÷ (other miners' hashrate + shop hashrate). Other miners supply about {2} TH. Their combined hashrate adjusts every {3} nights as CTB prices rise or fall. Settlement credits CTB spot (1x long) at the nightly close. Mod settings can enable nightly auto-sale.\n· Rigs on at closing incur <color=#a9e3dc>power</color> charges with other shop services (energy used × rate). The rate starts at {4}/kJ. Each electronic component on the converter reduces it by {5}, up to {6} components ({7}/kJ). Apply ×{8} during Lower Level power shortages.\n· The <color=#a9e3dc>wear fee</color> is {9} of the rig price per night of operation, discounted at EMPC shareholding thresholds. It settles with power charges, using cash first and pool deposits for any shortfall. Rigs maintain rated hashrate without maintenance.\n· Rig <color=#a9e3dc>life</color> is {10} nights from delivery, including idle nights. Expired rigs are scrapped.\n· <color=#a9e3dc>Auto-stop</color> defaults to on in mod settings. At closing, rigs stop overnight if projected revenue falls short of power and wear costs, and resume at break-even. Rigs also stop if cash and withdrawable deposits cannot cover wear, regardless of this setting. Rig tooltips and purchase cards show nightly net yield and the break-even CTB price.\n· Mining can incur losses. Difficulty follows CTB prices, and running more rigs dilutes each rig's share.
 guide.p10.body.classic,Open Delivery ▶ from the bottom bar, beside Commodities or in the order panel. The Night report arrivals row also opens delivery. Shortcuts show the pickup count.\n· Eligible <color=#a9e3dc>goods</color> are metal ore, nutrifruit and 750 mL bottles of pure water. Rare metal ore and plasma fuel cells are ineligible.\n· To <color=#a9e3dc>order</color>, select goods, quantity and a delivery date {0}–{1} days ahead. Pay the full price and VIP-rate fee when ordering.\n· <color=#a9e3dc>Lock price</color> = shop base value × exchange price ÷ exchange starting price, adjusted for active price increases and pending increases known from intel. Price reductions give no discount. Each extra day adds {2} per item. The minimum is {3} of the base value.\n· On the morning of <color=#a9e3dc>arrival</color>, goods go to the backpack first. Intake hoppers in the bag route overflow to linked inventories according to their filters. Further overflow goes to the shop-side counter unless a customer is there. The window sill is cleared nightly and excluded. Remaining items stay in the exchange warehouse. Clear space and select Pick up.\n· <color=#ff9a3c>No cancelling</color> or returns. Delivery honors the lock price. Item value follows shop prices at arrival.\n· Daily <color=#a9e3dc>caps</color> = base cap in mod settings × VIP multiplier, rounded to the nearest item, up to {4} per good per day. The multiplier is 1 at VIP 0–2, rising by 0.5 per tier from VIP 3 and reaching 5× at VIP 10. Undelivered caps scale proportionally. A base cap of 0 disables delivery for that good. Current VIP {5} · ×{6}.
 guide.p10.body.combined,Open Delivery ▶ beside Commodities or in the order ticket, or use the arrivals row under Account → Night report. Delivery shortcuts and the clickable top-bar badge show how many items are ready to collect.\n· Eligible <color=#a9e3dc>goods</color> are metal ore, nutrifruit and 750 mL bottles of pure water. Rare metal ore and plasma fuel cells are ineligible.\n· To <color=#a9e3dc>order</color>, select goods, quantity and a delivery date {0}–{1} days ahead. Pay the full price and VIP-rate fee when ordering.\n· <color=#a9e3dc>Lock price</color> = shop base value × exchange price ÷ exchange starting price, adjusted for active price increases and pending increases known from intel. Price reductions give no discount. Each extra day adds {2} per item. The minimum is {3} of the base value.\n· On the morning of <color=#a9e3dc>arrival</color>, goods go to the backpack first. Intake hoppers in the bag route overflow to linked inventories according to their filters. Further overflow goes to the shop-side counter unless a customer is there. The window sill is cleared nightly and excluded. Remaining items stay in the exchange warehouse. Clear space and select Pick up.\n· <color=#ff9a3c>No cancelling</color> or returns. Delivery honors the lock price. Item value follows shop prices at arrival.\n· Daily <color=#a9e3dc>caps</color> = base cap in mod settings × VIP multiplier, rounded to the nearest item, up to {4} per good per day. The multiplier is 1 at VIP 0–2, rising by 0.5 per tier from VIP 3 and reaching 5× at VIP 10. Undelivered caps scale proportionally. A base cap of 0 disables delivery for that good. Current VIP {5} · ×{6}.
-guide.rumor.body.classic,Open Spread Rumor ▶ at the top right of Market news. When equity first reaches {0}, rumors unlock and a private message appears on the exchange board.\n· To <color=#a9e3dc>spread a rumor</color>, select an asset other than VOID, bullish or bearish direction, and a tier. Add optional promotion. Pay via Cash first or Pool first, with the other source covering any shortfall. Rumors affect prices that night and appear in Market news the next morning. One per day. Withdraw before sleep for a full refund to the original sources.\n· The <color=#a9e3dc>five tiers</color> are Whisper, Forum thread, Insider leak, Press release and Forged notice. They cost 0.2%–1.5% of equity. Higher tiers bring higher base success (50%–90%), larger price moves and greater detection risk. Promotion adds up to 20 percentage points to success, with a 95% total cap.\n· The <color=#a9e3dc>three outcomes</color> are As intended (the closing price always moves in the rumor's direction), Ignored (minimal change) and Refuted (an opposite move that night). Probabilities appear before publication.\n· One <color=#a9e3dc>detection</color> roll follows settlement. Higher tiers, a larger target position relative to assets and more rumors in the past 7 days increase risk. Reputation tiers modify each rumor's risk (Security ×0.35–×1.50, Upper Level ×0.85–×1.50). The 7-day frequency modifier applies in full.\n· If detected, Security visits in 1–3 days. Security seizes that night’s profit on the target and imposes a fine. Together they total {1} times the profit, with a minimum of {2}. Payment uses cash first (next rent reserved), then pool deposits. Any shortfall becomes debt, blocks new positions and is collected from cash at nightly settlement until repaid. Fines lower Security reputation and block new rumors for 7 days. The case lapses after 3 days without enforcement.\n· Liquidation on the target asset that night pays no VOID compensation.
-guide.rumor.body.combined,Use Rumor in the right-hand order panel. Rumor log & full rules ▶ opens the full panel. Account equity first reaching {0} unlocks rumors and triggers a private message on the exchange board.\n· <color=#a9e3dc>Process</color>: Select an asset (excluding VOID), bullish or bearish direction and tier. Promotion is optional. Choose Cash first or Pool first to the right of the payment line. The other source covers shortfalls. Rumors affect that night's prices and appear in News the next morning. Limit: one per day. Withdraw before sleep for a full refund to the original sources.\n· <color=#a9e3dc>Five tiers</color>: Whisper, Forum thread, Insider leak, Press release and Forged notice cost 0.2% to 1.5% of equity. Higher tiers increase base success (50% to 90%), price moves and investigation risk. Promotion adds up to 20 percentage points, capped at 95% success.\n· <color=#a9e3dc>Outcomes</color>: As intended (the closing price follows the rumor), Ignored (minimal move) or Refuted (opposite move that night). Odds appear before submission.\n· <color=#a9e3dc>Investigation</color>: One check after nightly settlement. Risk rises with tier, target position share of total assets and rumors over 7 days. Reputation tiers scale risk per rumor (Security ×0.35 to ×1.50, Upper Level ×0.85 to ×1.50). The 7-day frequency penalty is unchanged. If flagged, Security visits in 1 to 3 days to seize that night's profit on the target and impose a fine. Total: {1}x profit, minimum {2}. Deductions use cash first (next rent reserved), then pool deposits. Any unpaid fine balance blocks new positions until cleared and is deducted from cash at nightly settlement. A fine lowers Security reputation and bars rumors for 7 days. Risk expires after 3 days without a visit.\n· No VOID compensation for liquidation on the target that night.
+guide.rumor.body.classic,Open Spread Rumor ▶ at the top right of Market news. Rumors unlock when equity first reaches {0}, with a private message on the exchange board.\n· <color=#a9e3dc>Posting</color>: select an asset other than VOID, a bullish or bearish direction, and a tier. Paid promotion is optional. Choose Cash first or Pool first. The other source covers shortfalls. Prices react overnight. See Market news next morning. Limit one per day. Withdraw before sleep for a full refund to the original sources.\n· <color=#a9e3dc>Five tiers</color>: Whisper, Forum thread, Insider leak, Press release and Forged notice. Cost: 0.2%–1.5% of equity (50,000 minimum basis). Higher tiers raise base success (50%–90%), price impact and detection risk. Promotion adds up to 20 percentage points. Default success cap: 95%.\n· <color=#a9e3dc>Outcomes</color>: same-direction close, ignored (little impact on normal moves) or refuted (opposite move), all that night. Odds appear before posting.\n· <color=#a9e3dc>Detection</color>: one check after settlement. Risk rises with tier, target exposure relative to equity and rumor count over 7 days. Reputation scales each rumor’s risk (Security ×0.35–×1.50, Upper Level ×0.85–×1.50). The 7-day modifier is unchanged.\n· On detection, Security visits within 1–3 days. It seizes that night’s profit on the target and imposes a fine. Total: {1}× profit, minimum {2}. Deductions use cash (next rent reserved), then pool deposits. Shortfalls become debt. Nightly settlement deducts cash automatically after reserving the next rent. Repay now uses cash first, then usable pool deposits. No new positions until full repayment. Fines reduce Security reputation and bar rumors for 7 days. Observation ends after 3 days without a penalty.\n· No VOID compensation for target liquidation that night.
+guide.rumor.body.combined,Use Rumor in the right order panel. Rumor log & full rules ▶ opens the full panel. Rumors unlock when equity first reaches {0}, with a private message on the exchange board.\n· <color=#a9e3dc>Posting</color>: select an asset other than VOID, a bullish or bearish direction, and a tier. Paid promotion is optional. Choose Cash first or Pool first on the right of the payment line. The other source covers shortfalls. Prices react overnight. See News next morning. Limit one per day. Withdraw before sleep for a full refund to the original sources.\n· <color=#a9e3dc>Five tiers</color>: Whisper, Forum thread, Insider leak, Press release and Forged notice. Cost: 0.2%–1.5% of equity (50,000 minimum basis). Higher tiers raise base success (50%–90%), price impact and detection risk. Promotion adds up to 20 percentage points. Default success cap: 95%.\n· <color=#a9e3dc>Outcomes</color>: same-direction close, ignored (little impact on normal moves) or refuted (opposite move), all that night. Odds appear before posting.\n· <color=#a9e3dc>Detection</color>: one check after settlement. Risk rises with tier, target exposure relative to equity and rumor count over 7 days. Reputation scales each rumor’s risk (Security ×0.35–×1.50, Upper Level ×0.85–×1.50). The 7-day modifier is unchanged.\n· On detection, Security visits within 1–3 days. It seizes that night’s profit on the target and imposes a fine. Total: {1}× profit, minimum {2}. Deductions use cash (next rent reserved), then pool deposits. Shortfalls become debt. Nightly settlement deducts cash automatically after reserving the next rent. Repay now uses cash first, then usable pool deposits. No new positions until full repayment. Fines reduce Security reputation and bar rumors for 7 days. Observation ends after 3 days without a penalty.\n· No VOID compensation for target liquidation that night.
 tip.pledged_row.classic,Pledged: no closing, take-profit or stop-loss. Repay the loan or release collateral in Loans ▶ below.
 tip.stat_coins.classic,Open VOID staking to stake, unstake, claim yield or view the vault and APR history.
 list.empty.alerts.classic,No price alerts. Click Alert at the top right of the chart and enter a price. An overnight touch triggers a morning notice.
@@ -2271,7 +2314,7 @@ popup.holders.today_none,No net trading today.
 popup.holders.today_buy,Today’s net buys reach {0} {1}, or {2} of average daily volume. Today’s fills moved the price by {3}.
 popup.holders.today_sell,Today’s net sales reach {0} {1}, or {2} of average daily volume. Today’s fills moved the price by {3}.
 popup.holders.left,Player impact in price: {0}, of which {1} is permanent.
-popup.holders.how,Net fills update daily asset quotes immediately, and the nightly candle includes fill prices. Net buying one average day’s volume would move the overnight quote by about {0} at the current market state. Temporary volume impact halves in 10–12 nights and temporary price impact in about 21–23. Permanent impact follows cumulative signed fills. Each trade pays the average quote along its price move. Events reduce available order size. Options, delivery and mining use base prices. Loan limits use the lower of the market and base prices.
+popup.holders.how,Net fills immediately update daily quotes. Fill prices enter the nightly candle. Under current market conditions, net buying equal to one average day’s volume implies an overnight move of about {0}. Temporary net volume and price impact halve in about 10–12 and 21–23 nights, respectively. Permanent impact follows cumulative net volume. Fills use the average quote across the trade. Market makers reduce available volume during events. Options, delivery and mining use base prices. Loan collateral uses the lower of market and base prices.
 popup.holders.hedge,Exchange hedge
 popup.holders.hedge_long,{0}, bought to hedge your leveraged longs
 popup.holders.hedge_short,Net short {0}, borrowed and sold to hedge your shorts
@@ -2835,6 +2878,7 @@ news.event.tt_founder_return.cause.eminence,the founder's return restores stable
 founder.notify,Trading Terminal flash: The Leather Jacket Returns. Eminence founder Jensun Hwang is reinstated as CEO; {0} moved {1} overnight.
 # —— 1.8.6 Live coins ——
 live.class,Live coins
+live.class_short,Live
 live.link,Live market ▶
 live.link_tip,Pulsar (PLSR) and Quasar (QSR) prices move in real time regardless of in-game dates and react to market events from foundations, institutions and exchanges. Trade on the Live market page.
 live.pulsar.name,Pulsar
@@ -2926,7 +2970,11 @@ live.err.tp_side,Take-profit prices must be above the average exit fill for long
 live.err.sl_side,Stop-loss prices must be below the average exit fill for longs and above it for shorts. At entry, use the average entry fill.
 live.err.sl_liq,Stop loss must trigger first. When the displayed price hits liquidation, the stop must be above the full exit average for longs and below it for shorts.
 live.err.gone,That position has already been closed.
+live.err.close_fraction,The close percentage must be above 0% and at most 100%.
+live.err.close_min,Both the closed and remaining portions need at least {0} in margin.
 live.err.price_input,Enter a valid price.
+live.notify_retry,Live ledger update failed. Retrying automatically. Filled orders still count. Do not resubmit them.
+live.notify_recovered,Live ledger synced. Progress will be saved with your game.
 live.notify_tp,Live coin {0}: take profit filled at {1}, net P/L {2}.
 live.notify_cap,"Live coin {0} reached 9× margin in profit and was auto-deleveraged. Closed at {1}; profit capped at 9× margin. Net P/L {2}."
 live.notify_sl,Live coin {0}: stop loss filled at {1}, net P/L {2}.
@@ -3504,14 +3552,14 @@ iss.notify_morning,Token {0} closed at {1} ({2}) last night. Investors bought {3
 iss.notify_placement,A {0} representative is visiting today about a placement of {1} {2} tokens.
 iss.notify_investor,{0} is visiting today to buy {1} {2} tokens off-market.
 iss.notify_retail,Customer {0} paid {1} and also bought {2} {3} tokens.
-iss.notify_fined,The rug pull by {1} has been substantiated. A fine of {0} has been collected.
+iss.notify_fined,Rug pull by project {1} confirmed. Fine of {0} collected.
 iss.notify_fined_debt,Rug pull by {2} confirmed. Fine: {0}, of which {1} is recorded as debt.
 iss.heat,Regulatory risk {0}
 tip.iss_heat,Regulatory risk (0–{16}) measures scrutiny and is independent of promotion hype.\nIncreases: +{1} each time daily founder sales exceed another {0}% of supply. +{3} once daily if same-day founder buys and sells in the pool each exceed {2} of supply. Daily promotion spend adds up to +10 by tier (see promotion details). +{5} once daily if NPCs hold units and daily withdrawals exceed half the treasury balance before the first withdrawal (both exclude unspent founder funding). +{11} for signing a joint trading contract.\nDecreases: −{6} at nightly settlement if no risk was added that day. −{12} upon paying a regulatory fine.\nAt {7}, an inquiry follows the next morning. At {8}, reputation −{10} nightly and case probability starts at {13}, rising {14} percentage points per risk point up to {15}. At {9}, a case is certain. A case triggers next-day collection of a fine ({18} of founder sale proceeds over the last {17} nights, minimum {19}). Reputation −{20}, company visits suspended for {21} nights. One check daily. Same rules at nightly settlement and before delisting, signing an acquisition agreement or making a rug pull.
 tip.iss_heat.share,Regulatory risk (0–{16}) measures scrutiny and is independent of promotion hype.\nIncreases: +{1} each time daily founder sales exceed another {0}% of supply. +{3} once daily if same-day founder buys and sells in the pool each exceed {2} of supply. +{4} per promotion. +{5} once daily if NPCs hold units and daily withdrawals exceed half the treasury balance before the first withdrawal (both exclude unspent founder funding). +{11} for signing a joint trading contract.\nDecreases: −{6} at nightly settlement if no risk was added that day. −{12} upon paying a regulatory fine.\nAt {7}, an inquiry follows the next morning. At {8}, reputation −{10} nightly and case probability starts at {13}, rising {14} percentage points per risk point up to {15}. At {9}, a case is certain. A case triggers next-day collection of a fine ({18} of founder sale proceeds over the last {17} nights, minimum {19}). Reputation −{20}, company visits suspended for {21} nights. One check daily. Same rules at nightly settlement and before delisting, signing an acquisition agreement or making a rug pull.
 iss.notify_inquiry,A regulatory inquiry requests an explanation of recent activity in {0}.
-iss.notify_reg_fine,The issuance investigation of {2} has collected a fine of {0}.
-iss.notify_reg_fine_debt,The issuance investigation of {2} imposed a fine of {0}. {1} was added to fine debt.
+iss.notify_reg_fine,Issuance audit of project {2}: fine of {0} collected.
+iss.notify_reg_fine_debt,Issuance audit of project {2}: fine of {0}, including {1} recorded as debt.
 iss.inspect_hello,I am with Security Financial Investigations. A case has been opened on recent activity in {0}.
 iss.inspect_hello.2,Security Financial Investigations. Based on trading records, a case has been opened on recent activity in {0}.
 iss.inspect_hello.3,Good day. I represent Security Financial Investigations. A case has been opened on irregular trading in {0}.
@@ -3681,7 +3729,7 @@ iss.offer_line_joint,{0} · Joint trading · Pay {1} · {2} nights
 tip.iss_joint,The company contributes {0} and posts a bond of {1}.\nThe joint account buys before regular night orders in the first half and sells after them in the second. Realized gains and losses are shared. If the company sells early, the founder receives the bond.\nSigning adds {2} regulatory risk. After a contract ends, {3} nights must pass before the next. If the project ends early, the joint account closes and settles first.
 iss.err_joint_wait,A joint contract is active or fewer than {0} nights have passed since the last one ended.
 iss.notify_joint,A {0} representative is visiting today to discuss joint trading in {1}.
-iss.notify_joint_breach,{0} sold {2} early in breach last night. The founder received the {1} bond.
+iss.notify_joint_breach,Breach last night: {0} sold {2} early. The {1} bond goes to the founder.
 iss.heat_src.joint,Joint trading
 iss.rec.32,Joint contract signed
 iss.rec.33,Joint account buy
@@ -3749,7 +3797,7 @@ iss.choice_joint_sign,Sign (pay {0})
 iss.err_company_save,The agreement could not be saved. Please try again.
 iss.avatar,Avatar
 iss.avatar_choice,Select avatar {0}
-iss.night_change,24h {0}
+iss.night_change,Today {0}
 iss.scale_title,Project scale {0}%
 iss.scale_short,Scale {0}%
 iss.scale_paused,Growth paused below reputation {0}
@@ -3791,7 +3839,7 @@ iss.more_hint,Enter token quantity to burn or credits for other actions.
 iss.more_hint.share,Enter share quantity to retire or credits for other actions.
 iss.holder_rank,Rank {0}
 iss.distribution_detail,{0}: {1} · {2} of supply.
-tip.iss_night_change,Compared with the previous night's opening price. Before the first close, compared with the issue price.
+tip.iss_night_change,Uses the previous night’s close, as in the market list. Uses the issue opening price until the first close.
 iss.trade_actor,Account #{0}
 iss.card.investor,Off-market subscription
 iss.card.placement,Private placement
@@ -3839,7 +3887,7 @@ iss.card.short_funds,Insufficient funds
 iss.card.disabled,Disabled in settings
 iss.card.unavailable,Conditions unmet
 iss.card.to_you,Payable to the founder
-iss.plan_rule_line,The concurrent limit rises with VIP, up to 5. New projects wait {0} nights after a delisting or acquisition and {1} after a rug pull.
+iss.plan_rule_line,Higher VIP levels raise the concurrent project limit, up to 5. New projects wait {0} nights after a delisting or acquisition. A rug pull suspends new projects and company visits for {1} nights.
 iss.plan_wait_cooldown,Delisting cooldown: issuance resumes on day {0}
 iss.plan_wait_ban,Rug pull ban: issuance resumes on day {0}
 iss.btn_guide,Guide
@@ -4089,6 +4137,13 @@ comp.none_notify.5,This challenge provides no liquidation compensation.
 tenu.trade_cash,Trading funds
 tenu.shop_cash,Shop cash
 tenu.rent_exempt,Rent exempt
+tenu.foot_buyout,Rent exempt. Once shop cash reaches the shop price of {0}, the landlord visits on rent day and offers to sell the shop.
+tenu.landlord_offer,You remain exempt from rent. The shop is now priced at {0}, payable from shop cash. Would you like to buy it?
+tenu.landlord_buy,Buy the shop for {0}.
+tenu.landlord_later,Not now.
+tenu.landlord_later_reply,Very well. As long as your shop cash covers the price, I will return on the next rent day.
+tenu.landlord_sold,Done. Here is the deed. The shop is yours from today.
+tenu.landlord_short,Your shop cash no longer covers {0}. We can discuss it on the next rent day.
 tenu.shop_overflow,The shop cash limit was reached. The excess {0} was discarded.
 tenu.err.scenario_only,Available only when starting a new game.
 tenu.err.paused,Trading funds are suspended because the challenge ledger is damaged.
@@ -4191,6 +4246,7 @@ tenu.title.6,10U Champion · 10,000,000×
 tenu.title.7,10U Champion · 100,000,000×
 tenu.round_open,Round {0} · Started on day {1} · In progress
 live.available_cash,Available cash   {0}
+live.cash_after,Cash   {0} → {1} after fees
 tenu.delivery_total,Total  {0}  ({1})
 tenu.entry_minimum,Minimum entry {0}. The first order requires {1} with the fee waived. At the current rate, the minimum is {2}.
 tenu.next.low_funds,Trading funds are below the minimum entry of {0}. Please await tonight’s settlement.
@@ -4242,7 +4298,7 @@ wn.import.body,"Open Imported Tokens in the issuance window to export a project 
 wn.dividend.body,"Exchange stocks accrue dividends nightly on net holdings and pay out every seven nights, with base annual yields of 2% to 7%. Shareholder Perks lists each stock's effective yield, next payout and pending dividends; your profile and the Performance tab show pending and total received, and pending dividends count toward total assets."
 wn.1.9.20.title,What's New in 1.9.20
 wn.newsfine.s1.title,Repay from the news header
-wn.newsfine.s1.body,"In the Zones and Combined layouts, the Market news header now shows your fine debt with a Repay now button; click it to repay from cash."
+wn.newsfine.s1.body,In Zones and Combined, the Market news header now shows outstanding fine debt with a Repay now button.
 wn.1.9.21.title,What's New in 1.9.21
 wn.detect.s1.title,Detection probability breakdown
 wn.detect.s1.body,The rumor panel's detection probability now shows the full formula: (base + rumor tier + position) × reputation multiplier + recent rumors. A note is added when the mod setting multiplier is not 100% or the probability reaches the cap.
@@ -4682,6 +4738,7 @@ trait.series.dividend,Dividends
 trait.series.floor,Price Support
 trait.series.ecosystem,Ecosystem
 trait.err_slot,Only filled trait slots can be locked.
+trait.err_lock_max,At most two slots can be locked. Unlock one first.
 trait.err_save,The trait change could not be saved.
 trait.notify_news,The project released news.
 iss.rep_reason.12,Trait change
@@ -4703,11 +4760,17 @@ trait.ui.draw_total,{0} draws (price caps after {1})
 trait.ui.pity,Until guaranteed: Epic {0} / Legendary {1}
 trait.ui.catalog,Trait catalogue
 trait.ui.collected,Collected {0}/{1}
+trait.ui.collected_goal,Collected {0}/{1} · Complete the catalogue to lock two slots at once
+trait.ui.collected_full,Collected {0}/{1} · Complete: two slots can be locked at once
 trait.ui.history,Recent draws
 trait.ui.history_empty,No draws recorded.
 trait.ui.history_row,Draw {0} · Day {1}
 trait.ui.history_tip,Project {0} · {1}\n{2}
 trait.ui.guaranteed,Guaranteed
+trait.ui.luck_up,Lucky
+trait.ui.luck_down,Unlucky
+trait.ui.luck_up_tip,Lucky: slot rarity increased from {0} to {1}.
+trait.ui.luck_down_tip,Unlucky: slot rarity decreased from {0} to {1}.
 trait.ui.prev,Previous
 trait.ui.next,Next
 trait.ui.page,Page {0} of {1}
@@ -4779,11 +4842,22 @@ trait.screen.unnamed,Unnamed project
 trait.screen.cash,Cash balance {0}
 trait.screen.price,Next draw {0}
 trait.screen.catalog,Catalogue {0}/{1}
+trait.screen.catalog_goal_tip,Complete the catalogue to lock two slots at once.
+trait.screen.catalog_full_tip,Catalogue complete. Two slots can be locked at once.
 trait.screen.odds,Draw odds
-trait.screen.odds_base,Base chances for each re-rolled slot
+trait.screen.odds_base,Base odds per unlocked slot (guaranteed slots excluded)
 trait.screen.guarantees,Draw guarantees
 trait.screen.guarantee_help,After consecutive misses, draw {0} guarantees Epic or higher and draw {1} guarantees Legendary or higher. One random unlocked slot uses eligible rarities’ relative weights. Locked slots do not count. Progress carries across projects. Mythic has no guarantee.
-trait.screen.odds_help,Each project's first draw costs 0.2% of total assets (1,000–200,000₵). Each later draw adds 0.2× the base fee, up to 5× from draw 21. Locking one slot doubles the fee. Cash is used first, then pool deposits.
+trait.screen.odds_help,"Base fee per project: 0.2% of total assets at first draw (1,000–200,000₵). First draw: base fee. Each later draw adds 0.2× base, fixed at 5× from draw 21. One lock doubles the fee. Two locks triple it and require a full catalogue. Cash first, then pool deposits."
+trait.screen.odds_luck,Luck-adjusted odds per unlocked slot (guaranteed slots excluded)
+trait.screen.odds_base_rate,Base {0}
+trait.screen.luck_good,Current luck {0}: each unlocked slot has a {1} chance to reroll rarity once. The higher result is kept.
+trait.screen.luck_bad,Current luck {0}: each unlocked slot has a {1} chance to reroll rarity once. The lower result is kept.
+trait.screen.luck_rule,"Base-game luck affects rarity: {0} +15, {1} −15, {2} carried +5, {3} active +75. Each unlocked slot may reroll rarity once. The chance equals the absolute luck value in percent. Positive luck keeps the higher rarity. Negative luck keeps the lower rarity and caps the reroll chance at 50%. Guarantees count final rarity."
+trait.luck.lucky,Lucky
+trait.luck.unlucky,Unlucky
+trait.luck.coin,Gambler's Coin
+trait.luck.liquid,Liquid Luck
 trait.screen.new,New
 trait.screen.accelerate,Click the screen to speed up the current reveal.
 trait.screen.skip,Skip
@@ -4794,9 +4868,13 @@ trait.screen.odds_slots,Each unlocked slot rolls rarity independently, then draw
 trait.screen.lock,Lock
 trait.screen.locked,Locked
 trait.screen.slot_details,{0}  {1} ({2} · {3})
+trait.screen.slot_details_short,{0}  {1} ({2})
+trait.screen.slot_name_rarity,{0} ({1})
 trait.screen.slot_empty,{0}  {1}
 trait.screen.draw,Draw (pay {0})
 trait.screen.draw_locked,"Draw (1 locked, pay {0})"
+trait.screen.draw_locked2,"Draw (2 locked, pay {0})"
+trait.screen.double_lock,Catalogue complete: lock up to two slots. Locking both triples the draw fee.
 trait.screen.open_warning,Traits cannot be re-rolled after opening.
 trait.screen.open_empty,Empty slots will stay empty for this project.
 trait.screen.open_readonly,The project is open. Traits are fixed.
@@ -4848,7 +4926,7 @@ records.category.delivery,Deliveries
 records.category.story,Story
 records.category.system,System & other
 wn.1.9.19.s4.title,Fine debt and repayment
-wn.1.9.19.s4.body,When fine debt is outstanding, select Repay now by account equity, in the order panel or in the Market news header to repay from cash. Hover over Other under equity for the balance. Mine in Market news lists observation periods and enforcement outcomes.
+wn.1.9.19.s4.body,"When fine debt is outstanding, select Repay now by account equity, in the order panel or in the Market news header to repay. Hover over Other under equity for the balance. Mine in Market news lists observation periods and enforcement outcomes."
 wn.1.9.19.s5.title,Message log
 wn.1.9.19.s5.body,Select Message log in the Intel list header for notifications by day over the last 30 nights. Use the category buttons to filter by Trading, Rumors & fines or another category.
 wn.1.9.19.s6.title,Cash ledger and past night reports
@@ -4934,56 +5012,67 @@ ledger.reason.opening,Balance adjustment since last save
 ledger.reason.option_expire,Option expiration settlement
 ledger.reason.option_forced,Forced option buyback
 ledger.reason.trade.sell,Spot sale
-iss.err_limit,You are already running the maximum of {0} projects at once. Higher VIP levels raise the limit, up to {1}.
-iss.err_ticker_own,Ticker {0} is already used by another of your active projects.
+iss.err_limit,Concurrent project limit reached ({0}). Higher VIP levels raise the limit, up to {1}.
+iss.err_ticker_own,Another project on this account already uses ticker {0}.
 iss.notify_peer_rug,Another project by the same founder pulled a rug. {0} loses {1} reputation.
 iss.rep_reason.14,Related project rug pull
 iss.plan_count,{0} / {1} projects in operation
 iss.projects_btn,Projects ({0}/{1})
-iss.projects_tip,View, switch or start issuance projects.\nConcurrent project limit: {0}, {1} from VIP 6, {2} from VIP 8.\nEach project needs its own deposit or CTB stake and settles and earns reputation separately. If one project pulls a rug, the others keep running but each loses {3} reputation, and new projects are suspended.
+iss.projects_tip,View, switch or start issuance projects.\nConcurrent limit: {0}, {1} from VIP 6, {2} from VIP 8.\nEach project requires its own deposit or CTB stake. Settlement and reputation are separate. If a project ends in a rug pull, others continue and each loses {3} reputation. New projects are suspended.
 iss.projects_title,My Issuance Projects
-iss.projects_hint,{0} projects in operation, limit {1} (up to {2} at higher VIP levels). Each project's treasury, holders, traits and cash flows are settled separately. If one project pulls a rug, each of the others loses {3} reputation.
+iss.projects_hint,{0} projects in operation, limit {1} (up to {2} at higher VIP levels). Treasuries, holders, traits and cash flows are settled separately. A rug pull costs each other project {3} reputation.
 iss.projects_row,Price {0} · {1} nights in operation · Reputation {2} · {3}
 iss.projects_suspended_name,Project {0} (save data invalid)
 iss.projects_current,Viewing
 iss.projects_view,View
 iss.projects_new,+ New project
-iss.projects_new_note,Opens the project form. The usual eligibility rules apply.
+iss.projects_new_note,Opens the project form. First-project rules apply.
 iss.projects_full,The concurrent project limit ({0}) has been reached.
 iss.projects_no_slot,An ended project has unsettled fines. Settle them first.
 iss.projects_close,Close
-iss.rug_peer_note,The other {0} active projects keep running, but each loses {1} reputation.
+iss.rug_peer_note,The other {0} active projects continue, each losing {1} reputation.
 wn.1.9.23.title,What's New in 1.9.23
-wn.multicoin.s1.title,Run several projects at once
-wn.multicoin.s1.body,Issuance is no longer limited to one project. You can run 3 projects at once, 4 from VIP 6 and 5 from VIP 8. Each project needs its own deposit or CTB stake, and its treasury, holders, traits, cash flows and company offers are settled separately. Use the Projects button in the issuance window's top bar to switch or start projects. If one project pulls a rug, the others keep running but each loses 15 reputation, and no new project can be started during the ban.
-wn.multicoin.s2.title,All your tokens in the market list
+wn.multicoin.s1.title,Issue multiple projects
+wn.multicoin.s1.body,The concurrent token project limit rises from 1 to 3, to 4 from VIP 6 and 5 from VIP 8. Each requires a separate deposit or CTB stake. Treasuries, holders, traits, cash flows and company offers are settled separately. Use Projects in the issuance window header to switch or start projects. After a rug pull, other projects continue and each loses 15 reputation. The issuance ban blocks new projects.
+wn.multicoin.s2.title,All self-issued tokens in listings
 wn.multicoin.s2.body,Each active self-issued token has its own row in the crypto list, with its own chart, direct trading and drag sorting. Go to issuance opens the issuance window on that project.
 wn.1.9.24.title,What's New in 1.9.24
 wn.promote.s1.title,Promote from the market list
-wn.promote.s1.body,"When a self-issued token is selected in the crypto list, the bottom row of its trading panel now has a Promote button that opens the project's targeted promotion directly, without going through the issuance window."
+wn.promote.s1.body,Select a self-issued token in the crypto list. Use Promote at the bottom of its trading panel to open targeted promotion for that project.
 wn.promote.s2.title,Promote from the project list
-wn.promote.s2.body,"In My Issuance Projects, opened with the Projects button in the issuance window's top bar, each project now has a Promote button that switches to that project and opens its promotion. Also fixed: with several projects running, only one counter visitor of each type arrived."
+wn.promote.s2.body,Open My Issuance Projects via Projects in the issuance window header. Select Promote to switch to that project and open its promotion. Fixed a bug that allowed only one counter visitor per type with multiple projects.
 wn.1.9.25.title,What's new in 1.9.25
-wn.1.9.25.s1.title,Virtual traders drive the daily chart
-wn.1.9.25.s1.body,"Daily candles for stocks, crypto and commodities are now formed by the orders of five kinds of virtual traders: trend followers, value investors, retail traders, market makers and hedgers, calibrated against real market data. History before the update is unchanged; the new market starts from the first night after updating."
+wn.1.9.25.s1.title,Virtual traders form daily candles
+wn.1.9.25.s1.body,From the first night after updating, trades by five groups form the daily candles for stocks, crypto and commodities: trend followers, value investors, retail traders, market makers and hedgers, calibrated against real market data. Earlier price history is unchanged.
 wn.1.9.25.s2.title,Price impact of large trades
-wn.1.9.25.s2.body,"Large orders move the execution price. The impact fades over the following nights, and a small part of it stays. The order panel shows the expected impact, and the closing impact of a position is already included in its unrealised P/L."
-wn.1.9.25.s3.title,Night orders fill one by one
-wn.1.9.25.s3.body,"At night settlement, orders fill one at a time in the order they were placed, and stops, take-profits and liquidations are rechecked after every fill."
+wn.1.9.25.s2.body,Large trades cause price impact. It fades over the following nights; stocks and crypto also keep a small permanent part. The order panel shows estimated impact. Unrealized P/L includes exit impact.
+wn.1.9.25.s3.title,Sequential nightly fills
+wn.1.9.25.s3.body,At nightly settlement, orders fill in submission order. After each fill, stop-loss, take-profit and liquidation conditions are checked again.
+wn.1.9.26.title,"1.9.26: live stocks, terminal modes and more"
+wn.1.9.26.s1.title,Repay fines from pool deposits
+wn.1.9.26.s1.body,Repay now uses cash first, then available pool deposits. Partial repayment is allowed. The notice and Cash ledger itemize deductions from cash and deposits. Nightly repayment uses only cash and reserves the next rent.
+wn.1.9.26.s2.title,Luck affects trait rarity
+wn.1.9.26.s2.body,Base-game luck grants each unlocked slot a chance to reroll rarity once, at the absolute luck value as a percentage. Positive luck keeps the higher tier. Negative luck keeps the lower tier and caps the reroll chance at 50%. Draw odds shows the current rates for all five tiers. Changed slots are marked Lucky or Unlucky.
+wn.1.9.26.s3.title,Lock two slots with a full catalogue
+wn.1.9.26.s3.body,With a complete trait catalogue, lock any two slots at project setup to reroll only the remaining one, at triple the fee. Before that, one slot can be locked at double the fee.
+wn.spotops.s1.title,More actions in the trading panel
+wn.spotops.s1.body,Select a self-issued token in the crypto list. Use More actions in the trading panel to buy back tokens, burn inventory, add liquidity or withdraw treasury funds. Results appear in the panel. Closing Promote returns there. Go to issuance ▶ opens the project overview.
+wn.spotops.s2.title,Project status
+wn.spotops.s2.body,The trading panel footer shows reputation and its change since last night, regulatory risk, treasury and liquidity pool. Hover for details. The issuance window and market list measure price changes from the previous close, or from the opening issue price before the first close.
 # Trait description glossary: terms are matched forms (| separated, longest first), name heads the note, tip explains.
 glossary.line,{0}: {1}
 glossary.valuation.terms,valuation|fair value
 glossary.valuation.name,Valuation
-glossary.valuation.tip,The price holders consider fair. Below it they lean toward buying; above it, toward selling. Trait valuation bonuses combined are limited to 0.5×–2×; tracking is applied separately.
+glossary.valuation.tip,The price holders consider fair. They tend to buy below it and sell above it. The combined trait valuation multiplier is limited to 0.5×–2×. Tracking applies separately.
 glossary.momentum.terms,momentum
 glossary.momentum.name,Momentum
-glossary.momentum.tip,The weight of recent price moves in the tendency (the last three nights; imported projects also count the current night). Higher momentum makes holders chase rises and sell into falls.
+glossary.momentum.tip,Weight of recent moves. Self-issued: price vs. the close three nights ago. Imports: the current night’s move, plus a three-night trend scaled by momentum traits. Higher weight favours trend-following.
 glossary.noise.terms,noise
 glossary.noise.name,Noise
-glossary.noise.tip,The random part of each holder's nightly decision. More noise means choppier prices; less means steadier ones. Combined adjustments are limited to 0.3×–2.5×.
+glossary.noise.tip,Random component of holders' nightly trading decisions. More noise increases randomness and price volatility. Adjusted multiplier: 0.3×–2.5×.
 glossary.profit.terms,profit-taking
 glossary.profit.name,Profit-taking
-glossary.profit.tip,How a holder's gain affects the tendency: larger paper gains strengthen the urge to sell, up to a limit; on imported projects a paper loss also raises the urge to buy.
+glossary.profit.tip,Unrealised gains favour selling, up to a limit. Unrealised losses also favour buying on imported projects. A lower profit-taking weight favours holding.
 glossary.arrivals.terms,arrivals
 glossary.arrivals.name,Arrivals
 glossary.arrivals.tip,The expected number of new investors each night. Combined adjustments are limited to 0.5×–1.8×.
@@ -4992,117 +5081,251 @@ glossary.weight.name,Arrival weight
 glossary.weight.tip,The relative chance of each investor type among newcomers. Raising one type's weight makes it more likely to be drawn without changing expected arrivals.
 glossary.retail.terms,retail
 glossary.retail.name,Retail investors
-glossary.retail.tip,Individual investors with small wallets who trade mainly on recent price moves.
+glossary.retail.tip,Individuals with limited capital who trade mainly on recent price moves.
 glossary.whale.terms,whale
 glossary.whale.name,Whales
-glossary.whale.tip,Investors with large wallets whose ordinary trades follow valuation. Whale orders from traits trigger on their own conditions.
+glossary.whale.tip,Investors with substantial capital who usually trade on valuation. Trait-based whale orders have separate triggers.
 glossary.speculator.terms,speculator
 glossary.speculator.name,Speculators
-glossary.speculator.tip,Short-term traders. On your own projects they exit on take-profit, stop-loss or holding time; on imported projects they weigh recent moves most heavily.
+glossary.speculator.tip,Short-term traders. On self-issued projects they exit at take-profit, stop-loss or a holding deadline. On imports, recent moves carry the most weight.
 glossary.cautious.terms,cautious
 glossary.cautious.name,Cautious investors
-glossary.cautious.tip,Conservative investors who trade mainly on valuation and are less eager to trade.
+glossary.cautious.tip,Conservative investors with low trading intent who trade mainly on valuation.
 glossary.funding.terms,external funding
 glossary.funding.name,External funding
-glossary.funding.tip,The outside money budget that funds newcomers and some trait orders, topped up by rule every 7 nights. More external funding means larger newcomer wallets. Combined bonuses are capped at 1.8×.
+glossary.funding.tip,External capital for new investors and some trait orders, replenished under funding rules every 7 nights. More funding gives new investors more capital. Combined multiplier capped at 1.8×.
 glossary.reserve.terms,reserves
 glossary.reserve.name,Reserves
-glossary.reserve.tip,The part of external funding not yet handed to investors.
+glossary.reserve.tip,External funding not yet allocated to investors.
 glossary.hype.terms,hype
 glossary.hype.name,Hype
-glossary.hype.tip,Attention built up by promotions in each audience (0–100). It raises arrivals, wallet sizes and buying tendency, and decays each night per audience. It is tracked separately from regulatory risk.
+glossary.hype.tip,Attention from promotions by audience (0–100). It increases arrivals, funds allocated to new investors and buying tendency, decays nightly by audience and is tracked separately from regulatory risk.
 glossary.heat.terms,heat
 glossary.heat.name,Heat
-glossary.heat.tip,Market attention on an imported project (0–150), affecting fair value, arrivals and the buy-or-sell tendency. It decays by 6% a night at base. On ordinary nights below 10, holders stop buying and may sell.
+glossary.heat.tip,Market attention for an imported project (0–150), affecting valuation, arrivals and trading tendency. Base decay: 6% per night. On ordinary nights below 10, holders do not buy and may sell.
 glossary.shock.terms,heat shocks|heat shock
 glossary.shock.name,Heat shocks
-glossary.shock.tip,Every 5–12 nights an imported project gets a shock that moves heat up or down at once by a base 15–35 points, with a 55% chance of a rise. Traits can scale the shock.
+glossary.shock.tip,Imported projects receive a heat shock every 5–12 nights. Its base size is 15–35 points, with a 55% chance of an upward shock. Traits can scale the shock.
 glossary.placement.terms,placement chance|placement
 glossary.placement.name,Placement
-glossary.placement.tip,A company subscribes to project tokens at a discount, locked for a period afterwards. Placement chance affects how often offers appear; size scales the subscription budget.
+glossary.placement.tip,A company subscribes privately at a discount. The tokens unlock after a set period. Placement chance affects offer frequency. Placement size adjusts the budget.
 glossary.company_trust.terms,company trust
 glossary.company_trust.name,Company trust
-glossary.company_trust.tip,Each company's trust in the founder (0–100). Higher trust means more frequent visits and a lower chance of the company breaking a deal. A higher gain rate scales up each increase.
+glossary.company_trust.tip,Each company's trust in the founder (0–100). Higher trust increases visit frequency and reduces the risk of breach. A higher gain rate increases each gain proportionally.
 glossary.regulation.terms,regulatory risk
 glossary.regulation.name,Regulatory risk
-glossary.regulation.tip,Regulators' attention on the project, built up by heavy founder selling, large promotions and unusual withdrawals; it falls each night with no new additions. When high, reputation drops nightly and a case with a fine may follow.
+glossary.regulation.tip,Regulatory attention from large founder sales, major promotions, unusual withdrawals and similar activity. Risk falls nightly when none is added. High risk reduces reputation nightly and may prompt an investigation and fine.
 glossary.reputation.terms,reputation
 glossary.reputation.name,Reputation
 glossary.reputation.tip,The project's credibility (0–100). It affects arrivals, valuation, company offers and project scale growth.
 glossary.trust.terms,trust
 glossary.trust.name,Trust
-glossary.trust.tip,An imported project's credibility, centred on 50. Above 50 it raises valuation and buying interest; below 50 it lowers both. It drifts back toward 50 each night.
+glossary.trust.tip,An imported project's credibility. Above 50 it raises valuation and buying interest. Below 50 it lowers both. It returns toward 50 each night.
 glossary.treasury_share.terms,treasury share
 glossary.treasury_share.name,Treasury share
 glossary.treasury_share.tip,The share of external trading fees paid into the project treasury, capped at 95%.
 glossary.treasury.terms,treasury
 glossary.treasury.name,Treasury
-glossary.treasury.tip,The project's own funds. It collects a fee share and other income for buybacks and dividends; your own projects also pay operating costs from it.
+glossary.treasury.tip,The project fund receives a share of fees and other income for buybacks and dividends. It also covers operating costs on self-issued projects.
 glossary.interest.terms,buying interest
 glossary.interest.name,Buying interest
-glossary.interest.tip,Added to each holder's nightly buy-or-sell tendency: positive favors buying, negative selling. Orders need about ±0.2–0.25 to trigger. Ordinary adjustments total at most ±0.6; special nights add on top.
+glossary.interest.tip,Adjustment to holders’ nightly trading score: positive favours buying, negative selling. Orders need the total to cross ±0.25 (self-issued) or +0.20/−0.22 (imported). Regular adjustments cap at ±0.6; special nights add on top.
 glossary.link.terms,tracks|moves with|coefficient
 glossary.link.name,Tracking
 glossary.link.tip,Each night the tracking index is multiplied by (1 + coefficient × change), at least 0.5×; each index stays within 0.4–2.5 and multiplies fair value. Market assets use that day's change, other projects the previous night's.
 glossary.sell_fraction.terms,sell fraction
 glossary.sell_fraction.name,Sell fraction
-glossary.sell_fraction.tip,The share of sellable holdings sold at once: up to about 80% for ordinary sales (85% on imported projects), all of it when a speculator exits on your own projects. Lowering it eases selling pressure.
+glossary.sell_fraction.tip,Share of sellable holdings per sale. Ordinary base cap: about 80% (about 85% for imports). Exiting speculators on self-issued projects use all sellable holdings. Lower shares reduce selling pressure.
 glossary.price_limit.terms,overnight losses|overnight gains|price limits
 glossary.price_limit.name,Price limits
-glossary.price_limit.tip,Limits each night's move from the previous close; orders crossing the limit are cut to what can fill.
+glossary.price_limit.tip,Caps nightly moves from the prior close. Orders beyond the limit are reduced to the fillable size.
 glossary.buy_cap.terms,total buy cap
 glossary.buy_cap.name,Total buy cap
-glossary.buy_cap.tip,The nightly buying budget shared by ordinary holders, from pool cash when matching starts: a base 25% on your own projects, 35% on imported ones.
+glossary.buy_cap.tip,Base shared nightly buy budget for ordinary holders: 25% of pool cash when matching begins for self-issued projects, 35% for imports.
 glossary.order_cap.terms,single-order cap
 glossary.order_cap.name,Single-order cap
-glossary.order_cap.tip,The base size limit for one ordinary nightly order: 8% of pool cash for a buy and 8% of pool tokens for a sale on your own projects; 13% of pool cash for a buy on imported ones.
+glossary.order_cap.tip,Base caps per ordinary nightly order. Self-issued: buys 8% of pool cash, sells 8% of pool tokens. Imports: buys 13% of pool cash.
 glossary.vesting.terms,founder vesting|team vesting|founder tokens|team tokens|vesting|vest
 glossary.vesting.name,Vesting
-glossary.vesting.tip,The founder's retained tokens (the original team's on imported projects) unlock in scheduled batches. Cautious holders lean toward selling on your unlock nights; an imported team sells on its own price and chance conditions.
+glossary.vesting.tip,Founders' retained tokens (original teams' on imports) become sellable in scheduled batches. Cautious holders tend to sell on self-issued unlock nights. Imported teams sell in stages by schedule or by price and chance.
 glossary.jump.terms,surge or crash|surge|crash
 glossary.jump.name,Surge / crash night
-glossary.jump.tip,A special night triggered by chance: every holder's buying interest jumps up or down together, outside the usual ±0.6 limit.
+glossary.jump.tip,On this randomly triggered night, buying interest rises or falls sharply for all holders, outside the usual ±0.6 limit.
 glossary.moon.terms,moon mission
 glossary.moon.name,Moon mission
-glossary.moon.tip,A special night that may trigger at fixed intervals: buying interest rises sharply and the total buy cap is multiplied; profit-taking is stronger for several nights afterwards.
+glossary.moon.tip,May trigger at fixed intervals. Buying interest rises sharply and the total buy cap is multiplied. Profit-taking increases for the next several nights.
 glossary.swan.terms,black swan
 glossary.swan.name,Black swan
-glossary.swan.tip,An extreme night triggered by chance: buying interest swings sharply either way, the total buy cap grows and price limits are lifted.
+glossary.swan.tip,Chance-triggered extreme night. Buying interest rises or falls sharply with equal odds. Total buy cap rises and price limits lapse.
 glossary.revival.terms,revival
 glossary.revival.name,Revival
 glossary.revival.tip,The night after a drop beyond the threshold: buying interest rises, the total buy cap grows, and valuation rises permanently (up to a cumulative limit).
 glossary.market_event.terms,market events|market event
 glossary.market_event.name,Market events
-glossary.market_event.tip,A market event in effect on the exchange that day (rumours excluded). Its direction is the net effect of that day's events on asset prices.
+glossary.market_event.tip,Exchange market events in effect that day, excluding rumours. Direction is based on their combined impact on asset prices.
 glossary.news.terms,project news|news
 glossary.news.name,Project news
-glossary.news.tip,Project announcements issued by the trait at random, equally likely good or bad. They shift buying interest that night and appear in the project records.
+glossary.news.tip,Random trait announcements with equal odds of positive or negative news. They affect buying interest that night and enter the project record.
 glossary.buyback.terms,buybacks|buyback
 glossary.buyback.name,Buybacks
-glossary.buyback.tip,Using treasury funds to buy tokens from the pool and burn them, lifting the price and reducing supply.
+glossary.buyback.tip,The treasury buys and burns pool tokens, increasing price and reducing total supply.
 glossary.burn.terms,burns|burn|burned
 glossary.burn.name,Burning
 glossary.burn.tip,Tokens are removed permanently and supply falls. Tokens burned during NPC trades go neither to the buyer nor into the pool, easing selling pressure.
 glossary.inventory.terms,inventory
 glossary.inventory.name,Inventory
-glossary.inventory.tip,Project tokens held by the project and not yet sold, kept apart from pool tokens and the founder's retained share.
+glossary.inventory.tip,Unsold tokens held by the project, accounted for separately from pool tokens and the founder's retained share.
 glossary.pool_cash.terms,pool cash
 glossary.pool_cash.name,Pool cash
 glossary.pool_cash.tip,The cash in the liquidity pool. Large orders are sized as a share of it.
 glossary.maker.terms,market maker
 glossary.maker.name,Market maker
-glossary.maker.tip,When reserves allow and the price stays within limits, it buys and then sells the tokens back (less any burn), leaving the price roughly unchanged while adding volume and fees.
+glossary.maker.tip,If reserves suffice and price stays within limits, the maker buys tokens and resells the unburned portion. Turnover and fees rise with little price change.
 glossary.stop_loss.terms,speculator stop-loss
 glossary.stop_loss.name,Speculator stop-loss
-glossary.stop_loss.tip,At or below 90% of average cost, a speculator on your own projects turns to selling; on imported projects the holder may then sell even below fair value.
+glossary.stop_loss.tip,At or below 90% of average holding cost, speculators switch to selling on self-issued projects. On imports, this allows selling below valuation.
 glossary.history.terms,project history
 glossary.history.name,Project history
-glossary.history.tip,The original project's record carried in the import code: reputation, nights operated, placements, peak market cap and holders. On import it becomes starting trust, fame funding, extra heat, first-night arrivals and lower noise.
+glossary.history.tip,Import-code record of reputation, nights in operation, placements, peak market cap and holder count. It sets initial trust, fame funding, extra heat, first-night arrivals and noise reduction.
 glossary.rug_record.terms,rug-pull
 glossary.rug_record.name,Rug-pull record
-glossary.rug_record.tip,Rug pulls by the original founder, from the import code. Each cuts starting trust by 15 and arrivals by 15%, and buying interest by 0.12 after a night falling over 10% (last two: at most 3). Traits can reduce all three.
+glossary.rug_record.tip,Original founder’s rug pulls, from the import code. Each cuts initial trust by 15, arrivals by 15% and, after a prior-night drop over 10%, buying interest by 0.12. The last two count at most three. Traits can reduce all three.
 glossary.celebrity.terms,celebrity project
 glossary.celebrity.name,Celebrity project
 glossary.celebrity.tip,A project with the celebrity trait is marked when exported and gains extra heat when imported.
 wn.glossary.s1.title,Trait terms explained
-wn.glossary.s1.body,Terms such as valuation, noise and buying interest are highlighted in trait descriptions. Hover over a term to see what it means. Hover tips in the catalogue, slots and draw history list the terms after the description.
+wn.glossary.s1.body,Hover over cyan terms in trait descriptions, such as valuation, noise and buying interest, for definitions. Catalogue, slot and draw history tooltips also include definitions.
+lstock.title,Live stocks
+lstock.class,Live stocks
+lstock.link,Live stocks ▶
+lstock.pick_link,Choose version ▶
+lstock.link_tip,This save uses live stocks. Five companies' share prices move in real time, independent of game dates. Daily one-hour break, company news, earnings and weekly dividends. Trade on the Live stocks page.
+lstock.pick_tip,No stock market version selected for this save. Choose Daily or Live. The choice is permanent.
+lstock.pick_row,No stock market version chosen. Click to choose Daily or Live.
+lstock.pick_title,Choose stock market version
+lstock.pick_intro,Trade this save's five stocks in one version: in-game daily candles or real-time quotes.
+lstock.pick_name.daily,Daily
+lstock.pick_name.live,Live
+lstock.pick_tag.daily,Daily candles settled each in-game night
+lstock.pick_tag.live,Prices that move in real time
+lstock.pick_line.daily.0,Prices settle once per game day. One candle forms at bedtime
+lstock.pick_line.daily.1,Works with options, loan collateral and rumors; dividends accrue nightly
+lstock.pick_line.daily.2,Shareholder perks use daily-candle holdings
+lstock.pick_line.daily.3,Same stock market as 1.9.25 and earlier
+lstock.pick_line.live.0,Prices update every 5 seconds, even with the game closed; closed daily {0}–{1}
+lstock.pick_line.live.1,Company news at any time, earnings every 28 days, weekly dividends
+lstock.pick_line.live.2,1×–100× leverage; positions above {2}× close automatically before the break
+lstock.pick_line.live.3,Shareholder perks use live holdings; no options, loan collateral or rumors
+lstock.pick_button,Choose
+lstock.pick_confirm,Confirm
+lstock.pick_note,The choice is permanent for this save. No new positions in the other version. Press Esc to defer and choose via the stock entry.
+lstock.pick_warn,This save's stock market will be set to {0} permanently. Click Confirm to apply.
+lstock.chosen.daily,This save's stock market is set to Daily.
+lstock.chosen.live,This save's stock market is set to Live. Stock entries now open the Live stocks page.
+lstock.err.daily_live,This save uses live stocks. Daily-candle stocks cannot be opened; trade on the Live stocks page.
+lstock.err.daily_unset,Choose this save's stock market version (daily or live) from the stock entry first.
+lstock.err.max_positions,Limit: {0} open live stock positions at a time.
+live.err.stock_mode,This save does not use live stocks.
+live.err.stock_challenge,10U Champion saves trade daily-candle stocks only.
+live.err.market_closed,Market closed. Trading resumes at {0}.
+live.kind6,Dividend
+live.kind7,Break close
+lstock.info,Prices update every 5 real-time seconds, even with the game closed. Daily break {0}–{1}: prices stay fixed and trading pauses. Prices gap on reopening. Positions above {2}× auto-close when the break starts.
+lstock.status_open,Open, break in {0}
+lstock.status_break,Closed, reopens {0} (in {1})
+lstock.left_hm,{0}h {1}m
+lstock.left_m,{0}m
+lstock.desc,{0}: {1}\nLive: prices move in real time and pause for a daily one-hour break.
+lstock.perk_tip,Shareholder perks use live holdings at live prices. Click for each company's tiers and dividends.
+lstock.perk_value_tip,Today's holding value = shares × price. Use the lower of shop opening and current values for each.\nShares = sum of (live long quantity ÷ leverage), capped at same-stock longs minus shorts, floored at zero.
+lstock.col_rate,Yield
+lstock.col_next_pay,Next payout
+lstock.col_mine_short,Est. payout
+lstock.div_rule,The five companies pay weekly on different days at the start of the break. Eligible shares are each position’s quantity ÷ leverage, prorated by holding time and capped at the net shares after longs and shorts offset. Net shorts pay. Positions above {0}× are excluded. The rate adjusts with the 7-day change in base prices.
+lstock.tab_news,Company news
+lstock.tab_calendar,Earnings & dividends
+lstock.tab_intro,About
+lstock.col_stock,Stock
+lstock.col_news,Headline
+lstock.col_next_earn,Next earnings
+lstock.col_last_earn,Last earnings
+lstock.col_per_share,Per share (est.)
+lstock.col_mine,Yours (est.)
+lstock.cal_next,{0} (in {1} d)
+lstock.cal_next_hours,{0} (in {1} h)
+lstock.cal_note,Fixed earnings dates. Results affect the day's opening gap. Per-share estimates use the base price and its 7-day change. Final amounts use base prices at payout. The save estimate prorates current positions by holding time and excludes those above {0}×.
+lstock.stats,Unrealized P/L {0}   Realized P/L {1}   Total fees {2}   Liquidations {3}   Dividends {4}
+lstock.no_positions,No live stock positions.
+lstock.no_trades,No live stock trades.
+lstock.no_news,No company news in the last 30 days.
+lstock.intraday,Positions above {0}× auto-close when the break starts at {1} and cannot be held overnight.
+lstock.hover_more, ({0} items; see Company news)
+lstock.hover_div,Dividend paid
+lstock.hover_idle,{0} candles refresh every second. Scroll to zoom, drag for history. ▲▼ Company news, E earnings, D dividends. Candles of 4 hours or more use trading days.
+lstock.intro_rules,Daily volatility about {0}, annual dividend yield {1}, earnings every {2} days. {3} news items and reports in the past 30 days.
+lstock.intro_perk,Shareholder perks: {0}. Current tier {1}; today's holding value {2}.
+lstock.list_positions,Live stock positions omitted here: {0}. View or close them on the Live stocks page.
+lstock.btn_view,Live stocks
+lstock.notify_tp,Live stock {0}: take profit filled at {1}, net P/L {2}.
+lstock.notify_sl,Live stock {0}: stop loss filled at {1}, net P/L {2}.
+lstock.notify_liq,Live stock {0}: position liquidated at {1}, net P/L {2}.
+lstock.notify_close,Live stock {0}: closed at {1}, net P/L {2}.
+lstock.notify_cap,Live stock {0}: profit cap reached, auto-deleveraged at {1}, net P/L {2}.
+lstock.notify_session,Live stock {0}: leverage over overnight limit. Auto-closed at the break, price {1}, net P/L {2}.
+lstock.notify_div,Live stock {0} dividend: {1}.
+lstock.notify_offline,Live stock settlement with the game closed: {0} take-profit fills, {1} stop-loss fills, {2} liquidations, {3} automatic closes at the break. Total net P/L {4}, total dividends {5}. See trades on the Live stocks page.
+lstock.notify_news,Live stocks | {0} ({1}): {2}
+lstock.notify_news_many,{0} new company news items and earnings on Live stocks. See Company news.
+lstock.notify_news_offline,While the game was closed: {0} company news items and earnings reports. Latest ({1}): {2} | {3} See Company news on the Live stocks page.
+lstock.earn_beat,{0} reports earnings above expectations.
+lstock.earn_miss,{0} reports earnings below expectations.
+lstock.ev_beat,Beat {0}
+lstock.ev_miss,Miss {0}
+lstock.news.upgrade,{1} upgrades {0} to Buy.
+lstock.news.downgrade,{1} downgrades {0} to Sell.
+lstock.news.buyback,{0} announces a {2} share buyback.
+lstock.news.offering,{0} announces a {2} share offering.
+lstock.news.order,{0} wins a {2} contract.
+lstock.news.lawsuit,{0} faces a {2} lawsuit.
+lstock.news.probe,{1} opens an investigation into {0}.
+lstock.news.recall,{0} announces a product recall.
+lstock.news.product,{0} launches a well-received new product.
+lstock.news.guidance_up,{0} raises full-year guidance.
+lstock.news.guidance_down,{0} cuts full-year guidance.
+lstock.news.exec_join,{0} names a well-regarded new CEO.
+lstock.news.exec_leave,{0}'s CFO resigns unexpectedly.
+guide.lstock.nav,Live stocks
+guide.lstock.title,Live stocks: real-time shares
+guide.lstock.body,This save uses live stocks. Five stocks trade in real time, independently of game days and nightly settlement. Daily-stock positions cannot be opened. Use Live stocks ▶ in the price list or the top Stocks tab.\n· <color=#a9e3dc>Version</color>: choose daily or live on first opening the terminal in a new save (Esc defers the choice). The choice is permanent. Saves from 1.9.25 or earlier and 10U Champion saves use daily stocks.\n· <color=#a9e3dc>Trading hours</color>: prices freeze and positions cannot open or close during the daily one-hour closure (local times at the top). Prices gap at reopening, and take-profit, stop-loss and liquidation are checked then. Trade at all other times, including weekends.\n· <color=#a9e3dc>Leverage</color>: 1×, 2×, 5×, 10×, 20×, 50× or 100×. 1× is long only. Positions above 10× cannot be held overnight and close automatically when the break starts.\n· <color=#a9e3dc>Company news</color>: up to one item per stock per day, released randomly during trading. Each causes one price jump with no follow-through or reversal. Candles: ▲ bullish, ▼ bearish.\n· <color=#a9e3dc>Earnings</color>: every 28 days, with dates announced in advance. Results affect the opening gap. Candle marker: E.\n· <color=#a9e3dc>Dividends</color>: paid weekly at the start of the break on staggered days for the five companies. Candle marker: D. Eligible shares are each position’s quantity ÷ leverage, prorated by holding time and capped at the net shares after longs and shorts offset. Net shorts pay. Positions above 10× are excluded. Yield adjusts with the 7-day base price change. Adjust the multiplier in mod settings.\n· <color=#a9e3dc>Shareholder perks</color>: calculated from live holdings and prices. Tiers and effects match daily stocks.\n· <color=#a9e3dc>Other rules</color>: trade impact, liquidation, fees, saving and system time follow live coin rules (see previous page). Live stocks and live coins each allow up to 20 positions. Neither supports options, loan collateral or rumors.
+wn.lstock.s1.title,Live stocks
+wn.lstock.s1.body,In the live version, five stocks trade in real time with a daily one-hour closure, company news, earnings and weekly dividends. Choose daily or live when first opening the terminal in a new save. The choice is permanent. Saves from 1.9.25 or earlier and 10U Champion saves use daily stocks.
+ledger.reason.live_close.div,Live coin dividend
+ledger.reason.live_close.session,Live coin closed at the break
+ledger.reason.live_stock_open,Live stock position opened
+ledger.reason.live_stock_close.close,Live stock position closed
+ledger.reason.live_stock_close.tp,Live stock take-profit
+ledger.reason.live_stock_close.sl,Live stock stop-loss
+ledger.reason.live_stock_close.cap,Live stock profit cap reached
+ledger.reason.live_stock_close.liq,Live stock liquidation
+ledger.reason.live_stock_close.div,Live stock dividend
+ledger.reason.live_stock_close.session,Live stock closed at the break
+ledger.reason.live_stock_dividend,Live stock dividend
+kind.session,Closed at the break
+lstock.notify_held,Trading Terminal: {0} unreadable live stock positions are retained for now and excluded from settlement. See the mod log.
+
+# Mod settings page (1.9.26): section title and dropdown display names. The config file still stores the "中文 / English" values; only the display changes
+set.section,Trading Terminal
+set.terminal_spot.choice.auto,Auto
+set.terminal_spot.choice.window,Under the window
+set.terminal_spot.choice.bin,By the trash can
+set.terminal_spot.choice.right_wall,Right wall
+set.terminal_spot.choice.custom,Custom (drag)
+set.terminal_spot.choice.hidden,Hidden (hotkey only)
+set.terminal_layout.choice.zones,Zones
+set.terminal_layout.choice.classic,Classic
+set.terminal_layout.choice.combined,Combined
+set.terminal_mode.choice.full,Full
+set.terminal_mode.choice.stocks,Stocks
+set.terminal_mode.choice.crypto,Crypto
+set.ui_language.choice.game,Game language
+set.ui_language.choice.ko,Korean

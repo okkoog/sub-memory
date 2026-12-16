@@ -1,6 +1,6 @@
 ﻿# Starting specialization: Distributor
 # 术语按官方英文：Wild's Favor / Red Imp Brewery / Lower Levels Chemist / Upper Level Pharmacist / GP Mining Coop / Showcase Expansion I
-dsp_distributor_name,經銷商
+dsp_distributor_name,自媒體商家
 dsp_distributor_description,在跟隨導師訓練期間，你提前打點好了和各個廠家代表之間的關係。把握供貨渠道足以讓你快人一步。
 dsp_distributor_tag,更多特質：可能是怪咖
 # Starting perks
@@ -10,12 +10,12 @@ dsp_smelting_name,冶煉
 dsp_smelting_description,開局自帶1個帶有高爐模組的破舊熔爐和6份廢金屬。
 dsp_ecommerce_name,電商
 dsp_ecommerce_description,初始解鎖市場委託。每天會少來一位買家，但每兩天多收到一個市場委託。額外的市場委託類型不會和已有的重複。
-dsp_built_on_dump_name,建在垃圾場上
-dsp_built_on_dump_description,放入垃圾桶的物品會立刻被移動到垃圾場的地上，你可以在過夜前將其取回。夜間清潔服務和任何相關內容無法生效。你會自行打掃衛生。
+dsp_built_on_dump_name,垃圾管道
+dsp_built_on_dump_description,初始解鎖垃圾場暗格。垃圾桶新增一個右鍵選項「傾倒」，能使其中的物品立刻被移動到垃圾場的暗格中。
 dsp_tacit_understanding_name,心照不宣
 dsp_tacit_understanding_description,盤查更加頻繁。但只要治安部聲望大於0，進行盤查的總會是腐敗的檢查員。小偷、扒手和食物竊賊的造訪頻率略微提高。
 dsp_no_trash_name,走私垃圾桶
-dsp_no_trash_description,垃圾桶被改造為走私暗格，且不再被清潔服務清理。你仍然可以在閉店前將物品放到櫃檯外，使其被撿走。
+dsp_no_trash_description,垃圾桶被改造為走私暗格。你可以選擇是否讓清潔服務清除垃圾桶中的物品。
 dsp_former_assistant_name,前助理
 dsp_former_assistant_discount_name,前助理
 dsp_former_assistant_description,初始解鎖傑克遜投資I。你在和傑克遜博士交易時獲得10%的交易獎勵。每3天一次，你可以通過電話聯繫博士上門交易。
@@ -38,7 +38,7 @@ dsp_newspaper_recipe_description,報紙現在被視為助熔劑、合成酵母�
 dsp_newspaper_recipe_taste,難以下咽
 dsp_newspaper_recipe_tooltip_flux,助熔劑（基礎）：實用的添加劑，在冶煉時使用可提高金屬礦石的純度。會在過程中被消耗。
 dsp_newspaper_recipe_tooltip_yeast,合成酵母：一種非法物質，可以用來代替酵母，以極其廉價的方式生產帶有輕微致癌性的酒。只需加水即可。
-dsp_mortgage_description,開局以7000債務買下店鋪。
+dsp_mortgage_description,開局以7000債務買下店鋪。這筆債務分14週償還，每週500信用點，直到還清。
 dsp_self_built_name,自建房
 dsp_self_built_description,初始擁有店鋪，但是供電和清潔服務的基礎費用變為10信用點，每比基礎難度提高一個難度額外增加5信用點。你需要2000信用點處理房產糾紛以獲得房產證。
 dsp_selfbuilt_dispute_paid,這是2000信用點，房產證歸我了。
@@ -95,11 +95,11 @@ dsp_share_cigarette_line_fake_1,……這煙味兒有點怪。
 dsp_share_cigarette_line_fake_2,算了，白抽的，不挑。
 dsp_share_cigarette_line_fake_3,這煙……行吧，湊合。
 dsp_share_cigarette_menu,散煙
-dsp_distributor_supplies_1,初始解鎖“紅魔鬼釀酒廠”“下城區化學家”“上層區藥商”“GP採礦合作社”
-dsp_distributor_supplies_2,初始解鎖“展示櫃擴建I”
-dsp_distributor_supplies_3,額外設備（儲藏區）
-dsp_distributor_supplies_5,初始信用點只有200
-dsp_distributor_supplies_4,各個廠家已送來免費樣品（已收納進儲藏區）
+dsp_distributor_supplies_1,額外四位獨特供貨商的電話
+dsp_distributor_supplies_2,解鎖每個主要職業時，會獲得對應供貨商電話
+dsp_distributor_supplies_3,解鎖「展示櫃擴建I」
+dsp_distributor_supplies_5,400點王爾德的恩惠
+dsp_distributor_supplies_4,額外設備（儲藏區）
 dsp_better_broker_name,負責的掮客
 dsp_better_broker_description,市場委託和顧客更傾向於購買你擁有的大宗物品，尤其是在交租日。市場委託的物品要求不會重複。
 dsp_notorious_villain_name,知名惡棍
@@ -159,10 +159,12 @@ dsp_snack_addiction_menu,吃掉
 # 王尔德的线人：电话台词（重建）
 dsp_meeting_room_name,低簷矮築
 dsp_meeting_room_description,你的主物品欄減少兩行。
+dsp_huge_storage_name,細緻收納
+dsp_huge_storage_description,你的主物品欄尺寸從 24×10 增大為 25×11。
 dsp_rat_infestation_name,鼠患
 dsp_rat_infestation_description,清潔服務的費用提高10信用點。每天你的主物品欄中會出現大量的……老鼠屎。你可以在夜間服務中聘請捕鼠人來移除這一特質。
 dsp_cold_shop_name,冷品店
-dsp_cold_shop_description,開局獲得1個破舊的冰箱和1箱紅魔鬼啤酒、2盒貝氏優質香草冰淇淋。
+dsp_cold_shop_description,開局獲得1個破舊的冰箱和5瓶紅魔鬼啤酒。
 dsp_godzilla_name,哥斯拉
 dsp_godzilla_description,每天一次，食用核廢料令你可以執行額外3次夜間行動。每週一，企業廢棄物管理員會攜帶1罐核廢料上門。
 dsp_godzilla_menu,食用
@@ -431,7 +433,7 @@ dsp_blood_donor_redeem_done,兌換完成：血袋換成了 40 食品券額度。
 dsp_around_world_80_name,80天環遊地球
 dsp_around_world_80_description,從第 80 天開始遊戲。接下來你會遭遇前 80 天發生的所有事件。開局獲得 1000 信用點和 15 點所有派系聲望。警告：可能有 bug。
 dsp_universal_liquid_name,萬能液體
-dsp_universal_liquid_description,你可以將努特加當做螺絲刀/等離子切割機/剪線鉗/模組提取器使用。初始攜帶 2 瓶努特加。
+dsp_universal_liquid_description,你可以將努特加當做螺絲刀/等離子切割機/剪線鉗/模組提取器使用，它也能放進工具箱。初始攜帶 1 瓶努特加。
 dsp_beer_hall_orator_name,啤酒館演說家
 dsp_beer_hall_orator_description,初始獲得一箱紅魔鬼啤酒。每賣出一瓶啤酒會獲得0.1聲望。
 dsp_manifest_destiny_name,昭昭天命
@@ -444,7 +446,7 @@ dsp_double_minded_bonus,性別匹配
 dsp_berserker_name,狂戰士
 dsp_berserker_description,服用夢塵會讓你在夜間夢遊。輕傷不會阻礙你的行動。
 dsp_vampire_name,吸血鬼
-dsp_vampire_description,你需要定期吸取血袋，否則會受到-8%交易懲罰。吸取藍血會使你獲得開門紅特質。這一特質無法被治癒。
+dsp_vampire_description,你需要定期吸取血袋或食用哺乳類動物的生肉，否則會受到-8%交易懲罰。吸取藍血會使你獲得開門紅特質。這一成癮無法被治癒。
 dsp_vampire_penalty,飢渴
 dsp_vampire_bc_soon,吸血鬼 {0}天後飢渴
 dsp_vampire_bc_now,吸血鬼 飢渴中
@@ -538,7 +540,7 @@ dsp_lagging_market_description,市場事件多持續一天，且在首日只會�
 dsp_keen_nose_name,敏銳嗅覺
 dsp_keen_nose_description,正在生效的每個事件提供2%交易獎勵。開局獲得半瓶「同步」神經活性香水。
 dsp_money_laundering_name,洗錢
-dsp_money_laundering_description,作為一項夜間服務，你可以花費15信用點（隨時間增加）來獲得兩倍的威爾德恩惠，並消除等同於花費的犯罪嫌疑度。
+dsp_money_laundering_description,在夜間服務中花費信用點會消除等額犯罪嫌疑度。作為一項夜間服務，你可以花費15信用點（隨時間增加）來獲得兩倍的性質王爾德的恩惠。
 dsp_perk_tab_all,全部
 dsp_perk_tab_uncategorized,未分類
 dsp_perk_filter_point_all,所有
@@ -558,7 +560,7 @@ dsp_mission_covers_description,收尾人、銷毀罪證的價格和效果減半�
 dsp_civic_duty_name,公民義務
 dsp_civic_duty_description,殺死改造體不會給予信用點和治安部聲望獎勵，放過改造體會罰款100信用點。
 dsp_bulk_recharge_name,多充多送
-dsp_bulk_recharge_description,在王爾德的人脈網絡中每花費一點信用點就獲得一點王爾德的恩惠。
+dsp_bulk_recharge_description,在王爾德的人脈網絡中花費信用點，會獲得一半的王爾德的恩惠。
 dsp_civic_duty_spare_fine,公民義務：放過改造體，罰款 100 信用點。
 dsp_fa_call_come,請過來。
 dsp_fa_call_quit,打錯了。
@@ -566,12 +568,73 @@ dsp_fa_call_quit_reply,好，沒事就行。
 
 dsp_prohibition_crime_alcohol,非法走私（酒水）
 dsp_jackson_college_name,傑克遜專科
-dsp_jackson_college_description,傑克遜的供貨商加價減半，電池和電流轉換器不會加價。傑克遜出售的劣質模組更多且打折20%。
+dsp_jackson_college_description,傑克遜的供貨商加價減半，出售的劣質模組更多且為其打折20%。
 dsp_star_crossed_pick_title,雄星壯志：第 {0} 週 —— 選擇一個特質
 dsp_perk_chooser_title,雄星壯志：選擇一個特質
 dsp_perk_chooser_confirm,確認選擇
 dsp_perk_chooser_skip,跳過本週
 dsp_preset_rename_label,名字：
 dsp_option_jackie_ring_len_tooltip,開啟=響鈴時長回到原版的 1~5 秒隨機（鈴聲旋律不變）；關閉=預設的 7 秒固定響鈴。只影響有「成龍」特質時的電話鈴聲。
-dsp_option_share_cigarette_menu_off_tooltip,開啟=選單裡保留「散菸」那一行；關閉=完全不往右鍵選單加行（特質本身的預算/聲望效果仍然生效）。選單裡那條「-」多出來的問題可以靠它繞開。
 dsp_option_vanessa_off_tooltip,開啟=這位賣 AI 模組的商人不再上門；關閉=「百萬大軍」照常會來她。特質本身的改造人翻倍等效果不受影響。
+dsp_vampire_eat_meat,食用生肉
+dsp_vampire_ate_meat,你吃下了一塊生肉。
+
+dsp_ration_branch_name,配給站分站
+dsp_ration_branch_description,配給站送貨員會在週一上門以固定八折出售大量食品飲料（優先以配給券餘額支付）。配給站回收員會在週日以固定七折回收食品（以信用點支付）。
+dsp_ration_courier_hello,這週的食品配給到了，您還有{0}食品配額。請問你要購買多少？
+dsp_ration_courier_again,還有需要嗎？您還有{0}食品配額。
+dsp_ration_choice_none,不用了
+dsp_ration_choice_amount,{0} 信用點
+dsp_ration_recycler_intro,我是糧站負責人，負責回收配給站分站的多餘食物。如果預算用完，我們也歡迎捐贈——而且這會有助於增加你的食品配額。
+dsp_ration_donate,捐贈
+dsp_ration_week_log,配給站分站：本週配額 +{0}，現有 {1}。
+dsp_supplier_order_line,好的，明天見。
+dsp_supplier_cooldown,還在忙，過 {0} 天再打給我。
+dsp_supplier_no_answer,（對方沒有接聽。）
+dsp_butcher_greet,我這兒有好貨。要嗎？
+dsp_butcher_ready,明天送到。
+dsp_butcher_refuse,我會把你的腹油切下來煎你的肉的。
+dsp_butcher_deliver_1,東西帶來了。
+dsp_butcher_deliver_2,挑吧。
+dsp_butcher_done,下次再找我。
+dsp_li_greet,有什麼需要的？
+dsp_li_ready,明天給你送到。
+dsp_li_deliver_1,貨到了。
+dsp_li_deliver_2,慢慢看。
+dsp_li_done,合作愉快。
+dsp_ashish_takeover_1,李北文已經不在了，我拿到了他先前的電話卡。
+dsp_ashish_takeover_2,奧克莫吸的生意輪到我來做了。
+dsp_cartel_intro_1,我們的「化學家」提起過你。
+dsp_cartel_intro_2,他說你是個信得過的人。
+dsp_cartel_intro_3,最好如此。
+dsp_cartel_ready,明天送到。別聲張。
+dsp_cartel_deliver_1,貨在這兒。
+dsp_cartel_deliver_2,看完了就給個話。
+dsp_cartel_done,別讓人看見。
+dsp_cartel_report_line,哦？你可能要長個記性了。
+dsp_officer_line_1,怎麼回事？
+dsp_officer_line_2,到局裡喝兩杯再走吧。
+dsp_georgio_greet,你好啊，朋友！今天你可走運了！
+dsp_georgio_ready,明天喬治奧給你送過去！
+dsp_georgio_deliver_1,喬治奧來了！
+dsp_georgio_deliver_2,看這些寶貝！
+dsp_georgio_done,回頭見，我的朋友！
+dsp_cartel_greet,我這兒有貨。要什麼？
+dsp_job_phone_greet,我這兒有些東西。你要嗎？
+dsp_job_phone_order,明天送過來吧。
+dsp_job_phone_ready,好，明天見。
+dsp_job_phone_decline,不必了。
+dsp_job_phone_bye,有事再找我。
+dsp_supplier_already_coming,他已經在來的路上了，明天就到。
+dsp_hydro_menu_row,水培
+dsp_shutter_morning_failed,早晨結算出現異常：今天部分結算（分紅／鑑定證書等）可能未生效，已保證店鋪可以正常開門。
+dsp_trash_dump_menu,傾倒
+dsp_no_trash_clear_service,清除垃圾桶內物品
+dsp_jackie_no_candidate,這次沒找到匹配的武器，沒能拼出來。
+dsp_jackie_create_failed,武器沒造出來（可能被別的模組改過），這次拼合失敗。
+dsp_jackie_merge_failed,這次拼合沒有成功。
+dsp_trash_chute_no_stash,垃圾場暗格不可用（找不到或還沒修好），這次傾倒沒能進行。
+dsp_byproduct_tail_goods,尾貨
+dsp_supplier_hello,喂？
+dsp_supplier_order,我要訂貨
+dsp_supplier_wrong_number,打錯了

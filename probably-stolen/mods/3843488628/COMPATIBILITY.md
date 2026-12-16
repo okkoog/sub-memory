@@ -360,7 +360,7 @@ over (does `gridLayout` have an `rb_viewport` ancestor?).
 
 ## 11. Version and promise
 
-- Supported game version: `1.0.*` (see `manifest.xml`);
+- Supported game version: `1.0.1` (see `manifest.xml`);
 - this document describes the **current implementation**: interface signatures, field names, node names and config keys
   follow this document;
 - `rb_*` node names and log texts are internal details and may change between versions; interface fields are kept

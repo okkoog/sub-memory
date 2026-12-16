@@ -24,6 +24,8 @@ bg_ui_verdict_success,éxito
 bg_ui_verdict_fail,fallo
 bg_ui_verdict_pending,pendiente
 bg_ui_reroll,"Volver a enviar (nueva tirada, la tarifa no se devuelve)"
+bg_cfg_hotkey_name,Tecla para reabrir el panel de contratos tras cerrar
+bg_cfg_hotkey_tip,Por defecto F9. Solo funciona con la tienda cerrada. Se aplica al instante.
 bg_ui_close,Cerrar
 bg_exec_merc,Mercenario
 bg_exec_wilde,Un hombre de Wilde
@@ -144,7 +146,7 @@ bg_cfg_rep_tip,Cuánta reputación da un encargo completado (por defecto 10). S�
 bg_servant_fail_3,Me dejaste en ridículo delante de los de arriba.\nDeja las llaves. Nos quedamos la tienda y tú te largas.
 bg_wilde_bomb_line_2,Y otra cosa: ya he cerrado la puerta. No intentes correr.
 bg_bomb_end_reason,El precio de elegir mal
-bg_bomb_end_desc,"Wilde y el jefe llevan años ajustando cuentas. Le hiciste recados al jefe, cerraste ese trato con él; para Wilde ya eres uno de los suyos. La bomba es para ti, y también para el jefe."
+bg_bomb_end_desc,"Wilde ya no soporta los crímenes que has acumulado, y acabas de desperdiciar la última oportunidad de enmendarlo. (Consejo: puedes recargar el día anterior y buscar al jefe del Nivel Superior: su aspecto es del Nivel Superior y su nombre te dará una pista.)"
 bg_target_11,los restos del jefe del distrito alto
 bg_wilde_praise_4,Los restos siguen ahí abajo. Son tu primer encargo: mi gente vendrá a por el resultado en siete días.
 bg_target_12,un ladrón esquivo
@@ -265,6 +267,21 @@ bg_cfg_dev_assassin_tip,"Al marcarlo, la anciana disfrazada aparece en la próxi
 bg_cfg_dev_preview,Desarrollador: previsualizar todos los personajes propios
 bg_cfg_dev_preview_tip,"En la próxima apertura, los nueve personajes del módulo hacen cola en el mostrador; el registro anota el retrato y el color de la burbuja de cada uno. Se desactiva solo después."
 bg_butcher_name,El Carnicero
+bg_bw_line1,Amigo, puede que un testigo venga a tu puerta pronto.
+bg_bw_line2,Te propongo algo: págame un poco y te consigo carne fresca, agasajamos bien a nuestro amigo para que no venga a buscarte problemas.
+bg_bw_opt_pay,Pagar {0} créditos (20% de la recompensa)
+bg_net_exempt_title,Exención de castigo
+bg_net_exempt_sub,Perista
+bg_net_exempt_desc,Gasta 2000 créditos para una exención extra al fallar un encargo. Se acumula con la indulgencia normal (dos fallos seguidos). Un solo uso.
+bg_net_exempt_bought,Comprado (un solo uso)
+bg_net_reroll_title,Repetir tirada
+bg_net_reroll_sub,Perista
+bg_net_reroll_desc,Repite la última tirada fallida. Enfriamiento de 3 días y el precio sube 50 por uso. Si vuelve a fallar, puedes volver al panel de asesinato y repetir la tirada.
+bg_ui_reroll,Repetir tirada ({0} restantes)
+bg_bw_opt_self,Yo puedo encargarme
+bg_bw_pay_reply,Espera mi aviso.
+bg_bw_refuse_reply,Está bien, amigo. Volveré.
+bg_bw_note_body,Esta es la carne que sobró de agasajar a ese amigo. Yo traigo la carne, tú la vendes. Que nadie pregunte de dónde salió.
 bg_event_none,sin incidentes esta semana
 bg_event_rival,encargo robado por la competencia
 bg_event_witness,un testigo
@@ -466,6 +483,10 @@ bg_servant_warn_2,Arriba todavía no lo sabe. Esta vez no se lo digo.
 bg_servant_warn_3,"Arriba no tiene tanta paciencia.\nNo puedo cubrirte dos veces.\nLa semana que viene, no me hagas volver con las manos vacías."
 bg_cfg_dev_witness,Dev: el testigo viene hoy
 bg_cfg_dev_witness_tip,"El proximo cliente es el testigo, para probar el importe del delito al matarlo."
+bg_cfg_dev_bw,Dev: el carnicero agasaja al testigo
+bg_cfg_dev_bw_tip,Programa al testigo para mañana para que el carnicero venga hoy a ofrecerte encargarse de él.
+bg_cfg_dev_bw_reset,Dev: reiniciar estado del agasajo
+bg_cfg_dev_bw_reset_tip,Borra la marca de pago y la de «ya vino hoy» para poder repetir la prueba.
 bg_badge_title,Guante Negro
 bg_badge_button,Abrir el servicio de esta noche
 bg_cfg_dev_items,Dev: dar un objeto de cada uno
@@ -1323,6 +1344,30 @@ bg_mentor_note_prev,Anterior
 bg_mentor_note_close,Cerrar
 bg_cfg_dev_note_now,Desarrollador: entregar las notas del mentor
 bg_cfg_dev_note_now_tip,Al activarlo las notas se colocan en el mostrador (o en la mochila). Se desactiva tras un uso.
+bg_cfg_dev_cartel_now,Dev: el contacto viene hoy
+bg_cfg_dev_cartel_now_tip,Dev: reinicia la linea y hace que el contacto venga hoy.
+bg_cfg_dev_cartel_settle,Dev: liquidar hoy
+bg_cfg_dev_cartel_settle_tip,Dev: marca la etapa actual como hecha y que venga hoy.
+bg_cfg_dev_cartel_chemist,Dev: el quimico viene hoy
+bg_cfg_dev_cartel_chemist_tip,Dev: salta el rechazo de la tercera etapa.
+bg_cfg_dev_cartel_protect,Dev: dar proteccion
+bg_cfg_dev_cartel_protect_tip,Dev: obtiene la proteccion del cartel al instante.
+bg_cfg_dev_cartel_reset,Dev: reiniciar la linea
+bg_cfg_dev_cartel_reset_tip,Dev: borra todo el progreso del cartel.
+bg_cfg_dev_dream_oxy,Dev: 5 polvo (solucion OxyMore)
+bg_cfg_dev_dream_oxy_tip,Dev: genera 5 polvos cuyo contenido es la solucion OxyMore.
+bg_cfg_dev_dream_night,Dev: 5 polvo (extracto pesadilla)
+bg_cfg_dev_dream_night_tip,Dev: genera 5 polvos cuyo contenido es extracto de hongo pesadilla.
+bg_item_prayer_beads_name,Pulsera de cuentas
+bg_item_prayer_beads_desc,Un rosario azul de cuentas, pulido por anos de uso. Mientras lo tengas, el valor criminal por vender contrabando se reduce a la mitad.
+bg_cfg_dev_dream_repair,Dev: reparar contenido del polvo de sueno
+bg_cfg_dev_dream_repair_tip,Reescribe el contenido quimico de los polvos que ya tienes.
+bg_cfg_dev_cleanup,Dev: limpiar objetos marcador rotos (?)
+bg_cfg_dev_cleanup_tip,Elimina los marcadores de interrogacion que dejaron versiones anteriores.
+bg_cfg_dev_perf,Dev: muestreo de tiempo de fotograma
+bg_cfg_dev_perf_tip,Mide cada fotograma y registra los que superan 50ms.
+bg_cfg_dev_prayer_beads,Dev: dar pulsera de cuentas
+bg_cfg_dev_prayer_beads_tip,Dev: genera una pulsera de cuentas (3x3).
 bg_pop_purple_no_client,Ahora mismo no hay ningún cliente comprando, así que nadie lo olería (no se consume).
 bg_pop_purple_done,Pulverizas una vez. Una nota de violeta empalagosamente dulce llena el aire: esta venta va a verse mucho mejor.
 bg_cfg_dev_purple_now,Dev: entrega un perfume de feromonas "Amatista"
@@ -1413,3 +1458,147 @@ bg_chen_ui_skip_pre,Abandonar este trabajo
 bg_chen_ui_skip_done,El trabajo queda descartado; Chenchen no volverá a mencionarlo.
 bg_chen_abort_line,Lo siento, ya no puedo esperar más. Dejémoslo.
 bg_chen_fail_line,¿Ni siquiera puedes terminar esto? Qué desastre.
+bg_ca_name,Enlace del cartel
+bg_ca_chemist_name,Quimico
+bg_ca_intro_1,Hola. Soy el enlace del cartel. Sin ofender.
+bg_ca_intro_2,Quiero pedirte un favor. El ultimo fabricante de dream dust no cumplio la cuota y ya fue resuelto.
+bg_ca_intro_3,Necesitamos gente nueva. Encuentranos a alguien.
+bg_ca_intro_4,Al terminar recibes 2000 creditos.
+bg_ca_accept_yes,Acepto.
+bg_ca_accept_ok,Muy bien. Excelente.
+bg_ca_accept_no,Me niego.
+bg_ca_disappointed,Hum. Hum. Estoy muy decepcionado.
+bg_ca_opt_yes,Aceptar
+bg_ca_opt_no,Rechazar
+bg_ca_task_detain,Detener al quimico (enviar tras cerrar)
+bg_ca_task_kill,Ejecutar al quimico (enviar tras cerrar)
+bg_ca_r1_settle_1,Aqui tienes los {0} creditos acordados.
+bg_ca_r1_settle_2,Ese quimico valia mucho pero no colaboraba. Termino como el anterior.
+bg_ca_r1_settle_3,Tambien hacia dream dust que cura la adiccion. Destruyelos.
+bg_ca_r1_settle_4,La organizacion confia en ti. Encuentra otro por {0} creditos.
+bg_ca_r2_yes,Sigo.
+bg_ca_r2_go,Muy bien. Excelente.
+bg_ca_r2_settle_1,Aqui tienes los {0} creditos acordados.
+bg_ca_r2_settle_2,Este era capaz y muy astuto.
+bg_ca_r2_settle_3,Hizo dream dust de laboratorio. Mientras los clientes lo probaban les dio veneno puro.
+bg_ca_r2_settle_4,Escapo en el caos. Nuestra reputacion cayo. La demanda es casi cero.
+bg_ca_r2_settle_5,Los jefes quieren un ultimo trabajo. Encuentra a ese quimico y matalo.
+bg_ca_r3_yes,Me encargo.
+bg_ca_r3_go,Muy bien. Excelente.
+bg_ca_r3_settle_1,Buen trabajo. Aqui tienes {0} creditos.
+bg_ca_r3_settle_2,Desde ahora el cartel del Distrito 13 te protege.
+bg_ca_chem_1,Sabia que no me matarias. Muchas gracias.
+bg_ca_chem_2,Hay ojos del cartel por todas partes. Solo pude venir al cerrar.
+bg_ca_chem_3,No tengo adonde ir. Si me ayudas con el viaje te lo pagare.
+bg_ca_chem_pay,Toma estos 3000 creditos y vete.
+bg_ca_chem_pay_ok,Muchas gracias. Me voy ahora.
+bg_ca_chem_no,No puedo ayudarte.
+bg_ca_chem_no_reply,Lo entiendo... me ire.
+bg_ca_chem_betray,(Le haces una senal al enlace.)
+bg_ca_chem_betray2,Por favor no... ayudame!
+bg_ca_chem_betray3,Buena eleccion. Estoy contento. Estos 3000 creditos son mi agradecimiento personal.
+bg_ca_chem_opt_pay,Pagar viaje (3000 creditos)
+bg_ca_chem_opt_no,Rechazar
+bg_ca_betray_1,Enlace: Ya lo veo. Temblando detras de tu mostrador.
+bg_ca_betray_2,Buen trabajo. Un hombre asi no merece quedarse.
+bg_ca_betray_3,Aqui tienes los 3000 creditos acordados. Eres mas decidido de lo que esperaba.
+bg_ca_chem_opt_betray,Llamar al enlace del cartel
+bg_ca_gift_1,Gracias otra vez. Ahora hago medicina para los ricos de arriba y gano bien.
+bg_ca_gift_2,Esta pieza la guarde anos. Iba a llevarla a la tumba. Ahora es tuya como agradecimiento.
+bg_ca_slip_title,Cartel
+bg_ca_slip_detained,El cartel se llevo al quimico.
+bg_ca_slip_killed,El quimico fue ejecutado. Parecia murmurar algo.
+bg_ca_slip_fail_detain,Lanzo alucinogenos y escapo.
+bg_ca_slip_fail_kill,Ese astuto bastardo escapo otra vez.
+bg_ca_ui_title,Encargo del cartel
+bg_ca_ui_money,Recompensa: {0} creditos
+bg_ca_ui_hint,Envia tras cerrar. El exito deja una nota y 5 quimicos. El enlace paga en una semana.
+bg_ca_ui_none,Elige al menos a una persona.
+bg_item_chemist_gift_name,Tesoro del quimico
+bg_item_chemist_gift_desc,Una pieza que el quimico guardo anos y ahora te dio en agradecimiento.
+bg_item_dream_oxy_name,Polvo de sueno
+bg_item_dream_oxy_desc,Parece un sobre de polvo de sueno; el analisis dice que es 2ml de solucion de oxicodona.
+bg_item_dream_night_name,Polvo de sueno
+bg_item_dream_night_desc,Parece un sobre de polvo de sueno; el analisis dice que es 2ml de extracto de hongo pesadilla.
+bg_mentor_note_h1,Notas del mentor: algunos consejos sobre el mercado negro
+bg_mentor_note_h2,Respuestas
+bg_mentor_note_s1,Primer acertijo: 0271
+bg_mentor_note_s2,Segundo acertijo: 193896
+network_BG_REROLL_already_bought,Ya comprado (repetible)
+network_BG_EXEMPTION_already_bought,Ya comprado
+network_bg_reroll_already_bought,Ya comprado (repetible)
+network_bg_exemption_already_bought,Ya comprado
+bg_net_reroll_owned,Ya comprado (repetible)
+bg_cfg_dev_net_charge,Dar 1 repetición
+bg_cfg_dev_net_charge_tip,Dev: +1 repetición
+bg_cfg_dev_net_exempt,Dar 1 exención
+bg_cfg_dev_net_exempt_tip,Dev: +1 exención (gratis)
+bg_ui_reroll_free,Repetir tirada
+bg_cfg_dev_force_fail,Forzar tirada fallida
+bg_cfg_dev_force_fail_tip,Dev: la próxima tirada siempre falla (una vez)
+bg_bh_name,Comerciante sin escrupulos
+bg_bh_intro_1,Hola. Ya te conozco. Dicen que mataste al gran jefe: mas te vale protegerte.
+bg_bh_intro_2,Dejemos eso. Le he echado el ojo a una planta de procesamiento de carne. Sabes cual es la materia prima?
+bg_bh_intro_3,"Ratas. Pero tienen una rata especial que pare cientos de crias por noche, cada una de varios kilos."
+bg_bh_intro_4,"Para arruinarlos, primero hay que matar a sus ratas."
+bg_bh_intro_5,"Te doy un lote de ratas. Manten unas cuantas enfermas, cuanto mas mejor, pero ninguna muerta. Al final, 4000 creditos. Buen trato, eh?"
+bg_bh_opt_accept,Lo hago.
+bg_bh_opt_refuse,No hago trabajos sucios.
+bg_bh_rep_accept_1,Bien. Directo. Aqui tienes las ratas.
+bg_bh_rep_accept_2,En dos semanas vendre por cinco ratas enfermas.
+bg_bh_rep_refuse,Hmf. Un hipocrita.
+bg_bh_count_line,Hola. Vengo por mis ratas enfermas. Ponlas en el mostrador y las cuento.
+bg_bh_opt_count,Estan todas aqui.
+bg_bh_count_ok,...Nada mal. Me las llevo. Aqui tienes los 4000 creditos.
+bg_bh_count_bad,Tsk. Ni esto puedes hacer. Un perista de segunda.
+bg_cfg_dev_blackheart_now,Dev: el comerciante viene hoy
+bg_cfg_dev_blackheart_now_tip,Lo pone el primero en la cola (o adelanta la recogida a hoy). Se reinicia solo.
+bg_cfg_dev_bh_rats,Dev: dar 5 ratas enfermas
+bg_cfg_dev_bh_rats_tip,"Se colocan en el mostrador, ya enfermas, para probar el conteo."
+bg_cfg_dev_bh_reset,Dev: reiniciar la mision
+bg_cfg_dev_bh_reset_tip,Vuelve al estado inicial para poder activarla de nuevo.
+bg_item_shell_fossil_name,Fósil de caracol
+bg_item_shell_fossil_desc,Parece indestructible; te preguntas qué criatura poseyó alguna vez una parte así. Mientras lo tengas, la primera vez que el progreso de la investigación llegue a 100 se reiniciará a 0 y la reliquia quedará inerte: se oscurece y solo vale 1.
+bg_cfg_dev_shell_fossil,Dev: dar un fósil de caracol
+bg_cfg_dev_shell_fossil_tip,Coloca un fósil de caracol en el mostrador (mientras lo tengas, la primera vez que el progreso de investigación llegue a 100 se reinicia y la reliquia queda inerte).
+bg_bh_gift_line,Un detalle de mi parte. Un placer hacer negocios.
+bg_item_shell_fossil_desc_used,(Activado) Parece indestructible; te preguntas qué criatura poseyó alguna vez una parte así. Su poder se ha agotado: ahora solo es un fósil común.
+bg_bh_opt_notenough,No tengo tantos
+bg_item_cursed_pearl_name,Perla Maldita
+bg_item_cursed_pearl_desc,Cada noche devora un objeto adyacente de valor 100 o mas. Si no hay ninguno adyacente, devora uno del almacen. Si no existe ninguno, no se activa. Tras 10 activaciones se transforma.
+bg_item_golden_pearl_name,Perla Dorada
+bg_item_golden_pearl_desc,Cada noche se come un objeto adyacente y genera un objeto de valor 100 o mas.
+bg_cfg_dev_cursed_pearl,Desarrollo: dar una Perla Maldita
+bg_cfg_dev_cursed_pearl_tip,Coloca una Perla Maldita en el mostrador (o en el inventario). Se desactiva al usarlo.
+bg_cfg_dev_golden_pearl,Desarrollo: dar una Perla Dorada
+bg_cfg_dev_golden_pearl_tip,Coloca una Perla Dorada en el mostrador (o en el inventario). Se desactiva al usarlo.
+
+bg_cfg_dev_drjackson,Dev: el Dr. Jackson visita hoy
+bg_cfg_dev_drjackson_tip,Hace que el Dr. Jackson visite hoy con la propuesta de pruebas; se desactiva tras un uso.
+bg_drjackson_1,¿Cómo has estado? Últimamente desarrollé un lote de nueva tecnología, pero todavía no funciona del todo.
+bg_drjackson_2,Necesito a alguien que pruebe la nueva tecnología. Cada aparato tiene su... pequeña manía.
+bg_drjackson_3,Pero si cumples sus requisitos, puede que funcionen. No hay prisa por responder; llámame cuando lo hayas decidido.
+bg_drjackson_4,Ya guardé mi número en tu agenda antes de venir. Si aceptas, te lo llevaré a tu mostrador al día siguiente. Qué es exactamente, lo sabrás entonces.
+bg_drjackson_phone,¿Ya lo has decidido? ¿Probarás ese lote de nueva tecnología?
+bg_drjackson_phone_yes,Acepto probarlo.
+bg_drjackson_phone_ok,Bien. Mañana te lo llevo al mostrador. Recuerda usarlo en las condiciones indicadas.
+bg_drjackson_phone_no,Déjame pensarlo.
+bg_drjackson_phone_bye,Sin prisa. Llámame cuando estés listo.
+bg_drjackson_phone_busy,Primero haz funcionar lo ultimo que te di; luego vuelve a pedirme algo nuevo.
+bg_drjackson_phone_nothing,Ahora mismo no hay otros prototipos nuevos. Espera a que haga algo mas.
+bg_item_burning_blood_name,Sangre Ardiente
+bg_item_burning_blood_desc,Cada noche aumenta en 300 el monto del delito de asesinato. Tras 10 dias se transforma.
+bg_item_dark_blood_name,Sangre Oscura
+bg_item_dark_blood_desc,Cada noche reduce el monto del delito en 150.
+bg_cfg_dev_burning_blood,Desarrollo: dar una Sangre Ardiente
+bg_cfg_dev_burning_blood_tip,Coloca una Sangre Ardiente en el mostrador (o en el inventario). Se desactiva al usarlo.
+bg_cfg_dev_dark_blood,Desarrollo: dar una Sangre Oscura
+bg_cfg_dev_dark_blood_tip,Coloca una Sangre Oscura en el mostrador (o en el inventario). Se desactiva al usarlo.
+bg_item_stone_sword_name,Espada de Piedra
+bg_item_stone_sword_desc,Cada noche deduce el 10% de tus creditos actuales. Tras 10 activaciones se transforma.
+bg_item_jade_sword_name,Espada de Jade
+bg_item_jade_sword_desc,Cada noche aumenta tus creditos actuales en un 5%.
+bg_cfg_dev_stone_sword,Desarrollo: dar una Espada de Piedra
+bg_cfg_dev_stone_sword_tip,Coloca una Espada de Piedra en el mostrador (o en el inventario). Se desactiva al usarlo.
+bg_cfg_dev_jade_sword,Desarrollo: dar una Espada de Jade
+bg_cfg_dev_jade_sword_tip,Coloca una Espada de Jade en el mostrador (o en el inventario). Se desactiva al usarlo.

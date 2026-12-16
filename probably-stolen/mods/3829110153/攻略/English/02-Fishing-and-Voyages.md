@@ -25,7 +25,7 @@ These numbers describe base growth, not a guaranteed safe countdown. Sea state, 
 | Hunt targets | Track using current position and movement clues, reserving resources for pursuit |
 | Floating debris, wrecks, etc. | Choose search or salvage, bearing the corresponding time and risk |
 | Ports | View current executable options: resupply, services, return |
-| Hidden points | Satisfy key and entrance conditions first, then decide whether to enter |
+| Key rooms | Blood Key Room on Aurora, Life Key Room on Canopy, and Mechanical Key Room on Foundry. Check the matching key and entrance requirements before entering |
 
 Discovering a location does not mean you can cross obstacles to enter directly. A key-room mark on the map also does not mean the entrance has been cleared.
 
@@ -69,7 +69,7 @@ Colors follow item value and occupied area, with fixed-color overrides taking pr
 
 Hunting requires keeping up with the target's actions and position changes; when planning routes, account for search, engagement, and return to port together. Salvage may likewise require multiple actions; search progress does not mean all materials are obtained.
 
-The formal fish hold is this voyage's cargo space. Picked-up items take grid space and shape; when space is tight, reorganize first, then decide what to keep. Some special keys are not ordinary shop items: for example, the Blood Key and Life Key can be used in the hold for corresponding hidden points, entering the equipment library and being carried automatically after being brought back; each batch of hidden supplies consumes one key on first entry, and re-entry within the batch does not consume again. They cannot be sold or transferred to the shop backpack.
+The formal fish hold is this voyage's cargo space. Picked-up items take grid space and shape; when space is tight, reorganize first, then decide what to keep. Use the matching key directly from the formal hold to enter its room. Keys brought home go into the equipment library and are carried automatically on later voyages. The first entry for each batch consumes one key. You can re-enter during that batch without spending another key. They cannot be sold or transferred to the shop backpack.
 
 Before returning, confirm the actual operation conditions the port provides, and process crates, fish hold, and pending items after completing the return. Do not assume rewards are in shop inventory just because you saw a reward prompt at sea. If the distress beacon trigger condition is met, rescue automatically consumes a beacon and escorts you back, settling the hold as a normal return; the beacon is an emergency measure — still actively manage your return.
 

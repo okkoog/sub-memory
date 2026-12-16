@@ -1,0 +1,2452 @@
+# 酒的化学 / The Chemistry of Booze -- English
+cocktail_minimum_volume,Mixing requires at least 100ml of liquid
+cfg_verbose_label,Verbose diagnostics
+cfg_water_refresh_label,Batch vanilla water updates
+cfg_water_refresh_tip,Refresh once after filling. Also affects mods using the vanilla AddWater method. Turn off to refresh after each component.
+cfg_filter_refresh_label,Optimize recovery filters
+cfg_filter_refresh_tip,Skip redundant filter updates. Recovery works with either setting.
+cfg_brewing_refresh_label,Optimize DeepSpaceBrewing pours
+cfg_brewing_refresh_tip,Batch updates for empty wine records when DeepSpaceBrewing is active.
+cfg_verbose_tip,Write refusal reasons and registration details to Player.log.
+hint_flavor,Flavor
+hint_abv,ABV
+liquid_methanol,Methanol
+liquid_org_acid,Organic acid
+liquid_acetaldehyde,Acetaldehyde
+liquid_flavor_creamy,Cream fat
+liquid_flavor_fruity,Fruity mixed fat
+liquid_flavor_sediment_creamy,Cream fat sediment
+liquid_flavor_sediment_berry,Berry paste
+liquid_flavor_sediment_fruity,Fruity fat sediment
+cfg_byproduct_label,Fermentation by-products (experimental)
+cfg_byproduct_tip,"Adds methanol / organic acid / acetaldehyde when a bottle finishes fermenting. Ratios are candidate values, off by default."
+item_drink_bottler_name,Drink Bottler
+item_drink_bottler_desc,"A small bottling machine. With two chemistry modules fitted, it can even make ice cream."
+bottler_modules_needed,Requires {0} chem modules
+liquid_psa_custard,Custard base
+bottler_panel_container,Container
+bottler_panel_filling,Filling
+bottler_fill_button,Fill
+bottler_fill_amount,{0:0} ml
+bottler_panel_output,Output
+bottler_panel_control,Control
+bottler_button,Bottle
+bottler_idle,Idle
+bottler_no_container,No liquid container
+bottler_empty,Container is empty
+bottler_no_recipe,No recipe matches this liquid
+bottler_no_item,Output item unavailable
+bottler_no_room,Not enough output space or volume
+bottler_done,Done
+bottler_error,Error
+bottler_recipe_milk,Milk
+bottler_recipe_juice,Juice
+bottler_info,Per {0} ml · requires {1} ≥{2:0.#}%
+bottler_below_threshold,Not concentrated enough
+bottler_no_power,No power
+liquid_display_creamy,cream fat
+liquid_display_fruity,fruity mixed fat
+liquid_display_berry,berry flavor
+bottler_pick,Select product
+bottler_pick_title,Select product
+bottler_pick_row,needs {0} >= {1:0.#}%
+bottler_pick_first,No recipe selected
+bottler_no_target,No target selected
+bottler_ready,Ready to bottle
+bottler_below_threshold_item,Not concentrated enough for {0}
+item_cocktail_bottle_name,Cocktail Bottle
+item_cocktail_bottle_desc,"A metal cocktail shaker. Make sure the lid is on."
+cocktail_panel_ingredients,Ingredients
+cocktail_panel_a,Ingredient A
+cocktail_panel_b,Ingredient B
+cocktail_panel_output,Output
+cocktail_panel_control,Control
+cocktail_button,Mix
+cocktail_target,Result
+cocktail_row_abv,ABV
+cocktail_row_trait,Traits
+cocktail_empty,Base slot is empty
+cocktail_ready,Ready to mix
+cocktail_invalid,Not yet
+cocktail_no_bottle,Insert a base drink first
+cocktail_no_room,No room in output
+cocktail_done,Mixed
+cocktail_error,Mixing failed
+cocktail_no_name,-
+item_cocktail_name,Cocktail
+item_cocktail_desc,"A mixed drink. The colour gives very little away."
+trait_none,bland
+bottler_status,Status: {0}
+cocktail_mod_panel1,Add-in 1
+cocktail_mod_panel2,Add-in 2
+trait_sweet_sour_balance,sweet-sour balance
+trait_tight_structure,tight structure
+trait_crisp_refreshing,crisp and refreshing
+trait_fruity_aroma,fruity aroma
+trait_creamy_rich,creamy richness
+trait_berry_layers,berry layers
+trait_burning_throat,burning throat
+trait_greasy_coating,greasy coating
+trait_hangover_head,hangover
+trait_industrial_off_taste,industrial off-taste
+trait_cloudy_unfiltered,cloudy and unfiltered
+trait_watery_thin,watery and thin
+drink_receipt_title,Bartending receipt
+drink_receipt_value,Drink value
+drink_receipt_service,Service fee
+drink_receipt_tip,Tip
+drink_avoid_present, (present: penalty)
+drink_avoid_absent, (absent: no penalty)
+drink_receipt_body,"Order: {0}\nDrink: {1}\nSatisfaction: {2}%\nDrink value: {3}\nService: {3} x {4}% = {5}\nBase fee: {6}\nTip: {7}\nTotal paid: {8}"
+drink_order_title,Drink order
+drink_order_base,Base requirements
+drink_order_traits_prefer,Preferred notes
+drink_order_traits_avoid,Avoid
+drink_order_reward,Reward
+drink_order_not_met,Not met
+drink_req_abv,Alcohol
+drink_req_chilled,Chilled
+cocktail_already,Already mixed
+cocktail_row_size,Size
+cocktail_size_small,Small
+cocktail_size_medium,Medium
+cocktail_size_large,Large
+drink_order_size_pref,Preferred cup
+drink_order_size_req,Required cup
+drink_order_accept,Accept offer
+drink_dialog_greeting,"Hello, I'd like to order a cocktail."
+drink_dialog_greeting_lower,"Just got off shift, exhausted. Mix me something strong—don't water it down."
+drink_dialog_greeting_upper,Hello. I only want a top-quality cocktail; don't bother with ordinary stuff.
+drink_dialog_greeting_tourist,Hello! I heard there's a great cocktail shop on the lower deck—mix me one from this slip!
+drink_dialog_greeting_crime,"Mix what's on the slip, no questions. I'll drink and go."
+drink_dialog_greeting_security,I'm on patrol today—got time for one drink off this slip before shift change.
+drink_dialog_offer,I have an order for a cocktail:
+drink_dialog_separator, /
+item_screening_machine_name,Screening Machine
+item_screening_machine_desc,"A sifter with an adjustable mesh. You can keep what it catches in a separate bottle."
+screening_panel_source,Unfiltered
+screening_panel_filter,Filter
+screening_panel_target,Retained
+screening_panel_control,Control
+screening_button,Filter
+screening_idle,Ready
+screening_no_source,Insert a container to filter
+screening_no_filter,Insert a filter
+screening_empty,No liquid to filter
+screening_nothing,Nothing retained by this filter
+screening_done,"Retained {0} ml, carried-over liquid {1} ml (efficiency {2:0}%)"
+screening_error,Screening failed
+screening_panel_module,Chem Modules
+screening_no_durability,Filter durability exhausted
+cocktail_bag_full,Not enough room in your inventory
+item_metal_ice_name,Metal Ice Cube
+item_metal_ice_desc,"A little block of metal you can freeze over and over. It won't water down your drink."
+cocktail_row_ice,Chilled
+cocktail_ice_none,No
+cocktail_ice_yes,Yes
+cocktail_panel_ice,Ice
+bottler_panel_module,Chem Module
+bottler_need_module,Requires a chem module
+liquid_carbonation,Carbonation
+drink_soda_name,Sparkling Soda
+drink_soda_desc,A fizzy sweet drink.
+drink_energy_name,Energy Drink
+drink_energy_desc,A caffeinated drink for a quick boost.
+carb_none,Still
+carb_light,Lightly carbonated
+carb_strong,Carbonated
+alcohol_tier_none,Non-alcoholic
+alcohol_tier_beer,Beer
+alcohol_tier_wine,Wine
+alcohol_tier_liqueur,Liqueur
+alcohol_tier_spirit,Spirit
+cocktail_row_carb,Carbonation
+cocktail_row_abv_tier,Class
+bottler_volume_label,Required volume
+unit_liter,L
+unit_milliliter,ml
+cocktail_panel_traits,Traits
+cocktail_panel_info,Details
+bottler_pick_row2,{0} ≥{1:0.#}%
+liquid_effervescent,Effervescent premix
+item_effervescent_tablet_name,Effervescent Tablet
+item_effervescent_tablet_desc,"A tablet that fizzes in water. Usually used to make soda."
+item_effervescent_box_name,Effervescent Tablet Vial
+item_effervescent_box_desc,"A bottle of fizzy tablets. Best handled with dry hands."
+item_base_liquor_kit_name,Base Liquor Kit
+blending_beer,Blending Beer
+blending_beer_desc,"A very weak beer. Just the thing for taking the edge off something stronger."
+item_base_liquor_kit_desc,"A four-pack of 250 ml cans: cream, berry and fruit spirits plus a light blending beer."
+base_liquor_creamy,Creamy Base Liquor
+base_liquor_creamy_desc,"A spirit that smells of cream. Very easy to drink too quickly."
+base_liquor_berry,Berry Base Liquor
+base_liquor_berry_desc,"A berry spirit. A little dark sediment sometimes settles at the bottom."
+base_liquor_fruity,Fruity Base Liquor
+base_liquor_fruity_desc,"A fruity spirit. Smells rather like something you'd have with breakfast."
+base_liquor_pure,Vanilla-strength Alcohol
+base_liquor_pure_desc,"A bottle of unflavoured alcohol."
+bottler_recipe_nutrition,Galaxy Blend
+bottler_recipe_nudka,Nudka
+merchant_base_liquor_name,Base Liquor Merchant
+merchant_base_liquor_line_1,"Need any liquor, boss?"
+merchant_base_liquor_line_2,"I've got some bar supplies, too."
+liquid_cocoa_butter,Cocoa butter
+liquid_cocoa_solids,Cocoa solids
+liquid_glycerin,Glycerin
+liquid_soap_sediment,Saponified sediment
+item_soap_name,Soap
+item_soap_desc,"A plain bar of soap made from fat."
+liquid_sugar_crystal,Sugar crystal
+tank_panel_battery,Battery
+tank_panel_module,Module
+tank_panel_liquid,Must
+tank_panel_yeast,Yeast
+tank_panel_status,Status
+tank_status_no_liquid,Insert a liquid container
+tank_status_no_yeast,Insert yeast
+tank_status_no_power,Needs battery power
+tank_status_ready,Settles nightly yeast power={0} activity={1}
+item_fermentation_tank_name,Fermentation Tank
+item_fermentation_tank_desc,"A tank for turning starch into sugar and fermenting the contents overnight."
+item_module_saccharify_name,Saccharify-only Module
+item_module_saccharify_desc,"Stops the tank after saccharification, leaving the sugar unfermented."
+item_module_saccharify_effect,Saccharify only
+tank_panel_output,Output
+drink_order_followup_line,That was a good drink. I'd like to buy something else too—my budget is {0} credits.
+item_barkeep_cert_suffix, plaque
+item_barkeep_cert_desc,"A plaque from the Bartenders' Guild. Put it on display so customers know you serve drinks."
+barkeep_cert_base_fee,Base fee: {0}
+barkeep_cert_grade_fee,Grade {0}: {1}%
+barkeep_cert_grade_refused,Grade {0}: refused
+barkeep_cert_chance,Customer chance: {0}%
+barkeep_cert_qualified,Orders you can take:
+barkeep_cert_progress,Promotion progress: {0}%
+barkeep_cert_progress_ready,Promotion progress is full.
+barkeep_cert_activate,Activate the plaque to choose which orders you take.
+appraisal_cocktail_type,Cocktail
+ui_barkeep_orders_title,Bartenders' Guild
+ui_barkeep_orders_tier_basic,Basic orders
+ui_barkeep_orders_tier_mid,Mid orders
+ui_barkeep_orders_tier_high,High orders
+ui_barkeep_orders_allowed,Accept
+cocktail_style_sweet_sour_balance,Sweet-sour balance
+cocktail_style_tight_structure,Tight structure
+cocktail_style_crisp_refreshing,Crisp and refreshing
+cocktail_style_fruity_aroma,Fruity aroma
+cocktail_style_creamy_rich,Creamy and rich
+cocktail_style_berry_layers,Berry layers
+cocktail_style_burning_throat,Burning throat
+cocktail_style_greasy_coating,Greasy coating
+cocktail_style_hangover_head,Hangover head
+cocktail_style_industrial_off_taste,Industrial off-taste
+cocktail_style_cloudy_unfiltered,Cloudy and unfiltered
+cocktail_style_watery_thin,Watery and thin
+cocktail_style_standard,Classic
+cocktail_style_fmt," ({0}, {1})"
+barkeep_promo_visitor_name,Guild Officer
+barkeep_promo_fee,Promotion to {0} requires a {1} credit fee. Would you like to proceed?
+barkeep_promo_accept_player,"Sure, here's {0} credits."
+barkeep_promo_accept_1,Wise choice! Your new rank has been registered.
+barkeep_promo_accept_2,Your new plaque is in your bag. Display it to attract higher-tier orders.
+barkeep_promo_later_player,"I'm short on funds right now, maybe later."
+barkeep_promo_later,"No problem, I'll check back in a few days."
+barkeep_promo_never_player,"No, I don't plan to promote."
+barkeep_promo_never_1,"Understood, it's your decision."
+barkeep_promo_never_2,Your current rank remains unchanged.
+barkeep_promo_intro_1,"Hello, I'm from the Bartender's Guild."
+barkeep_promo_intro_2,We reviewed your recent drink orders—good work.
+barkeep_promo_intro_3,The Guild would like to offer you a promotion.
+barkeep_join_visitor_name,Guild Officer
+barkeep_join_intro_1,"Hello, I'm a member of the Bartender's Guild."
+barkeep_join_intro_2,We certify bartenders across the station.
+barkeep_join_intro_3,We noticed your shop has started serving cocktails.
+barkeep_join_intro_4,"Without Guild certification, customers won't easily trust your craft."
+barkeep_join_intro_5,Are you interested in joining the Guild as a certified bartender?
+barkeep_join_intro_6,"Display the Guild plaque, and drink-order customers will visit your shop."
+barkeep_join_intro_7,Joining only requires an initial registration fee.
+barkeep_join_fee,The registration fee is {0} credits. Would you like to join?
+barkeep_join_choice_join,"Sure, here's {0} credits."
+barkeep_join_join_1,Wise choice! Welcome to the Bartender's Guild.
+barkeep_join_join_2,Here is your Junior Bartender plaque. Keep it safe.
+barkeep_join_join_3,"Display it in your shop, and drink-order customers will start coming."
+barkeep_join_join_4,Keep it up—the Guild will send someone to evaluate you for higher ranks later.
+barkeep_join_choice_decline,"No, I'm not interested in joining."
+barkeep_join_decline_1,"Fair enough, it's your choice."
+barkeep_join_decline_2,"Just note that without a plaque, drink-order customers won't visit."
+barkeep_join_choice_later,"I'm short on funds right now, maybe later."
+barkeep_join_later_1,"No problem, I'll come back in a few days."
+barkeep_join_return_intro_1,"Hello again, I'm from the Bartender's Guild."
+barkeep_join_return_intro_2,Have you decided about joining the Guild?
+barkeep_join_failed,Looks like something went wrong. We cannot complete the registration right now.
+barkeep_cert_refuse_hint,Select to refuse orders of this tier
+ui_barkeep_orders_locked,Orders of the tier your rank just unlocked cannot be refused; promote to unlock this option.
+ui_barkeep_orders_locked_final,Orders of the highest tier cannot be refused.
+item_barkeep_form_name,Barkeeper Association Application
+item_barkeep_form_desc,"An application to join the Bartenders' Guild."
+start_bartender_name,Bartender
+start_bartender_body,"You start with a half-worn bartending setup: a bottler, a bottle printer, base liquor and a low-rank plaque. The Guild has already accepted you; survive the first rent."
+start_bartender_tag,Advanced Start
+start_bartender_gear,A complete bartending set
+start_bartender_gear2,A fridge full of drinks and food
+start_bartender_gear3,Initial membership in the Bartenders Guild
+item_psa_filter_ordinary_name,Ordinary Filter
+item_psa_filter_ordinary_desc,"A mesh filter you can empty and reuse. About as fine as filter cloth."
+item_psa_filter_fine_name,Fine Filter
+item_psa_filter_fine_desc,"A reusable fine mesh that catches much of what slips through filter cloth."
+liquid_psa_modified_tannin,Modified tannin
+item_tannin_module_name,Tannin conversion module
+item_tannin_module_desc,"Makes tannin grass grow unusual leaves. Their modified tannin brings fat out of suspension."
+item_modified_tannin,Modified tannin grass
+item_modified_tannin_large,Large bundle of modified tannin grass
+item_modified_tannin_desc,"Leaves from modified tannin grass. Blending releases modified tannin and tea polyphenols."
+liquid_psa_tannin_sediment,Tannic acid precipitate
+liquid_psa_tannic_acid,Tannic acid
+liquid_psa_tea_polyphenols,Tea polyphenols
+item_tannin_grass_seed_name,Tannin Grass Seeds
+item_tannin_grass_seed_desc,"A packet of tannin grass seeds. Grows quickly, but is rather fussy about the water."
+item_tannin_grass_leaf_name,Tea Leaves
+item_tannin_grass_leaf_desc,"A handful of leaves used to make tea. Rather astringent if chewed."
+item_tea_brick_name,Tea Brick
+item_tea_brick_desc,"Tea pressed into a solid brick. Comes apart in water."
+trait_production_psa_tannic_acid_name,Tannic Acid Production
+trait_production_psa_tannic_acid_desc,Produces tannic acid in harvested leaves.
+trait_production_psa_tea_polyphenols_name,Tea Polyphenol Production
+trait_production_psa_tea_polyphenols_desc,Produces tea polyphenols in harvested leaves.
+item_psa_wheat_seed_name,Wheat Seeds
+plant_amber_lily,Amber Lily
+item_psa_amber_lily_seed_name,Amber Lily Seeds
+item_psa_amber_lily_seed_desc,"Amber lily seeds. Save a few at harvest for the next crop."
+amber_lily_gene_sizes, (underripe / normal / plump)
+item_psa_amber_lily_underripe_name,Underripe Amber Lily Fruit
+item_psa_amber_lily_fruit_name,Amber Lily Fruit
+item_psa_amber_lily_plump_name,Plump Amber Lily Fruit
+item_psa_amber_lily_fruit_desc,"An amber lily fruit. Oddly enough, the blended pulp can stand in for eggs."
+item_psa_wheat_seed_desc,"A packet of wheat seeds. Up here, even wheat grows in water."
+item_psa_wheat_grain_name,Small Wheat Sheaf
+item_psa_wheat_grain_desc,Blend to extract flour with a little organic waste.
+liquid_psa_wheat_batter,Wheat Batter
+item_bartender_workbench_name,Bartender Workbench
+item_bartender_workbench_desc,"A bar with a mixer, an evaporator and a cold compartment. There's still a little room for glasses."
+bartender_workbench_pour,Pour into cocktail bottle
+bartender_workbench_blend,Blend ingredients
+bartender_workbench_evaporate,Evaporate
+bartender_workbench_upgrade_storage,Expand cold storage
+bartender_workbench_upgrade_efficiency,Upgrade efficiency
+bartender_workbench_target_down,Target temperature −1°
+bartender_workbench_target_up,Target temperature +1°
+bartender_workbench_modules,Modules
+bartender_workbench_ingredients,Ingredients
+bartender_workbench_central,Central container
+bartender_workbench_bottles,Bottles
+bartender_workbench_cold,Cold storage
+bartender_workbench_filter,Filter
+bartender_workbench_evaporator,Evaporator input
+bartender_workbench_cocktail_ice,Ice
+bartender_workbench_cocktail_ingredients,Cocktail ingredients
+bartender_workbench_mix,Mix
+bartender_workbench_process,Processing and upgrades
+bartender_workbench_no_central,Insert a central container first
+bartender_workbench_no_ingredients,Insert blendable ingredients
+bartender_workbench_blended,Ingredients blended (loss {0}%)
+bartender_workbench_failed,Operation failed
+bartender_workbench_no_pour_pair,Need a central container and at least one bottle
+bartender_workbench_poured,Poured into selected bottle
+bartender_workbench_pour_failed,Could not pour into selected bottle
+bartender_workbench_preview_missing,Insert a central container and cocktail bottle
+bartender_workbench_preview_source_empty,Central container is empty
+bartender_workbench_preview_full,Cocktail bottle is full
+bartender_workbench_preview_unavailable,Merged preview unavailable
+bartender_workbench_preview_no_liquid,No liquid after merging
+bartender_workbench_preview_total,Merged result: {0} ml
+bartender_workbench_evaporated,Evaporation cycle completed
+bartender_workbench_storage_upgraded,Cold storage upgraded
+bartender_workbench_efficiency_upgraded,Refrigeration efficiency upgraded
+baking_service_title,Baking
+baking_service_subtitle,Service
+baking_service_owned,Unlocked
+baking_service_desc,Unlock basic baking equipment and starter ingredients. The retired baker brings varying quantities of ingredients plus pans and a machine; Dr. Jackson also stocks baking equipment.
+start_pastry_chef_name,Pastry Chef
+start_pastry_chef_tag,Advanced Start
+start_pastry_chef_body,"You arrive with baking equipment, a dessert guide and just 300 in your pocket. Wilde has set up your baking contacts, and a retired baker will bring supplies. Hang up your food sign while the first batch is in the oven."
+start_pastry_chef_gear_supplies,"Food sign; scanner; normal empty bottle; small bottle of ordinary water; two ordinary meshes; one battery; ingredients; 300 cash"
+bread_near_expiry,Near expiry
+baked_food_fresh,Freshly baked
+start_pastry_chef_gear_oven,An oven
+start_pastry_chef_gear_whisk,A whisking machine
+start_pastry_chef_gear_table,Kitchen knife and baking manual
+start_pastry_chef_gear_pans,Two bread pans (1000 ml each)
+psa_baker_pack_gelatin,Bottled Gelatin
+merchant_retired_baker_name,Retired Baker
+merchant_retired_baker_line_1,"Hey, I've got some baking supplies I don't need anymore."
+item_psa_egg_bottle_name,A bottle of egg wash
+item_psa_egg_bottle_desc,"A bottle of beaten egg."
+liquid_psa_flour,Flour liquid
+liquid_psa_egg,Egg wash
+liquid_psa_fish_collagen,Fish collagen
+liquid_psa_gelatin,Gelatin
+liquid_psa_cake_batter_angel,Angel cake batter
+liquid_psa_cake_batter_chiffon,Chiffon cake batter
+liquid_psa_cake_batter_sponge,Sponge cake batter
+liquid_psa_cake_batter_pound,Pound cake batter
+liquid_psa_baked_cake,Baked cake liquid
+liquid_psa_baked_bread,Baked bread liquid
+baking_oven_panel_pans,"Baking"
+baking_oven_panel_control,Control
+baking_oven_heat_button,Start baking
+baking_oven_heat_label,Baking
+baking_oven_status_label,"Containers {0} / about {1} bread pans"
+baking_oven_status_empty,No pan inside
+baking_oven_status_off,Gear off
+baking_oven_status_no_power,No power
+baking_oven_status_done,Baking finished
+baking_whisk_panel_liquid,Mixture
+baking_whisk_panel_control,Control
+baking_whisk_button,Whisk
+baking_whisk_status_no_container,No container in the slot
+baking_whisk_status_empty_slot,Put in a container first
+baking_whisk_status_invalid,Ingredients do not match a whipping recipe
+baking_whisk_status_volume,Total liquid
+baking_whisk_status_done,Produced {0}
+baking_pan_panel_control,Control
+baking_pan_panel_output,Output
+baking_pan_pour_button,Pour out
+baking_pan_bread_name,Bread pan
+baking_pan_status_empty,The pan is empty
+baking_pan_status_raw,Not baked yet
+baking_pan_status_baked,Baked
+baking_pan_status_not_baked,Not fully baked
+baking_pan_status_output_full,Output slot is full
+baking_pan_status_missing_factory,Output factory not found
+baking_cake_table_panel_cake,Cake
+baking_cake_table_panel_control,Control
+baking_cake_table_previous,Previous
+baking_cake_table_next,Next
+baking_cake_table_apply,Apply pattern
+baking_cake_table_status_label,Status
+baking_cake_table_status_need_cake,Put in a whole cake first
+baking_cake_table_status_no_decoration,No pattern selected
+baking_cake_table_status_done,Decoration applied
+baking_cake_table_status_failed,Decoration failed
+item_baking_oven_name,Baking oven
+item_baking_oven_desc,"An oven for overnight baking. Can be made roomier or a little cheaper to run."
+item_baking_whisk_name,Whisking machine
+liquid_psa_whipped_cream_liquid,Cream
+item_baking_pan_desc,"A baking tin that holds a litre of batter."
+item_cake_pan_name,Cake pan
+item_bread_pan_name,Bread pan
+item_baking_cake_table_name,Cake decorating table
+item_baking_cake_table_desc,"A machine that prints patterns on cakes in cream. Takes interchangeable pattern modules."
+item_baked_cake_name,Cake
+item_baked_cake_desc,"A plain cake with plenty of room on top for icing."
+item_cake_slice_name,Cake slice
+item_cake_slice_desc,"A slice of cake. Just enough for a birthday on your own."
+item_baked_bread_name,Bread
+item_baked_bread_desc,"A loaf of bread."
+item_psa_batter_bottle_name,Cake batter bottle
+item_psa_batter_bottle_desc,A bottle of cake batter
+item_psa_flour_bottle_name,Flour liquid bottle
+item_psa_flour_bottle_desc,A 250 ml test bottle of pure flour.
+bartender_workbench_platform,Cocktail platform
+bartender_workbench_heating,Heating plate
+bartender_workbench_filter_recovery,Legacy filter recovery
+bartender_workbench_evaporation_started,Evaporation started
+bartender_workbench_evaporation_stopped,Evaporation stopped
+bartender_workbench_module_status,"Modules {0}/{1}: loss {2}%, evaporate {3} ml/cycle"
+cocktail_no_space_platform,No room on the cocktail platform - nothing was consumed
+baking_cake_table_decor_heart,Heart
+baking_cake_table_decor_leaf,Leaf
+baking_cake_table_decor_rose,Rose
+baking_cake_table_decor_swan,Swan
+baking_cake_table_decor_shell,Shell border
+baking_cake_table_label_pattern,Pattern
+baking_cake_table_pattern_status,Pattern: {0}
+baking_cake_table_status_applied,Applied: {0}
+bartender_workbench_overview,Overview
+baking_oven_heat_label_detail,"Temperature {1} C"
+baking_oven_heat_off,Gear off
+baked_bread_type_black,Low-price black bread
+baked_bread_type_white,Basic white bread
+baked_bread_type_milk_toast,Milk toast
+baked_bread_type_sweet,Sweet bread
+baked_bread_type_brioche,Brioche
+bread_trait_temperature_optimal,Baked at an ideal temperature
+bread_trait_temperature_unsuitable,Baked at an unsuitable temperature
+item_module_flavor_recovery_name,Flavor recovery module
+item_module_flavor_recovery_desc,"An evaporator attachment that collects flavour compounds and lets the rest of the vapour escape."
+item_module_flavor_recovery_effect,Flavor-only recovery; other distillate is exhausted
+cake_quote_pair,Preferred combination
+cake_quote_base,Whole cake base pay
+cake_quote_required,Required
+cake_quote_preferred,Preferred
+cake_whole_size,"Whole cake · {0}"
+cake_slip_market,"Customer: {0} | Pickup: day {1} | Whole cake: {2} | Preferred: {3} (+{4}) | Deposit paid: {5} | Custom fee +30. The deposit is deducted at pickup."
+cake_quote_range,Total pay (includes deposit)
+cake_quote_size_1,Small
+cake_quote_size_2,Standard size
+cake_quote_size_3,Large
+cake_quote_size_4,Extra large
+cake_slip_title,Cake order slip
+cake_slip_body,Customer: {0} | Pickup: day {1} | Required size: {2} | Preferred combination: {3} (+{4}) | Deposit paid: {5} | Balance due: {6}–{7}
+cake_order_title,Cake order
+cake_order_greeting,"Hello, I'd like to order a whole cake."
+cake_order_request,I'd like a whole cake made to the slip's specs.
+cake_order_requirements,Whole-cake requirements
+cake_order_reward,Payment
+cake_booking_greeting,"Hello, I'd like to order a whole cake. Deposit today, pickup tomorrow."
+cake_pickup_greeting,"Hello, I'm here to pick up the cake I ordered yesterday."
+cake_booking_terms,"Pickup tomorrow · Late: −{0} reputation"
+cake_booking_balance,Balance due
+cake_booking_deposit,Deposit today
+cake_booking_accept,Take deposit
+cake_booking_deliver,Deliver cake
+cake_style_0,Angel cake
+cake_style_1,Chiffon cake
+cake_style_2,Sponge cake
+cake_style_3,Pound cake
+cake_decoration_heart,Heart decoration
+cake_decoration_leaf,Leaf decoration
+cake_decoration_rose,Rose decoration
+cake_decoration_swan,Swan decoration
+cake_decoration_shell,Shell decoration
+cake_decoration_any,any decoration (including none)
+cake_order_style_prefix,Style:
+cake_order_decoration_prefix,decoration:
+item_psa_oilseed_seed_name,Cocoa Seed
+item_psa_oilseed_seed_desc,Perennial cocoa for hydroponics. The plant fruits again after harvest.
+item_psa_oilseed_grain_name,Cocoa Bean
+item_psa_oilseed_grain_desc,"A handful of cocoa beans. A source of cocoa butter, or the start of another plant."
+trait_production_psa_oilseed_yield_name,Cocoa fat yield
+trait_production_psa_oilseed_yield_desc,Raises ordinary fat yield.
+trait_production_psa_oilseed_yield_rank_desc,Adds {0} ml fat per portion
+trait_production_psa_cocoa_butter_yield_name,Cocoa butter yield
+trait_production_psa_cocoa_butter_yield_desc,Raises cocoa butter yield.
+trait_production_psa_cocoa_butter_yield_rank_desc,Adds {0} ml cocoa butter per portion
+
+baking_oven_start,Start baking
+baking_oven_choose_heat,Select a baking setting first
+baking_oven_status_idle,Waiting to start
+baking_oven_status_armed,Started; baking overnight
+
+liquid_psa_light_milk,Light milk
+liquid_psa_fermentation_residue,Fermentation residue
+item_psa_alcohol_fermentation_inhibitor_name,Alcohol Fermentation Inhibitor
+item_psa_alcohol_fermentation_inhibitor_desc,"Stops the vine turning sugar into alcohol."
+item_psa_lactic_fermentation_inhibitor_name,Lactic Fermentation Inhibitor
+item_psa_lactic_fermentation_inhibitor_desc,"Stops the vine turning dairy into yogurt."
+liquid_psa_yogurt,Yogurt
+item_bottled_yogurt_name,Bottled yogurt
+item_bottled_yogurt_desc,"A bottle of yogurt. A little always clings to the sides."
+yogurt_bottling_rule,"Requires 10% yogurt; yogurt + sugar sets the grade"
+yogurt_sweetness_plain,Plain
+yogurt_sweetness_light,Lightly sweetened
+yogurt_sweetness_sweet,Sweet
+item_thin_yogurt_name,Thin yogurt
+item_thick_yogurt_name,Extra-thick yogurt
+liquid_psa_rich_milk,Rich milk
+baking_whisk_mode_cake,Cake recipes
+baking_whisk_mode_light_milk,Light milk: protein 1 + water 4
+baking_whisk_mode_rich_milk,Rich milk: milk fat 1 + fat 2
+baking_whisk_dairy_hot,Dairy whipping requires a temperature below 70°C; cool first
+baking_whisk_dairy_missing,Not enough ingredients for the selected dairy recipe
+baking_whisk_dairy_failed,Dairy whipping failed; see the log
+start_pastry_chef_gear_cheese_press,A cheese press
+item_cheese_press_name,"Cheese Press"
+item_cheese_press_desc,"An old cheese press. The richer the dairy mix, the more the cheese is worth."
+item_fresh_cheese_name,"Fresh Cheese"
+fresh_cheese_no_ledger,"A piece of cheese of uncertain origin. Its ingredients can no longer be recovered."
+fresh_cheese_light,"Light"
+fresh_cheese_balanced,"Balanced"
+fresh_cheese_rich,"Rich"
+fresh_cheese_clean,"None"
+fresh_cheese_composition,"Milk {0}% · Retained liquid {1} ml\nContaminants: {2}\nFresh cheese for sale. Contaminant-free cheese with at least 90% milk is a luxury item. Disassemble in the cheese press to recover every component."
+item_light_cheese_name,"Light Cheese"
+item_rich_cheese_name,"Rich Cheese"
+cheese_trait_premium,"Refined quality"
+cheese_trait_diluted,"Diluted milk content"
+cheese_trait_polluted,"Residual contaminants"
+cheese_press_button,"Press"
+cheese_restore_button,"Disassemble"
+cheese_input,"Liquid source"
+cheese_output,"Cheese"
+cheese_control,"Controls"
+cheese_pressed,"Pressed; all components retained"
+cheese_restored,"Liquid fully restored"
+cheese_failed,"Operation failed; check log"
+cheese_failure_no_container,"Insert a liquid container"
+cheese_failure_output_full,"Output occupied"
+cheese_failure_milk_below_100ml,"Requires a total of 100 ml of milk"
+cheese_failure_capacity,"Insufficient container capacity"
+cheese_failure_invalid_cheese,"Invalid cheese ledger"
+cheese_failure_invalid_ledger,"Invalid cheese ledger"
+cheese_failure_invalid_milk_ledger,"Invalid milk ledger"
+cheese_failure_unknown_liquid,"A liquid in this item is unavailable"
+cheese_failure_factory_missing,"Cheese factory unavailable"
+cheese_failure_transaction_failed,"Operation failed; restoration attempted"
+cheese_failure_invalid_components,"Invalid components"
+cheese_failure_ledger_too_large,"Component volume exceeds limit"
+
+cheese_preview_button,Preview
+cheese_preview,"{0} · Purity {1:0.##}%\nPortion {2:0.###} ml · Contaminants {3:0.###} ml\n100 ml mixture. Rich milk, milk fat and cream together below 1/3 of dairy yield Light cheese; at least 2/3 is Rich; otherwise Balanced."
+
+liquid_psa_minced_meat,Minced meat
+baked_bread_type_meat_pie,Savory meat pie
+
+item_psa_flour_small,Small flour ration
+item_psa_flour_medium,Medium flour ration
+item_psa_flour_large,Large flour ration
+baking_whisk_reactions_done,Ingredient reactions completed
+
+cheese_failure_volume_below_100ml,At least 100 ml mixture required
+cheese_failure_milk_below_5percent,At least 5% milk required
+
+bread_quality_3,"Minor impurities"
+bread_quality_1,"High quality bake"
+baking_oven_temperature_choice,"{0} C / evaporate {1}%"
+bread_quality_0,"Refined bake"
+bread_quality_4,"Impure bake"
+oven_upgrade_storage,"Scrap metal storage: {0}/7 / adds one row of six cells"
+bread_quality_2,"Standard bake"
+bread_quality_5,"Heavily contaminated"
+oven_upgrade_efficiency,"Electronic efficiency: {0}/7 / reduces power by 2 (minimum 2)"
+book_baking_name,Baking Guide
+book_baking_desc,"A flour-dusted baking guide. There's even a section on making cheese."
+start_pastry_chef_gear_set,"Baking equipment and essential tools"
+cake_module_fancy_desc,"A reusable piping module for roses and swans."
+cake_print_done,"Printing complete"
+cake_module,"Printing module"
+cake_print,"Print"
+cake_module_basic_desc,"A reusable piping module for hearts, leaf veins and shell borders."
+cake_print_need_module,"Insert the module for this decoration"
+cake_print_failed,"Cannot print. Check ingredients, module and output space."
+start_pastry_chef_gear_service,"Baking service unlocked and a dessert guide"
+start_pastry_chef_gear_stock,"4 fresh standard white loaves, empty bottles (4 × 250 ml, 1 × 2000 ml and 1 regular), starting ingredients (2 packs each of light milk and egg) and 300 cash"
+cake_module_fancy,"Fancy icing module"
+cake_print_need_cream,"Not enough cream in the container"
+cake_foundation,"Cake base"
+cake_print_need_base,"Insert an undecorated whole cake base"
+cake_pattern,"Decoration"
+cake_cream,"Cream container"
+cake_module_basic,"Basic icing module"
+cake_print_output_full,"Output is full; ingredients retained"
+cheese_bait_young,"80% chance of a rat under adult age"
+cheese_bait_adult,"85% chance of an adult rat"
+cheese_bait_normal,"normal cheese age range of 3-7 days"
+cheese_bait_hint,"Trap bait: {0}% catch chance per overnight cycle; {1}. Better cheese attracts rats with better genetics."
+cheese_trait_quality_high,Rich in milk solids
+cheese_trait_quality_low,Quality discount
+
+item_psa_wheat_sheaf_medium_name,Wheat Sheaf
+item_psa_wheat_sheaf_large_name,Plump Wheat Sheaf
+
+liquid_psa_baking_soda,Baking soda
+
+item_baking_soda_powder_name,Baking soda powder
+item_baking_soda_powder_desc,"A portion of baking soda. Dissolves readily in water."
+
+baked_bread_type_cocoa,Chocolate bread
+
+baked_bread_type_cream_puff,Cream puff
+item_tannin_grass_leaf_large_name,Large tea bundle
+item_astringent_powder_name,Astringent powder
+item_astringent_powder_desc,"A little astringent powder made from tannin. Worse injuries call for purer powder."
+item_bottled_tea_name,Bottled tea
+item_bottled_tea_desc,"Tea in a bottle. Saves washing a cup."
+item_meat_pie_slice_name,Meat pie slice
+item_meat_pie_slice_desc,"A wedge of pie with meat spilling out at the edges."
+item_meat_pie_desc,"A meat pie under a pastry crust. Can be cut up and shared."
+item_meat_pie_small_name,Small meat pie
+liquid_psa_wheat_bran,Wheat Bran
+liquid_psa_gluten,Gluten
+item_psa_refined_flour,Refined Flour (Medium)
+item_psa_refined_flour_small,Refined Flour (Small)
+item_psa_refined_flour_large,Refined Flour (Large)
+coarse_flour_desc,"Coarse flour with visible flecks of bran. Net contents {0} ml."
+refined_flour_desc,"Fine pale flour with nearly all the bran removed. Net contents {0} ml."
+item_wheat_sheaf_desc,"A handful of wheat ears. Milling gives you flour and, of course, bran."
+wheat_gene_sizes," (small / medium / plump)"
+item_baking_whisk_desc,"An electric whisk. Saves a lot of work mixing batter or whipping cream."
+item_psa_food_maker,Food Maker
+food_maker_desc,"A food maker. The same machine turns out noodle cakes, sausages, cheese and chocolate bars."
+noodle_cake_desc,"A dry block of noodles. Most people soak it first."
+item_psa_noodle_soft,Soft Noodle Cake
+item_psa_noodle_balanced,Balanced Noodle Cake
+item_psa_noodle_firm,Firm Noodle Cake
+noodle_make,Make Noodle Cake
+noodle_done,Noodle cake placed in output
+noodle_error_no_container,Insert an ingredient container
+noodle_error_power,Insert a battery with sufficient energy and output power
+noodle_error_water,Free water remains; evaporate it or whisk it away first
+noodle_error_volume,At least 200 ml required
+noodle_error_basis,Batter and gluten must total at least 70%
+noodle_error_output,Not enough output space
+noodle_error_invalid,Invalid ingredient data
+noodle_error_failed,Production failed; check the log
+noodle_quality_0,Refined noodles
+noodle_quality_1,Quality noodles
+noodle_quality_2,Ordinary noodles
+noodle_quality_3,Coarse noodles
+noodle_quality_4,Poor noodles
+noodle_quality_5,Contaminated noodles
+
+fresh_cheese_description,"A piece of pressed cheese. Can be broken down in a blender. Mice like it too."
+
+auto_bread_name,"Baking Doser"
+auto_bread_desc,"A machine that measures out ingredients. Handy if you can never remember whether you've added the sugar."
+auto_bread_recipe,"Choose recipe"
+auto_bread_volume,"Next volume"
+auto_bread_fill,"Dispense"
+auto_bread_ingredients,"Ingredients"
+auto_bread_pan,"Output"
+auto_bread_controls,"Dosing"
+auto_bread_dough,"Batter"
+auto_bread_milk_fat,"Milk fat"
+auto_bread_cream_hint,"Put light milk, rich milk, yogurt or milk fat in the milk slot, and egg and sugar in their slots. Whisk after dosing."
+auto_bread_custard_hint,"Put light milk, rich milk, milk fat, cream or yogurt in the milk slot and egg in the egg slot. Whisk after dosing."
+auto_bread_gelatin,"Gelatin"
+auto_bread_panna_hint,"Milk slot: milk fat, cream or both. Special slot: gelatin. Whisk, then chill in a pudding mold."
+auto_bread_whisk_chill,"Milk slot: light milk, rich milk or yogurt. Special slot: gelatin. Whisk, then chill in a pudding mold."
+auto_bread_milk,"Milk"
+auto_bread_egg,"Egg"
+auto_bread_sugar,"Sugar"
+auto_bread_fat,"Fat"
+auto_bread_special,"Special filling"
+auto_bread_meat,"Mince"
+auto_bread_cocoa,"Cocoa"
+auto_bread_cream,"Cream"
+auto_bread_need_pan,"Insert a bread pan"
+auto_bread_wrong_slot,"A source container lacks the ingredient required by its slot"
+auto_bread_capacity,"The output container has insufficient free capacity."
+auto_bread_ratio,"Cannot reach ratio. Check the ingredients and output container."
+auto_bread_already,"Pan already contains the selected amount"
+auto_bread_pie_hint,"Use the special slot for meat. Mince, fat and protein count together. Fat must not exceed half the mince."
+auto_bread_cocoa_hint,"Use cocoa butter, cocoa solids or both in the special slot."
+auto_bread_need_mince,"Meat pie requires mince."
+auto_bread_excess_pie_fat,"Too much fat. Use at most half the volume of mince."
+auto_bread_mismatch,"These ingredients yield a different product. Adjust the mixture."
+auto_bread_done,"Pan ready to bake"
+auto_bread_failed,"Transfer failed. Check containers."
+auto_bread_need_cake_pan,"Insert a cake pan"
+auto_bread_temperature,"Recommended oven temperature"
+auto_bread_bread_pan,"Bread pan"
+auto_bread_cake_pan,"Cake pan"
+tannin_gene_leaf_yield,"Base yield: {0:0.#} ml per leaf or {1:0.#} ml per large leaf."
+trait_psa_vine_saccharifying_name,"Symbiotic Saccharification"
+trait_psa_vine_saccharifying_desc,"Converts starch and wheat ingredients into sugar."
+trait_psa_vine_saccharifying_rank,"Processes {0}% of each ingredient daily. Input to sugar: starch 1:1, flour 4:3, batter 4:1, gluten 3:1, bran 5:1."
+trait_psa_vine_fermenting_name,"Symbiotic Fermentation"
+trait_psa_vine_fermenting_desc,"Converts sugar into alcohol and protein, light milk, rich milk, milk fat or cream into yogurt. One part protein and four parts water yield five parts yogurt."
+trait_psa_vine_fermenting_rank,"Each day, converts {0}% of existing sugar into alcohol and {0}% of each of protein, light milk, rich milk, milk fat or cream into yogurt. One part protein and four parts water yield five parts yogurt."
+dessert_psa_waffle_iron,"Electric waffle iron"
+dessert_psa_wafer_cone,"Wafer cone"
+dessert_psa_waffle,"Waffle"
+dessert_psa_pudding_mold,"Pudding mold"
+dessert_pudding_mold_desc,"Four little moulds joined together. Fill and chill overnight for four puddings or panna cottas."
+dessert_psa_frozen_mold,"Frozen dessert mold"
+dessert_psa_pudding,"Milk pudding"
+dessert_psa_panna_cotta,"Panna cotta"
+dessert_psa_ice_pop,"Ice pop"
+dessert_psa_icecream_cone,"Ice cream cone"
+liquid_psa_pudding_mix,"Pudding mix"
+liquid_psa_panna_cotta_mix,"Panna cotta mix"
+dessert_input,"Ingredient container"
+dessert_output,"Output"
+dessert_press,"Cook"
+dessert_cone_slot,"Wafer cone"
+dessert_mold_desc,"A mould for freezing four ice pops at a time."
+dessert_iron_desc,"An electric iron for waffles and wafer cones."
+dessert_power_input,"Insert a charged battery and a liquid container."
+dessert_ratio,"Check the ratio of batter, egg and sugar or fat."
+dessert_space_volume,"Each serving needs 125 ml and output space."
+dessert_cone_requirements,"Requires a cone, 125 ml of mix (at least 100 ml custard) and free output space."
+dessert_flavor_Creamy,"Creamy"
+dessert_flavor_Berry,"Berry"
+dessert_flavor_Fruity,"Fruity"
+auto_bread_need_container,"Insert a liquid container in the output slot."
+dessert_pop_grade_1,"Mini"
+dessert_pop_grade_2,"Small"
+dessert_pop_grade_3,"Large"
+dessert_pop_grade_4,"Full mold"
+dessert_flavor_Chocolate,"Chocolate"
+item_psa_storage_bay_baking_name,"Baking Storage Bay"
+item_psa_storage_bay_baking_desc,"A storeroom for baking equipment, bottles, filters and food."
+item_psa_sausage,"Sausage"
+sausage_desc,"A length of pressed sausage."
+sausage_grade_0,"Prime Sausage"
+sausage_grade_1,"Quality Sausage"
+sausage_grade_2,"Standard Sausage"
+sausage_grade_3,"Filler Sausage"
+food_press_make,"Press"
+food_press_recipe_noodle,"Noodle Cake"
+food_press_req_noodle,"Batter + gluten ≥70% (no free water)"
+food_press_req_catbar,"Cocoa butter + solids ≥60%"
+noodle_error_standard_meat,"45% to under 65% meat ingredients, at least half of which must be mince"
+food_press_req_sausage,"mince + fat + protein ≥30%, at least half of that must be mince"
+sausage_done,"Sausage placed in output"
+catbar_done,"Cat chocolate bar placed in output"
+noodle_error_mince,"Minced meat must be at least 30%"
+noodle_error_volume_100,"At least 100 ml required"
+noodle_error_catbar_ratio,"Cocoa butter and solids must total at least 60%"
+item_psa_sausage_starch,"Starch Sausage"
+item_psa_sausage_meat,"Meat Sausage"
+item_psa_sausage_pure,"Pure Meat Sausage"
+sausage_0_desc,"A starchy sausage. It does contain meat."
+sausage_1_desc,"A perfectly ordinary sausage."
+sausage_2_desc,"A particularly meaty sausage. Someone was feeling generous."
+noodle_error_sausage_min,"Mince, fat and protein must total at least 30%"
+food_press_recipe_cheese,"Cheese"
+food_press_req_cheese,"Light milk + rich milk + milk fat + cream ≥5% (Light / Balanced / Rich cheese)"
+item_psa_noodle_machine,Instant Noodle Machine
+noodle_machine_desc,"A machine for pressing blocks of noodles. More gluten gives them a firmer bite."
+noodle_error_evaporative,Remove all evaporative liquids first
+noodle_error_sausage_mince_share,"At least half of the meat ingredients must be mince"
+psa_baker_pack_sugar,Sugar pouch
+psa_baker_pack_fat,Bottled cooking oil
+psa_baker_pack_mince,Minced meat tray
+psa_baker_pack_light_milk,Light milk bottle
+psa_baker_pack_rich_milk,Rich milk tin
+psa_baker_pack_egg,Bottled egg
+psa_baker_pack_cream,Cream carton
+psa_baker_pack_desc,"A measured portion of baking supplies. Contains {0} ml."
+psa_baker_pack_milk_fat,Milk fat tin
+cake_booking_greeting_lower,"Hello, I'd like to order a cake for my family. Deposit today, pickup tomorrow."
+cake_booking_greeting_upper,"Hello. I have a gathering tomorrow and need a top-quality whole cake. Deposit now, pickup tomorrow."
+cake_booking_greeting_tourist,"Hello! I heard you bake custom whole cakes here? Great—deposit today, I'll pick it up tomorrow."
+cake_booking_greeting_crime,"Make a whole cake to spec, keep it quiet. Here's the deposit—I'll pick it up tomorrow."
+cake_booking_greeting_security,"Hello, Security has a team dinner tomorrow and needs a whole cake. Deposit today, pickup tomorrow."
+cake_pickup_greeting_lower,"Hey, I'm here for yesterday's cake—it's ready, right?"
+cake_pickup_greeting_upper,"Hello, I'm here for yesterday's cake. I hope it meets expectations."
+cake_pickup_greeting_tourist,Hi! I'm here to pick up my custom cake from yesterday!
+cake_pickup_greeting_crime,Is yesterday's cake ready? Hand it over—here's the rest.
+cake_pickup_greeting_security,"Hello, I'm here on schedule for yesterday's cake order."
+cake_order_followup_line,The cake looks great. I'd like to buy something else too.
+
+drink_cups,Up to {0} drinks · {1} served
+drink_finish,Finish order
+drink_progress,Promotion progress
+
+bar_hed_open0,"There's a party tonight. I'll have a drink here first."
+bar_hed_open1,"What was I drinking last night?~Oh, fix me something. It might come back to me."
+bar_hed_open2,"I hear you've got good liquor. Let's have a taste."
+bar_hed_more0,"Now we're getting somewhere. Another."
+bar_hed_more1,"Leave the bottles out. I'm not done."
+bar_hed_good,"Now that's more like it! I'll bring some friends next time."
+bar_hed_fair,"Well, it was worth the lift ride."
+bar_hed_poor,"That's it? Quit wasting my time."
+bar_guard_open0,"My crew says you serve a decent drink. I'll have one."
+bar_guard_open1,"I'm here on business for my crew. I've got time for a drink."
+bar_guard_open2,"It's my own money today, shopkeeper. Let's see your best liquor."
+bar_guard_more0,"One more. I'm off tomorrow."
+bar_guard_more1,"I've got time for another."
+bar_guard_good,"Good. I'll bring the crew next time."
+bar_guard_fair,"That'll do. I'll sleep well."
+bar_guard_poor,"That many credits for this?"
+bar_tour_open0,"Oh, you mix drinks too? Can I try one?"
+bar_tour_open1,"Our guide warned me about drinking anything of unknown origin down here.~So, what do you recommend?"
+bar_tour_open2,"I'd love a real lower level cocktail!~Something I can brag about back home."
+bar_tour_more0,"Wait, I forgot to take a picture! Another, please."
+bar_tour_more1,"The tour group hasn't found me yet. One more!"
+bar_tour_good,"I've got to find this place again. Can you mark my map?"
+bar_tour_fair,"So that's what it tastes like. Interesting."
+bar_tour_poor,"Um... do the locals really drink this?"
+bar_upper_open0,"You serve drinks too, shopkeeper? I'll have one."
+bar_upper_open1,"I'll be down here a while longer. What have you got to drink?"
+bar_upper_open2,"Mix me something decent. We can work out the price."
+bar_upper_more0,"Mix me another."
+bar_upper_more1,"Hmm... fix me another, would you?"
+bar_upper_good,"Curious. Upstairs I pay three times as much and they can't manage this."
+bar_upper_fair,"Quite acceptable. I'll settle up."
+bar_upper_poor,"Well, that satisfies my curiosity."
+bar_rev_open0,"Got anything to drink, comrade? I'll have one."
+bar_rev_open1,"Once we get rid of those bastards upstairs, everyone gets good liquor.~Until then... what's cheap?"
+bar_rev_open2,"I've got a little time, comrade. Can you fix me a drink?"
+bar_rev_more0,"Another! To the revolution!"
+bar_rev_more1,"Another round, comrade."
+bar_rev_good,"When we win, I'll remember you, comrade."
+bar_rev_fair,"That'll do. Back to the meeting."
+bar_rev_poor,"Save this stuff for the people upstairs, comrade."
+bar_merc_open0,"Just got paid.~Fix me a drink while I've still got the credits."
+bar_merc_open1,"Job's done. Got my pay.~All I need now is a drink."
+bar_merc_open2,"They offered me double to work tonight.~Told them I had plans. You do sell liquor, right?"
+bar_merc_more0,"I can afford another. Pour it."
+bar_merc_more1,"Still got some pay left. One more."
+bar_merc_good,"Money well spent."
+bar_merc_fair,"All right, we're square."
+bar_merc_poor,"What a waste of money."
+bar_worker_open0,"Just got off shift. Fix me a drink, shopkeeper."
+bar_worker_open1,"I'm beat. You serve drinks here, right?"
+bar_worker_open2,"Finally, a break. Mix me a drink, will you?"
+bar_worker_more0,"Another. It'll all be there tomorrow."
+bar_worker_more1,"I've got a little time. One more."
+bar_worker_good,"Open next to my workplace and you'll make a fortune."
+bar_worker_fair,"That'll do. Early start tomorrow."
+bar_worker_poor,"That smell... I've smelled that at work."
+bar_local_open0,"Hey, shopkeeper. Can you mix me a drink?"
+bar_local_open1,"I could use a drink. What have you got?"
+bar_local_open2,"Fix me a drink. I've got a few credits left."
+bar_local_more0,"Oh, I'll treat myself to one more."
+bar_local_more1,"I counted. I've got enough for another."
+bar_local_good,"I'll be back next payday."
+bar_local_fair,"That'll do. Got to get up early."
+bar_local_poor,"What a waste of credits."
+bar_upperLowerVisitorLuxury_personal,"I'm bored stiff and feel like spending money.~Let's start with your drinks."
+bar_ulDiscerningShopper_personal,"You've got some fine things on display. How are the drinks?"
+bar_upperMaid_personal,"Hello. I'm shopping for my employer.~I'd like a drink, too. Put that on a separate bill."
+bar_privateChef_personal,"Hello. I hear you mix drinks.~I've been curious about the local specialties."
+bar_lowerRepairman_personal,"Hello. Just finished a job. Can I get a drink here?"
+bar_maintenanceWorker_personal,"I've got a repair job nearby.~Fix me a drink while I've got a minute."
+bar_lowerInventor_personal,"Oh, hello, shopkeeper!~No parts today. I hear you mix drinks too?"
+bar_stationEngineer_personal,"Hello. I hear you stock good liquor. Could you mix me a drink?"
+bar_scrap_byer_personal,"Bought two crates of empty bottles today.~I'd like to know what was in them."
+bar_expeditionSupplier_personal,"Supplies are aboard.~One drink for me. I'll have it here."
+bar_selfDefenseEnthusiast_personal,"Found a spot with my back to the wall.~Right, I'll have a drink."
+bar_spacerFood_personal,"Had something awfully salty today.~Got any liquor?"
+bar_spacerFoodVariety_personal,"Same canned dinner again.~At least let me drink something different."
+bar_spacerAmenityVariety_personal,"What did I come in for?~Oh, right. A drink."
+bar_spacerFoodI_personal,"Got a good price for my haul today.~I'd like to try a freshly mixed drink."
+bar_hungrySpacer_personal,"Is drinking on an empty stomach a bad idea?~I'll sip it slowly."
+bar_spacerChef_personal,"Been breathing cooking fumes all day.~Mix me something to get the taste out."
+bar_spacerHouseholdItem_personal,"Every glass at home is dirty.~Can I have a drink here?"
+bar_youngSpacerHousehold_personal,"Sorry, I just moved here.~How much do you charge for a drink?"
+bar_familyMother_personal,"Hello. I'm picking up a few things for the family.~Um... I'll have a drink too."
+bar_citizenHousehold_personal,"More work on the flat.~I want a drink somewhere I can't hear a drill."
+bar_spacerMedical_personal,"Just left the clinic.~They told me to relax. Fix me a drink."
+bar_sickChildCaretaker_personal,"The little one's fever finally broke.~I'd like to sit and have a drink."
+bar_scavenger_personal,"Just got back from the ruins.~Got any liquor, shopkeeper? I could use a drink."
+bar_desperateAddict_personal,"Don't ask. Just booze today.~Fix me one, will you?"
+bar_wornOutSpacer_personal,"Let me sit a minute...~Go ahead and mix it. I can hear you."
+cake_story_visitor_0_book,"Hey, shopkeeper! I'm staying down here for a few more days.~I hear you take cake orders. Save me one for tomorrow, will you?"
+cake_story_visitor_0_pickup,"Hello again! I'm here for my cake."
+cake_story_visitor_0_good,"Ha! I knew you could get good stuff down here!"
+cake_story_visitor_0_fair,"Hmm. A little different from what I had in mind."
+cake_story_visitor_0_poor,"Uh… Are you sure that's mine?"
+cake_story_visitor_1_book,"First time down here. How are the cakes?~Make me one, will you? I'd like to try one."
+cake_story_visitor_1_pickup,"Shopkeeper! I've come for the cake I ordered yesterday."
+cake_story_visitor_1_good,"Oh, look at that! I should've ordered two."
+cake_story_visitor_1_fair,"Looks all right. I'll take it."
+cake_story_visitor_1_poor,"Tsk. I was looking forward to that."
+cake_story_visitor_2_book,"I'm heading back up tomorrow. Thought I'd take something from down here with me.~A cake would do nicely. Can you make me one?"
+cake_story_visitor_2_pickup,"I'm leaving soon. Is my cake ready?"
+cake_story_visitor_2_good,"Perfect! They'll never guess where I got this."
+cake_story_visitor_2_fair,"Well, I'll take it up and let them try it."
+cake_story_visitor_2_poor,"Should've gone with a bottle of booze."
+cake_story_luxury_0_book,"You've got some nice things here.~You make the cakes yourself? I'll have one, then. Use your best ingredients."
+cake_story_luxury_0_pickup,"Let's see the cake you made me."
+cake_story_luxury_0_good,"Beautiful! Worth every credit."
+cake_story_luxury_0_fair,"Hmm… Passable."
+cake_story_luxury_0_poor,"That's your best?"
+cake_story_luxury_1_book,"I came down here to spend some money.~Make me a nice cake. I can afford it."
+cake_story_luxury_1_pickup,"I ordered a cake here yesterday. Let's have a look."
+cake_story_luxury_1_good,"Now that's more like it! I don't mind paying for quality."
+cake_story_luxury_1_fair,"All right, that'll do."
+cake_story_luxury_1_poor,"I don't recall asking for the cheap one."
+cake_story_luxury_2_book,"I'm sick of the cakes they sell upstairs.~What's your specialty? Make me one for tomorrow."
+cake_story_luxury_2_pickup,"Well? Where's my cake?"
+cake_story_luxury_2_good,"Looks delicious. I'll be back."
+cake_story_luxury_2_fair,"Nothing very special about it."
+cake_story_luxury_2_poor,"Oh well. Back to the shops upstairs."
+bar_shop,"I need a few other things. I have {0} credits left."
+bar_retry,"One more. Try something different this time."
+bar_upperLowerVisitorLuxury_thanks,"Finally, something worth buying down here."
+bar_ulDiscerningShopper_thanks,"Excellent! What else have you got?"
+bar_upperMaid_thanks,"Very nice. I'll pay for the drink myself."
+bar_privateChef_thanks,"Excellent! This would go nicely with a roast."
+bar_lowerRepairman_thanks,"Next time something breaks here, I'll take payment in drinks."
+bar_maintenanceWorker_thanks,"Once the night crew hear about this place, I'll have no trouble swapping shifts."
+bar_lowerInventor_thanks,"Splendid! How did you make that, shopkeeper?"
+bar_stationEngineer_thanks,"Could you write down the proportions? Be precise."
+bar_scrap_byer_thanks,"Good stuff! I'll have another next time I'm here to buy."
+bar_expeditionSupplier_thanks,"Very nice. Wish I could take a few bottles back."
+bar_selfDefenseEnthusiast_thanks,"Good stuff. I'll come back for another."
+bar_spacerFood_thanks,"If I'd known it'd be that good, I'd have drunk it slower."
+bar_spacerFoodVariety_thanks,"I'll be thinking about that taste for days."
+bar_spacerAmenityVariety_thanks,"Write that one down. I'll order it again."
+bar_spacerFoodI_thanks,"Now I know what good liquor tastes like."
+bar_hungrySpacer_thanks,"Lovely. Now I could eat two dinners."
+bar_spacerChef_thanks,"The whole kitchen will want to come after work. Got room?"
+bar_spacerHouseholdItem_thanks,"I need a setup like this at home."
+bar_youngSpacerHousehold_thanks,"That was great! I live nearby. I'll be back."
+bar_familyMother_thanks,"Lovely. I ought to treat myself once in a while."
+bar_citizenHousehold_thanks,"It's much nicer here than at home."
+bar_spacerMedical_thanks,"Much better. What else do you make?"
+bar_sickChildCaretaker_thanks,"Thanks. I can finally catch my breath."
+bar_scavenger_thanks,"Next time I find something good, you get first look."
+bar_desperateAddict_thanks,"Haven't had anything this smooth in ages."
+bar_wornOutSpacer_thanks,"Ah... I think I can manage the walk home now."
+cake_story_upperLevelHedonist_0_book,"I'm throwing a party tomorrow night. I've got plenty of booze.~Still need a cake. You can do that, right?"
+cake_story_upperLevelHedonist_0_pickup,"Party's about to start. Where's the cake?"
+cake_story_upperLevelHedonist_0_good,"Ha! They'll fight over this one."
+cake_story_upperLevelHedonist_0_fair,"Fine. As long as there's enough to go around."
+cake_story_upperLevelHedonist_0_poor,"Tsk. I'll be embarrassed to serve that."
+cake_story_upperLevelHedonist_1_book,"Hey, get me a cake for tomorrow.~Make it flashy! I've got guests coming."
+cake_story_upperLevelHedonist_1_pickup,"Come on, let's have that cake."
+cake_story_upperLevelHedonist_1_good,"Yes! Now that's a party cake!"
+cake_story_upperLevelHedonist_1_fair,"It'll do. There's always the booze."
+cake_story_upperLevelHedonist_1_poor,"Didn't you hear me say flashy?"
+cake_story_upperLevelHedonist_2_book,"Had a few too many last night. Promised them I'd buy a cake.~Hey, you take orders here, right?"
+cake_story_upperLevelHedonist_2_pickup,"I'm here for the cake. Nearly forgot again."
+cake_story_upperLevelHedonist_2_good,"Ha! They owe me a round for this!"
+cake_story_upperLevelHedonist_2_fair,"Yeah, that'll get them off my back."
+cake_story_upperLevelHedonist_2_poor,"I'll wait till they're drunk before I bring it out."
+cake_story_privateSecurityContractor_0_book,"I need a cake for my squad.~One of my people has a birthday tomorrow. It's on me."
+cake_story_privateSecurityContractor_0_pickup,"Here for the squad's cake."
+cake_story_privateSecurityContractor_0_good,"Nice. My crew will like this."
+cake_story_privateSecurityContractor_0_fair,"Fine. At least the crew gets some cake."
+cake_story_privateSecurityContractor_0_poor,"That's a long way from what I asked for."
+cake_story_privateSecurityContractor_1_book,"We're changing shifts tomorrow. Thought we'd all sit down for a meal.~Have a cake ready for us. I'll pick it up."
+cake_story_privateSecurityContractor_1_pickup,"I'm here for the cake. My team's waiting."
+cake_story_privateSecurityContractor_1_good,"Good work. We'll come here next time the squad gets together."
+cake_story_privateSecurityContractor_1_fair,"All right. Pack it up."
+cake_story_privateSecurityContractor_1_poor,"Forget it. No time for you to make another."
+cake_story_privateSecurityContractor_2_book,"My people have had a rough stretch. I'd like to get them something nice.~Can you do a cake for tomorrow? I've got the credits."
+cake_story_privateSecurityContractor_2_pickup,"Is that cake we talked about ready?"
+cake_story_privateSecurityContractor_2_good,"Excellent. Exactly what I asked for."
+cake_story_privateSecurityContractor_2_fair,"Not quite what I ordered. It'll do."
+cake_story_privateSecurityContractor_2_poor,"Next time I'll put it in writing."
+cake_story_privateChef_0_book,"Hello. I'm a private chef in the upper levels.~My employer wants to try a dessert from down here. Could I order a cake?"
+cake_story_privateChef_0_pickup,"Hello. I'm here for the dessert I ordered."
+cake_story_privateChef_0_good,"Beautiful work. How did you do that piping?"
+cake_story_privateChef_0_fair,"Hmm. It should go well enough with my menu."
+cake_story_privateChef_0_poor,"I'll have to change the dessert on the menu."
+cake_story_privateChef_1_book,"I'm cooking for a banquet tomorrow. We're short of hands in the kitchen.~Could you take care of the cake?"
+cake_story_privateChef_1_pickup,"Is the cake for the banquet ready?"
+cake_story_privateChef_1_good,"Excellent. Straight to the table with it."
+cake_story_privateChef_1_fair,"I'll touch it up a little back in the kitchen."
+cake_story_privateChef_1_poor,"Looks like I'll have to bake one myself after all."
+cake_story_privateChef_2_book,"I've heard good things about your baking.~I'd like to order a cake for my employer to try tomorrow."
+cake_story_privateChef_2_pickup,"May I see the cake I ordered?"
+cake_story_privateChef_2_good,"Very nicely done. Which restaurant did you work at?"
+cake_story_privateChef_2_fair,"Hmm. A little different from how I do it."
+cake_story_privateChef_2_poor,"I'm afraid this won't be to my employer's taste."
+cake_story_upperMaid_0_book,"Hello. I'm ordering a cake for my employer.~He's having guests tomorrow. Please make it look nice."
+cake_story_upperMaid_0_pickup,"Hello. I'm here for the cake I ordered for my employer."
+cake_story_upperMaid_0_good,"Wonderful! Just the kind he asked for."
+cake_story_upperMaid_0_fair,"Well, it should look fine on the table."
+cake_story_upperMaid_0_poor,"How am I going to explain this to him?"
+cake_story_upperMaid_1_book,"Madam sent me down for some household supplies and asked me to order a cake while I'm here.~I'll be back tomorrow."
+cake_story_upperMaid_1_pickup,"I've come for Madam's cake."
+cake_story_upperMaid_1_good,"Madam will be delighted. Thank you!"
+cake_story_upperMaid_1_fair,"It'll do. I don't think Madam will mind."
+cake_story_upperMaid_1_poor,"Oh dear. I'll be the one getting an earful."
+cake_story_upperMaid_2_book,"Do you take cake orders?~My employer was very particular about how he wanted it done."
+cake_story_upperMaid_2_pickup,"Could you bring out the cake? I'd better check it first."
+cake_story_upperMaid_2_good,"You've got everything right. What a relief."
+cake_story_upperMaid_2_fair,"One thing's a little off… I hope he doesn't notice."
+cake_story_upperMaid_2_poor,"Are you sure you haven't given me someone else's cake?"
+cake_story_ulDiscerningShopper_0_book,"Oh? You make cakes here too?~I'll order one, then. Use the good stuff. I can afford it."
+cake_story_ulDiscerningShopper_0_pickup,"I'm here for the cake I ordered yesterday. Ready?"
+cake_story_ulDiscerningShopper_0_good,"Not bad. Seems there are some nice things down here after all."
+cake_story_ulDiscerningShopper_0_fair,"It's all right. Wrap it up."
+cake_story_ulDiscerningShopper_0_poor,"That's it? I should've bought one upstairs."
+cake_story_ulDiscerningShopper_1_book,"I spotted some fine things in your window.~Tell me, are your cakes up to the same standard? I'll take one."
+cake_story_ulDiscerningShopper_1_pickup,"Bring out the cake. Let's have a look."
+cake_story_ulDiscerningShopper_1_good,"Very nice. Just as fine as the things in your window."
+cake_story_ulDiscerningShopper_1_fair,"Hmm. I liked your window display better."
+cake_story_ulDiscerningShopper_1_poor,"If that had been in your window, I'd have walked right past."
+cake_story_ulDiscerningShopper_2_book,"I'm told you can find the occasional gem down here.~I happen to want a cake. Can you have your very best ready tomorrow?"
+cake_story_ulDiscerningShopper_2_pickup,"Shopkeeper, I've come all the way down for my cake."
+cake_story_ulDiscerningShopper_2_good,"Excellent! Well worth the trip."
+cake_story_ulDiscerningShopper_2_fair,"Quite decent. I'll send a servant next time."
+cake_story_ulDiscerningShopper_2_poor,"I came all this way for that?"
+psa_officer_name,"Off-duty officer"
+psa_officer_hello,"Hey, got any booze left?"
+psa_officer_return,"Hey, that drink you made me last time was pretty good.~Fix me another, will you?"
+bar_psa_officer_open0,"Hey, you mix drinks here, right?~I’ll have one."
+bar_psa_officer_open1,"Just got back from patrol.~Damn, I’m beat.~Got anything to drink?"
+bar_psa_officer_open2,"Got any beer?~Actually... mix me a drink instead."
+bar_psa_officer_more0,"I could go for another."
+bar_psa_officer_more1,"Hey, one more."
+bar_psa_officer_good,"Ah... that’s better."
+bar_psa_officer_fair,"Not bad, thanks."
+bar_psa_officer_poor,"Should’ve gone with the beer."
+psa_senior_officer_name,"Off-duty supervisor"
+psa_senior_officer_hello,"Hello, citizen."
+psa_senior_officer_return,"Good to see you again, citizen.~I enjoyed that drink you made me."
+bar_psa_senior_officer_open0,"Hello, citizen.~I hear you mix drinks here."
+bar_psa_senior_officer_open1,"A few of my officers come here for drinks.~I’d like to try one."
+bar_psa_senior_officer_open2,"I’m off today.~Fix me something nice. I don’t mind paying extra."
+bar_psa_senior_officer_more0,"Fix me another, please."
+bar_psa_senior_officer_more1,"I’d like one more."
+bar_psa_senior_officer_good,"Very good, citizen."
+bar_psa_senior_officer_fair,"Yes, that’ll do."
+bar_psa_senior_officer_poor,"That was disappointing."
+psa_market_broker_name,"Black market broker"
+psa_market_broker_hello,"Hey, selling any drinks?"
+psa_market_broker_return,"Hey, I’m back.~That drink you sold me last time really hit me."
+bar_psa_market_broker_open0,"Hey, you sell mixed drinks too?~How much for one?"
+bar_psa_market_broker_open1,"Just sold a shipment. Got a few credits to spare.~How about a drink?"
+bar_psa_market_broker_open2,"Been running around here all day and haven’t sold a thing.~Got any booze?"
+bar_psa_market_broker_more0,"I’ve got a few credits left. One more."
+bar_psa_market_broker_more1,"How about another?"
+bar_psa_market_broker_good,"Hey, that’s good stuff!"
+bar_psa_market_broker_fair,"It’s all right."
+bar_psa_market_broker_poor,"You charge that much for this stuff?"
+psa_cartel_member_name,"Cartel member"
+psa_cartel_member_hello,"Hey, pal."
+psa_cartel_member_return,"Hey, pal, remember me?~I’m back for another drink."
+bar_psa_cartel_member_open0,"Hey, pal, I hear you make a pretty good drink.~Let me try one."
+bar_psa_cartel_member_open1,"One of our guys had a drink here the other day.~Said it really packed a punch.~Got any more?"
+bar_psa_cartel_member_open2,"I’m looking for a good drink.~Relax, pal. I’ve got the credits."
+bar_psa_cartel_member_more0,"I’m not done yet. One more."
+bar_psa_cartel_member_more1,"Fix me another, pal."
+bar_psa_cartel_member_good,"Good stuff! I’ll tell the others to come try it."
+bar_psa_cartel_member_fair,"Not bad, pal."
+bar_psa_cartel_member_poor,"Ugh! What did you put in that?"
+order_reputation,reputation
+alcohol_tier_high_proof,High-proof spirit
+bar_sip_spacerFood_1,"That warms you up nicely."
+bar_sip_spacerFood_2,"I think I drank that a bit fast."
+bar_sip_spacerFood_3,"Any more and I won't make it home."
+bar_event_spacerFood_tip,"Keep the change. You've got to make a living too."
+bar_event_spacerFood_stop,"That's enough. I still need to buy supper."
+bar_event_spacerFood_lost,"I've got to go. That thing I put down… I'll get it another time."
+bar_sip_spacerFoodVariety_1,"I like a drink with dinner."
+bar_sip_spacerFoodVariety_2,"I'd have eaten more if I'd known how strong this was."
+bar_sip_spacerFoodVariety_3,"Time to head home. I couldn't even manage dinner now."
+bar_event_spacerFoodVariety_tip,"The rest is a tip. I like what you sell here."
+bar_event_spacerFoodVariety_stop,"I'll save some room to try something else."
+bar_event_spacerFoodVariety_lost,"Keep that thing on the counter. I can't carry all this today."
+bar_sip_spacerAmenityVariety_1,"I only came for supplies. Nice to get a drink too."
+bar_sip_spacerAmenityVariety_2,"What did I buy again? It's a bit hazy."
+bar_sip_spacerAmenityVariety_3,"Sorry, I'd better go home. I'll finish shopping another day."
+bar_event_spacerAmenityVariety_tip,"These credits are for you. Thanks for looking after me."
+bar_event_spacerAmenityVariety_stop,"That's enough shopping. Any more drinks and I'll spend a fortune."
+bar_event_spacerAmenityVariety_lost,"I've picked up an extra one. Take it. I can't remember what I wanted it for."
+bar_sip_upperLowerVisitor_1,"Perhaps I should come down here more often."
+bar_sip_upperLowerVisitor_2,"Your drinks are much stronger than what we get upstairs."
+bar_sip_upperLowerVisitor_3,"I'd better get back upstairs. Where's the nearest lift, please?"
+bar_event_upperLowerVisitor_tip,"Keep the credits. We tip upstairs too."
+bar_event_upperLowerVisitor_stop,"I'd hate anyone I know to see me coming up in this state."
+bar_event_upperLowerVisitor_lost,"Keep it. I'm not lugging it all the way upstairs."
+bar_sip_upperLowerVisitorLuxury_1,"You do have a few things worth trying."
+bar_sip_upperLowerVisitorLuxury_2,"I'm actually quite drunk. That rarely happens at our receptions."
+bar_sip_upperLowerVisitorLuxury_3,"Would you get someone to fetch me? I can't get home alone."
+bar_event_upperLowerVisitorLuxury_tip,"A little extra. Few shopkeepers bother with quality."
+bar_event_upperLowerVisitorLuxury_stop,"Enough. Best enjoy the good stuff while I can still taste it."
+bar_event_upperLowerVisitorLuxury_lost,"That? It's yours. I just want to get home."
+bar_sip_cluelessTouristBuyer_1,"Wow! Is this what the locals drink?"
+bar_sip_cluelessTouristBuyer_2,"My friends have to try this. Um, what did you call it again?"
+bar_sip_cluelessTouristBuyer_3,"I'd better head back up. Sorry, which lift did you say I should take?"
+bar_event_cluelessTouristBuyer_tip,"The travel blog said to tip. Is this enough?"
+bar_event_cluelessTouristBuyer_stop,"I'd like to see more of the place. At this rate I'll spend all day here!"
+bar_event_cluelessTouristBuyer_lost,"Oh, I left something on your counter. Keep it as a souvenir!"
+bar_sip_revolutionaryBuyer_1,"Haven't relaxed like this in ages."
+bar_sip_revolutionaryBuyer_2,"I've had a bit much. Keep what I told you to yourself."
+bar_sip_revolutionaryBuyer_3,"I'd better go. If anyone asks, you haven't seen me, all right?"
+bar_event_revolutionaryBuyer_tip,"Take it. We look after each other down here."
+bar_event_revolutionaryBuyer_stop,"That's it for today. People are waiting for me."
+bar_event_revolutionaryBuyer_lost,"Better leave that with you. Don't say who left it."
+bar_sip_mercenaryBuyer_1,"A drink after a job makes life bearable."
+bar_sip_mercenaryBuyer_2,"Hey, that's got quite a kick to it."
+bar_sip_mercenaryBuyer_3,"I'm drunk, pal. If anyone's hiring, tell them tomorrow."
+bar_event_mercenaryBuyer_tip,"Just got paid. Here's your share."
+bar_event_mercenaryBuyer_stop,"Enough, pal. Don't want to lose my next job."
+bar_event_mercenaryBuyer_lost,"It's yours. I've carried it far enough."
+bar_sip_spacerFoodI_1,"Finally, something decent to drink."
+bar_sip_spacerFoodI_2,"Hardly ate today. No wonder I'm feeling it."
+bar_sip_spacerFoodI_3,"I'd better get home while I can still walk."
+bar_event_spacerFoodI_tip,"Got lucky today. Have a little yourself."
+bar_event_spacerFoodI_stop,"I'll save what's left for food."
+bar_event_spacerFoodI_lost,"Found that out there. Sell it. I'm not carrying it back."
+bar_sip_hungrySpacer_1,"Now I'm even hungrier."
+bar_sip_hungrySpacer_2,"Should've bought food first."
+bar_sip_hungrySpacer_3,"That's enough. Can I get some bread with what I've got left?"
+bar_event_hungrySpacer_tip,"Keep the change. It won't buy any food anyway."
+bar_event_hungrySpacer_stop,"I'd better get something to eat instead."
+bar_event_hungrySpacer_lost,"Take it. Save me some leftovers if you've got any, will you?"
+bar_sip_spacerChef_1,"Been in the kitchen all day. Needed a drink."
+bar_sip_spacerChef_2,"Couldn't taste all that alcohol you put in."
+bar_sip_spacerChef_3,"Someone else will have to cook tonight. I can barely stand."
+bar_event_spacerChef_tip,"Here's a tip. I know what serving people is like."
+bar_event_spacerChef_stop,"Enough. I've got a lot of mouths to feed tonight."
+bar_event_spacerChef_lost,"I'm off. Keep that thing on the counter if you can use it."
+bar_sip_expeditionSupplier_1,"Nice to rest before we set out."
+bar_sip_expeditionSupplier_2,"Better check the supplies again. Where was I?"
+bar_sip_expeditionSupplier_3,"I need some sleep. They won't wait for me."
+bar_event_expeditionSupplier_tip,"Keep the extra. I'll be back for supplies."
+bar_event_expeditionSupplier_stop,"No more. I've got supplies to deliver."
+bar_event_expeditionSupplier_lost,"We're over the weight limit already. Keep that one."
+bar_sip_privateChef_1,"My employer might like this."
+bar_sip_privateChef_2,"What went into this? Write it down if you can. I might forget."
+bar_sip_privateChef_3,"Good heavens. Someone else will have to cook tonight."
+bar_event_privateChef_tip,"That's my own tip. Leave it off my employer's bill."
+bar_event_privateChef_stop,"Enough tasting. I must prepare dinner."
+bar_event_privateChef_lost,"That's mine to give. Thank you for your hospitality."
+bar_sip_lowerRepairman_1,"That's got a kick."
+bar_sip_lowerRepairman_2,"Think I've had a bit much."
+bar_sip_lowerRepairman_3,"That's it. I've got work to do."
+bar_event_lowerRepairman_tip,"Keep the change. Thanks."
+bar_event_lowerRepairman_stop,"No more. I'd hate to break what I just fixed."
+bar_event_lowerRepairman_lost,"I don't need that anymore. See what you can get for it."
+bar_sip_scrap_byer_1,"Finally a deal I can feel good about."
+bar_sip_scrap_byer_2,"Can't even work out the price anymore."
+bar_sip_scrap_byer_3,"I'd better go before I lose money on another deal."
+bar_event_scrap_byer_tip,"Keep the change. Saves us counting it."
+bar_event_scrap_byer_stop,"I'll need some cash left to buy stock."
+bar_event_scrap_byer_lost,"That scrap's yours. I'm not hauling it back."
+bar_sip_maintenanceWorker_1,"Feels good to drink after a shift."
+bar_sip_maintenanceWorker_2,"Thought I could do another shift. Not so sure now."
+bar_sip_maintenanceWorker_3,"I need to lie down. Tell anyone looking for me I'm off duty."
+bar_event_maintenanceWorker_tip,"Take it. You work long hours too."
+bar_event_maintenanceWorker_stop,"No more. My shift starts soon."
+bar_event_maintenanceWorker_lost,"Where'd I put it? Keep it if you find it."
+bar_sip_lowerInventor_1,"Oh my! What a lovely drink!"
+bar_sip_lowerInventor_2,"You know what, shopkeeper? I've just had a brilliant idea!"
+bar_sip_lowerInventor_3,"Did I tell you my idea? Wonderful! Could you tell it back to me?"
+bar_event_lowerInventor_tip,"Keep the extra, shopkeeper! You've been a great help."
+bar_event_lowerInventor_stop,"Oh, what an idea! No more drinks. I must go draw it while I remember."
+bar_event_lowerInventor_lost,"Here, shopkeeper! I've already thought of a better design."
+bar_sip_stationEngineer_1,"They were right. You do have good stuff."
+bar_sip_stationEngineer_2,"Much stronger than I expected."
+bar_sip_stationEngineer_3,"I've had enough. Would you check I haven't forgotten anything?"
+bar_event_stationEngineer_tip,"Thanks. Keep the extra credits."
+bar_event_stationEngineer_stop,"That's it. I've got work in the morning."
+bar_event_stationEngineer_lost,"Don't hold that for me. Someone here will buy it."
+bar_sip_spacerHouseholdItem_1,"Haven't gone out for a drink in ages."
+bar_sip_spacerHouseholdItem_2,"Now what was it we needed at home?"
+bar_sip_spacerHouseholdItem_3,"Can't remember. I'll come back tomorrow when I'm sober."
+bar_event_spacerHouseholdItem_tip,"Keep the change, shopkeeper. Thanks."
+bar_event_spacerHouseholdItem_stop,"No more. Still need a few things for the house."
+bar_event_spacerHouseholdItem_lost,"We've already got one. Why did I pick up another? Take it."
+bar_sip_youngSpacerHousehold_1,"Hey, I thought this stuff would taste awful."
+bar_sip_youngSpacerHousehold_2,"Honestly, I don't usually get drunk this fast."
+bar_sip_youngSpacerHousehold_3,"Um, which way do I turn when I get outside?"
+bar_event_youngSpacerHousehold_tip,"That's how you tip, right?"
+bar_event_youngSpacerHousehold_stop,"Better stop. I'm a bit unsteady already."
+bar_event_youngSpacerHousehold_lost,"Oh, that's mine. Have it if you like."
+bar_sip_familyMother_1,"It's rare I get to sit down for a drink."
+bar_sip_familyMother_2,"Been ages since I drank. How many have I had?"
+bar_sip_familyMother_3,"Better get home. The kids will have endless questions when they see me."
+bar_event_familyMother_tip,"Thanks for letting me rest. Keep the change."
+bar_event_familyMother_stop,"Cancel the rest. The kids are waiting."
+bar_event_familyMother_lost,"Keep it. I've got both hands full."
+bar_sip_citizenHousehold_1,"I live nearby. First time drinking here, though."
+bar_sip_citizenHousehold_2,"Home isn't far. Good thing it isn't."
+bar_sip_citizenHousehold_3,"I'll walk home slowly. Remind me tomorrow if I try to buy the same things again."
+bar_event_citizenHousehold_tip,"Keep the change. You'll be seeing me around."
+bar_event_citizenHousehold_stop,"That's it. They're expecting me home."
+bar_event_citizenHousehold_lost,"I put something down here, right? Don't wrap it. Keep it."
+bar_sip_upperMaid_1,"I think my employer would enjoy this."
+bar_sip_upperMaid_2,"I must write that name down. What did you call it again?"
+bar_sip_upperMaid_3,"Oh dear. I can't go back like this. May I sit here a moment?"
+bar_event_upperMaid_tip,"A tip for you. Please leave it off the shopping bill."
+bar_event_upperMaid_stop,"Enough, thank you. I must deliver everything before my employer returns."
+bar_event_upperMaid_lost,"Please take it. My employer no longer needs it."
+bar_sip_spacerMedical_1,"Feeling warmer already."
+bar_sip_spacerMedical_2,"A bit dizzy. Drank that too fast."
+bar_sip_spacerMedical_3,"Excuse me. I need some air. I don't feel well."
+bar_event_spacerMedical_tip,"Keep the extra. Thanks for looking after me."
+bar_event_spacerMedical_stop,"I should take it easy. That's enough."
+bar_event_spacerMedical_lost,"I left something? Never mind. Keep it."
+bar_sip_sickChildCaretaker_1,"It's good to catch my breath."
+bar_sip_sickChildCaretaker_2,"I've had a bit much. Good thing someone's watching the kid."
+bar_sip_sickChildCaretaker_3,"I'd better go. Did I get everything for the kid?"
+bar_event_sickChildCaretaker_tip,"Thanks for listening. Keep the change."
+bar_event_sickChildCaretaker_stop,"No more. I'm worried about the kid."
+bar_event_sickChildCaretaker_lost,"We don't need it anymore. Give it to someone who does."
+bar_sip_scavenger_1,"Nice to be back for a drink after so long out there."
+bar_sip_scavenger_2,"Almost forgot what being drunk felt like."
+bar_sip_scavenger_3,"Can't go out tonight. Know somewhere I can sleep nearby?"
+bar_event_scavenger_tip,"Found a few things this trip. Have a few credits."
+bar_event_scavenger_stop,"Enough. I need a clear head out there."
+bar_event_scavenger_lost,"Dug that out of the ruins. Maybe you can sell it."
+bar_sip_selfDefenseEnthusiast_1,"Feels safe drinking here."
+bar_sip_selfDefenseEnthusiast_2,"Am I too far from the door? Can't see outside properly."
+bar_sip_selfDefenseEnthusiast_3,"I'd better go. Could you check if anyone's still out there?"
+bar_event_selfDefenseEnthusiast_tip,"Keep the rest. Be careful closing up."
+bar_event_selfDefenseEnthusiast_stop,"No more. Bad neighbourhood to be wandering around drunk."
+bar_event_selfDefenseEnthusiast_lost,"Leave it in the shop. Might come in handy someday."
+bar_sip_privateSecurityContractor_1,"Relax. I'm not escorting anyone today."
+bar_sip_privateSecurityContractor_2,"Haven't drunk this much in ages. Usually I stick with my employer."
+bar_sip_privateSecurityContractor_3,"I need an escort upstairs. Know anyone reliable?"
+bar_event_privateSecurityContractor_tip,"Keep the extra. If my employer asks, you haven't seen me."
+bar_event_privateSecurityContractor_stop,"That's it. My employer might call."
+bar_event_privateSecurityContractor_lost,"Can't take that back with me. Keep it."
+bar_sip_desperateAddict_1,"Whew. That's a little better."
+bar_sip_desperateAddict_2,"Hey, pal, mind if I lean here a minute?"
+bar_sip_desperateAddict_3,"I'd better go. Help me up, would you?"
+bar_event_desperateAddict_tip,"Take it all, pal. Thanks for letting me stay."
+bar_event_desperateAddict_stop,"Better save a few credits for something else."
+bar_event_desperateAddict_lost,"Take it, pal. No use to me right now."
+bar_sip_wornOutSpacer_1,"Been looking forward to sitting down all day."
+bar_sip_wornOutSpacer_2,"Sorry, what was that? Nearly nodded off."
+bar_sip_wornOutSpacer_3,"I need my bed. Stay much longer and you'll have to carry me out."
+bar_event_wornOutSpacer_tip,"Thanks for not rushing me. Keep the rest."
+bar_event_wornOutSpacer_stop,"Enough. I can barely keep my eyes open."
+bar_event_wornOutSpacer_lost,"Left something? Keep it. Too tired to come back for it."
+bar_sip_upperLevelHedonist_1,"Well, you do have the good stuff down here."
+bar_sip_upperLevelHedonist_2,"Now that's got a kick. And they said the drinks down here were lousy."
+bar_sip_upperLevelHedonist_3,"Enough, enough. How much of this have you got? Never mind. I'll send someone tomorrow."
+bar_event_upperLevelHedonist_tip,"A few extra credits. Let me know first when you get more like this."
+bar_event_upperLevelHedonist_stop,"That'll do. Saving some fun for tonight's party."
+bar_event_upperLevelHedonist_lost,"That junk? Take it. Don't make me come all the way back for it."
+bar_sip_ulDiscerningShopper_1,"Worth the trip down, I must say."
+bar_sip_ulDiscerningShopper_2,"Quite a bit stronger than I expected."
+bar_sip_ulDiscerningShopper_3,"Enough for today. I doubt I could tell good liquor from bad anymore."
+bar_event_ulDiscerningShopper_tip,"A little recognition for your skill. Keep it up."
+bar_event_ulDiscerningShopper_stop,"Enough. Any more would be a waste."
+bar_event_ulDiscerningShopper_lost,"I've gone off that one. Sell it to someone else."
+bar_sip_psa_officer_1,"I'm off duty. No need to look so nervous."
+bar_sip_psa_officer_2,"How long have I been here? That looked like the next patrol."
+bar_sip_psa_officer_3,"I'd better go. Don't tell anyone how much I drank, okay?"
+bar_event_psa_officer_tip,"It's a tip. What, officers can't tip now?"
+bar_event_psa_officer_stop,"That's enough. I report early tomorrow."
+bar_event_psa_officer_lost,"I left what? Oh, keep that. It's nothing official."
+bar_sip_psa_senior_officer_1,"Nice to have an evening free of reports."
+bar_sip_psa_senior_officer_2,"I've told you quite a bit about Security. I trust you know what stays in this shop."
+bar_sip_psa_senior_officer_3,"Get an off-duty officer to fetch me. No need to alert the whole department."
+bar_event_psa_senior_officer_tip,"Keep the extra. I'm paying personally tonight."
+bar_event_psa_senior_officer_stop,"That's enough. I've got a briefing to run tomorrow."
+bar_event_psa_senior_officer_lost,"That's my personal property. Keep it. No need to bring it to Security."
+bar_sip_psa_market_broker_1,"We should've had a drink together ages ago."
+bar_sip_psa_market_broker_2,"Did I just tell you my buying price? That's bad business."
+bar_sip_psa_market_broker_3,"Let's call it a day. Whatever prices I promised, we'll discuss tomorrow."
+bar_event_psa_market_broker_tip,"Keep the change. Give me first look at your next good find, eh?"
+bar_event_psa_market_broker_stop,"Business can wait. Better stop before I tell you everything."
+bar_event_psa_market_broker_lost,"I'll leave that with you. Best not ask where it came from."
+bar_sip_psa_cartel_member_1,"Relax, shopkeeper. I'm just here for a drink."
+bar_sip_psa_cartel_member_2,"I've said too much. You know how the cartel feels about gossip."
+bar_sip_psa_cartel_member_3,"Get my people from outside. You never saw me tonight. Understood?"
+bar_event_psa_cartel_member_tip,"Take it. The cartel remembers good hospitality."
+bar_event_psa_cartel_member_stop,"Enough. I've got people waiting. Don't make them come in here."
+bar_event_psa_cartel_member_lost,"Keep that. If anyone asks, leave the cartel out of it."
+bar_blackout_leave_0,"Wait, what did I come here to buy? Never mind. I'll come back tomorrow."
+bar_blackout_leave_1,"I've paid already, haven't I? I have? Oh. I'll be going then."
+bar_blackout_leave_2,"Sorry, could you say that again? I was just… Never mind. I'd better go."
+bar_blackout_leave_3,"*The customer stares into the empty glass for a while, then staggers out.*"
+bar_blackout_tip_0,"This round's on me… What? Just me? Keep the rest, then."
+bar_blackout_tip_1,"Don't I still owe you a few credits? Here, take the lot. I've got to go."
+bar_blackout_tip_2,"Keep it. I can't count it anyway. Which way was the door again?"
+bar_blackout_tip_3,"*The customer puts a few more credits on the counter and leaves without waiting for change.*"
+bar_blackout_lost_0,"That's mine? Can't be. I haven't even been here today."
+bar_blackout_lost_1,"I left something? Oh, right. I'll just get it… *The customer walks out empty-handed.*"
+bar_blackout_lost_2,"Watch this for me, will you? I'll be right back. *The customer never returns.*"
+bar_blackout_lost_3,"*The customer pats their pockets, looks puzzled and leaves something on the counter.*"
+psa_food_thief_name,"Food thief"
+psa_food_thief_hello,"Hey, got anything to drink?"
+psa_food_thief_return,"Remember me?~That was a nice drink last time."
+bar_psa_food_thief_open0,"We paid the ration depot a visit last night.~Plenty to eat. Got any booze?"
+bar_psa_food_thief_open1,"Just sold a load of food.~How about a drink?"
+bar_psa_food_thief_open2,"Do you buy processed food?~Oh, I didn't bring any today. I'm here for a drink."
+bar_psa_food_thief_more0,"One more, please."
+bar_psa_food_thief_more1,"Got a few credits left. Another one."
+bar_psa_food_thief_good,"Beats anything they hand out at the depot!"
+bar_psa_food_thief_fair,"It'll do."
+bar_psa_food_thief_poor,"Should've stuck with my own stuff."
+bar_sip_psa_food_thief_1,"A drink on a full stomach. Lovely."
+bar_sip_psa_food_thief_2,"Good thing I didn't drink this much last night. I'd never have outrun them."
+bar_sip_psa_food_thief_3,"I'd better go. If the others come looking, tell them to count me out for tonight."
+bar_event_psa_food_thief_tip,"Keep the change. Give me a good price next time I bring you some food, eh?"
+bar_event_psa_food_thief_stop,"Enough. We've got work tonight."
+bar_event_psa_food_thief_lost,"That's left over from last night. Eat up. Don't ask where it came from."
+psa_pickpocket_name,"Pickpocket"
+psa_pickpocket_hello,"Hey, shopkeeper. A drink, please."
+psa_pickpocket_return,"Here I am again.~I've got money to pay, same as last time."
+bar_psa_pickpocket_open0,"Busy place you've got here.~Fix me a drink. I'll stick around."
+bar_psa_pickpocket_open1,"That lift was packed.~Lucky day for me. How about a drink?"
+bar_psa_pickpocket_open2,"Relax. I'll keep my hands where you can see them.~Can I have a drink now?"
+bar_psa_pickpocket_more0,"Another one. I can afford it."
+bar_psa_pickpocket_more1,"Got any more? I'll have one."
+bar_psa_pickpocket_good,"Money well spent."
+bar_psa_pickpocket_fair,"Nothing special."
+bar_psa_pickpocket_poor,"That's it? You're better at picking pockets than I am."
+bar_sip_psa_pickpocket_1,"Think I'm getting a bit tipsy."
+bar_sip_psa_pickpocket_2,"That last fellow kept patting his pockets. Know him?"
+bar_sip_psa_pickpocket_3,"I'd better go. Did I have a bag when I came in?"
+bar_event_psa_pickpocket_tip,"Keep the change. Didn't expect to have this much money anyway."
+bar_event_psa_pickpocket_stop,"Better stop while I can still watch my own pockets."
+bar_event_psa_pickpocket_lost,"I dropped something? That's not mine. Ask the last fellow."
+psa_thief_name,"Thief"
+psa_thief_hello,"Hey, selling any drinks?"
+psa_thief_return,"Back again.~Nothing to sell today either. Just a drink."
+bar_psa_thief_open0,"Got some nice things to sell.~But first, a drink."
+bar_psa_thief_open1,"Still buying secondhand goods?~I'll bring some another day. Just a drink today."
+bar_psa_thief_open2,"Been working all night. Finally a break.~What have you got to drink?"
+bar_psa_thief_more0,"Fix me another."
+bar_psa_thief_more1,"One more. I'm in no hurry."
+bar_psa_thief_good,"You really do have some good stuff."
+bar_psa_thief_fair,"It's all right."
+bar_psa_thief_poor,"People pay for this?"
+bar_sip_psa_thief_1,"Feels good to drink after a job."
+bar_sip_psa_thief_2,"Did I tell you where I got all that stuff?"
+bar_sip_psa_thief_3,"I've had enough. Whatever I told you, forget it."
+bar_event_psa_thief_tip,"Keep the credits. We'll do business again."
+bar_event_psa_thief_stop,"That's enough. I have to get back before daylight."
+bar_event_psa_thief_lost,"Keep it. If someone comes to claim it, don't tell them who brought it in."
+intel_food_0,"Hey, did you hear?~Big nutrifruit harvest on the middle level. Food should be cheaper in a few days."
+intel_food_0_blackout,"Once all that fruit gets here from the middle level...~Even I'll be able to afford a decent meal."
+intel_food_1,"The nutrifruit's withered at the farm down here.~If you've got any cheap food left, I'd like to buy some more."
+intel_food_1_blackout,"Food's going up again...~Damn it, they barely got any nutrifruit this season."
+intel_home_3,"Some scavengers found a whole lot of household goods.~I hear they're selling cheap. Know where I can find them?"
+intel_home_3_blackout,"Still need to find those scavengers...~A whole room full of household goods! There's bound to be something I can use."
+intel_cook_0,"The middle level's nutrifruit is nearly ready for market. I hear it's a particularly good crop.~I'm getting some extra while it's cheap."
+intel_cook_0_blackout,"Nutrifruit, nutrifruit...~With a crop that big on the middle level, guess what we'll all be eating for weeks?"
+intel_cook_1,"The farm down here had a bad harvest.~It's hard enough getting fresh ingredients as it is."
+intel_cook_1_blackout,"What am I supposed to cook with?~The farm down here can barely supply us with nutrifruit!"
+intel_patient_2,"I hear several clinics bought counterfeit medical supplies.~You've appraised yours, right?"
+intel_patient_2_blackout,"Even the hospitals bought fakes...~Would you check mine again, please?"
+intel_child_2,"Could you check this medicine for me? It's from the clinic.~I heard they got a bad batch of fakes. I'm afraid to give it to my child."
+intel_child_2_blackout,"Please, just have a look...~There's fake medicine at the clinic. What if the stuff I bought for my child is fake too?"
+intel_pump_5,"You'd better stock up on water.~The pumps at Central Water Treatment are about done for.~I give them a few days at most."
+intel_pump_5_blackout,"Those damn pumps...~Maybe once the whole station runs out of water they'll spring for new ones."
+intel_parts_4,"Several mining crews are due back with a lot of ore, apparently.~I'll wait for materials to get cheaper."
+intel_parts_4_blackout,"Not at that price...~Ask me again when those mining crews get back."
+intel_find_3,"Hey, got some good news for you.~Some scavengers found a storeroom packed with household goods.~You'll have plenty of cheap stuff coming your way."
+intel_find_3_blackout,"A whole storeroom... Full of household goods!~Lucky bastards."
+intel_supply_6,"I hear the crew from Beira 41-A is due back soon.~They're bringing back a lot of high-quality water.~I expect water prices to drop pretty soon."
+intel_supply_6_blackout,"Water? You want water?~Wait till the guys from Beira 41-A get back. You can have all you want!"
+intel_supply_4,"Several of the mining crews we sent out are on their way back.~They found a mineral-rich asteroid. Materials should be cheap soon."
+intel_supply_4_blackout,"Ore everywhere on that asteroid!~When they get back you'll see I wasn't exaggerating."
+intel_up_2,"Shopkeeper, do you have any appraised medical supplies?~Several hospitals have bought counterfeits, I hear. I'd better keep a supply of my own."
+intel_up_2_blackout,"How ridiculous...~Coming all the way down here to buy medicine at a pawnshop.~But even the hospitals have fakes!"
+intel_hedonist_2,"Stay out of the hospitals for a while.~I hear they bought a whole load of counterfeit medical supplies.~Idiots, right?"
+intel_hedonist_2_blackout,"Ha! Even the hospitals buy fake meds!~How many credits are we paying those morons?"
+intel_police_2,"Hey, be careful buying medical supplies these days.~Several clinics got stuck with fakes.~It's kept us busy all day."
+intel_police_2_blackout,"More counterfeit medical supplies...~Do you know how many reports we've had today?"
+intel_senior_2,"We're investigating a shipment of counterfeit medical supplies.~Several hospitals are affected. Notify Security if anyone offers you any of that stock."
+intel_senior_2_blackout,"Another hospital?~All right, add it to the list.~Just how many people bought those fakes?"
+intel_chief_5,"Central Water Treatment may have to cut off the water supply soon.~I'd advise you to prepare.~And, uh... keep this to yourself until the announcement, please."
+intel_chief_5_blackout,"We need everyone to stay calm...~At least until we've laid in enough water for ourselves."
+intel_broker_3,"Here's a free tip, boss.~Somebody found a huge stash of household goods.~Unload your stock while you can still get a good price."
+intel_broker_3_blackout,"Those household goods... You haven't sold them yet?~Ha! You'll take a loss when those scavengers get back."
+intel_broker_6,"How much water are you sitting on, boss?~That high-grade stuff from Beira 41-A is due in soon. Better find a buyer fast."
+intel_broker_6_blackout,"I'm not buying water...~Think how much good water that'll buy once the shipment from Beira 41-A gets here!"
+intel_thief_1,"The nutrifruit's all withered at the farm down here.~Hey, if you've got any food left you'd better keep an eye on it."
+intel_thief_1_blackout,"Waste of a trip...~Not one decent nutrifruit to steal on the whole farm."
+intel_burglar_3,"Anybody still buying household goods?~Some scavengers found a whole room full. I've got to sell mine before they do."
+intel_burglar_3_blackout,"A whole room full of household goods...~If I'd known they'd find that much, why would I bother stealing any?"
+intel_cartel_2,"Some hospitals bought counterfeit medical supplies.~Soon they'll be paying good money for the real thing.~Remember to set our share aside first."
+intel_cartel_2_blackout,"I don't care how many credits the hospitals offer...~They bought fakes and now they want our share?"
+intel_rev_1,"Hey, we need some extra food.~Bad nutrifruit harvest at the farm down here. In a few days we won't be able to afford as much."
+intel_rev_1_blackout,"All that fruit's withered...~We've got a lot of people to feed. Is this all you have left?"
+intel_rev_5,"Word is the pumps at Central Water Treatment are about to give out.~Can you get us some water and purification tablets?"
+intel_rev_5_blackout,"When those pumps go, everyone down here will need water.~How are we supposed to split a few bottles between all those people?"
+cocktail_no_liquid,No liquid
+cocktail_over_capacity,Exceeds the {0} ml capacity
+cocktail_low_abv,Alcohol content is below {0}%
+cocktail_bottle_is_drink,A finished cocktail cannot be used as a base.
+cocktail_done_partial,Drink mixed. Some ingredients were not consumed. See the log for details.
+cocktail_ice_exchange_failed,Could not transfer the chilled ice. Mixing canceled.
+cocktail_ice_check_failed,Could not check the chilled ice. Mixing canceled.
+cocktail_no_space,No room. The drink is still in the shaker.
+cocktail_preview_price,Estimated price
+cocktail_read_ingredients_failed,Could not read the ingredients.
+liquid_read_failed,Could not read the liquid contents.
+plant_weeping_vine,Weeping Vine
+item_psa_weeping_vine_seed_name,Weeping Vine Seeds
+item_psa_weeping_vine_seed_desc,"Seeds of a perennial vine that weeps alcohol from its tips. The microbes on its roots can also make yogurt."
+item_psa_module_weeping_vine_yeast_name,Weeping Vine Yeast Yield Module
+item_psa_module_weeping_vine_yeast_desc,"Collects an extra three to five portions of yeast at each vine harvest."
+item_psa_module_weeping_vine_yeast_effect,Adds 3–5 units of yeast of the same quality per module
+item_psa_module_weeping_vine_shadow_yeast_name,Yeast Shadow Module
+item_psa_module_weeping_vine_shadow_yeast_desc,"A module that replaces ordinary vine yeast with synthetic yeast. Super yeast is unaffected."
+item_psa_module_weeping_vine_shadow_yeast_effect,Weeping Vines yield synthetic yeast instead of ordinary yeast
+baking_output,Output
+baking_oven_heated_only,Container heated. No baked goods produced.
+baking_oven_heat_status_off,Heat off
+baking_oven_auto,Overnight baking enabled
+bartender_workbench_thermal,Temperature control
+bartender_workbench_current_temperature,Current temperature
+screening_uv_rejected,A UV lamp cannot be used as a filter.
+plant_wheat,Wheat
+plant_cocoa,Cocoa
+plant_tannin_grass,Tannin Grass
+guild_rank_1,Junior Bartender
+guild_rank_2,Intermediate Bartender
+guild_rank_3,Senior Bartender
+guild_rank_4,Master Bartender
+guild_plaque_name,{0} Plaque
+guild_member,You already belong to the Bartenders Guild.
+guild_join_cost,You need {0} credits to join.
+guild_joined,You joined the Bartenders Guild and received the {0} plaque and starting supplies.
+guild_not_member,You have not joined the Bartenders Guild.
+guild_max_rank,You already hold the highest rank.
+guild_promote_cost,Promotion costs {0} credits.
+guild_check_failed,Could not check your current plaque. Promotion canceled.
+guild_plaque_failed,Could not issue a new plaque. Promotion canceled.
+guild_no_space,No room for the new plaque in your bag or shop. Promotion canceled.
+guild_promoted,Promoted to {0}. Your new plaque has been issued.
+guild_error,Promotion failed. See the log for details.
+cake_slice_name,Slice of {0}
+cake_base_name,{0} base
+cake_sized_name,{0} ({1})
+book_bar_name,Bartending Manual
+book_bar_desc,"A well-thumbed book on mixing drinks and the rules of the Bartenders' Guild."
+book_bar_guide_1_1,Mix a cocktail
+book_bar_guide_1_2,Choose a base
+book_bar_guide_1_3,Each can holds 250 ml. All three spirits are 60% ABV. Fruit contains 0.5% organic acid and berry 1%. Dilute with the included 3.5% beer or water.
+book_bar_guide_1_5,Handle sediment
+book_bar_guide_1_6,"Strain through a recovery mesh to keep sediment. To extract flavor directly, heat the base liquor to 70°C on a hot plate."
+book_bar_guide_1_8,Mix
+book_bar_guide_1_9,Add liquor and ingredients to the shaker. Use at least 100 ml of usable liquid at 1% ABV or more. Capacity is 600 ml.
+book_bar_guide_1_11,Chill
+book_bar_guide_1_12,Freeze metal ice in a fridge or workbench chiller. Add to the shaker.
+book_bar_guide_1_14,Luxury glasses
+book_bar_guide_1_15,Luxury drinks need two positive traits and no negative traits. Burning throat does not count.
+book_bar_guide_2_1,Guild and orders
+book_bar_guide_2_3,Display your plaque. Match a listed strength. Each glass pays separately. High proof is rare.
+book_bar_guide_2_4,Watch your guest
+book_bar_guide_2_5,Alcohol adds up. Guests may tip or stop early. Drunk guests leave and may forget something.
+book_bar_guide_2_6,Glass sizes (luxury examples)
+book_bar_guide_2_8,Small 250 ml
+book_bar_guide_2_10,Medium 450 ml
+book_bar_guide_2_12,Large 600 ml
+book_bar_guide_2_13,Strength
+book_bar_guide_2_14,Class
+book_bar_guide_2_15,ABV
+book_bar_guide_2_18,Alcohol-free
+book_bar_guide_2_19,Below 0.5%
+book_bar_guide_2_21,Beer
+book_bar_guide_2_22,0.5 to under 8%
+book_bar_guide_2_24,Table wine
+book_bar_guide_2_25,8 to under 15%
+book_bar_guide_2_27,Liqueur
+book_bar_guide_2_28,15 to under 25%
+book_bar_guide_2_30,Spirits
+book_bar_guide_2_31,25% to under 50%
+book_bar_guide_2_30_high,High proof
+book_bar_guide_2_31_high,50% or more
+book_bar_guide_2_33,Fizz
+book_bar_guide_2_34,Texture
+book_bar_guide_2_35,Carbonic acid
+book_bar_guide_2_38,Still
+book_bar_guide_2_39,Below 1%
+book_bar_guide_2_41,Light fizz
+book_bar_guide_2_42,1% to 4%
+book_bar_guide_2_44,Strong fizz
+book_bar_guide_2_45,Above 4%
+book_bar_guide_3_1,Cocktail traits
+book_bar_guide_3_2,Positive traits
+book_bar_guide_3_3,Trait
+book_bar_guide_3_4,Requirements
+book_bar_guide_3_7,Sweet and sour
+book_bar_guide_3_8,"Sugar ≥0.75%, organic acid ≥0.35%\nSugar to organic acid by volume 1:1 to 3:1"
+book_bar_guide_3_10,Tight structure
+book_bar_guide_3_11,"Acid equivalent ≥0.35%, ABV 8% to below 25%"
+book_bar_guide_3_13,Refreshing
+book_bar_guide_3_14,"Organic acid ≥0.35%, sugar ≤1.5%, ABV ≤18%"
+book_bar_guide_3_16,Fruity aroma
+book_bar_guide_3_17,Fruit fat ≥0.2%
+book_bar_guide_3_19,Creamy richness
+book_bar_guide_3_20,Milk fat equivalent ≥0.2%
+book_bar_guide_3_22,Berry layers
+book_bar_guide_3_23,"Wine extract ≥0.2%, acid equivalent ≥0.2%"
+book_bar_guide_3_25,Burning throat
+book_bar_guide_3_26,ABV ≥37%
+book_bar_guide_3_28,Negative traits
+book_bar_guide_3_29,Trait
+book_bar_guide_3_30,Cause
+book_bar_guide_3_33,Greasy coating
+book_bar_guide_3_34,Fat ≥2.5%
+book_bar_guide_3_36,Hangover
+book_bar_guide_3_37,Acetaldehyde ≥0.2% or methanol ≥0.1%
+book_bar_guide_3_39,Industrial taste
+book_bar_guide_3_40,"Chemical and physical contaminants, heavy metals, microbes and organic waste total ≥2%"
+book_bar_guide_3_42,Cloudy
+book_bar_guide_3_43,"Milk, berry and fruit sediment combined ≥2%"
+book_bar_guide_3_45,Watery
+book_bar_guide_3_46,"Water ≥95%, ABV below 5%, combined flavours below 0.2% and no positive traits"
+book_bar_guide_4_1,Bartending workbench
+book_bar_guide_4_2,Chilling and mixing
+book_bar_guide_4_3,Power the bench and put metal ice in the chiller. Mixing draws ice automatically. Leave space for finished drinks.
+book_bar_guide_4_5,Center containers
+book_bar_guide_4_6,"Blends and overnight distillate go to the centre. With a chemistry module, top up by cup size or spend 25 power to evaporate instantly without collection."
+book_bar_guide_4_7,Temperature and evaporation
+book_bar_guide_4_8,Modules
+book_bar_guide_4_9,Settings
+book_bar_guide_4_10,Overnight
+book_bar_guide_4_11,Mixing loss
+book_bar_guide_4_14,0
+book_bar_guide_4_15,55、70°C
+book_bar_guide_4_16,300 ml
+book_bar_guide_4_17,35%
+book_bar_guide_4_19,1
+book_bar_guide_4_20,Adds 110°C
+book_bar_guide_4_21,700 ml
+book_bar_guide_4_22,20%
+book_bar_guide_4_24,2
+book_bar_guide_4_25,26–160°C
+book_bar_guide_4_26,1100 ml
+book_bar_guide_4_27,10%
+book_bar_heat_presets,2 modules: 55/70/110°C or ±5°C. Heating only.
+book_bar_guide_4_29,Preparing liquor
+book_bar_guide_4_30,Goal
+book_bar_guide_4_31,Method
+book_bar_guide_4_34,Extract flavor
+book_bar_guide_4_35,Heat sediment to 70°C
+book_bar_guide_4_37,Concentrate
+book_bar_guide_4_38,Heat to 105°C to evaporate alcohol and water
+book_bar_guide_4_40,Keep sediment
+book_bar_guide_4_41,Use a separator or recovery mesh
+book_bar_guide_5_1,Drink bottler
+book_bar_guide_5_2,Bottling
+book_bar_guide_5_3,Insert the liquid and choose a product.
+book_bar_guide_5_5,Product
+book_bar_guide_5_6,Chem modules
+book_bar_guide_5_7,Portion
+book_bar_guide_5_8,Ingredients
+book_bar_guide_5_11,Juice
+book_bar_guide_5_12,None
+book_bar_guide_5_13,1000 ml
+book_bar_guide_5_14,Fruit ≥0.9%
+book_bar_guide_5_16,Energy drink
+book_bar_guide_5_17,None
+book_bar_guide_5_18,250 ml
+book_bar_guide_5_19,Caffeine ≥2.5%
+book_bar_guide_5_21,Star mash
+book_bar_guide_5_22,None
+book_bar_guide_5_23,250 ml
+book_bar_guide_5_24,Starch ≥40%
+book_bar_guide_5_26,Bottled tea
+book_bar_guide_5_27,None
+book_bar_guide_5_28,250 ml
+book_bar_guide_5_29,Tea polyphenols ≥2%
+book_bar_guide_5_31,Bottled yogurt
+book_bar_guide_5_32,None
+book_bar_guide_5_33,250 ml
+book_bar_guide_5_34,Yogurt ≥10%
+book_bar_guide_5_36,Nutka
+book_bar_guide_5_37,None
+book_bar_guide_5_38,1250 ml
+book_bar_guide_5_39,Alcohol ≥45%
+book_bar_guide_5_41,Milk soda
+book_bar_guide_5_42,1
+book_bar_guide_5_43,1000 ml
+book_bar_guide_5_44,Milk fat ≥0.9%
+book_bar_guide_5_46,Soda
+book_bar_guide_5_47,1
+book_bar_guide_5_48,250 ml
+book_bar_guide_5_49,"Sugar ≥7.5%, carbonic acid ≥2%"
+book_bar_guide_5_51,Ice cream tub
+book_bar_guide_5_52,2
+book_bar_guide_5_53,250 ml
+book_bar_guide_5_54,Custard ≥80%
+book_bar_guide_5_56,Ice cream cone
+book_bar_guide_5_57,2
+book_bar_guide_5_58,125 ml
+book_bar_guide_5_59,Custard ≥80% and a wafer cone
+book_bar_guide_6_1,Separator
+book_bar_guide_6_2,Separate ingredients
+book_bar_guide_6_3,Sort by particle size. Attach a collection container first to keep the sediment.
+book_bar_guide_6_5,Recovery by module count
+book_bar_guide_6_6,Chem modules
+book_bar_guide_6_7,Recovery
+book_bar_guide_6_10,None
+book_bar_guide_6_11,90%
+book_bar_guide_6_13,1
+book_bar_guide_6_14,95%
+book_bar_guide_6_16,2
+book_bar_guide_6_17,100%
+book_bar_guide_6_19,Preparing liquor
+book_bar_guide_6_20,Base liquor contains both alcohol and sediment. Heat it directly to extract the flavour fats.
+book_baking_guide_1_1,First white loaf
+book_baking_guide_1_2,Mix
+book_baking_guide_1_3,Combine one cup of flour with two cups of water.
+book_baking_guide_1_5,Whisk
+book_baking_guide_1_6,Whisk into batter and pour into a bread pan.
+book_baking_guide_1_8,Bake
+book_baking_guide_1_9,"Fit a battery, insert the pan and set the oven to 220°C."
+book_baking_guide_1_11,Serve
+book_baking_guide_1_12,Collect the loaf next morning. Reuse the pan. Extra gluten makes black bread.
+book_baking_guide_1_14,Bread freshness
+book_baking_guide_1_15,"Fresh bread is worth 20% more on the day it is baked. There is no freshness modifier on day two. From day three it is near expiry and worth 20% less."
+book_baking_guide_1_17,Blending baked goods
+book_baking_guide_1_16,Pie meat and cocoa in chocolate bread turn into baked bread liquid. Blending cannot recover them.
+book_baking_guide_2_1,Preparation
+book_baking_guide_2_2,From wheat to flour
+book_baking_guide_2_3,Blend wheat and strain out the bran. Flour passes through cloth. Use a recovery mesh or separator to keep the bran.
+book_baking_guide_2_4,Filter supplies
+book_baking_guide_2_5,The baker's ingredients may contain organic waste. Filter them first.
+book_baking_guide_2_6,Whisk
+book_baking_guide_2_7,Product
+book_baking_guide_2_8,Ingredients
+book_baking_guide_2_9,By volume
+book_baking_guide_2_12,Flour batter
+book_baking_guide_2_13,"Flour, water"
+book_baking_guide_2_14,1 ∶ 2
+book_baking_guide_2_16,Gluten
+book_baking_guide_2_17,"Protein, bran"
+book_baking_guide_2_18,1 ∶ 2
+book_baking_guide_2_20,Light milk
+book_baking_guide_2_21,"Protein, water"
+book_baking_guide_2_22,1 ∶ 4
+book_baking_guide_2_24,Light milk
+book_baking_guide_2_25,"Rich milk, water"
+book_baking_guide_2_26,1 ∶ 1
+book_baking_guide_2_28,Rich milk
+book_baking_guide_2_29,"Milk fat, fat"
+book_baking_guide_2_30,1 ∶ 2
+book_baking_guide_2_32,Cream
+book_baking_guide_2_33,"Dairy, egg, sugar"
+book_baking_guide_2_34,1 ∶ 1 ∶ 2
+book_baking_guide_2_36,Custard
+book_baking_guide_2_37,"Dairy, egg"
+book_baking_guide_2_38,4 ∶ 1
+book_baking_guide_3_1,Bread and meat pies
+book_baking_guide_3_2,Mix by volume and bake overnight. Pies need mince. Fat must not exceed half the mince volume.
+book_baking_guide_3_3,Product
+book_baking_guide_3_4,Oven
+book_baking_guide_3_5,Batter parts
+book_baking_guide_3_6,Other ingredients
+book_baking_guide_3_9,Milk toast
+book_baking_guide_3_10,180°C
+book_baking_guide_3_11,3
+book_baking_guide_3_12,1 dairy
+book_baking_guide_3_14,Brioche
+book_baking_guide_3_15,180°C
+book_baking_guide_3_16,6
+book_baking_guide_3_17,"2 egg, 2 fat"
+book_baking_guide_3_19,Chocolate bread
+book_baking_guide_3_20,180°C
+book_baking_guide_3_21,7
+book_baking_guide_3_22,"1 sugar, 2 cocoa"
+book_baking_guide_3_24,Black bread
+book_baking_guide_3_25,200°C
+book_baking_guide_3_26,1
+book_baking_guide_3_27,At least 7% gluten in batter
+book_baking_guide_3_29,Sweet bread
+book_baking_guide_3_30,200°C
+book_baking_guide_3_31,3
+book_baking_guide_3_32,1 sugar
+book_baking_guide_3_34,Meat pie
+book_baking_guide_3_35,200°C
+book_baking_guide_3_36,3
+book_baking_guide_3_37,2 meat mix
+book_baking_guide_3_39,Cream puff
+book_baking_guide_3_40,200°C
+book_baking_guide_3_41,5
+book_baking_guide_3_42,"1 sugar, 2 egg, 2 cream"
+book_baking_guide_3_44,White bread
+book_baking_guide_3_45,220°C
+book_baking_guide_3_46,1
+book_baking_guide_3_47,—
+book_baking_guide_3_49,Ingredient guide
+book_baking_guide_3_50,Name
+book_baking_guide_3_51,Includes
+book_baking_guide_3_54,Dairy
+book_baking_guide_3_55,"Light milk, rich milk, milk fat or cream"
+book_baking_guide_3_57,Cocoa
+book_baking_guide_3_58,Cocoa butter and solids
+book_baking_guide_3_60,Meat mix
+book_baking_guide_3_61,"Mince, fat and protein"
+book_baking_guide_4_1,First sponge cake
+book_baking_guide_4_2,Bake the base
+book_baking_guide_4_3,"Use 2 parts flour batter, 3 egg, 2 sugar and 1 fat. Pour straight into a cake pan without whisking. Bake overnight at 180°C."
+book_baking_guide_4_5,Whip cream
+book_baking_guide_4_6,"Whisk 1 part egg, 2 sugar and 1 dairy. See page 2."
+book_baking_guide_4_8,Decorate
+book_baking_guide_4_9,Put the base and piping module on the cake station. Place cream in the container slot and start piping.
+book_baking_guide_4_11,Whole cake orders
+book_baking_guide_4_12,Match the size on the order. Customers only accept whole cakes.
+book_baking_guide_4_13,Size and slices
+book_baking_guide_4_14,More batter makes a larger cake. Slice with a knife.
+book_baking_guide_5_1,Cake bases and piping
+book_baking_guide_5_2,Base
+book_baking_guide_5_3,Oven
+book_baking_guide_5_4,Flour batter
+book_baking_guide_5_5,Egg
+book_baking_guide_5_6,Sugar
+book_baking_guide_5_7,Fat
+book_baking_guide_5_10,Angel
+book_baking_guide_5_11,160°C
+book_baking_guide_5_12,2
+book_baking_guide_5_13,2
+book_baking_guide_5_14,3
+book_baking_guide_5_15,1
+book_baking_guide_5_17,Chiffon
+book_baking_guide_5_18,160°C
+book_baking_guide_5_19,1
+book_baking_guide_5_20,3
+book_baking_guide_5_21,3
+book_baking_guide_5_22,1
+book_baking_guide_5_24,Sponge
+book_baking_guide_5_25,180°C
+book_baking_guide_5_26,2
+book_baking_guide_5_27,3
+book_baking_guide_5_28,2
+book_baking_guide_5_29,1
+book_baking_guide_5_31,Pound
+book_baking_guide_5_32,180°C
+book_baking_guide_5_33,2
+book_baking_guide_5_34,1
+book_baking_guide_5_35,2
+book_baking_guide_5_36,3
+book_baking_guide_5_38,Cream per design
+book_baking_guide_5_39,Pattern
+book_baking_guide_5_40,Module
+book_baking_guide_5_41,Cream
+book_baking_guide_5_44,Heart
+book_baking_guide_5_45,Basic
+book_baking_guide_5_46,20 ml
+book_baking_guide_5_48,Leaf
+book_baking_guide_5_49,Basic
+book_baking_guide_5_50,30 ml
+book_baking_guide_5_52,Shell
+book_baking_guide_5_53,Basic
+book_baking_guide_5_54,40 ml
+book_baking_guide_5_56,Rose
+book_baking_guide_5_57,Fine
+book_baking_guide_5_58,50 ml
+book_baking_guide_5_60,Swan
+book_baking_guide_5_61,Fine
+book_baking_guide_5_62,80 ml
+book_baking_guide_7_1,"Waffles, pudding and panna cotta"
+book_baking_guide_7_2,Waffle iron
+book_baking_guide_7_3,Use 125 ml per batch. Use sugar for cones or fat for waffles.
+book_baking_guide_7_4,Product
+book_baking_guide_7_5,Batter
+book_baking_guide_7_6,Egg
+book_baking_guide_7_7,Sugar
+book_baking_guide_7_8,Fat
+book_baking_guide_7_11,Wafer cone
+book_baking_guide_7_12,3
+book_baking_guide_7_13,1
+book_baking_guide_7_14,1
+book_baking_guide_7_15,—
+book_baking_guide_7_17,Waffle
+book_baking_guide_7_18,3
+book_baking_guide_7_19,1
+book_baking_guide_7_20,—
+book_baking_guide_7_21,1
+book_baking_guide_7_23,Chilled desserts
+book_baking_guide_7_24,Product
+book_baking_guide_7_25,Base
+book_baking_guide_7_26,Base to gelatin
+book_baking_guide_7_29,Milk pudding
+book_baking_guide_7_30,"Light or rich milk, or yogurt"
+book_baking_guide_7_31,50 ∶ 1
+book_baking_guide_7_33,Panna cotta
+book_baking_guide_7_34,"Milk fat, cream or both"
+book_baking_guide_7_35,50 ∶ 1
+book_baking_guide_7_37,Whisk with gelatin. Chill overnight in a pudding mold in a powered fridge. A full 500 ml mold makes four portions.
+book_baking_guide_7_38,Making gelatin
+book_baking_guide_7_39,Heat fish collagen to 70–90°C.
+book_baking_guide_9_1,Baking dispenser
+book_baking_guide_9_2,Portion ingredients
+book_baking_guide_9_3,Load the ingredient slots and place a container in the output. The machine accounts for ingredients already in it. Allow extra room for impurities.
+book_baking_guide_9_5,Special slot
+book_baking_guide_9_6,Recipe
+book_baking_guide_9_7,Special slot
+book_baking_guide_9_8,Notes
+book_baking_guide_9_11,Meat pie
+book_baking_guide_9_12,Meat mix
+book_baking_guide_9_13,Include mince. Limit fat to half the mince volume.
+book_baking_guide_9_15,Chocolate bread
+book_baking_guide_9_16,Cocoa butter and solids
+book_baking_guide_9_17,Count both together
+book_baking_guide_9_19,Cream puff
+book_baking_guide_9_20,Cream
+book_baking_guide_9_21,Use whipped cream
+book_baking_guide_9_23,Milk pudding
+book_baking_guide_9_24,Gelatin
+book_baking_guide_9_25,Dairy slot takes light or rich milk or yogurt
+book_baking_guide_9_27,Panna cotta
+book_baking_guide_9_28,Gelatin
+book_baking_guide_9_29,"Milk slot: milk fat, cream or both"
+book_baking_guide_9_31,Pudding mold capacity
+book_baking_guide_9_32,"The mold holds 500 ml. Choose 250 or 450 ml when filling it directly. For larger batches, use a bigger container, whisk and divide among molds."
+book_chem_name,Revised Chemistry Handbook
+book_chem_desc,"A practical chemistry handbook. Useful if you need to get things apart again after mixing them."
+book_chem_guide_3_1,Removing impurities
+book_chem_guide_3_2,Parts by volume
+book_chem_guide_3_3,Remove
+book_chem_guide_3_4,Add
+book_chem_guide_3_5,Result
+book_chem_guide_3_8,Organic waste 5
+book_chem_guide_3_9,Baking soda 1
+book_chem_guide_3_10,Minerals remain
+book_chem_guide_3_12,Heavy metals 1
+book_chem_guide_3_13,Carbonic acid 1
+book_chem_guide_3_14,Filterable residue
+book_chem_guide_3_16,Protein 2
+book_chem_guide_3_17,Organic acid 1
+book_chem_guide_3_18,Insoluble sediment
+book_chem_guide_3_20,Fat 5
+book_chem_guide_3_21,Modified tannin 1
+book_chem_guide_3_22,"Fat settles, protein stays"
+book_chem_guide_4_1,Tannin grass and astringent powder
+book_chem_guide_4_2,Extracting tannic acid
+book_chem_guide_4_3,Crush tea leaves or dissolve a tea brick. Distil in the evaporator. Tannic acid collects in the bottle and tea polyphenols stay behind.
+book_chem_guide_4_5,Astringent powder
+book_chem_guide_4_6,Step
+book_chem_guide_4_7,Method
+book_chem_guide_4_10,Gelatin
+book_chem_guide_4_11,Blend fish scraps. Heat collagen to 70–90°C.
+book_chem_guide_4_13,Sediment
+book_chem_guide_4_14,Mix equal parts tannic acid and gelatin.
+book_chem_guide_4_16,Powder
+book_chem_guide_4_17,Collect sediment and dry-press 5 ml per dose in the chem finisher.
+book_chem_guide_4_19,Gelatin also works in pudding and panna cotta.
+book_chem_guide_5_1,Growing weeping vine
+book_chem_guide_5_2,Fermentation
+book_chem_guide_5_3,"Sugar alone yields alcohol. With microbes present and the fermentation trait active, fresh residue from flour, batter, gluten or bran can also yield methanol and acetaldehyde."
+book_chem_guide_5_5,Sugar yield
+book_chem_guide_5_6,Ingredients
+book_chem_guide_5_7,Input volume
+book_chem_guide_5_8,Sugar volume
+book_chem_guide_5_11,Starch
+book_chem_guide_5_12,1
+book_chem_guide_5_13,1
+book_chem_guide_5_15,Flour
+book_chem_guide_5_16,4
+book_chem_guide_5_17,3
+book_chem_guide_5_19,Flour batter
+book_chem_guide_5_20,4
+book_chem_guide_5_21,1
+book_chem_guide_5_23,Gluten
+book_chem_guide_5_24,3
+book_chem_guide_5_25,1
+book_chem_guide_5_27,Bran
+book_chem_guide_5_28,5
+book_chem_guide_5_29,1
+book_chem_guide_5_31,Yeast harvest
+book_chem_guide_5_32,Each harvest yields two portions of yeast. Mineral-rich water yields super yeast.
+book_chem_guide_6_1,Temperature guide
+book_chem_guide_6_2,Sugar crystals
+book_chem_guide_6_3,Temperature
+book_chem_guide_6_4,Effect
+book_chem_guide_6_7,Below 10°C
+book_chem_guide_6_8,Sugar crystallizes fully overnight
+book_chem_guide_6_10,10 to under 40°C
+book_chem_guide_6_11,Crystals dissolve slowly
+book_chem_guide_6_13,40°C and up
+book_chem_guide_6_14,Crystals dissolve immediately
+book_chem_guide_6_16,Boiling points
+book_chem_guide_6_17,Liquid
+book_chem_guide_6_18,Boiling point
+book_chem_guide_6_19,Liquid
+book_chem_guide_6_20,Boiling point
+book_chem_guide_6_23,Acetaldehyde
+book_chem_guide_6_24,20.2°C
+book_chem_guide_6_25,Organic acid
+book_chem_guide_6_26,118.1°C
+book_chem_guide_6_28,Lipobond agent
+book_chem_guide_6_29,55°C
+book_chem_guide_6_30,Wine extract
+book_chem_guide_6_31,130°C
+book_chem_guide_6_33,Methanol
+book_chem_guide_6_34,65°C
+book_chem_guide_6_35,Fruit fat blend
+book_chem_guide_6_36,142°C
+book_chem_guide_6_38,Alcohol
+book_chem_guide_6_39,78.37°C
+book_chem_guide_6_40,Milk fat
+book_chem_guide_6_41,154°C
+book_chem_guide_6_43,Water
+book_chem_guide_6_44,100°C
+book_chem_guide_6_45,Glycerin
+book_chem_guide_6_46,290°C
+book_tips_name,Bartending Essentials
+book_tips_desc,"A handwritten note on a few things every bartender ought to know."
+book_tips_bt_tip1,1. Heat base liquor with sediment at 70°C (alcohol : sediment ≥ 5:1 for full yield) to redissolve it.
+book_tips_bt_tip2,2. Freeze Metal Ice in a fridge or workbench chiller; adding it chills the cocktail (+20% price).
+book_tips_bt_tip3,"3. To isolate flavor fats, pour the drink into a large bottle and heat to 105°C to boil off alcohol and water."
+book_tips_bt_tip4,4. Sugar crystallization depends only on temperature: <10°C slowly forms crystals (finishes overnight); 10–40°C slowly dissolves back.
+book_tips_bt_tip5,5. Keep total flavor sediment below 1% to avoid the Unfiltered Haze negative trait.
+book_tips_bt_tip6,"6. Adjust alcohol strength with water or alcohol, and watch guest tolerance to avoid getting them drunk."
+book_tips_bt_tip7,"7. Native cloth discards trapped solids; use recovery meshes (keep 80%, pass once 120 ml full) or a sifting machine instead."
+book_tips_bt_tip8,"8. The Drink Bottler makes juice, tea, yogurt, energy drinks and more. 1 chemistry module unlocks soda and milk; 2 unlock chilling and ice cream."
+book_tips_bt_tip9,9. Luxury cocktails need two positive traits and no negative traits. Burning throat does not count.
+book_tips_bt_tip10,"10. Finished cocktails can be poured back into liquid containers, but the glass disappears once emptied."
+debug_flow_000,Orders and customers
+debug_flow_001,Guild membership and promotion
+debug_flow_002,"Start outside the guild with 85 credits. Check eligibility, plaque and progress."
+debug_flow_003,"At 50%, 75% and 100% satisfaction, expect 9, 15 and 30 points. Promotion replaces the plaque and resets progress."
+debug_flow_004,"Join, display the plaque and note your progress."
+debug_flow_005,Skip joining if already a member. Serve a qualifying drink and refresh.
+debug_flow_006,"After reaching the threshold, sleep and wait for the officer. Use the button only to test the conversation."
+debug_flow_007,Regular visitors and order tiers
+debug_flow_008,Join the guild and display your own plaque. Observe normal arrivals.
+debug_flow_009,"Revolutionaries order basic drinks only. Regular mercenaries go up to intermediate. Partygoers, private security and tourists can order premium drinks."
+debug_flow_010,"Record your rank, enabled tiers and arrival chance. Open the shop for several days."
+debug_flow_011,"For comparison, summon one tier at a time. This bypasses arrival odds but still checks eligibility."
+debug_flow_012,"Specific customers, dialogue and faction reputation"
+debug_flow_013,"Join the guild, enable the tier and record reputation. Test one customer at a time."
+debug_flow_014,"Each drink earns reputation. Below 65%, from 65% to under 85%, and from 85% the multipliers are 0.5, 1 and 1.5. Refresh and compare with receipts. Missing cartel reputation must never go to the black market."
+debug_flow_015,"Prepare supplies. Tier, duplicate and cooldown checks still apply."
+debug_flow_016,Check that off-duty officers order drinks without starting duty dialogue.
+debug_flow_017,Compare the three thief types across basic and intermediate orders. Check their dialogue.
+debug_flow_018,Check black market and cartel reputation separately.
+debug_flow_019,"Intoxication, blackouts and lost belongings"
+debug_flow_020,Join the guild and enable the tier. Clear the customer side of the front counter.
+debug_flow_021,A visitor may leave one item at most. Check its location and whether it fits the visitor. Try another visitor if nothing drops.
+debug_flow_022,Prepare supplies. Compare weak and strong drinks on separate orders.
+debug_flow_023,"Compare engineers, tourists and private security."
+debug_flow_024,"Check access card affiliation. With stolen goods enabled, check thief identity and rare item markings."
+debug_flow_025,Multiple drinks and payment
+debug_flow_026,Join and enable the tier. Verify each drink is paid for once.
+debug_flow_027,Expect one receipt per drink. Customers can reorder up to their limit but may leave early when drunk.
+debug_flow_028,Prepare supplies and clear counter space.
+debug_flow_029,Choose a customer with a limit of at least two drinks.
+debug_flow_030,"Serve a valid drink and check cash, progress and receipt. Finish the order and offer food. On another visit ring the bell. Neither should pay twice. Also try the wrong drink category."
+debug_flow_031,Cake booking and pickup
+debug_flow_032,Check orders across days. Debug visits work from day one. Clear outstanding bookings first.
+debug_flow_033,"Pickup continues the conversation. The 50-credit deposit earns no reputation. Wrong sizes are refused. Test zero, one and two matching preferences. Reputation uses total payment including deposit times 0.5, 1 or 1.5. Refresh before other purchases."
+debug_flow_034,"Debug visits bypass date, service, chance and cooldown. Record size, preferences, deposit and customer."
+debug_flow_035,Prepare a whole cake and sleep. Optionally reload before pickup.
+debug_flow_036,"Slice a spare cake. Verify rejection of slices and wrong sizes, then deliver the correct cake."
+debug_flow_037,Regular customers and merchants
+debug_flow_038,Finish or dismiss the current customer. Check ordinary trade.
+debug_flow_039,Regular visitors have no order panel. Merchant stock appears and the next visitor can enter after trade.
+debug_flow_040,"Test one group at a time. Check greetings, requested goods and trade controls."
+debug_flow_041,Check each inventory. The retired baker button tests stock only.
+debug_flow_042,Drinks
+debug_flow_043,"Shaker, workbench and chilling"
+debug_flow_044,Prepare two identical batches for manual and workbench mixing.
+debug_flow_045,Base flavors should match. Check the chilled label and workbench behavior.
+debug_flow_046,Mix an unchilled sample in the shaker.
+debug_flow_047,"Power the workbench, chill the metal ice and repeat."
+debug_flow_048,Glass styles
+debug_flow_049,"Check size, icon and traits. Each button creates 13 drinks."
+debug_flow_050,Glass shape follows size. Icons match traits. These samples use ordinary glasses.
+debug_flow_051,Spawn one set at a time. Compare the same flavor across all sizes.
+debug_flow_052,Berry fermentation and appraisal
+debug_flow_053,Follow the ingredients through fermentation and appraisal.
+debug_flow_054,Composition changes during processing. Check quality and counterfeit detection against known samples.
+debug_flow_055,Prepare berries and equipment. Record composition before and after.
+debug_flow_056,Appraise the reference wines and your own batch separately.
+debug_flow_057,Weeping Vine fermentation
+debug_flow_058,Prepare two identical samples to compare hydroponic modules.
+debug_flow_059,"Check sugar, alcohol, yogurt and yeast. Change one module at a time."
+debug_flow_060,Inspect the starting liquid. Compare with and without a module.
+debug_flow_061,Bottling and module requirements
+debug_flow_062,"Check containers, recipe unlocks and volume per serving."
+debug_flow_063,"Insufficient modules must block production. Check product, container and consumption against the manual."
+debug_flow_064,Prepare bottles and equipment. Record starting volume.
+debug_flow_065,"Test recipes with zero, one and two chemistry modules."
+debug_flow_066,Baking and dairy
+debug_flow_067,"Wheat, flour and ingredients"
+debug_flow_068,Compare the products of different wheat ears.
+debug_flow_069,"Check regular and refined flour, filtrate and retained solids."
+debug_flow_070,Process the three ear sizes separately. Filter and record composition.
+debug_flow_071,Compare with known flour and egg samples.
+debug_flow_072,Bread and meat pies
+debug_flow_073,Compare manual and machine preparation.
+debug_flow_074,Identical recipes should match. Vary gluten or meat content and check the resulting product.
+debug_flow_075,Bake a known recipe first.
+debug_flow_076,Repeat in the mixer. Vary gluten and the protein in the filling.
+debug_flow_077,Instant noodle texture and rejection
+debug_flow_078,Use water-free batter and gluten. Vary only the gluten fraction.
+debug_flow_079,"Below 7% gluten gives soft noodles, from 7% medium and from 15% firm. Water causes rejection."
+debug_flow_080,Prepare equipment. Batter and gluten together must make up at least 70% of the input.
+debug_flow_081,"Try 6%, 7% and 15%. Add water to a valid sample and retry."
+debug_flow_082,"Cake baking, piping and slicing"
+debug_flow_083,Follow the batter through to the finished cake.
+debug_flow_084,Volume changes size. Decorations persist. Slices remain distinct from whole cakes.
+debug_flow_085,"Bake different quantities, whip cream and decorate."
+debug_flow_086,"Slice the cake. Check that style, size and decoration persist."
+debug_flow_087,"Dairy, whipping and pressing"
+debug_flow_088,Compare dairy ingredients and impurities.
+debug_flow_089,Only eligible dairy counts toward the recipe.
+debug_flow_090,Try light milk and rich milk separately.
+debug_flow_091,Repeat with processed and impure samples. Record consumption and yield.
+debug_flow_092,Filtration and chemistry
+debug_flow_093,Liquid transfer and capacity
+debug_flow_094,Compare dragging with direct transfer. Leave inventory space.
+debug_flow_095,Total volume stays constant. No overflow or loss on failure.
+debug_flow_096,Spawn a pair and empty the water bottle. Drag manually and record volume.
+debug_flow_097,"Spawn another pair, empty the bottle and use direct transfer."
+debug_flow_098,"Filters, sieving and evaporation"
+debug_flow_099,Track each component after separation.
+debug_flow_100,"Inspect filtrate, retained material and collected liquid. Compare losses with different recovery modules."
+debug_flow_101,Split one batch between a filter and the sieve.
+debug_flow_102,Attach a collector to the evaporator. Inspect both containers.
+debug_flow_103,Cocoa separation and extraction
+debug_flow_104,Check that cocoa residue yields cocoa butter.
+debug_flow_105,Compare yields at the same temperature with identical ingredients.
+debug_flow_106,Grind cocoa and separate coarse and fine particles.
+debug_flow_107,Follow the manual. Compare sufficient and insufficient alcohol.
+debug_flow_108,Chemical products
+debug_flow_109,"Check mixing, pressing and product use."
+debug_flow_110,"Verify consumption, output and water composition after dissolving a tablet."
+debug_flow_111,Prepare the machine and ingredients. Make soap following the manual.
+debug_flow_112,Test tablets in water separately. Use premade tablets for comparison.
+debug_flow_113,Manuals and diagnostics
+debug_flow_114,Reading and storing manuals
+debug_flow_115,"Check all four publications, illustrations and save persistence."
+debug_flow_116,Images retain proportions. The handwritten note fits one page. Upright manuals occupy 1 × 3 slots and remain readable when laid flat.
+debug_flow_117,Spawn the publications and inspect each page.
+debug_flow_118,"With Document Storage Plus enabled, toggle all three manuals and reload the save."
+debug_flow_119,Registration and asset checks
+debug_flow_120,Open a test save to investigate registration and loading errors.
+debug_flow_121,Inspect FoodChem diagnostics and warnings in Player.log. Repeat to check reproducibility.
+debug_flow_122,Run diagnostics. Record the action and time of the issue.
+debug_action_BrokerLow,Market broker · basic
+debug_action_BrokerMid,Market broker · intermediate
+debug_action_CartelHigh,Cartel · premium
+debug_action_CartelMid,Cartel · intermediate
+debug_action_EngineerLow,Station engineer · basic
+debug_action_FoodThiefLow,Food thief · basic
+debug_action_FoodThiefMid,Food thief · intermediate
+debug_action_OfficerLow,Off-duty officer · basic
+debug_action_OfficerMid,Off-duty officer · intermediate
+debug_action_PickpocketLow,Pickpocket · basic
+debug_action_PickpocketMid,Pickpocket · intermediate
+debug_action_SecurityHigh,Private security · premium
+debug_action_SeniorHigh,Off-duty senior officer · premium
+debug_action_SeniorMid,Off-duty senior officer · intermediate
+debug_action_ThiefLow,Thief · basic
+debug_action_ThiefMid,Thief · intermediate
+debug_action_TouristHigh,Tourist · premium
+debug_action_bakeBook,Baking Guide
+debug_action_baker,Retired baker stock
+debug_action_barBook,Bartending Manual
+debug_action_base,Base liquor kit
+debug_action_basic,Basic order
+debug_action_bench,Bartending workbench
+debug_action_berry,Berry ingredients
+debug_action_black,Black market visitor
+debug_action_bottler,Beverage bottler
+debug_action_breadMachine,Baking mixer
+debug_action_breadMix,Five bread mixes
+debug_action_cakeBuyer,Cake customer
+debug_action_cakeMix,Four cake mixes and cream ingredients
+debug_action_cat,Cat chocolate
+debug_action_chemBook,Chemistry handbook
+debug_action_chemMachine,Chemical product machine and 12 modules
+debug_action_cocoa,Cocoa seeds and beans
+debug_action_dairyMachine,Press and whisk
+debug_action_dairyRaw,Light and rich milk (250 ml)
+debug_action_dairySample,Processed and impure dairy samples (250 ml)
+debug_action_drinks,Vanilla drinks
+debug_action_dump,Run diagnostics
+debug_action_eggs,Two bottles of egg
+debug_action_evap,Evaporator kit
+debug_action_ferment,Fermentation kit
+debug_action_filterMerchant,Filter merchant
+debug_action_filters,Filters and sediment
+debug_action_flour,Regular and refined flour in three sizes
+debug_action_flourBottle,Three 250 ml flour bottles
+debug_action_high,Premium order
+debug_action_ice,Metal ice
+debug_action_join,Guild recruitment
+debug_action_large,Large glasses (13)
+debug_action_liquorMerchant,Base liquor merchant
+debug_action_lower,Lower district visitor
+debug_action_medium,Medium glasses (13)
+debug_action_mid,Intermediate order
+debug_action_noodle,Noodle machine
+debug_action_oven,"Oven, whisk, cake table, pans and battery"
+debug_action_pour,Pour latest pair
+debug_action_pourKit,Milk and large water bottle
+debug_action_printer,Bottle printer and charged battery
+debug_action_promote,Promotion officer
+debug_action_random,Random drink order
+debug_action_screen,Sieving machine
+debug_action_security,Security visitor
+debug_action_shaker,Cocktail shaker
+debug_action_slice,Slicing tools
+debug_action_small,Small glasses (13)
+debug_action_soap,Fat and alkali
+debug_action_tablet,Effervescent tablets
+debug_action_tips,Bartending Essentials
+debug_action_tools,Assorted tools (requires space)
+debug_action_upper,Upper district visitor
+debug_action_vine,"Weeping Vine, yeast modules and liquids"
+debug_action_water,Large water bottle
+debug_action_wheat,Wheat seeds and three ear sizes
+debug_action_wines,Wine quality samples
+debug_menu,FoodChem tests
+debug_save,Load a test save first.
+debug_locked,Baking service locked
+debug_early,Bookings start on day 14
+debug_open,Bookings open
+debug_none,No pending pickup
+debug_join,Join the Bartenders Guild first.
+debug_max,Maximum rank
+debug_low,Basic
+debug_mid,Intermediate
+debug_high,Premium
+debug_shown,Plaque displayed
+debug_hidden,No valid plaque displayed
+debug_warning,Tests change this save. Leave inventory and counter space.
+debug_error,Could not read status. See Player.log.
+debug_title,FoodChem · 
+debug_index,Test directory
+debug_intro,Choose a test. Use a separate save. Items and transactions persist.
+debug_back,Back
+debug_refresh,Refresh
+debug_instructions,Run individual steps and compare the results below.
+debug_rep,Faction reputation (refresh after delivery)
+debug_goal,Goal and setup
+debug_missing,Missing action 
+debug_failed,Action failed. See Player.log.
+debug_expected,Expected result
+debug_gate,Join the guild and enable this tier on the plaque.
+debug_shop,Enter the shop first.
+debug_order,Could not generate an order.
+debug_queue,"Customer not queued. Check duplicates, cooldowns and visit restrictions."
+debug_summon,Could not summon this customer. See the log.
+debug_pair,Samples selected. Empty the large water bottle before testing.
+debug_space,Missing samples. Check inventory space and try again.
+debug_new,Spawn fresh milk and a large bottle first.
+debug_pour,Cannot pour. Check capacity and sample condition.
+debug_waiting,Serve the existing cake customer first.
+debug_unavailable,No eligible upper district visitor. Check the current customer and queue.
+debug_spawn,Could not spawn customer. See Player.log.
+debug_booking,"{0}, pickup on day {1}, paid {2}"
+debug_day,Day {0} · Regular visits: {1} (debug visits unrestricted)\n{2}
+debug_status,{0} · Progress {1} · {2}\nTiers: {3} · Arrival chance: {4}%
+debug_requested,Requested {0}. Check the result.
+debug_cups,{0} is next. Up to {1} drinks.
+debug_due,Pickup already booked for day {0}.
+debug_next,{0} is next. Call the customer to see the order.
+item_luxury_cocktail_desc,"A rather fine cocktail. The glass alone must be worth something."
+item_decorated_cake_desc,"A carefully decorated cake. It's a shame to make that first cut."
+psa_bread_black_desc,"A dense loaf of dark bread. Very filling."
+psa_bread_white_desc,"A white loaf with a fine, airy crumb."
+psa_bread_milk_desc,"A soft milk loaf that pulls apart at the seams."
+psa_bread_sweet_desc,"A sweet loaf. Quite good on its own."
+psa_bread_brioche_desc,"A soft, rich brioche. Takes quite a few eggs to make one of these."
+psa_bread_cocoa_desc,"A loaf that smells of chocolate. Passes for breakfast or dessert."
+psa_cream_puff_desc,"A little cream puff. Gone in two bites."
+dessert_psa_wafer_cone_desc,"An empty wafer cone. You could just eat it as it is."
+dessert_psa_waffle_desc,"A waffle. Each little square holds a drop of syrup quite nicely."
+dessert_psa_pudding_desc,"A soft little milk pudding."
+dessert_psa_panna_cotta_desc,"A panna cotta. Wobbles for ages if you give it a nudge."
+dessert_psa_ice_pop_desc,"An ice pop. Best eaten while it's still on the stick."
+dessert_psa_icecream_cone_desc,"Ice cream in a wafer cone. Even the packaging is edible."
+psa_baker_pack_sugar_desc,"A bag of sugar. A few grains always get caught in the seal. Net contents {0} ml."
+psa_baker_pack_fat_desc,"A bottle of cooking fat. Even the outside feels greasy. Net contents {0} ml."
+psa_baker_pack_milk_fat_desc,"A tin of milk fat with a rich, creamy smell. Net contents {0} ml."
+psa_baker_pack_mince_desc,"A tray of minced meat. Saves a bit of work on a meat pie. Net contents {0} ml."
+psa_baker_pack_light_milk_desc,"A bottle of rather watery light milk. Net contents {0} ml."
+psa_baker_pack_rich_milk_desc,"A tin of rich milk. Hard to open without getting some on your fingers. Net contents {0} ml."
+psa_baker_pack_egg_desc,"A bottle of beaten egg. Saves picking out bits of shell. Net contents {0} ml."
+psa_baker_pack_gelatin_desc,"A bottle of gelatin. This is what holds a panna cotta together. Net contents {0} ml."
+psa_baker_pack_cream_desc,"A carton of cream. Whip it up and you can pipe flowers on a cake. Net contents {0} ml."
+item_thin_yogurt_desc,"A bottle of yogurt thin enough to drink like milk."
+item_thick_yogurt_desc,"A bottle of very thick yogurt. They really ought to include a spoon."
+debug_mix_bottle_desc,Test ingredients. Four bottles of each kind make one litre.
+merchant_base_liquor_v2_line_1,"Hello. I’ve got spirits and beer for sale."
+merchant_base_liquor_v2_line_2,"Have a look and see what you need."
+merchant_base_liquor_v3_line_1,"Let me know if you need anything for the bar."
+merchant_base_liquor_v3_line_2,"I've even got shakers and ice cubes."
+merchant_retired_baker_v2_line_1,"I've still got some baking equipment. Any use to you?"
+merchant_retired_baker_v3_line_1,"I've got some spare flour and baking tins. Interested?"
+book_baking_guide_2_40,"In this table, dairy includes light milk, rich milk, milk fat and yogurt. Count their combined volume. For custard, cream also counts."
+book_baking_guide_6_1,"Yogurt, ice cream and ice pops"
+book_baking_guide_6_2,Vine yogurt
+book_baking_guide_6_3,Sterilize with UV or a purifier tablet. Add the flour mix and let the vine ferment it.
+book_baking_guide_6_4,"Flour turns to sugar. For yogurt, use light milk, rich milk, milk fat, cream or 1 part protein with 4 parts water."
+book_baking_guide_6_5,Use an alcohol inhibitor to keep sugar. Both sugar and yogurt count toward drink strength.
+book_baking_guide_6_6,Ice cream
+book_baking_guide_6_7,Fit two chemistry modules to the bottler and add whisked custard.
+book_baking_guide_6_8,Method
+book_baking_guide_6_9,Portion
+book_baking_guide_6_10,Setup
+book_baking_guide_6_13,Tub
+book_baking_guide_6_14,250 ml
+book_baking_guide_6_15,Fill directly
+book_baking_guide_6_17,Cone
+book_baking_guide_6_18,125 ml
+book_baking_guide_6_19,Put a wafer cone in the cone slot
+book_baking_guide_6_21,Ice pops
+book_baking_guide_6_22,Mix flavoring with water. Freeze overnight in a powered fridge. A full 250 ml mold makes four pops.
+book_baking_recipe_6_23,Flavouring desserts
+book_baking_guide_6_24,"Pudding, panna cotta and ice pops need ≥2% of one flavour by volume."
+book_baking_guide_6_25,Flavour
+book_baking_recipe_6_27,Count together
+book_baking_guide_6_29,Cream
+book_baking_recipe_6_30,Milk fat and its sediment
+book_baking_guide_6_32,Berry
+book_baking_recipe_6_33,Wine extract and berry mush
+book_baking_guide_6_35,Fruit
+book_baking_recipe_6_36,Fruit flavour fat and its sediment
+book_baking_guide_6_38,Chocolate
+book_baking_recipe_6_39,Cocoa butter and cocoa solids
+book_baking_recipe_6_41,Only the strongest flavour counts. Ties favour the first entry in the table.
+book_baking_guide_8_1,Food Maker
+book_baking_recipe_8_2,Pressing food
+book_baking_recipe_8_3,"Remove water, alcohol and other volatile ingredients. Milk fat can stay when making cheese. Fit a battery and a container, then select a recipe."
+book_baking_guide_8_5,Product
+book_baking_recipe_8_7,Batch
+book_baking_recipe_8_8,Minimum per batch
+book_baking_guide_8_10,Cheese
+book_baking_guide_8_11,100 ml
+book_baking_recipe_8_12,5 ml dairy (5%)
+book_baking_guide_8_14,Cat bar
+book_baking_guide_8_15,100 ml
+book_baking_recipe_8_16,60 ml cocoa (60%)
+book_baking_guide_8_18,Noodles
+book_baking_guide_8_19,200 ml
+book_baking_recipe_8_20,140 ml flour batter and gluten (70%)
+book_baking_guide_8_22,Sausage
+book_baking_guide_8_23,200 ml
+book_baking_recipe_8_24,60 ml meat mix (30%)
+book_baking_recipe_8_26,What counts?
+book_baking_recipe_8_27,"Light milk, rich milk, milk fat and cream all count as dairy."
+book_baking_recipe_8_28,Cocoa butter and cocoa solids both count as cocoa.
+book_baking_recipe_8_29,"The meat mix includes mince, fat and protein. At least half must be mince."
+book_baking_recipe_8_30,"For example, a sausage with 80 ml of meat mix needs at least 40 ml of mince."
+book_baking_recipe_9_1,"Cheese, noodles and sausages"
+book_baking_recipe_9_2,Cheese
+book_baking_recipe_9_3,"Add up rich milk, milk fat and cream. Divide by all dairy, including light milk."
+book_baking_recipe_9_5,Below ⅓
+book_baking_recipe_9_6,⅓ to below ⅔
+book_baking_recipe_9_7,⅔ or more
+book_baking_recipe_9_9,Light
+book_baking_recipe_9_10,Processed
+book_baking_recipe_9_11,Rich
+book_baking_recipe_9_13,Cheese is a luxury if dairy makes up at least 90% of the whole mix and there are no pollutants.
+book_baking_recipe_9_14,Noodles
+book_baking_recipe_9_15,Count only flour batter and gluten.
+book_baking_recipe_9_17,Below 7%
+book_baking_recipe_9_18,7% to below 15%
+book_baking_recipe_9_19,15% or more
+book_baking_recipe_9_21,Soft
+book_baking_recipe_9_22,Balanced
+book_baking_recipe_9_23,Firm
+book_baking_recipe_9_25,Sausages
+book_baking_recipe_9_26,"Mince, fat and protein make up the meat mix. At least half must be mince. Everything else, including starch, counts as filler."
+book_baking_recipe_9_27,Each sausage takes 200 ml in total. The percentages below include filler in the total volume.
+book_baking_recipe_9_29,Product
+book_baking_recipe_9_30,Meat share
+book_baking_recipe_9_31,Minimum meat mix
+book_baking_recipe_9_33,Starchy
+book_baking_recipe_9_34,30% to below 45%
+book_baking_recipe_9_35,60 ml
+book_baking_recipe_9_37,Regular
+book_baking_recipe_9_38,45% to below 65%
+book_baking_recipe_9_39,90 ml
+book_baking_recipe_9_41,Quality
+book_baking_recipe_9_42,65% to below 85%
+book_baking_recipe_9_43,130 ml
+book_baking_recipe_9_45,Pure meat
+book_baking_recipe_9_46,85% or more
+book_baking_recipe_9_47,170 ml
+book_chem_guide_1_1,Flavours and sediments
+book_chem_recipe_1_2,Precipitation and reduction
+book_chem_recipe_1_3,Each of the three fats below forms its own sediment. Measure by volume.
+book_chem_recipe_1_5,Process
+book_chem_recipe_1_6,Ingredients
+book_chem_recipe_1_7,Result
+book_chem_recipe_1_9,Precipitate
+book_chem_recipe_1_10,"Bonding agent to fat, 1 ∶ 8"
+book_chem_recipe_1_11,Matching sediment
+book_chem_recipe_1_13,Reduce
+book_chem_recipe_1_14,"Reducer to sediment, 1 ∶ 4"
+book_chem_recipe_1_15,Original fat at 40–80°C
+book_chem_recipe_1_17,Alcohol extraction
+book_chem_recipe_1_18,Heat sediment in the spirit itself. Five parts alcohol per part sediment suffice for maximum yield. Less may reduce yield. Unrecovered material becomes organic waste.
+book_chem_recipe_1_20,Source
+book_chem_guide_1_7,Extract
+book_chem_recipe_1_22,Temperature
+book_chem_recipe_1_23,Max. yield
+book_chem_guide_1_11,Milk sediment
+book_chem_guide_1_12,Milk fat
+book_chem_guide_1_13,40–80°C
+book_chem_recipe_1_28,95%
+book_chem_guide_1_15,Berry mush
+book_chem_guide_1_16,Wine extract
+book_chem_guide_1_17,55–75°C
+book_chem_recipe_1_33,31.7%
+book_chem_guide_1_19,Fruit sediment
+book_chem_guide_1_20,Fruit flavour fat
+book_chem_guide_1_21,40–80°C
+book_chem_recipe_1_38,95%
+book_chem_guide_1_23,Cocoa solids
+book_chem_guide_1_24,Cocoa butter
+book_chem_guide_1_25,40–80°C
+book_chem_recipe_1_43,95%
+book_chem_guide_1_27,Flavour recovery module
+book_chem_recipe_1_46,Collects the first three extracts in an evaporator. Other vapours escape.
+book_chem_guide_2_1,Chem finisher
+book_chem_guide_2_2,Baking soda powder
+book_chem_guide_2_3,1. Mix equal parts base and carbonic acid to make baking soda.
+book_chem_guide_2_4,2. Remove water. Process 25 ml per dose in the chem finisher.
+book_chem_guide_2_5,Fizz tablets
+book_chem_guide_2_6,1. Mix equal parts baking soda and organic acid.
+book_chem_guide_2_7,2. Keep dry. Press 5 ml per tablet in the chem finisher.
+book_chem_recipe_2_8,In water (parts by volume)
+book_chem_recipe_2_9,2 premix + 2 water → 2 carbonic acid + 1 minerals + 1 organic acid
+book_chem_recipe_2_10,"With enough water, a pure 5 ml tablet yields 5 ml of carbonic acid. At 60% purity it yields 3 ml."
+book_chem_guide_2_8,Soap
+book_chem_guide_2_9,1. Mix equal volumes of fat or cocoa butter and base. Heat to 60°C to form soap sediment and glycerol.
+book_chem_guide_2_10,2. Press 10 ml of sediment per bar.
+book_chem_soap_limits,Base must make up at least 1% of the mixture. Higher heat and excess base increase impurities.
+book_chem_metals_title,Heavy metals
+book_chem_metals_limit,Carbonic acid stops removing metals at 0.3%. It gradually turns into water and dissipates faster when heated.
+book_chem_protein_title,Protein
+book_chem_protein_limit,Organic acid must make up at least 1% of the mixture. Check the remaining concentration if the reaction stops.
+book_chem_fat_title,Fat
+book_chem_fat_note,Use modified tannin to remove fat while retaining protein. See the next page.
+book_chem_modified_title,Modified tannin
+book_chem_modified_source,Fit the modified tannin module before harvest. Crush the leaves to obtain modified tannin and tea polyphenols. Distillation separates them.
+book_chem_yogurt_title,Yogurt
+book_chem_yogurt_recipe,"Light milk, rich milk, milk fat and cream yield equal volumes of yogurt. One part protein and four parts water yield five parts yogurt."
+book_chem_module_label,Module
+book_chem_effect_label,Effect
+book_chem_yield_module,Yeast yield
+book_chem_yield_bonus,Adds 3–5 portions per module
+book_chem_shadow_module,Shadow yeast
+book_chem_shadow_effect,Replaces ordinary yeast with synthetic yeast. Super yeast is unaffected.
+book_chem_tannin_name,Tannic acid
+book_chem_tannin_bp,160°C
+book_chem_modified_name,Modified tannin
+book_chem_modified_bp,160°C
+book_chem_disinfect_title,Remember to disinfect
+book_chem_disinfect_note,"Microbes can produce methanol and acetaldehyde from fermentation residue. At 45–60°C, they can also produce both from plant matter and organic waste."
+wb_all,Recover all
+wb_alcohol,Alcohol only
+wb_flavour,Flavours only
+wb_mix_out,Mixer output
+wb_vapor_out,Distillate
+wb_fallback,Empty: use centre
+wb_full,"Need {0} ml, {1} ml free"
+wb_feed,Awaiting input
+wb_target,Add a receiver
+wb_capacity,Receiver full
+wb_none,Nothing volatile
+wb_estimate,Expected: {0:0.###} ml
+wb_vent,Other vapours vent
+wb_skip,No match. Paused.
+wb_mix_target,Add a mixer or centre bottle
+item_shaker_cap_name,Cocktail jigger
+item_shaker_cap_desc,A stainless steel double jigger. The larger cup measures 50 ml.
+psa_silver_can,Silver Can
+psa_silver_can_desc,An unmarked aluminium can. Holds 250 ml.
+wb_to_center,Collect in centre
+wb_to_air,Vent all
+wb_exhaust,"Vent {0:0.###} ml, collect none"
+wb_small,S 250
+wb_medium,M 450
+wb_large,L 600
+wb_at_size,Selected volume reached
+psa_silver_can_creamy,Canned Cream Base Liquor
+psa_silver_can_creamy_desc,250 ml of cream base liquor (60% ABV).
+psa_silver_can_berry,Canned Berry Base Liquor
+psa_silver_can_berry_desc,250 ml of berry base liquor at 60% ABV with 1% organic acid.
+psa_silver_can_fruity,Canned Fruit Base Liquor
+psa_silver_can_fruity_desc,250 ml of fruit base liquor at 60% ABV with 0.5% organic acid.
+psa_silver_can_beer,Canned Blending Beer
+psa_silver_can_beer_desc,250 ml of blending beer (3.5% ABV).
+book_bar_guide_acid_equivalent,"Organic acid[100%], tannic acid[200%]"
+book_bar_guide_milk_equivalent,"Milk fat[100%], cream[50%], rich milk[50%]\nCustard[35%], light milk[25%], yogurt[25%]"
+book_bar_guide_extract_first,Sediment does not count towards flavour. Extract it before mixing.
+manual_contents,Contents
+book_bar_conversion_trait,Equivalent
+book_bar_conversion_amount,Contribution by volume
+book_bar_conversion_acid,Acid
+book_bar_conversion_milk,Milk fat
+wb_instant_module,Chemistry module required
+wb_instant_power,Requires 25 power
+wb_instant_evaporate,"Evaporate now (25 power, no collection)"
+manual_tab_mix,Mix
+manual_tab_orders,Orders
+manual_tab_traits,Traits
+manual_tab_bench,Bench
+manual_tab_bottle,Bottle
+manual_tab_sieve,Sieve
+wb_target_cup,Target cup
+item_bar_measure_name,Cocktail measuring cup
+item_bar_measure_desc,A graduated stainless steel cup that holds 100 ml.
+wb_module_row_upgrade,Bartending platform ({0}): {1}/{2}
+debug_char_title,Plant matter: hot plate vs. oven
+debug_char_goal,Save first and make room for two 100 ml samples of pure plant matter.
+debug_char_expected,At 130°C or above the plate converts plant matter to charcoal. The oven chamber produces no charcoal. The removed sample chars on the plate without a crash.
+debug_char_plate,Fit both chemical modules. Heat the first bottle to 140°C on the plate and check it as it crosses 130°C.
+debug_char_oven,Put the second bottle in the oven chamber. Insert the battery and heat above 130°C overnight.
+debug_char_move,Scan the second bottle. Move it to the plate at 140°C and check charcoal again.
+debug_action_charPlate,Hot plate test kit
+debug_action_charOven,Oven control kit
+debug_char_sample,Plant matter (100 ml)

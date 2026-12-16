@@ -24,6 +24,8 @@ bg_ui_verdict_success,成功
 bg_ui_verdict_fail,失败
 bg_ui_verdict_pending,未判定
 bg_ui_reroll,重新派人（重新掷点，雇人费不退）
+bg_cfg_hotkey_name,关闭后打开暗杀界面的快捷键
+bg_cfg_hotkey_tip,默认 F9。只在闭店之后有效；改完立刻生效，不需要重启。
 bg_ui_close,关闭
 bg_exec_merc,雇佣兵
 bg_exec_wilde,王尔德的手下
@@ -144,7 +146,7 @@ bg_cfg_rep_tip,每完成一次委托增加多少声望（默认 10）。改大�
 bg_servant_fail_3,你让我在上头面前成了个笑话。\n钥匙留下，店我们收回去——人滚出去。
 bg_wilde_bomb_line_2,还有——门我已经锁了。别想着跑。
 bg_bomb_end_reason,站错边的代价
-bg_bomb_end_desc,王尔德和老板的账，算了很久。你替老板办了事、替他做了那笔买卖——在他眼里，你已经和老板是一伙的了。炸弹是留给你的，也是留给老板的。
+bg_bomb_end_desc,王尔德对你犯下的累累罪行已忍无可忍，最后一次将功补过的机会也让你放走了。（提示：可以回档到前一天，去找上层区的老板——他的形象是上层区的，名字里也会有提示。）
 bg_target_11,上层区老板的残党
 bg_wilde_praise_4,残党还在下层区。第一单就是他们——七天之后我的人会来收结果。
 bg_target_12,行踪不定的小偷
@@ -265,6 +267,21 @@ bg_cfg_dev_assassin_tip,打勾后下一次开店乔装的老太太立刻出现�
 bg_cfg_dev_preview,开发者：预览所有自建人物
 bg_cfg_dev_preview_tip,打勾后下次开店，本模组的九个自建人物会排成一队到柜台前，各自的立绘和气泡颜色都会打日志；看完自动取消。
 bg_butcher_name,屠夫
+bg_bw_line1,朋友，接下来可能会有目击者找上门来。
+bg_bw_line2,这样吧，付我一点钱，我为你找些新鲜的肉，好好款待我们的朋友，以便来找你的麻烦。
+bg_bw_opt_pay,支付 {0} 信用点（赏金的 20%）
+bg_net_exempt_title,处罚豁免
+bg_net_exempt_sub,销赃
+bg_net_exempt_desc,花 2000 信用点额外买一次「没完成任务」的豁免。可与原有的一次宽容叠加，也就是能连续失败两次。只能购买一次。
+bg_net_exempt_bought,已购买（只能使用一次）
+bg_net_reroll_title,点数重掷
+bg_net_reroll_sub,销赃
+bg_net_reroll_desc,重掷上一次失败的判定。冷却 3 天，每用一次价格上涨 50 信用点。如果失败了，可以回到暗杀界面再次重投。
+bg_ui_reroll,再投一次（剩余 {0} 次）
+bg_bw_opt_self,我自己可以应付
+bg_bw_pay_reply,等我的消息吧。
+bg_bw_refuse_reply,好吧，朋友，我还会回来的。
+bg_bw_note_body,这些是款待那位朋友多出来的肉，我送肉来，你负责卖。谁也不用问肉是打哪儿来的。
 bg_event_none,本周无异常
 bg_event_rival,同行抢单
 bg_event_witness,目击者
@@ -466,6 +483,10 @@ bg_servant_warn_2,上头还不知道，这次我不往上说。
 bg_servant_warn_3,上头没那么多耐心。\n我保不了你第二次。\n下个星期，别再让我空着手回去。
 bg_cfg_dev_witness,开发者：目击者今天上门
 bg_cfg_dev_witness_tip,打开后下一位客人就是目击者，用来验证「击毙目击者」的罪名金额。
+bg_cfg_dev_bw,开发者：屠夫款待目击者
+bg_cfg_dev_bw_tip,把目击者排到明天，屠夫今天上门，测试「付钱款待」的整套流程。
+bg_cfg_dev_bw_reset,开发者：重置屠夫款待状态
+bg_cfg_dev_bw_reset_tip,清掉「已付款」与「今天来过」标记，方便重复测试。
 bg_badge_title,黑手套
 bg_badge_button,打开今晚的服务
 bg_cfg_dev_items,开发者：给一套特殊物品
@@ -1323,6 +1344,30 @@ bg_mentor_note_prev,上一页
 bg_mentor_note_close,关闭
 bg_cfg_dev_note_now,开发者：发放导师笔记
 bg_cfg_dev_note_now_tip,勾上后把「导师笔记：销赃扩展的一些指南」放到柜台外（放不下进背包）。用一次自动关闭。
+bg_cfg_dev_cartel_now,开发者：卡特尔接头人今天就上门
+bg_cfg_dev_cartel_now_tip,开发者：把卡特尔线拉回「未开始」，并让接头人今天就来。
+bg_cfg_dev_cartel_settle,开发者：卡特尔今天就结算
+bg_cfg_dev_cartel_settle_tip,开发者：把当前环节标记为完成，接头人今天来结算。
+bg_cfg_dev_cartel_chemist,开发者：化学家今天来求助
+bg_cfg_dev_cartel_chemist_tip,开发者：跳过第三环拒绝，直接让化学家今天来求助。
+bg_cfg_dev_cartel_protect,开发者：直接开启卡特尔保护
+bg_cfg_dev_cartel_protect_tip,开发者：立刻获得卡特尔保护（夜间免保险）。
+bg_cfg_dev_cartel_reset,开发者：重置卡特尔线
+bg_cfg_dev_cartel_reset_tip,开发者：清空卡特尔与化学家的所有进度。
+bg_cfg_dev_dream_oxy,开发者：发放 5 份「梦尘」（奥克莫西溶液）
+bg_cfg_dev_dream_oxy_tip,开发者：发 5 份外观是梦尘、含量为奥克莫西溶液的物品。
+bg_cfg_dev_dream_night,开发者：发放 5 份「梦尘」（梦魇萃取液）
+bg_cfg_dev_dream_night_tip,开发者：发 5 份外观是梦尘、含量为梦魇帽菇萃取液的物品。
+bg_item_prayer_beads_name,佛珠手链
+bg_item_prayer_beads_desc,一串蓝色佛珠手链，珠子被盘得发亮，绳结上还留着旧主人的汗渍。拥有它时，贩卖违禁品产生的犯罪金额减半。
+bg_cfg_dev_dream_repair,开发者：修复手里已有的梦尘成分
+bg_cfg_dev_dream_repair_tip,把背包/柜台里已有的两种梦尘就地重写成分（旧版本生成的那些）。
+bg_cfg_dev_cleanup,开发者：清理失效的占位物品（?）
+bg_cfg_dev_cleanup_tip,清掉本模组早期版本遗留的问号占位物品，只能清一次。
+bg_cfg_dev_perf,开发者：帧时间采样（卡顿排查）
+bg_cfg_dev_perf_tip,开启后每帧计时，单帧超过 50ms 会写一行日志，用来定位卡顿发生在哪个场景。
+bg_cfg_dev_prayer_beads,开发者：发放佛珠手链
+bg_cfg_dev_prayer_beads_tip,开发者：发 1 串佛珠手链（3×3）。
 bg_pop_purple_no_client,现在没有正在收货的顾客，喷了也没人闻到（未消耗）。
 bg_pop_purple_done,你喷了一下。空气里多了一股甜得发腻的紫罗兰味——这一单的价格会好看不少。
 bg_cfg_dev_purple_now,开发者：给一瓶「紫晶」费洛蒙香水
@@ -1413,3 +1458,147 @@ bg_chen_ui_skip_pre,放弃这件活
 bg_chen_ui_skip_done,这单算黄了，辰辰那边就不提了。
 bg_chen_abort_line,抱歉，我也等不下去了，这事儿就算了吧。
 bg_chen_fail_line,这你都完成不好吗，真是的。
+bg_ca_name,卡特尔接头人
+bg_ca_chemist_name,化学家
+bg_ca_intro_1,你好，我是卡特尔的接头人，无意冒犯。
+bg_ca_intro_2,我想请你帮个忙，我们这里上一个做梦尘的家伙没有满足我们的配额，已经被我们解决了。
+bg_ca_intro_3,现在我们需要新的人手，因此想请你帮我们找找。
+bg_ca_intro_4,事成之后我们会奖励你2000信用点。
+bg_ca_accept_yes,这活我接了。
+bg_ca_accept_ok,很好，非常好。
+bg_ca_accept_no,我不干。
+bg_ca_disappointed,嗯，嗯……我真的很失望。
+bg_ca_opt_yes,同意
+bg_ca_opt_no,拒绝
+bg_ca_task_detain,羁押化学家（关店后派人）
+bg_ca_task_kill,处死化学家（关店后派人）
+bg_ca_r1_settle_1,这是说好的{0}信用点。
+bg_ca_r1_settle_2,那个化学家确实很有价值，但他一直不肯和我们合作，已经和上一个家伙下场一样了。
+bg_ca_r1_settle_3,他还造一些可以让人戒毒瘾的梦尘，把这些销毁了。
+bg_ca_r1_settle_4,组织依然相信你的眼光，要不要继续帮我们找，奖金{0}信用点。
+bg_ca_r2_yes,继续。
+bg_ca_r2_go,很好，非常好。
+bg_ca_r2_settle_1,这是说好的{0}信用点。
+bg_ca_r2_settle_2,这次的那个家伙很有能力，也十分地狡猾。
+bg_ca_r2_settle_3,做了很多实验级梦尘，正当我们的客户沉迷其中的时候，吸了他放了纯毒的梦尘。
+bg_ca_r2_settle_4,他也便趁乱逃离了，那个该死的家伙害我们的声誉一落千丈，现在我们对梦尘的需求已经近乎为零了。
+bg_ca_r2_settle_5,上头让我们再给你最后一个任务，找到那个化学家，处死他。
+bg_ca_r3_yes,我去处理。
+bg_ca_r3_go,很好，非常好。
+bg_ca_r3_settle_1,你干得不错，这里是{0}信用点。
+bg_ca_r3_settle_2,从今往后，13区卡特尔会保护你。
+bg_ca_chem_1,我就知道你没有选择去杀我，太感谢你了。
+bg_ca_chem_2,这里到处都是卡特尔的眼线，我也只能趁着你快关门的时候过来。
+bg_ca_chem_3,我在这里无路可去，如果你能再帮帮我，给我笔路费，我后面会报答你的。
+bg_ca_chem_pay,拿着这3000信用点，走吧。
+bg_ca_chem_pay_ok,太感谢你了，我这就走。
+bg_ca_chem_no,我帮不了你。
+bg_ca_chem_no_reply,好吧，我理解……我这就走。
+bg_ca_chem_betray,（你朝接头人使了个眼色。）
+bg_ca_chem_betray2,求求你，别这样……救救我！
+bg_ca_chem_betray3,你做出了正确的选择，我很欣慰，这是我个人奖励你的3000信用点。
+bg_ca_chem_opt_pay,支付路费（3000信用点）
+bg_ca_chem_opt_no,拒绝
+bg_ca_betray_1,人我看到了，躲在你柜台后面发抖。
+bg_ca_betray_2,做得好，这种人不值得留。
+bg_ca_betray_3,这是说好的 3000 信用点，你比我预想的更果断。
+bg_ca_chem_opt_betray,呼叫卡特尔接头人
+bg_ca_gift_1,太感谢你了，我现在为上层区的阔少们做药，赚了不少。
+bg_ca_gift_2,这是我珍藏多年的藏品，本来是想带进坟墓里了，现在送给你表示我最真挚的感谢。
+bg_ca_slip_title,卡特尔
+bg_ca_slip_detained,化学家已被卡特尔带走。
+bg_ca_slip_killed,化学家已被处死，死前似乎呜咽着什么。
+bg_ca_slip_fail_detain,他撒一些致幻的药物之后跑走了。
+bg_ca_slip_fail_kill,这家伙太狡猾了，又让他溜了。
+bg_ca_ui_title,卡特尔委托
+bg_ca_ui_money,奖金：{0} 信用点
+bg_ca_ui_hint,关店后派人；成功次日有纸条和 5 份化学用品，一周后接头人来结算。
+bg_ca_ui_none,先选至少一个人。
+bg_item_chemist_gift_name,化学家的珍藏
+bg_item_chemist_gift_desc,一名化学家珍藏多年的藏品，如今作为谢礼送给了你。
+bg_item_dream_oxy_name,梦尘
+bg_item_dream_oxy_desc,看着就是一小包梦尘。送去检测才知道，里面是 2ml 的奥克莫西溶液。
+bg_item_dream_night_name,梦尘
+bg_item_dream_night_desc,看着就是一小包梦尘。送去检测才知道，里面是 2ml 的梦魇帽菇萃取液。
+bg_mentor_note_h1,导师笔记：销赃扩展的一些指南
+bg_mentor_note_h2,谜底
+bg_mentor_note_s1,第一个谜题：0271
+bg_mentor_note_s2,第二个谜题：193896
+network_BG_REROLL_already_bought,已购买（可重复购买）
+network_BG_EXEMPTION_already_bought,已购买
+network_bg_reroll_already_bought,已购买（可重复购买）
+network_bg_exemption_already_bought,已购买
+bg_net_reroll_owned,已购买（可重复购买）
+bg_cfg_dev_net_charge,发放 1 次点数重掷
+bg_cfg_dev_net_charge_tip,开发者：直接加 1 次重掷
+bg_cfg_dev_net_exempt,发放 1 次处罚豁免
+bg_cfg_dev_net_exempt_tip,开发者：直接加 1 次处罚豁免（不花钱）
+bg_ui_reroll_free,再投一次
+bg_cfg_dev_force_fail,必定失败的骰子
+bg_cfg_dev_force_fail_tip,开发者：下一单判定必定失败（只生效一次）
+bg_bh_name,黑心商贩
+bg_bh_intro_1,你好，久仰大名了，听说你最近杀了那个大老板，你得保护好自己。
+bg_bh_intro_2,先不说这些了，最近我看上了一家加工肉厂，就是生产一堆泥炭，你知道他们背后那些原料是什么吗
+bg_bh_intro_3,就是一群臭老鼠而已，但他们有一个非常厉害的老鼠，能够一晚上产几百个仔，还个个都是几千克的大小鼠
+bg_bh_intro_4,要想搞垮他们，就得先害死他们的老鼠。
+bg_bh_intro_5,我给你一批老鼠，你帮我养几只带病的老鼠，越病的越好，但不能是死的。事成之后，我会奖励你4000信用点。不错的买卖吧，嗯哼?
+bg_bh_opt_accept,好，我做
+bg_bh_opt_refuse,我不干亏心的事情
+bg_bh_rep_accept_1,好，痛快，这些老鼠给你了
+bg_bh_rep_accept_2,两周之后，我来拿5只病鼠
+bg_bh_rep_refuse,哼，假清高。
+bg_bh_count_line,你好啊，我来拿我的病鼠了，放在柜台上我来清点吧
+bg_bh_opt_count,都在这里了
+bg_bh_count_ok,……不错，这些病鼠我收下了。这是说好的 4000 信用点。
+bg_bh_count_bad,真是没用，连这点小事都做不好，你还是好自为之吧
+bg_cfg_dev_blackheart_now,开发者：黑心商贩今天就上门
+bg_cfg_dev_blackheart_now_tip,勾上后把黑心商贩排到队首（已接单则把清点日提前到今天），用一次自动复位。
+bg_cfg_dev_bh_rats,开发者：直接发 5 只病鼠
+bg_cfg_dev_bh_rats_tip,放到前柜台，已经带病，用来测清点判定。
+bg_cfg_dev_bh_reset,开发者：重置黑心商贩任务
+bg_cfg_dev_bh_reset_tip,状态清回「没出现」，可以重新触发。
+bg_item_shell_fossil_name,螺类化石
+bg_item_shell_fossil_desc,似乎坚不可摧，你很好奇究竟是何种生物曾拥有这样的部分。拥有这件物品时，当调查进度首次达到 100，会清零，随后该遗物失效——颜色变暗，价值只剩 1。
+bg_cfg_dev_shell_fossil,开发者：发放一枚螺类化石
+bg_cfg_dev_shell_fossil_tip,给柜台外放一枚螺类化石（拥有时，调查进度首次到 100 会清零，然后失效）。
+bg_bh_gift_line,这是我的一份心意，合作愉快。
+bg_item_shell_fossil_desc_used,（已触发）似乎坚不可摧，你很好奇究竟是何种生物曾拥有这样的部分。它的力量已经耗尽，现在只是一块普通的化石。
+bg_bh_opt_notenough,我没有那么多
+bg_item_cursed_pearl_name,诅咒珍珠
+bg_item_cursed_pearl_desc,每晚过夜会随机吃掉一个相邻的价值100以上的物品，当一件不满100时会随机吃掉仓库里价值100以上的物品，都不满足时不触发，触发10天后会产生质变
+bg_item_golden_pearl_name,金色珍珠
+bg_item_golden_pearl_desc,过一夜后，吃掉相邻的一件物品，生成一个价值在100以上的物品
+bg_cfg_dev_cursed_pearl,开发者：发放诅咒珍珠
+bg_cfg_dev_cursed_pearl_tip,勾选后把一枚诅咒珍珠放到前柜台（放不下进背包），用一次自动关闭。
+bg_cfg_dev_golden_pearl,开发者：发放金色珍珠
+bg_cfg_dev_golden_pearl_tip,勾选后把一枚金色珍珠放到前柜台（放不下进背包），用一次自动关闭。
+
+bg_cfg_dev_drjackson,开发者：杰克逊博士今天上门
+bg_cfg_dev_drjackson_tip,勾选后杰克逊博士会在今天以测试委托上门，用一次自动关闭。
+bg_drjackson_1,近况如何?我最近研究出了一批新科技，但是目前来说功能都还不完善
+bg_drjackson_2,我需要有人帮我测试一下新科技，每个科技都有点.......小毛病
+bg_drjackson_3,但是只要能满足所需的要求，他们说不定会变得管用，不用急着给我答复，想好了可以给我打电话
+bg_drjackson_4,我在来之前已经把电话存进你的电话簿了，同意了我第二天会送到你的柜台上，至于是什么道具，到那时会知道的
+bg_drjackson_phone,想好了吗？要不要帮我测试那批新科技？
+bg_drjackson_phone_yes,我同意帮你测试。
+bg_drjackson_phone_ok,好，明天我就把东西送到你的柜台上。记得按我说的条件用。
+bg_drjackson_phone_no,我再想想。
+bg_drjackson_phone_bye,不急，想好了再打给我。
+bg_drjackson_phone_busy,先把我上次给你的那件东西用明白，再来找我要新的。
+bg_drjackson_phone_nothing,现在没有别的新东西了，等我再做出来。
+bg_item_burning_blood_name,燃烧之血
+bg_item_burning_blood_desc,每晚上过夜时，会增加300的涉嫌杀人犯罪金额，满10天发生质变
+bg_item_dark_blood_name,黑暗之血
+bg_item_dark_blood_desc,每晚降低150犯罪金额
+bg_cfg_dev_burning_blood,开发者：发放燃烧之血
+bg_cfg_dev_burning_blood_tip,勾选后把一枚燃烧之血放到前柜台（放不下进背包），用一次自动关闭。
+bg_cfg_dev_dark_blood,开发者：发放黑暗之血
+bg_cfg_dev_dark_blood_tip,勾选后把一枚黑暗之血放到前柜台（放不下进背包），用一次自动关闭。
+bg_item_stone_sword_name,石中剑
+bg_item_stone_sword_desc,每晚上过夜时，会扣除当前的信用点的10%，触发10次后发生质变
+bg_item_jade_sword_name,玉之剑
+bg_item_jade_sword_desc,每晚上过夜时，增加当前信用点的5%
+bg_cfg_dev_stone_sword,开发者：发放石中剑
+bg_cfg_dev_stone_sword_tip,勾选后把一把石中剑放到前柜台（放不下进背包），用一次自动关闭。
+bg_cfg_dev_jade_sword,开发者：发放玉之剑
+bg_cfg_dev_jade_sword_tip,勾选后把一把玉之剑放到前柜台（放不下进背包），用一次自动关闭。

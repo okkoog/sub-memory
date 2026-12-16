@@ -1,6 +1,9 @@
 plant.iris.name,Golden Iris
 item.iris_seed.name,Golden Iris Seed
 item.iris_seed.desc,A seed full of golden light. Its forebears took root in the frozen soil of the mother world; now it lodges in a damp little shop in the lower blocks.
+item.iris_seed.fine_yield,Fine petal yield {0}%
+item.iris_seed.fine_yield_base,Fine petal yield {0}% (Base: 100%)
+item.iris_seed.genes,Carries genes. Turn on a gene scanner to see them.
 item.iris_petal.name,Golden Iris Petal
 item.iris_petal.desc,"A petal dusted with gold, vivid without being gaudy. Add it to a bottle of water to yield 5 mL of anthocyanin."
 item.iris_petal_fine.name,Fine Golden Iris Petal
@@ -46,6 +49,7 @@ ending.neighborhood.title,Iris of the Lower Blocks
 ending.neighborhood.desc,"With your help, the station's murids had a festival worth remembering. Hearing how things had gone, the Golden Iris court's foreign office found a certain generous fellow by the name of Wang, and had every last detail of running the shop settled. From then on the stove burns late, and the scent of the Golden Iris keeps quietly blooming here."
 machine.iris_hydroponic.name,Golden Iris Hydroponic
 machine.iris_hydroponic.desc,"A cultivation cabinet built for station gravity and closed-loop ecology. Given a seed, recycled water and enough power, it restores the mother world's flowering season in any corner of a station."
+machine.iris_hydroponic.health,Plant health {0}%
 machine.cake_steamer.name,Cake Steamer
 machine.cake_steamer.desc,"Steaming gear rebuilt from an old stove. Once powered, it holds pressure and heat to the degree, so every batch of cakes rises evenly. It has a built-in 500 mL tank, filled by a riser or poured into from a bottle in hand; with enough water for a batch (100 mL to start, less with efficiency modules) it steams one more batch the same night."
 machine.cake_steamer.input,Ingredients
@@ -61,7 +65,6 @@ item.cake_steamer_note.flavor,"Performance: speed carries over, several batches 
 item.cake_steamer_tank.desc,"The steamer's built-in 500 mL tank; it stays in the machine. A riser fills it, or pour into it from a bottle in hand. Efficiency modules cut the water a batch takes."
 item.cake_steamer_tank.name,Steamer Tank
 book.manual.title,Lower-Block Flower Shop Notes
-book.manual.note.small,Bought ghostwater by mistake. These seeds look different.\nIf only I had a gene scanner...
 book.order.title,Festival Letter
 book.charter.title,Seal of the Golden Iris Artisan
 book.charter.take,Accept the seal
@@ -140,6 +143,7 @@ client.nora.repeat.1,I'm back. The crate's still in the same spot?
 client.nora.repeat.2,Brought more ingredients today. Still got cakes?
 client.nora.accept.cake,That smell... this is the taste from festival days when I was small. Thank you.
 client.nora.accept.goods,Money's counted. The master was afraid nobody would take it.
+client.nora.accept.snack,I'll take one of these too. The master says sweets don't count as wasting money.
 client.greytail.intro.1,Shopkeeper. Buying anything? Got some old stock.
 client.greytail.intro.2,Nothing's wrong with it. Where it came from — you can guess. Take the lot and I'll knock the price down.
 client.greytail.intro.3,Wait. That cake on the counter... how much?
@@ -147,6 +151,7 @@ client.greytail.repeat.1,Got a few more. Some I couldn't figure out myself. Give
 client.greytail.repeat.2,It's all on the counter. Name your price — and leave me one cake.
 client.greytail.accept.cake,Mm. That's good. Should've saved more for cake.
 client.greytail.accept.goods,"Count's right. If you've got cake left, keep me a sweet one."
+client.greytail.accept.snack,That too. ...Never too much sweet stuff.
 client.isabella.intro.1,A golden iris cake shop — here? Forgive me. I walked past the sign three times before I dared push the door.
 client.isabella.intro.2,If you would — bring that one closer. The one with the finest petals.
 client.isabella.intro.3,"Hm. Not bad. Evenly cut, and the fragrance hasn't gone flat. Someone down here still bothers with this."
@@ -170,12 +175,17 @@ supply.item.moisture_farm,Moisture Collector
 book.order.body,"To the flower shop in the lower blocks:\n\nThe Golden Iris traditional festival is coming. In past years the court gave out flower cakes to its citizens on this day, so that every household had a share of it. This year the industry department lost most of its Murid hands to the blizzard and to a few ""kitchen poisonings"", and even the court's own ration cannot be made up.\n\nThe coordination office has counted the shortfall and asks the shop to sell cakes to the neighbours and passers-by of the station.\n\n— Golden Iris Coordination Office"
 book.order.body.done,The festival is over. The office's ledger is settled; keep this letter as a receipt.
 client.mallow.greeting.rep,"Standing {0}/{1}. The office sees this number, and so do I. When it is high enough, the seal comes to your shop."
+# 1.9.0 genes: 繁花/疏花 on the ordinary harvest, 描金/褪金 on the fine petals, each pair one way and the other
 gene.double_bloom.name,Profuse Bloom
-gene.double_bloom.desc,Petals open layer after layer and the flowers crowd thicker. Harvests give more everyday petals and fewer fine ones.
-gene.double_bloom.effect,"everyday petals +{0}, fine petals -{1}"
+gene.double_bloom.desc,Petals open layer after layer and the flowers crowd thicker.
+gene.double_bloom.effect,Harvest quantity +{0}%
+gene.sparse_bloom.name,Sparse Bloom
+gene.sparse_bloom.effect,Harvest quantity -{0}%
 gene.fine_bloom.name,Gilded Edge
-gene.fine_bloom.desc,"The flowers turn delicate, a faint gold thread floating along the edges. Harvests give more fine petals and fewer everyday ones."
-gene.fine_bloom.effect,"fine petals +{0}, everyday petals -{1}"
+gene.fine_bloom.desc,"The flowers turn delicate, a faint gold thread floating along the edges."
+gene.fine_bloom.effect,Fine petal yield +{0}%
+gene.dull_bloom.name,Faded Edge
+gene.dull_bloom.effect,Fine petal yield -{0}%
 # 1.0.9 花茶与花青素溶液 / Tea and iris solution,
 item.iris_tea.name,Golden Iris Tea
 item.iris_tea.desc,"Golden iris tea brewed from petals: a quiet floral aroma, with a touch of honey sweetness."
@@ -188,7 +198,7 @@ machine.iris_tea_urn.petals,Petals (retrieve)
 machine.iris_tea_urn.water,Solution
 machine.iris_tea_urn.heat,Temperature
 machine.iris_tea_urn.output,Output
-machine.iris_tea_urn.print,Print a cup
+machine.iris_tea_urn.print,Pour a cup
 machine.iris_tea_urn.mode.0,OFF
 machine.iris_tea_urn.mode.1,50°C
 machine.iris_tea_urn.mode.2,90°C
@@ -205,9 +215,8 @@ machine.iris_tea_urn.status_tea_high,90°C · {0} · {1} cup(s)\nCool soon
 machine.iris_tea_urn.status_tea_low,Cooling to 50°C · {0}\n{1} cup(s)
 machine.iris_tea_urn.status_tea_off,Off · {0} · {1} cup(s)
 machine.iris_tea_urn.printed,Cup printed · {0}
-machine.iris_tea_urn.print_too_little,Need 300 mL of tea
 machine.iris_tea_urn.print_no_power,Printing needs 3 power
-machine.iris_tea_urn.print_failed,Could not fill cup\nNo tea was used
+machine.iris_tea_urn.print_failed,Could not pour the cup\nNo base or water was used
 machine.iris_tea_urn.not_settled,Not brewed yet
 machine.iris_tea_urn.invalid_solution,Unsuitable brewing liquid
 machine.iris_tea_urn.unavailable,Cannot process this liquid
@@ -215,8 +224,8 @@ machine.iris_tea_urn.inoperable,Brewer or bottle unavailable
 machine.iris_tea_urn.failed,Brew failed · Liquid kept
 machine.iris_tea_urn.cancelled,Brew cancelled · Liquid kept
 machine.iris_tea_urn.stopped,Heat off · Liquid kept
-machine.iris_tea_urn.finished,No full cup left
-machine.iris_tea_urn.print_hot,Still heating\nUse OFF or 50°C to print
+machine.iris_tea_urn.finished,Not enough base for a cup
+machine.iris_tea_urn.print_hot,Still heating\nUse OFF or 50°C to pour
 machine.iris_tea_urn.auto_stopped,Auto shut-off · {0}
 tea.quality.perfect,Perfect
 tea.quality.light,Slightly over
@@ -227,8 +236,6 @@ tea.line.content,Contents: Golden Iris Tea
 tea.line.grade,Tea grade: {0}
 tea.line.oversteep,Over-steeped: {0} s
 tea.line.overnight,[Overnight tea] Left overnight: it tastes bad!
-tea.line.volume,Volume: {0} mL
-tea.line.diluted,"Tea {0} / {1} mL · something else is mixed in, so it cannot be cupped"
 chem.iris.petal.temp,Petals can only be added at 40–60°C; above that the anthocyanin degrades.
 chem.iris_anthocyanin.name,Golden Iris Anthocyanin
 chem.iris_tea.name,Golden Iris Tea
@@ -237,8 +244,7 @@ chem.iris_tea_light.name,Golden Iris Tea (Briefly Steeped)
 chem.iris_tea_over.name,Golden Iris Tea (Over-steeped)
 chem.iris_tea_old.name,Golden Iris Tea (Scorched)
 chem.iris_tea_burnt.name,Golden Iris Tea (Burnt)
-machine.iris_tea_urn.print_not_tea,No tea in bottle
-machine.iris_tea_urn.print_diluted,Diluted tea cannot be printed
+machine.iris_tea_urn.print_not_tea,No tea in the bottle
 supply.item.heating_plate,Heating plate
 supply.item.chem_module,Chemical module
 item.iris_extract.name,Golden Iris Extract
@@ -288,19 +294,19 @@ client.pansy.intro.1,"Phew — hah! Word for word, full speed! Didn't bite my to
 client.pansy.intro.2,"I'm Pansy, field publicity for the Coordination Office. Take the flyer — actually, take the whole stack! Help me burn through my handout quota, will you?"
 client.pansy.intro.3,Out of stock? Dial 1000! Someone answers 24/7 — that's the seniors behind me who chase reports all day!
 client.pansy.intro.4,Let's get this straight: the call is free. The order is not!
-client.pansy.intro.5,Support-point rates change every day. Dial 1000 for today’s price! If freight gets held up, the paper will have the story.
+client.pansy.intro.5,"The support-point rate on the supply desk moves every day, but my paper tickets never do."
 client.pansy.intro.6,"Honestly, Mallow and her lot could have mentioned this in passing... but the brass said I was too loud for the office, so they sent me out to walk the district and get some air!"
 client.pansy.intro.7,"I'll stroll by every so often, sniff some flowers and rest my legs! This sample ticket is my little welcome gift — go on, try it out!"
 client.pansy.intro.manual,"Oh right — if you'd like to start making flower cakes, shopkeeper, have a look at Dr. Jackson's. He stocks every pamphlet in the district."
 client.pansy.named.1,"Ta-da! Good news, good news! Shopkeeper, the register came through!"
 client.pansy.named.2,You're a familiar face in the office ledger now! But the good machines don't come to a familiar face — that takes a licence.
-client.pansy.named.4,"I skipped half an hour of lunch to push that form through... I'll loiter by your door for five minutes to catch my breath. That doesn't count as slacking, right?"
-client.pansy.repeat1.1,"Shopkeeper, shopkeeper! Pansy's on patrol! Want to take a fixed-rate ticket today, or shall I read you today's market first?"
-client.pansy.repeat1.2,"The old man makes me pound the pavements — says a runner's legs fill the register. My throat's going hoarse!"
+client.pansy.named.4,"I gave up half an hour of my lunch break to push that form through... so I am loitering at your door for five minutes."
+client.pansy.repeat1.1,"Shopkeeper, shopkeeper! Pansy's on her rounds. Want a fixed-value ticket while I'm here?"
+client.pansy.repeat1.2,"My senior makes me call on every shop, every day — my voice is nearly gone. She sits in the office drinking tea all day."
 client.pansy.repeat2.1,"Field inspection in progress~ First, a deep breath of flowers at the door to heal up! Want to grab a ticket while you're at it?"
-client.pansy.repeat2.2,"He even makes me recite the script: 'The Golden Iris Procurement Office, at your service...' — I keep tripping over the words!"
+client.pansy.repeat2.2,"She even makes me recite the script: 'The Golden Iris Coordination Office is always at your service...' — you're sick of it too, right?"
 client.pansy.repeat3.1,"Hello, shopkeeper! Honestly, I mostly came to rest my legs and slack off a little~ Need a ticket?"
-client.pansy.repeat3.2,"I'll just loiter in your doorway and soak up the flowers. If the old man rings, tell him I'm on patrol!"
+client.pansy.repeat3.2,"I'm just resting at your door. If my senior calls to check up on me, tell her I'm on my rounds!"
 item.coordination_flyer.name,Coordination Office Flyer
 item.coordination_flyer.desc,An order flyer printed by the Coordination Office's publicity section, the ink not yet dry. The front lists the goods and the number 1000; in a corner of the back someone pencilled 'Don't misquote!' and crossed it out in a hurry.
 supply.locked,The line is not connected yet. Wait for the coordination office's promoter to hand you a flyer.
@@ -954,13 +960,15 @@ supply.need_permit,Buy the pipe conversion permit on the pipe page first.
 supply.item.manual_page,Torn Manual Page
 supply.manual.granted,The torn page is spread open: every recipe is written down.
 supply.manual.held,Used
-client.pansy.license.ask,"I kept you a slot for the {0} — {1} credits, stamped on the spot. Want it?"
+client.pansy.license.ask,"But a {0} licence costs {1} credits, stamped on the spot. Do you want it now?"
 client.pansy.license.pay,[Pay {0} credits]
 client.pansy.license.paid,Stamped! {0}. Keep it safe — and off the wobbly table leg.
 client.pansy.license.broke,...Not enough credits. I'll keep the slot for now and ask again another day.
 client.pansy.license.later,[Not today]
 client.pansy.license.put_off,"Fine, the slot holds for {0} days. After that it's gone — kidding, I'll be back."
-client.pansy.license.open,Shopkeeper! Passing through on my rounds. Head office wants me to ask about that {0}.
+client.pansy.license.open,"Shopkeeper! On my rounds. Have you thought any more about the {0}?"
+client.pansy.license.first.1,Shopkeeper — good news! Thanks to your help, this side is getting livelier.
+client.pansy.license.first.2,The coordination office has approved a {0} slot.
 codex.learned,A new page in the notebook: {0}
 codex.name.syrup,Syrup
 codex.name.sweeten,Sweet Tea
@@ -997,8 +1005,6 @@ iris.concentrate.quality.low,Low quality
 iris.concentrate.quality.mid,Medium quality
 iris.concentrate.quality.high,High quality
 iris.concentrate.too_dilute,Refined iris compound {0}% → {1}%\nneed {2}%
-tea.line.sweet,[Sweetened] Sugar in the cup: it sells for more
-tea.line.cloying,[Too sweet] Cloying: worth no more than plain tea
 client.nora.story.s1.1,Ah — that new machine of yours, I know it. The bakery has one too. The master calls it the sugar jar.
 client.nora.story.s1.2,Toss in nutrifruits, pick Diffusion... and you get sugar juice... oh no, I'm drooling.
 client.nora.story.s1.3,"Take these three nutrifruits and try. If you do cook syrup, keep a spoonful for me — I want to dip my bread in it."
@@ -1006,7 +1012,6 @@ client.nora.story.s2.1,That's it! Upstairs we cook the juice down until it cling
 client.nora.story.s2.2,Oh — since you have a chemical finisher, you could try pressing sugar cubes.
 client.nora.story.s2.3,Here... I've been saving this one... but if you learn to make them, buying sugar will be easier for me.
 client.nora.story.s3.1,"You pressed them! Square as anything, and tidier than the ones in our window."
-client.nora.story.s3.2,A trick for you: one cube in a cup of flower tea and the customers pay more gladly. Don't overdo it — with a second there is nothing left but sweet.
 client.greytail.story.s1.1,"...Shopkeeper, you smell of the lightproof room. Making flower serum now? Then you can probably read this."
 client.greytail.story.s1.2,Fished it out of a medical office wastebasket. Don't ask how I got in. It says to mix the stable solution with concentrated iris solution — what comes out is far stronger than flower serum. Your call. And it wasn't from me.
 client.greytail.story.s2.1,...You actually made it. Fine. I saw nothing.
@@ -1039,6 +1044,11 @@ codex.section.inputs,What to set out
 codex.section.access,Where to go
 codex.section.steps,What to do
 codex.section.note,In the margin
+codex.name.grow,Seeds & Petals
+codex.grow.blurb,"A seed heavy with golden light, rooted long ago in the mother world's frozen soil."
+codex.grow.inputs,"Iris hydroponic, battery and water (150 mL a night)\n1 iris seed"
+codex.grow.body,"Battery and water in the box; seed in the seed slot.\nTwo nights to flower. 4 petals, and the seed comes back.\nWater wants 0–2% mineral; dirtier water costs health.\n95 health at the finish adds a fine petal; 85 up, half."
+codex.grow.note,"A gene scanner or the sequencer tells which gene it carries.\nIts genes pass to the seed that comes back."
 codex.name.cake,Plain Cake
 codex.cake.blurb,An everyday cake of rice and chopped petals, pressed under a cheap vacuum seal.
 codex.cake.inputs,"Cake steamer and battery\n3 plain iris petals and 1 raw ingredient, e.g. a nutrifruit"
@@ -1064,16 +1074,16 @@ codex.lava.body,Drag the jar onto the fine cake: it fills in place, no more stea
 codex.lava.note,The nectar's grade also affects the cake's final grade.
 codex.name.cube,Sugar Cube
 codex.cube.blurb,A tightly pressed little cube of sugar: a treat no rat can resist.
-codex.cube.inputs,Chemical finisher; 25 mL or more syrup in a plain bottle\nSugar ≥50%; sugar and water together ≥85%
-codex.cube.body,Pour the syrup into a plain container and load it into the chemical finisher.\nOpen Setup and choose Press Sugar Cube.\nSelect Output: each 25 mL press makes one cube; the batch button makes more.
-codex.cube.note,Even thick syrup needs enough sugar and water combined; impurities are pressed into the cube too.
-codex.sweeten.inputs,1 printed cup of flower tea\n1 sugar cube.
-codex.sweeten.body,Choose Print a cup on the urn and take out the flower tea.\nDrag the cube onto the cup, not the brewing bottle.
+codex.cube.inputs,Chemical finisher; syrup in a plain bottle\nSugar ≥50%; sugar and water together ≥85%\nThe thicker the syrup, the less one press takes
+codex.cube.body,Pour the syrup into a plain container and load it into the chemical finisher.\nOpen Setup and choose Press Sugar Cube.\nSelect Output for one cube, or the batch button for more; the water it presses out stays out.
+codex.cube.note,What the syrup carries goes into the cube as it is; the machine adds only a little dust, and the cartridge can strain the pulp out first.
+codex.sweeten.inputs,"1 freshly poured cup of flower tea\n1 sugar cube makes it lightly sweet, 2 make it sweet"
+codex.sweeten.body,"Choose Pour a cup on the urn and take out the flower tea.\nDrag the cube onto the cup, not the brewing bottle."
 codex.sweeten.note,'Thou shalt count to one. No more, no less. One shalt be the number thou shalt count... Five is right out.' — a rat nun buying tea\n'Just say less sugar.' — an irritated shop assistant
 codex.name.tea,Flower Tea
-codex.tea.inputs,"Tea urn, battery and a plain water bottle\nFor one cup: 300 mL water and 1 iris petal"
-codex.tea.body,Fit the battery and set the water bottle in the Solution slot.\nTurn to 50°C; once warm, drag the petal onto the bottle.\nSwitch to 90°C and give it 3 seconds to brew.\nAs soon as it turns to tea, switch to OFF.\nLeave room in the tray and choose Print a cup.\nEach cup takes 300 mL of tea and 3 power.
-codex.tea.note,Brewing needs 1.5% anthocyanin; 1000 mL of water takes about 3 petals.
+codex.tea.inputs,"Tea urn, battery, two bottles of at least 300 mL of water, about 3 petals"
+codex.tea.body,"Bottle in Solution, turn to 50°C.\nOnce warm, drag on the petals: 1.5% anthocyanin.\nTurn to 90°C, wait ~3 s, then back to OFF.\nPick light, normal or strong for the order.\nPut a bottle of water in Water.\nLeave tray room, then Pour a cup: 3 power."
+codex.tea.note,"Light tea uses the least base.\nMore petals, stronger base.\nUnpoured base and cold cups keep."
 codex.name.wine,Petal Wine
 codex.wine.blurb,A pale gold wine brewed from Golden Iris petals.
 codex.wine.inputs,"Empty iris or regular wine bottle; 750 mL water (≥90%)\nExactly 4 iris petals; at most 1 yeast, or none"
@@ -1125,6 +1135,7 @@ codex.imprint,LOWER BLOCKS · GOLDEN IRIS
 codex.section.related,See also
 codex.section.licence,Licence record
 codex.route.cups,Water & drinks
+codex.route.grow,Growing
 codex.shop.pipes,Rats are all good at fixing pipes.
 codex.shop.license,'Licence? No annual fee.' — Pansy
 codex.stage.seed,Seed
@@ -1142,7 +1153,167 @@ codex.stage.reducer,Reducing Agent
 codex.stage.lipobond,Lipobond Agent
 codex.stage.thermostat,Thermostat node
 codex.stage.filter,Filter node
+codex.stage.hydroponic,Hydroponic
 codex.stage.pool.short,Pool
 codex.stage.glass,Wine bottle
 codex.stage.hatch,Hatch
 codex.stage.office,Supply desk
+# 1.8.5 — tea as a solution: bases, the water slot, the warmer, Mint's order
+machine.iris_tea_urn.water_slot,Water
+machine.iris_tea_urn.tier.hint.0,"Light tea\nAdd enough base, top up with water."
+machine.iris_tea_urn.tier.hint.1,"Normal tea\nAdd enough base, top up with water."
+machine.iris_tea_urn.tier.hint.2,"Strong tea\nAdd enough base, top up with water."
+machine.iris_tea_urn.print_base_weak,Base too weak\nNo {0} tea from it
+machine.iris_tea_urn.print_base_short,Not enough base\nThis cup takes {0} mL
+machine.iris_tea_urn.print_no_water,No water in the water slot
+machine.iris_tea_urn.print_water_short,Not enough water in the slot\n{0} mL short
+machine.iris_tea_urn.print_impure,Water too dirty\nThe cup would read {0}
+machine.iris_tea_urn.status_base,{0}°C · base {1}
+item.tea_warmer_module.name,Cup Warmer Module
+item.tea_warmer_module.desc,"Fits the tea urn, and the row of buttons beside the knob is yours: keep the cups warm, or keep them iced. It asks nothing of the battery by day; holding the temperature through the night is what you pay for."
+machine.iris_tea_urn.warmer.0,OFF
+machine.iris_tea_urn.warmer.1,Iced
+machine.iris_tea_urn.warmer.2,Warm
+machine.iris_tea_urn.warmer.hint.0,"Turns the tray off."
+machine.iris_tea_urn.warmer.hint.1,"Sets the tray to 3 °C: iced tea, or a cup that keeps overnight."
+machine.iris_tea_urn.warmer.hint.2,"Sets the tray to 60 °C: keeps the tea hot."
+supply.desk.tip.warmer,"A cup of tea is topped up from the urn's Water slot. With the warmer module fitted, the panel gains an OFF / Iced / Warm switch."
+tea.base.light,Light
+tea.base.normal,Normal
+tea.base.strong,Strong
+tea.base.none,Watered down
+tea.sweetness.none,No sugar
+tea.sweetness.light,Lightly sweet
+tea.sweetness.full,Sweet
+tea.temperature.room,Room temperature
+tea.temperature.hot,Hot
+tea.temperature.iced,Iced
+tea.line.base,Tea base: {0} ({1})
+tea.line.sweetness,Sweetness: {0}
+tea.line.temperature,Temperature: {0} ({1}°C)
+tea.line.strength,Tea base {0} · pours {1} light cups
+tea.order.row,Order
+tea.order.feature.0,"Just what the customer ordered"
+tea.order.feature.1,"Not what the customer ordered"
+tea.order.feature.2,"Not what the customer ordered"
+tea.order.feature.3,"Not what the customer ordered"
+tea.office.feature,"Afternoon tea run"
+tea.spoken.base.light,light
+tea.spoken.base.normal,medium
+tea.spoken.base.strong,strong
+tea.spoken.sweetness.none,no sugar
+tea.spoken.sweetness.light,sweet
+tea.spoken.sweetness.full,extra sweet
+tea.spoken.temperature.room,room-temperature
+tea.spoken.temperature.hot,hot
+tea.spoken.temperature.iced,iced
+client.mint.name,Mint
+client.mint.intro.1,"...Haaah. It's warm in here, and it smells of flowers. Morning, shopkeeper—"
+client.mint.intro.2,"The uniform... oh, Pansy has been by, hasn't she. That girl can never sit still."
+client.mint.intro.3,"Hm? I know I don't look it, but I really am her senior. Call me Mint. Now, brew me a cup?"
+client.mint.repeat.1,"Shopkeeper, save me... lunch break just ended and there's another stack of forms half my height on my desk."
+client.mint.repeat.2,"While the supervisor's out, I slipped down for a cup to keep me going."
+client.mint.order,"Mm... I feel like something {2} today. A {0} tea, {1}, is fine."
+client.mint.bought.0,"...Mm! That's the taste. I think I can last two more hours this afternoon."
+client.mint.bought.1,"Hm? This isn't quite what I asked for... but the flowers come through nicely. Good enough."
+client.mint.bought.2,"Huh... this tastes a bit odd? Never mind, it's freshly brewed. I'll take it."
+client.mint.bought.3,"...Shopkeeper, were you nodding off too? Never mind. Still better than the iron water at the office..."
+client.mint.done,"Thanks, shopkeeper~ I'd better slip back before the supervisor returns. I'll come by when I'm sleepy again."
+# 1.8.8 — Mint's Friday office run: six cups for the office
+client.mint.office.intro.1,"Shopkeeper, shopkeeper! It's not me today — the supervisor sent me down with tea for the afternoon meeting!"
+client.mint.office.intro.2,"How would I know what they like... whatever you've got."
+client.mint.office.repeat.1,"Shopkeeper, another weekend meeting..."
+client.mint.office.repeat.2,"As long as it's better than the break room's... whatever you've got."
+client.mint.office.deal,"If there's more... I'll take it all back together."
+client.mint.office.done,"Thanks, shopkeeper~ I've got to get back before the meeting."
+# 1.9.0 基因测序仪：读种子、存基因库、往种子上装基因（docs/数值总表.md §7）
+machine.gene_sequencer.name,Golden Iris Sequencer
+machine.gene_sequencer.desc,"An old machine retired from the Empire's breeding archive, its seal still on the side. No seed was harmed during the sequencing."
+machine.gene_sequencer.modules,Modules
+machine.gene_sequencer.seed,Seed
+machine.gene_sequencer.disk,Disk
+machine.gene_sequencer.reagent,Lipobond
+machine.gene_sequencer.digitize,Digitize
+machine.gene_sequencer.status,Status
+machine.gene_sequencer.button.sequence,Sequence
+machine.gene_sequencer.button.sequence.hint,Sequence the seed; each night it may find a latent gene that cannot be inherited.
+machine.gene_sequencer.button.extract,Extract
+machine.gene_sequencer.button.extract.hint,"Extract one gene from a sequenced seed into the library; its rank is random, and the seed is spent."
+machine.gene_sequencer.button.install,Install
+machine.gene_sequencer.button.install.hint,Assemble genes from the library onto the seed; a failed installation does not use up the blank disk.
+machine.gene_sequencer.button.digitize,Digitize
+machine.gene_sequencer.button.digitize.hint,Copy a DNA disk into the library and destroy the disk.
+machine.gene_sequencer.button.cancel,Cancel
+machine.gene_sequencer.cancel.confirm,Cancel the job? The seed and the materials stay.
+machine.gene_sequencer.state.idle,Put a seed in the seed slot.
+machine.gene_sequencer.state.ready,{0} has not been read.
+machine.gene_sequencer.state.sequenced,Read complete: {0}.
+machine.gene_sequencer.state.need_power,Not enough power: a night takes {0}.
+machine.gene_sequencer.state.sequence,"Reading {0}/{1}, {2} nights to go."
+machine.gene_sequencer.state.extract,"Extracting {0}: {1}/{2}, {3} nights to go. The seed is spent at the end."
+machine.gene_sequencer.state.extract_ok,"Extracted: {0} is in the library (highest {1}, familiarity +{2}%)."
+machine.gene_sequencer.state.install,"Installing {0}: {1}% total chance, {2}/{3}, {4} nights to go."
+machine.gene_sequencer.state.install_ok,Installed: the seed now carries {0}.
+machine.gene_sequencer.state.install_fail,Installation failed. {0} did not take; the blank disk is still there and the lipobond is spent.
+machine.gene_sequencer.latent.none,No latent gene was found.
+machine.gene_sequencer.latent.chance,{0}% chance of finding a latent gene each night.
+machine.gene_sequencer.latent.list,Latent genes: {0}
+machine.gene_sequencer.tooltip.read,Sequenced
+machine.gene_sequencer.library,Library: {0} genes.
+machine.gene_sequencer.missing,Missing: {0}.
+machine.gene_sequencer.missing.both,{0} and {1}
+machine.gene_sequencer.material.reagent,{0} mL of lipobond agent
+machine.gene_sequencer.reagent.thin,"Only {1}% of the bottle is lipobond agent, too thin. It takes {0}%."
+machine.gene_sequencer.block.nothing,There is no gene to install.
+machine.gene_sequencer.block.unknown,{0} in the library is no longer a gene.
+machine.gene_sequencer.block.set,{0} and {1} cannot go on the same seed.
+machine.gene_sequencer.page.extract.title,Extract genes
+machine.gene_sequencer.page.install.title,Install genes
+machine.gene_sequencer.page.latent_gene,{0} (latent)
+machine.gene_sequencer.page.complexity,Complexity
+machine.gene_sequencer.page.chance,Chance
+machine.gene_sequencer.page.percent,{0}%
+machine.gene_sequencer.page.nights,Nights
+machine.gene_sequencer.page.nights_value,{0} nights
+machine.gene_sequencer.page.install.nights_value,Time {0} nights
+machine.gene_sequencer.page.extra_power,Power to start
+machine.gene_sequencer.page.power_value,{0} ({1} a night)
+machine.gene_sequencer.page.extract.spent,The seed is spent when the extraction ends; its other genes and latent genes go with it.
+machine.gene_sequencer.page.extract.pick_none,Pick a gene.
+machine.gene_sequencer.page.extract.start,Start extraction
+machine.gene_sequencer.page.install.start,Start installation
+machine.gene_sequencer.page.busy,The machine is working.
+machine.gene_sequencer.page.short_battery,The battery holds {0} power and the job needs {1} to start.
+machine.gene_sequencer.page.no_power_source,Not enough power.
+machine.gene_sequencer.page.install.empty,The library is empty.
+machine.gene_sequencer.page.seed_gone,No seed.
+machine.gene_sequencer.page.install.result,Resulting genes
+machine.gene_sequencer.page.install.materials,Materials
+machine.gene_sequencer.page.install.disk_value,1 × {0}
+machine.gene_sequencer.block.lower,{0} is already {1}; only a higher rank can replace it.
+machine.gene_sequencer.block.max,{0} can go no higher than {1}.
+machine.gene_sequencer.block.duplicate,{0} was picked twice.
+machine.gene_sequencer.digitize.already,The library's {0} is already at least this disk's rank; digitizing would add nothing.
+machine.gene_sequencer.page.extract.rank_note,"The extraction rank comes from quality, not from the seed's current rank."
+machine.gene_sequencer.page.quality,Quality
+machine.gene_sequencer.page.quality_value,{0}%
+machine.gene_sequencer.page.rank_odds,Rank odds
+machine.gene_sequencer.page.library,Stored highest
+machine.gene_sequencer.page.familiarity,Familiarity
+machine.gene_sequencer.page.familiarity_value,+{0}%
+machine.gene_sequencer.page.none,—
+machine.gene_sequencer.page.install.pool,Genes to pick
+machine.gene_sequencer.page.install.pick_none,Pick at least one gene.
+machine.gene_sequencer.page.install.factor_positive,{0} {1}
+machine.gene_sequencer.page.install.factor_negative,{0} ×{1}
+machine.gene_sequencer.page.install.result_raise,{0} {1} → {2}
+machine.gene_sequencer.page.install.floor,Chance floor triggered; power and time greatly increased
+machine.gene_sequencer.page.install.floor_value,× {0}
+codex.name.sequencer,Golden Iris Sequencer
+codex.hint.sequencer,“Our old-fashioned gene sequencer has completely surpassed the advanced DNA editor” — a Golden Iris Empire adjutant.\nAvailable once you are a chartered florist.
+codex.sequencer.blurb,An old sequencer from the Empire's breeding archive. No seed was harmed.
+codex.sequencer.inputs,"Golden Iris Sequencer, battery\n1 seed of any crop\nInstall: blank DNA disk, 30 mL lipobond agent"
+codex.sequencer.body,"To extract, Sequence first: seed in, up to three nights; latent genes may appear each night.\nExtract: pick a gene; the seed is spent, its rank is random, and the gene is stored for reuse.\nInstall without sequencing: pick genes and ranks; no downgrades or exclusives. Quality and familiarity affect success."
+codex.sequencer.note,"Machine stats have a large effect: quality affects each operation's success, performance affects progress, and efficiency affects initial and nightly power.\nLatent genes are not inherited; the library keeps only the highest rank, lower ranks become familiarity, raising the installation success chance."
+codex.stage.library,Library
+codex.stage.installed,New seed

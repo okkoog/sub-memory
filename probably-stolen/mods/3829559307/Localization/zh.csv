@@ -16,11 +16,11 @@ equity.part.cross,全仓欠款 {0}
 equity.part.fine,罚款欠款 {0}
 equity.part.misc,其他 {0}
 tip.stat_unrealized,全部现金持仓按当前可平仓价计算盈亏，已扣平仓冲击和累计资金费，不含手续费。开仓费已付，平仓费于平仓时收取。
-tip.stat_equity,现金 + 委托冻结 + 持仓保证金 + 现价持仓盈亏 + 期权市值 + 资金池存款 − 借款 − 欠款。\n日线仓位按含已发生成交冲击的现价估值。实时币仓位按全部平仓的成交均价估值。
-tip.valuation_gap,平仓冲击 {0}：现价盈亏加上这项，等于按当前全部平仓成交价估算的浮动盈亏。多头平仓通常压低成交价，空头平仓通常抬高成交价。
+tip.stat_equity,现金 + 委托冻结额 + 持仓保证金 + 持仓现价盈亏 + 期权市值 + 资金池存款 − 借款 − 欠款。\n日线仓位按计入成交冲击的现价估值。实时币和实时股票仓位按全量平仓成交均价估值。
+tip.valuation_gap,平仓冲击 {0}。现价盈亏加平仓冲击，即为按当前全量平仓价估算的浮动盈亏。多头平仓通常压低成交价，空头平仓通常抬高成交价。
 tip.equity_sum,现金 + 持仓保证金 + 委托冻结 + 浮动盈亏 + 加回的平仓冲击 {0} + 其他各项 = 账户权益。其他各项指期权市值、资金池存款、借款、全仓欠款和罚款欠款。
 tip.equity_other,其他各项：{0}。
-tip.equity_fine,罚款欠款 {0} 从账户权益扣除。散布消息罚款见当晚的「夜间结算」，罚款及还款明细见「资金流水」。每晚以现金自动还款，预留下一期租金。可在{1}立即还款。还清前暂停开仓。
+tip.equity_fine,罚款欠款 {0} 从账户权益扣除。散布消息的罚款见处罚当晚的「夜间结算」，罚款及还款明细见「资金流水」。每晚以现金自动还款，预留下一期租金。可通过{1}立即还款，依次扣除现金和资金池可动用存款。结清前暂停开仓。
 tip.margin_mode,现货：全额支付，无杠杆，不强平，可部分卖出。1 倍做多逐仓即现货。\n逐仓：各持仓仅以自身保证金承担亏损，亏损以该保证金为限。\n全仓：全部全仓持仓共用全部现金承担亏损。现金越多，强平价距现价越远。强平时所有全仓持仓一并平仓，现金清零（含租金）。深空币仅支持逐仓。\n在 Mod 设置中关闭「强制平仓」后，现金仓位（1 倍做多除外）仅支持全仓，全仓权益降至零或以下才清算。
 stat.day,第 {0} 天 · 行情截至第 {1} 天收盘 · 每晚就寝时结算
 
@@ -1304,7 +1304,11 @@ rumor.state_fined,已被查处　罚款 {0}
 rumor.state_void,未生效，已退款
 rumor.msg_spread,已散布，今晚结算生效。次晨可查看市场资讯。
 rumor.msg_withdrawn,已撤回，按原付款来源全额退回。
-rumor.msg_repaid,已还 {0}，尚欠 {1}。
+rumor.msg_repaid,已用现金还款 {0}，尚欠 {1}。
+rumor.msg_repaid_pool,已还款 {0}：现金 {1}，资金池存款 {2}。尚欠 {3}。
+rumor.msg_repay_rest_unsaved,其余还款未能保存，未扣款。
+rumor.err_repay_funds,可用现金和资金池可动用存款均为零，暂无法偿还罚款欠款 {0}。
+rumor.err_repay_save,还款未能保存，现金、存款和欠款均未变动。请稍后重试。
 rumor.err_off,Mod 设置已关闭消息散布功能。
 rumor.err_locked,尚未解锁。账户权益首次达标时，私信将发送至交易所留言板。
 rumor.err_debt,尚欠罚款 {0}。还清后方可散布消息。
@@ -1334,7 +1338,7 @@ inspector.debt,欠款 {0}。还清前，交易所将暂停你的开仓权限。
 inspector.bye,好自为之。
 guide.rumor.nav,散布消息
 guide.rumor.title,散布消息：价格影响与查处风险
-guide.rumor.body,资产区右侧下单栏「散布消息」页可操作。完整面板见「散布记录和完整说明 ▶」。账户权益首次达 {0} 解锁，交易所留言板收到私信。\n· <color=#a9e3dc>操作</color>：选资产（VOID 除外）、方向及档位，可加推广。付款选「现金优先」或「资金池优先」，另一方补足。消息计入当晚行情，次晨可在市场资讯中查看。每日限一条。就寝前撤回可按原付款来源全额退款。\n· <color=#a9e3dc>五档消息</color>：小道传闻、论坛热帖、内部爆料、媒体通稿、伪造公告。按计费权益（至少 5 万）的 0.2%～1.5% 计价。档位越高，基础成功率（50%～90%）、价格影响及查处风险越高。推广最多增加 20 个百分点，成功率默认上限为 95%。\n· <color=#a9e3dc>三种结果</color>：按预期变动（当晚必同向收盘）、未获采信（消息影响甚微，价格正常波动）、被辟谣（当晚反向）。散布前显示概率。\n· <color=#a9e3dc>查处</color>：当晚结算后抽查一次。目标资产仓位占权益的比例越高、近 7 天散布越多，风险越高。声望按档调整单条风险（治安部 ×0.35～×1.50，上层区 ×0.85～×1.50），近 7 天次数加成不变。查处后 1～3 天内治安部到店。没收目标资产当晚获利并罚款，共 {1} 倍获利，至少 {2}。依次扣现金（预留下次房租）、资金池存款。不足记欠款，夜间结算自动扣现金，结清前禁开仓。受罚后治安部声望下降，7 天内不可散布消息。3 天内未受罚即结束观察。\n· 当晚目标资产爆仓不发 VOID 补偿。
+guide.rumor.body,在资产区右侧下单栏的「散布消息」页操作。完整面板见「散布记录和完整说明 ▶」。权益首次达 {0} 解锁，交易所留言板收到私信。\n· <color=#a9e3dc>操作</color>：选资产（不含 VOID）、利好或利空、档位，可加推广。付款选「现金优先」或「资金池优先」，另一来源补差。当晚影响行情，次晨见市场资讯。每日限一条，就寝前撤回可原路全额退款。\n· <color=#a9e3dc>五档消息</color>：小道传闻、论坛热帖、内部爆料、媒体通稿、伪造公告。按权益（至少 5 万）的 0.2%～1.5% 计费。档位越高，基础成功率（50%～90%）、价格冲击及查处概率越高。推广最多加 20 个百分点，成功率默认上限 95%。\n· <color=#a9e3dc>结果</color>：当晚按预期同向收盘、未获采信（价格正常波动，消息影响小）或被辟谣而反向变动。散布前显示概率。\n· <color=#a9e3dc>查处</color>：当晚结算后抽查一次。风险随档位、目标仓位占权益比例、近 7 天散布次数上升。声望调整单条风险（治安部 ×0.35～×1.50，上层区 ×0.85～×1.50），近 7 天次数加成不变。\n· 治安部在查处后 1～3 天内到店，没收目标资产当晚获利并罚款，共 {1} 倍获利，最低 {2}。依次扣现金（预留下期租金）和资金池存款，差额记欠款。每晚从现金自动还款，或用「立即还款」依次扣现金、资金池可动用存款。结清前禁止开仓。受罚降低治安部声望，7 天内不得散布。3 天未受罚即结束观察。\n· 当晚目标资产强平无 VOID 补偿。
 rumor.title.pastel.up.0,{0}获下层区营养果统购大单
 rumor.title.pastel.up.1,{0}新款牙膏全站售罄
 rumor.title.pastel.down.0,{0}营养果种子被曝大批发霉
@@ -1400,6 +1404,11 @@ watch.reset_order,恢复默认顺序
 watch.issued,自发
 watch.issued_tip,{0}，现价 {1}。自发代币，只能现货买卖。
 watch.issued_open,前往发行页 ▶
+watch.issued_rep,信誉
+watch.issued_heat,监管风险
+watch.issued_treasury,项目金库
+watch.issued_pool,流动性池
+watch.issued_rep_change,{0}（较昨晚 {1}）
 watch.issued_chart_blocked,自发代币的图表暂不支持此功能。
 zone.hold_title,本区持仓 · {1}
 zone.hold_all,全部 ▶
@@ -1417,6 +1426,40 @@ zone.item_order_day,第 {0} 天挂单
 zone.item_opt_line,{0} {1} 张 · 均价 {2} · 现价 {3}
 zone.item_opt_expiry,第 {0} 天到期 · 剩余 {1} 晚
 filter.all,全部
+mode.hidden_hint.stocks,股市模式已隐藏 {0} 项虚拟币相关持仓，照常结算并计入账户权益。
+mode.hidden_hint.crypto,虚拟币模式已隐藏 {0} 项股票与大宗商品持仓，照常结算并计入账户权益。
+mode.hidden_tip,在 Mod 设置中将「终端模式」改为完整模式后，可查看和操作这些持仓。
+mode.equity_tip.stocks,含股市模式下隐藏的虚拟币相关资产。
+mode.equity_tip.crypto,含虚拟币模式下隐藏的股票与大宗商品持仓。
+mode.profile_hidden,终端模式隐藏的资产
+mode.pick_title,选择终端模式
+mode.pick_intro,选择终端显示范围。不适用的入口将隐藏，已有持仓仍正常结算。
+mode.pick_note,所有存档通用。可随时点击标题栏的「模式」按钮，或在 Mod 设置的「终端模式」中更改。
+mode.button,模式：{0}
+mode.button_tip,切换完整、股市或虚拟币模式。与 Mod 设置「终端模式」同步，适用所有存档。弹窗或子菜单打开时不可切换。
+mode.short.0,完整
+mode.short.1,股市
+mode.short.2,虚拟币
+mode.guide_note.stocks,当前为股市模式：涉及虚拟币、质押、挖矿与发行代币的内容不适用。
+mode.guide_note.crypto,当前为虚拟币模式：涉及股票、大宗商品、持股人权益与实物交割的内容不适用。
+wn.mode.s1.title,终端模式
+wn.mode.s1.body,新增完整模式、股市模式和虚拟币模式。股市模式仅显示股票和大宗商品，虚拟币模式仅显示虚拟币相关功能。隐藏持仓仍结算并计入账户权益。通过标题栏「模式」或 Mod 设置中的「终端模式」切换，各存档共用。新存档首次打开终端时选择模式。10U战神存档固定为完整模式。
+mode.pick_button,选择
+mode.pick_current,当前
+mode.name.0,完整模式
+mode.name.1,股市模式
+mode.name.2,虚拟币模式
+mode.tag.0,全部资产与功能
+mode.tag.1,股票与大宗商品
+mode.tag.2,虚拟币与实时币
+mode.keep.0,股票、虚拟币与大宗商品全部显示
+mode.keep.1,保留期权、借贷、持股人权益与实物交割
+mode.keep.2,保留质押、挖矿、发行代币、期权与借贷
+mode.hide.0,各项功能的入口均保留
+mode.hide.1,隐藏虚拟币、实时币、质押、挖矿与发行代币
+mode.hide.2,隐藏股票、大宗商品、持股人权益与实物交割
+tour.t.watch.body_two,点击资产所在行可选中资产，悬停可查看简介。顶部页签可切换{0}与{1}。
+tip.stat_equity.stocks,现金 + 委托冻结额 + 持仓保证金 + 持仓现价盈亏 + 期权市值 + 资金池存款 − 借款 − 欠款。\n日线仓位按计入成交冲击的现价估值。实时股票仓位按全量平仓成交均价估值。
 filter.mine,我散布的
 lt.positions,持仓
 lt.orders,委托
@@ -2182,8 +2225,8 @@ guide.mining.body.classic,从行情列表「虚拟币」旁的「挖矿 ▶」�
 guide.mining.body.combined,选中虚拟币后，可在 K 线下方「挖矿」卡片查看开机台数和预计产出，或一键开关机。「挖矿页 ▶」可购买矿机、逐台开关机及查看每晚产出。\n· <color=#a9e3dc>矿机</color>在挖矿页购买并付款，次日开店后送至窗台（外柜台），空间不足时送入背包。窗台每晚清空，打烊时未搬入店内的矿机转入背包。背包已满时由交易所暂存，次日开店后重送。每台占 2×2 四格，置于店内即可运行，内置电流转换器，无需原版电源。\n{0}\n· <color=#a9e3dc>产出</color>按算力分配，每晚全网共 {1} 个 CTB。单店产出 = {1} × 本店算力 ÷（其他矿工算力 + 本店算力）。其他矿工总算力约为 {2} TH，每 {3} 晚随 CTB 价格涨跌调整一次。夜间结算按收盘价计入 CTB 现货持仓（1 倍做多）。Mod 设置可改为每晚自动卖出。\n· 打烊时开机的矿机按耗电 × 电价计算<color=#a9e3dc>电费</color>，随店内服务费扣除。初始电价 {4}/kJ，转换器每增装一件电子元件减 {5}，最多 {6} 件（{7}/kJ）。下层区缺电期间 ×{8}。\n· 每开机一晚收取机价的 {9} 作为<color=#a9e3dc>磨损费</color>，持有 EMPC 达相应档位享折扣。与电费同晚结算，先扣现金，不足部分扣资金池存款。矿机保持额定算力，无需维护。\n· <color=#a9e3dc>寿命</color>自送达起 {10} 晚，含关机期间，到期报废。\n· <color=#a9e3dc>自动停机</color>在 Mod 设置中默认启用。打烊时，预计产值低于电费与磨损费之和则停机，覆盖成本后恢复。磨损费超出现金及可取存款时，无论设置如何均停机。挖矿页的矿机提示和购买卡片显示每晚净收益与盈亏平衡 CTB 价格。\n· 挖矿可能亏损。难度随币价变化，开机台数增加会摊薄单台份额。
 guide.p10.body.classic,点击底部页签栏、大宗商品行情标题旁或下单栏的「交割 ▶」。底部「夜间结算」的到货行也可打开交割页。待提件数显示在交割入口。\n· <color=#a9e3dc>可订购的货物</color>包括金属矿石、营养果和 750 毫升瓶装纯水。稀有金属矿石和等离子燃料匣不交割。\n· <color=#a9e3dc>下单</color>时选择货物、件数和 {0}～{1} 天后的到货日，一次付清货款及按 VIP 费率计算的手续费。\n· <color=#a9e3dc>锁价</color> = 店内基础价 × 交易所现价 ÷ 交易所起始价，并计入店内生效和情报已知但尚未生效的涨价事件。跌价事件不计。到货每延后一天，每件加价 {2}。锁价最低为基础价的 {3}。\n· <color=#a9e3dc>到货</color>当日早晨，货物先送入背包。装不下的由背包中的进料斗按筛选条件转入相连库存；仍有剩余则放至店内柜台，柜台前有顾客时跳过。窗台每晚清空，货物不放窗台。剩余货物留在交易所仓库。腾出空间后点击「提货」。\n· <color=#ff9a3c>不能撤单</color>或退货。订单始终按锁价交割，到货价值取决于届时店内行情。\n· 日<color=#a9e3dc>上限</color> = Mod 设置的基础值 × VIP 加成，四舍五入后每种货每天最多 {4} 件。VIP 0～2 为 1 倍，VIP 3 起每级加 0.5 倍，VIP 10 为 5 倍。未到货件数上限按同一倍数调整。基础值为 0 时关闭该货物交割。当前 VIP {5} · ×{6}。
 guide.p10.body.combined,点击大宗商品行情标题旁或下单栏的「交割 ▶」。账户页「夜间结算」的到货行也可打开交割页。交割入口和顶栏可点击的「待提货」标签显示待提件数。\n· <color=#a9e3dc>可订购的货物</color>包括金属矿石、营养果和 750 毫升瓶装纯水。稀有金属矿石和等离子燃料匣不交割。\n· <color=#a9e3dc>下单</color>时选择货物、件数和 {0}～{1} 天后的到货日，一次付清货款及按 VIP 费率计算的手续费。\n· <color=#a9e3dc>锁价</color> = 店内基础价 × 交易所现价 ÷ 交易所起始价，并计入店内生效和情报已知但尚未生效的涨价事件。跌价事件不计。到货每延后一天，每件加价 {2}。锁价最低为基础价的 {3}。\n· <color=#a9e3dc>到货</color>当日早晨，货物先送入背包。装不下的由背包中的进料斗按筛选条件转入相连库存；仍有剩余则放至店内柜台，柜台前有顾客时跳过。窗台每晚清空，货物不放窗台。剩余货物留在交易所仓库。腾出空间后点击「提货」。\n· <color=#ff9a3c>不能撤单</color>或退货。订单始终按锁价交割，到货价值取决于届时店内行情。\n· 日<color=#a9e3dc>上限</color> = Mod 设置的基础值 × VIP 加成，四舍五入后每种货每天最多 {4} 件。VIP 0～2 为 1 倍，VIP 3 起每级加 0.5 倍，VIP 10 为 5 倍。未到货件数上限按同一倍数调整。基础值为 0 时关闭该货物交割。当前 VIP {5} · ×{6}。
-guide.rumor.body.classic,从「市场资讯」右上角的「散布消息 ▶」打开。账户权益首次达 {0} 时解锁，交易所留言板将显示解锁私信。\n· <color=#a9e3dc>操作</color>时选择资产（VOID 除外）、利好或利空、消息档位及可选推广。付款行切换「现金优先」或「资金池优先」，差额由另一来源补足。当晚影响行情，次晨见市场资讯。每日限一条，就寝前撤回可原路全额退款。\n· <color=#a9e3dc>五档消息</color>为小道传闻、论坛热帖、内部爆料、媒体通稿、伪造公告。费用为权益的 0.2%～1.5%。费用越高，基础成功率（50%～90%）、影响幅度及查处概率越高。推广最多提高成功率 20 个百分点，成功率上限 95%。\n· <color=#a9e3dc>三种结果</color>为按预期变动（当晚必按消息方向收盘）、未获采信（价格几乎不变）和被辟谣（当晚反向变动）。散布前显示各结果概率。\n· <color=#a9e3dc>抽查</color>在当晚结算后进行一次。消息档位越高、目标仓位占总资产比例越高、近 7 天散布次数越多，查处概率越高。单条概率按声望档位调整（治安部 ×0.35～×1.50，上层区 ×0.85～×1.50）。近 7 天散布次数的风险加成不受声望影响。\n· 若被查处，治安部在 1～3 天内上门，没收目标资产当晚盈利并罚款，合计为盈利的 {1} 倍，至少 {2}。依次扣现金（预留下次房租）和资金池存款。差额记为欠款，每晚结算时扣现金偿还，结清前不得新开仓。受罚降低治安部声望，7 天内不得再散布。3 天内未受查处即不再追查。\n· 散布当晚目标资产强平无 VOID 补偿。
-guide.rumor.body.combined,在右侧下单栏「散布消息」页操作；「散布记录和完整说明 ▶」打开完整面板。账户权益首次达 {0} 时解锁，交易所留言板显示解锁私信。\n· <color=#a9e3dc>流程</color>：选资产（VOID 除外）、利好或利空、档位，可追加推广。付款栏右侧切换「现金优先」或「资金池优先」，不足由另一方补足。消息计入当晚行情，次晨见资讯。每日限一条，就寝前撤回可原路全额退款。\n· <color=#a9e3dc>五档消息</color>：小道传闻、论坛热帖、内部爆料、媒体通稿、伪造公告。费用为权益的 0.2%～1.5%。档位越高，基础成功率（50%～90%）、行情变动幅度和查处概率越高。推广最多 +20 个百分点，成功率上限 95%。\n· <color=#a9e3dc>三种结果</color>：按预期变动（当晚必按消息方向收盘）、未获采信（价格几乎不变）、被辟谣（当晚反向变动）。散布前显示各项概率。\n· <color=#a9e3dc>查处</color>：当晚结算后抽查一次。档位、目标仓位占总资产比例、近 7 天散布次数越高，查处概率越高。声望按档调整单条概率：治安部 ×0.35～×1.50，上层区 ×0.85～×1.50；近 7 天次数加成不变。若被查，治安部于 1～3 天内上门，没收目标资产当晚获利并罚款，合计获利的 {1} 倍，至少 {2}。先扣现金（预留下次房租），再扣资金池存款；不足计为欠款，每晚结算从现金自动扣还，清偿前禁止开仓。受罚后治安部声望下降，7 天内禁止散布。3 天内未上门即解除风险。\n· 当晚目标资产爆仓无 VOID 补偿。
+guide.rumor.body.classic,从「市场资讯」右上角的「散布消息 ▶」进入。权益首次达 {0} 解锁，交易所留言板收到私信。\n· <color=#a9e3dc>操作</color>：选资产（不含 VOID）、利好或利空、档位，可加推广。付款选「现金优先」或「资金池优先」，另一来源补差。当晚影响行情，次晨见市场资讯。每日限一条，就寝前撤回可原路全额退款。\n· <color=#a9e3dc>五档消息</color>：小道传闻、论坛热帖、内部爆料、媒体通稿、伪造公告。按权益（至少 5 万）的 0.2%～1.5% 计费。档位越高，基础成功率（50%～90%）、价格冲击及查处概率越高。推广最多加 20 个百分点，成功率默认上限 95%。\n· <color=#a9e3dc>结果</color>：当晚按预期同向收盘、未获采信（价格正常波动，消息影响小）或被辟谣而反向变动。散布前显示概率。\n· <color=#a9e3dc>查处</color>：当晚结算后抽查一次。风险随档位、目标仓位占权益比例、近 7 天散布次数上升。声望调整单条风险（治安部 ×0.35～×1.50，上层区 ×0.85～×1.50），近 7 天次数加成不变。\n· 治安部在查处后 1～3 天内到店，没收目标资产当晚获利并罚款，共 {1} 倍获利，最低 {2}。依次扣现金（预留下期租金）和资金池存款，差额记欠款。每晚从现金自动还款，或用「立即还款」依次扣现金、资金池可动用存款。结清前禁止开仓。受罚降低治安部声望，7 天内不得散布。3 天未受罚即结束观察。\n· 当晚目标资产强平无 VOID 补偿。
+guide.rumor.body.combined,在右侧下单栏的「散布消息」页操作。完整面板见「散布记录和完整说明 ▶」。权益首次达 {0} 解锁，交易所留言板收到私信。\n· <color=#a9e3dc>操作</color>：选资产（不含 VOID）、利好或利空、档位，可加推广。付款栏右侧选「现金优先」或「资金池优先」，另一来源补差。当晚影响行情，次晨见资讯。每日限一条，就寝前撤回可原路全额退款。\n· <color=#a9e3dc>五档消息</color>：小道传闻、论坛热帖、内部爆料、媒体通稿、伪造公告。按权益（至少 5 万）的 0.2%～1.5% 计费。档位越高，基础成功率（50%～90%）、价格冲击及查处概率越高。推广最多加 20 个百分点，成功率默认上限 95%。\n· <color=#a9e3dc>结果</color>：当晚按预期同向收盘、未获采信（价格正常波动，消息影响小）或被辟谣而反向变动。散布前显示概率。\n· <color=#a9e3dc>查处</color>：当晚结算后抽查一次。风险随档位、目标仓位占权益比例、近 7 天散布次数上升。声望调整单条风险（治安部 ×0.35～×1.50，上层区 ×0.85～×1.50），近 7 天次数加成不变。\n· 治安部在查处后 1～3 天内到店，没收目标资产当晚获利并罚款，共 {1} 倍获利，最低 {2}。依次扣现金（预留下期租金）和资金池存款，差额记欠款。每晚从现金自动还款，或用「立即还款」依次扣现金、资金池可动用存款。结清前禁止开仓。受罚降低治安部声望，7 天内不得散布。3 天未受罚即结束观察。\n· 当晚目标资产强平无 VOID 补偿。
 tip.pledged_row.classic,抵押期间不可平仓或设置止盈止损。请在底部「借贷 ▶」还清借款或解除抵押。
 tip.stat_coins.classic,打开 VOID 质押菜单，可质押、赎回、提取收益及查看金库与年化走势。
 list.empty.alerts.classic,暂无价格提醒。在 K 线右上方点击「设提醒」并输入价位。夜间触及该价位后，次晨通知。
@@ -2270,7 +2313,7 @@ popup.holders.today_none,今日无净成交。
 popup.holders.today_buy,今日净买入 {0} {1}，占日均成交量的 {2}。今日成交使现价变动 {3}。
 popup.holders.today_sell,今日净卖出 {0} {1}，占日均成交量的 {2}。今日成交使现价变动 {3}。
 popup.holders.left,现价含玩家交易的价格冲击 {0}，其中永久性冲击 {1}。
-popup.holders.how,日线成交后报价随净买卖立即变化，当晚 K 线包含成交价。按当前状态估算，净买入一个日均成交量，隔夜价格变动约 {0}。暂态净量约 10–12 晚减半，暂态价格冲击约 21–23 晚减半。永久分量由累计签名净成交量决定。每笔成交按沿途报价的均价计算。事件期间，做市商减少可成交的数量。期权、交割和挖矿使用基础价。抵押借款按现价与基础价中较低者估值。
+popup.holders.how,日线报价随净成交即时调整，成交价计入当晚 K 线。按当前行情估算，净买入一个日均成交量将使隔夜价格变动约 {0}。暂态净量和暂态价格冲击分别约 10–12 晚和 21–23 晚减半。永久冲击取决于累计净成交量。每笔按成交过程中的平均报价结算。事件期间，做市商减少可成交量。期权、交割和挖矿按基础价计算。抵押借款按现价与基础价中的较低者估值。
 popup.holders.hedge,交易所对冲头寸
 popup.holders.hedge_long,{0}，买入现货对冲玩家杠杆多头
 popup.holders.hedge_short,净空 {0}，借入卖出对冲本方空头
@@ -2834,6 +2877,7 @@ news.event.tt_founder_return.cause.eminence,创始人复任，管理层恢复稳
 founder.notify,交易终端快讯：皮衣归来，卓越电力创始人煌仁勋复任首席执行官，{0} 隔夜 {1}。
 # —— 1.8.6 实时币 ——
 live.class,实时币
+live.class_short,实时币
 live.link,实时行情 ▶
 live.link_tip,脉冲星（PLSR）和类星体（QSR）的价格按现实时间连续变化，与游戏内日期无关，并受基金会、机构和交易所等市场事件影响；在实时行情页交易。
 live.pulsar.name,脉冲星
@@ -2925,7 +2969,11 @@ live.err.tp_side,做多时，止盈价须高于平仓均价；做空时须低于
 live.err.sl_side,做多时，止损价须低于平仓均价；做空时须高于平仓均价。开仓时以成交均价为准。
 live.err.sl_liq,止损须先于强平。显示价触及强平价时，以全部平仓均价为界：多仓止损价须更高，空仓须更低。
 live.err.gone,该仓位已经平仓。
+live.err.close_fraction,平仓比例须大于 0 且不超过 100%。
+live.err.close_min,部分平仓时，平掉和保留的保证金均须至少为 {0}。
 live.err.price_input,请输入有效的价格。
+live.notify_retry,实时账本写入失败，系统会自动重试。已成交的订单仍然有效，请勿重复下单。
+live.notify_recovered,实时账本已恢复同步，进度将随游戏存档保存。
 live.notify_tp,实时币 {0} 止盈成交，成交价 {1}，净盈亏 {2}。
 live.notify_cap,实时币 {0} 盈利达保证金的 9 倍，触发自动减仓。平仓价 {1}，盈利上限为保证金的 9 倍，净盈亏 {2}。
 live.notify_sl,实时币 {0} 止损成交，成交价 {1}，净盈亏 {2}。
@@ -3680,7 +3728,7 @@ iss.offer_line_joint,{0} · 联合操盘 · 付 {1} · {2} 晚
 tip.iss_joint,公司出资 {0}，另缴履约保证金 {1}。\n前半段在普通夜盘委托前买入，后半段在普通委托后卖出。按实际盈亏分摊。公司抢先卖出时，履约保证金归发起人。\n签约使监管风险 +{2}。合同结束后须间隔 {3} 晚。项目提前结束时，先平仓结算联合账户。
 iss.err_joint_wait,已有联合操盘合同，或上份合同结束后未满 {0} 晚。
 iss.notify_joint,{0} 的代表今日洽谈 {1} 的联合操盘。
-iss.notify_joint_breach,{0} 昨晚背约抢先卖出 {2}，履约保证金 {1} 归发起人。
+iss.notify_joint_breach,{0} 昨晚背约提前卖出 {2}，履约保证金 {1} 归发起人。
 iss.heat_src.joint,联合操盘
 iss.rec.32,联合操盘签约
 iss.rec.33,联合账户买入
@@ -3748,7 +3796,7 @@ iss.choice_joint_sign,签约（付 {0}）
 iss.err_company_save,合同保存失败，请重试。
 iss.avatar,头像
 iss.avatar_choice,选择头像 {0}
-iss.night_change,24 小时 {0}
+iss.night_change,今日涨跌 {0}
 iss.scale_title,项目规模 {0}%
 iss.scale_short,项目规模 {0}%
 iss.scale_paused,信誉低于 {0}，规模暂停增长
@@ -3790,7 +3838,7 @@ iss.more_hint,销毁填写代币数量，其余填写信用点金额。
 iss.more_hint.share,注销填写股数，其余填写信用点金额。
 iss.holder_rank,第 {0} 名
 iss.distribution_detail,{0}：{1}，占总量 {2}。
-tip.iss_night_change,以前一晚的开盘价为基准；首晚收盘前以发行开盘价为基准。
+tip.iss_night_change,以上一晚的收盘价为基准，与行情列表一致；首晚收盘前以发行开盘价为基准。
 iss.trade_actor,账户 #{0}
 iss.card.investor,场外认购
 iss.card.placement,定向配售
@@ -4088,6 +4136,13 @@ comp.none_notify.5,本挑战不发放爆仓补偿。
 tenu.trade_cash,交易资金
 tenu.shop_cash,店铺现金
 tenu.rent_exempt,免租
+tenu.foot_buyout,免交房租。店铺现金达到店价 {0} 后，房东会在租金日来访，可买下店铺。
+tenu.landlord_offer,您仍免交房租。本店现价 {0}，可用店铺现金买下。
+tenu.landlord_buy,买下店铺，支付 {0}。
+tenu.landlord_later,暂不购买。
+tenu.landlord_later_reply,好的。只要店铺现金足够，我会在下一个租金日再来。
+tenu.landlord_sold,成交。这是房契，从今天起店铺归您所有。
+tenu.landlord_short,您的店铺现金已不足 {0}。我们下一个租金日再谈。
 tenu.shop_overflow,店铺现金达到上限，超出的 {0} 已作废。
 tenu.err.scenario_only,仅可在新开局时选择。
 tenu.err.paused,职业账本异常，交易资金操作已暂停。
@@ -4190,6 +4245,7 @@ tenu.title.6,10U战神 · 千万倍
 tenu.title.7,10U战神 · 亿倍
 tenu.round_open,第 {0} 轮 · 第 {1} 天开始 · 进行中
 live.available_cash,可用现金　{0}
+live.cash_after,可用现金　{0} → {1}（已扣手续费）
 tenu.delivery_total,合计　{0}　（{1}）
 tenu.entry_minimum,最低开仓金额 {0}。首单免手续费时为 {1}，按当前费率收取时为 {2}。
 tenu.next.low_funds,交易资金低于最低开仓金额 {0}。请等待本晚结算。
@@ -4241,7 +4297,7 @@ wn.import.body,发行窗口的「导入代币」可导出项目导入码，也�
 wn.dividend.body,交易所股票按净持股每晚计提股息，每 7 晚派发，基础年化为 2%～7%。「持股人权益」列出各股实际年化、下次派发日期及待派股息；用户档案和收益页列出待派及累计已派股息，待派股息计入总资产。
 wn.1.9.20.title,1.9.20 更新内容
 wn.newsfine.s1.title,资讯标题行还款
-wn.newsfine.s1.body,分区与全览布局的「市场资讯」标题行新增「立即还款」：有罚款欠款时显示欠款金额，点击即用现金偿还。
+wn.newsfine.s1.body,分区和全览布局的「市场资讯」标题行在有罚款欠款时显示欠款金额和「立即还款」。
 wn.1.9.21.title,1.9.21 更新内容
 wn.detect.s1.title,查处概率逐项列出
 wn.detect.s1.body,散布面板的「预计查处概率」改为列出算式：（基础概率 ＋ 消息档位加成 ＋ 仓位加成）× 声望倍率 ＋ 近期散布加成。模组设置的倍率不是 100% 或概率达到上限时另行注明。
@@ -4681,6 +4737,7 @@ trait.series.dividend,分红
 trait.series.floor,护底
 trait.series.ecosystem,生态
 trait.err_slot,只有已填入特性的槽位可以锁定。
+trait.err_lock_max,最多同时锁定两个槽位。请先解除其中一个槽位的锁定。
 trait.err_save,特性变更未能保存。
 trait.notify_news,项目发布消息。
 iss.rep_reason.12,变更特性
@@ -4702,11 +4759,17 @@ trait.ui.draw_total,已抽 {0} 次（{1} 次后价格不再上涨）
 trait.ui.pity,距保底：史诗 {0} 次 / 传说 {1} 次
 trait.ui.catalog,特性图鉴
 trait.ui.collected,已收集 {0}/{1}
+trait.ui.collected_goal,已收集 {0}/{1} · 集满后可同时锁定两个槽位
+trait.ui.collected_full,已收集 {0}/{1} · 图鉴已集满，可同时锁定两个槽位
 trait.ui.history,最近抽取记录
 trait.ui.history_empty,暂无抽取记录。
 trait.ui.history_row,第 {0} 抽 · 第 {1} 天
 trait.ui.history_tip,项目编号 {0} · {1}\n{2}
 trait.ui.guaranteed,保底
+trait.ui.luck_up,运气相助
+trait.ui.luck_down,运气不佳
+trait.ui.luck_up_tip,运气相助：槽位稀有度由{0}升至{1}。
+trait.ui.luck_down_tip,运气不佳：槽位稀有度由{0}降至{1}。
 trait.ui.prev,上一页
 trait.ui.next,下一页
 trait.ui.page,第 {0}/{1} 页
@@ -4778,11 +4841,22 @@ trait.screen.unnamed,未命名项目
 trait.screen.cash,现金余额 {0}
 trait.screen.price,本次价格 {0}
 trait.screen.catalog,图鉴 {0}/{1}
+trait.screen.catalog_goal_tip,集满图鉴后，可同时锁定两个槽位。
+trait.screen.catalog_full_tip,图鉴已集满，可同时锁定两个槽位。
 trait.screen.odds,概率说明
-trait.screen.odds_base,单个重抽槽位的基础概率
+trait.screen.odds_base,各未锁定槽位的基础概率（不含保底格）
 trait.screen.guarantees,保底规则
 trait.screen.guarantee_help,连续未达对应稀有度时，第 {0} 次保底史诗及以上，第 {1} 次保底传说及以上。保底随机分配至一个重抽槽位，沿用合格档位的相对权重。锁定格不计入，进度跨项目保留。神话无保底。
-trait.screen.odds_help,基础价为首次抽取时总资产的 0.2%（1,000～200,000₵）。本项目首抽按基础价计费，之后每次加 0.2 倍，第 21 次起固定为 5 倍。锁定一格时当次费用为两倍。优先扣除现金，差额由资金池支付。
+trait.screen.odds_help,各项目基础价为首抽时总资产的 0.2%（1,000～200,000₵）。首抽按基础价计费，此后每次递增 0.2 倍基础价，第 21 次起固定为 5 倍。锁定一格费用为两倍。图鉴集齐后可锁定两格，费用为三倍。先扣现金，差额由资金池支付。
+trait.screen.odds_luck,各未锁定槽位的概率（按当前运气调整，不含保底格）
+trait.screen.odds_base_rate,基础 {0}
+trait.screen.luck_good,当前运气 {0}：每个未锁定槽位以 {1} 的概率重抽一次稀有度，取较高者。
+trait.screen.luck_bad,当前运气 {0}：每个未锁定槽位以 {1} 的概率重抽一次稀有度，取较低者。
+trait.screen.luck_rule,原版运气影响稀有度：{0} +15，{1} −15，携带{2} +5，{3}生效时 +75。未锁定槽位以运气绝对值对应的百分比概率重抽一次。正运气取较高稀有度。负运气取较低稀有度，重抽概率最高 50%。保底按最终稀有度计数。
+trait.luck.lucky,幸运儿
+trait.luck.unlucky,倒霉蛋
+trait.luck.coin,赌徒硬币
+trait.luck.liquid,液体好运
 trait.screen.new,新
 trait.screen.accelerate,点击画面可加速当前翻牌。
 trait.screen.skip,跳过
@@ -4793,9 +4867,13 @@ trait.screen.odds_slots,未锁定槽位独立抽取稀有度，再从该档可�
 trait.screen.lock,锁定
 trait.screen.locked,已锁定
 trait.screen.slot_details,{0}　{1}（{2}·{3}）
+trait.screen.slot_details_short,{0}　{1}（{2}）
+trait.screen.slot_name_rarity,{0}（{1}）
 trait.screen.slot_empty,{0}　{1}
 trait.screen.draw,抽取（支付 {0}）
 trait.screen.draw_locked,抽取（锁定 1 格，支付 {0}）
+trait.screen.draw_locked2,抽取（锁定 2 格，支付 {0}）
+trait.screen.double_lock,图鉴已集齐，可同时锁定两格。锁定两格时费用为三倍。
 trait.screen.open_warning,开盘后特性不可再抽取。
 trait.screen.open_empty,空槽在本项目中将保持为空。
 trait.screen.open_readonly,项目已开盘，特性已固定。
@@ -4847,7 +4925,7 @@ records.category.delivery,交割
 records.category.story,剧情
 records.category.system,系统与其他
 wn.1.9.19.s4.title,罚款欠款与还款
-wn.1.9.19.s4.body,有罚款欠款时，可通过账户权益旁、下单区或市场资讯标题旁的「立即还款」用现金偿还。悬停账户权益的「其他」查看欠款。市场资讯的「我散布的」列出观察期和查处结果。
+wn.1.9.19.s4.body,有罚款欠款时，可通过账户权益旁、下单区或市场资讯标题旁的「立即还款」偿还。悬停账户权益的「其他」查看欠款。市场资讯的「我散布的」列出观察期和查处结果。
 wn.1.9.19.s5.title,消息记录
 wn.1.9.19.s5.body,在「情报」列表标题处打开「消息记录」，可按天查看最近 30 晚的通知。通过旁边的类别按钮筛选，如「交易」或「散布消息与罚款」。
 wn.1.9.19.s6.title,资金流水与夜间结算历史
@@ -4934,12 +5012,12 @@ ledger.reason.option_expire,期权到期结算
 ledger.reason.option_forced,期权强制买回
 ledger.reason.trade.sell,卖出现货
 iss.err_limit,同时经营的项目已达上限（{0} 个）。VIP 等级越高，上限越高，最多 {1} 个。
-iss.err_ticker_own,代码 {0} 已由你经营中的另一个项目使用。
+iss.err_ticker_own,本账户的另一项目已占用代码 {0}。
 iss.notify_peer_rug,同一发起人的另一个项目卷款撤离，{0} 的信誉下降 {1} 点。
 iss.rep_reason.14,关联项目卷款撤离
 iss.plan_count,同时经营 {0} / {1} 个项目
 iss.projects_btn,项目（{0}/{1}）
-iss.projects_tip,查看、切换或新建发行项目。\n同时经营的项目上限：{0} 个，VIP 6 起 {1} 个，VIP 8 起 {2} 个。\n每个项目各自缴纳保证金或质押 CTB，各自结算、计算信誉。任一项目卷款撤离时，其他项目照常运营，但各降 {3} 点信誉，且暂停新开项目。
+iss.projects_tip,查看、切换或新建发行项目。\n同时经营上限：{0} 个，VIP 6 起 {1} 个，VIP 8 起 {2} 个。\n各项目单独缴纳保证金或质押 CTB，结算和信誉独立。任一项目卷款撤离，其他项目继续运营，各降 {3} 点信誉，暂停新建项目。
 iss.projects_title,我的发行项目
 iss.projects_hint,当前同时经营 {0} 个项目，上限 {1} 个（最高 {2} 个，随 VIP 等级提高）。各项目的金库、持有人、特性和收支分别结算；任一项目卷款撤离时，其他项目各降 {3} 点信誉。
 iss.projects_row,现价 {0} · 已运营 {1} 晚 · 信誉 {2} · {3}
@@ -4951,38 +5029,49 @@ iss.projects_new_note,打开立项表。资格、禁发期和冷却期与发行�
 iss.projects_full,同时经营的项目已达上限（{0} 个）。
 iss.projects_no_slot,已结束的项目尚有罚款未处理完毕，暂无法新建项目。
 iss.projects_close,关闭
-iss.rug_peer_note,其他 {0} 个经营中的项目照常运营，但各降 {1} 点信誉。
+iss.rug_peer_note,其他 {0} 个在营项目继续运营，各降 {1} 点信誉。
 wn.1.9.23.title,1.9.23 更新内容
 wn.multicoin.s1.title,同时发行多个项目
-wn.multicoin.s1.body,发行代币不再限于一个项目：同时经营的上限为 3 个，VIP 6 起 4 个，VIP 8 起 5 个。每个项目各自缴纳保证金或质押 CTB，金库、持有人、特性、收支和公司提案分别结算。发行窗口顶栏的「项目」按钮用于切换或新建项目。任一项目卷款撤离时，其他项目照常运营，但各降 15 点信誉，禁发期内不能新开项目。
+wn.multicoin.s1.body,同时经营的代币项目上限由 1 个增至 3 个，VIP 6 起 4 个，VIP 8 起 5 个。各项目单独缴纳保证金或质押 CTB，金库、持有人、特性、收支和公司提案独立结算。通过发行窗口顶栏「项目」切换或新建项目。任一项目卷款撤离时，其他项目继续运营，各降 15 点信誉。禁发期内不得新建项目。
 wn.multicoin.s2.title,行情列表显示全部自发代币
 wn.multicoin.s2.body,每个经营中的自发代币在虚拟币列表中各占一行，可分别查看 K 线、直接买卖，也可拖动排序。点击「前往发行页」时，发行窗口切换到对应项目。
 wn.1.9.24.title,1.9.24 更新内容
 wn.promote.s1.title,行情列表直接推广
-wn.promote.s1.body,在虚拟币列表中选中自发代币后，交易区底行新增「推广」按钮，可直接打开该项目的定向推广，无需先进入发行窗口。
+wn.promote.s1.body,在虚拟币列表选中自发代币后，交易区底行的「推广」可直接打开该项目的定向推广。
 wn.promote.s2.title,项目列表直接推广
-wn.promote.s2.body,发行窗口顶栏「项目」按钮打开的「我的发行项目」列表中，每个项目新增「推广」按钮，点击后切换到该项目并打开推广。此外，已修复同时经营多个项目时柜台访客每类仅到访一位的问题。
+wn.promote.s2.body,从发行窗口顶栏的「项目」打开「我的发行项目」。各项目的「推广」按钮可切换至该项目并打开推广。已修复多项目并行时柜台访客每类仅到访一位的问题。
 wn.1.9.25.title,1.9.25 更新内容
 wn.1.9.25.s1.title,虚拟交易者形成日 K
-wn.1.9.25.s1.body,股票、虚拟币和大宗商品的日 K 现由趋势、价值、散户、做市和套期保值五类虚拟交易者的买卖共同形成，参数按真实市场数据校准。更新前的历史行情保持不变，自更新后的第一晚起生效。
+wn.1.9.25.s1.body,自更新后第一晚起，股票、虚拟币和大宗商品的日 K 由五类虚拟交易者的买卖形成：趋势交易者、价值投资者、散户、做市商和套期保值者，参数按真实市场数据校准。此前行情不变。
 wn.1.9.25.s2.title,大额成交的价格冲击
-wn.1.9.25.s2.body,大额买卖会推动成交价，冲击在之后数晚逐步回落，其中一小部分长期保留。下单区显示预计冲击，持仓的平仓冲击已计入浮动盈亏。
+wn.1.9.25.s2.body,大额成交产生价格冲击。冲击在随后数晚逐步消退，股票和虚拟币另有少量长期保留。下单区显示预计冲击。浮动盈亏已计入平仓冲击。
 wn.1.9.25.s3.title,夜间委托逐笔成交
 wn.1.9.25.s3.body,夜间结算时，委托按下单先后逐笔成交；每成交一笔，都会重新检查止损、止盈和强平。
+wn.1.9.26.title,1.9.26 更新：实时股市、终端模式、还款与特性改进
+wn.1.9.26.s1.title,立即还款可用存款
+wn.1.9.26.s1.body,「立即还款」先扣现金，余额不足时扣除资金池可动用存款，支持部分偿还。还款提示和资金流水分列现金与存款扣款额。每晚自动还款只扣现金，并预留下一期租金。
+wn.1.9.26.s2.title,运气影响特性稀有度
+wn.1.9.26.s2.body,抽取代币特性时计入原版运气。每个未锁定槽位以运气绝对值的百分比概率重抽一次稀有度：运气为正取较高者；运气为负取较低者，且重抽概率最高 50%。「概率说明」按当前运气显示五档概率，稀有度被改变的槽位标有「运气相助」或「运气不佳」。
+wn.1.9.26.s3.title,图鉴集满可锁定两格
+wn.1.9.26.s3.body,集齐特性图鉴后，立项抽取时可同时锁定两格，只重抽余下一格，费用为三倍。集齐前仅可锁定一格，费用为两倍。
+wn.spotops.s1.title,交易区「更多操作」
+wn.spotops.s1.body,在虚拟币列表选中自发代币后，可在交易区通过「更多操作」回购、销毁库存、追加流动性或提取金库，结果在该区显示。关闭「推广」后返回交易区。「前往发行页 ▶」打开该项目总览。
+wn.spotops.s2.title,项目状态
+wn.spotops.s2.body,交易区下方显示信誉及较昨晚的变化、监管风险、项目金库和流动性池。悬停查看说明。发行窗口和行情列表均以上一晚收盘价计算涨跌，首次收盘前以发行开盘价为准。
 # 特性描述术语表：terms 为匹配词形（| 分隔，长者优先），name 为说明标题，tip 为说明。
 glossary.line,{0}：{1}
 glossary.valuation.terms,估值
 glossary.valuation.name,估值
-glossary.valuation.tip,持有人认为合理的价格。价格低于估值时持有人倾向买入，高于估值时倾向卖出。特性的估值加成合计限于 0.5～2 倍，联动另行计算。
+glossary.valuation.tip,持有人认定的合理价格。低于估值时倾向买入，高于时倾向卖出。特性估值倍数合计限于 0.5～2 倍，联动另计。
 glossary.momentum.terms,动量
 glossary.momentum.name,动量
-glossary.momentum.tip,近期涨跌在买卖倾向中的权重。自发项目比较现价与三晚前的收盘价，导入项目另计当晚走势。动量越高，持有人越倾向追涨杀跌。
+glossary.momentum.tip,近期涨跌在买卖倾向中的权重。自发项目比较现价与三晚前收盘价。导入项目计入当晚走势，动量特性另按调整幅度计入三晚趋势。权重越高，越倾向顺势买卖。
 glossary.noise.terms,噪声
 glossary.noise.name,噪声
-glossary.noise.tip,夜间买卖倾向中的随机成分。噪声越大，随机因素对每位持有人买卖决定的影响越大，价格波动越大；噪声越小，走势越平稳。各项调整后的噪声倍数限于 0.3～2.5 倍。
+glossary.noise.tip,夜间买卖倾向的随机成分。噪声越大，随机因素对持有人决策的影响越强，价格波动越大。调整后噪声倍数限于 0.3～2.5 倍。
 glossary.profit.terms,获利了结
 glossary.profit.name,获利了结
-glossary.profit.tip,持仓收益对买卖倾向的影响。账面盈利越多越倾向卖出，影响幅度有上限；导入项目中账面亏损还会提高买入倾向。数值降低时，持有人更愿意继续持有。
+glossary.profit.tip,持仓盈亏对买卖倾向的影响。账面盈利越多，卖出倾向越强（有上限）。导入项目的账面亏损会增强买入倾向。权重越低，越倾向持有。
 glossary.arrivals.terms,来客率
 glossary.arrivals.name,来客率
 glossary.arrivals.tip,每晚新入场投资人的预期人数。各项调整合计限于 0.5～1.8 倍。
@@ -4997,40 +5086,40 @@ glossary.whale.name,大户
 glossary.whale.tip,资金较多的投资人，普通交易主要依据估值。特性中的大户委托另按各自条件触发。
 glossary.speculator.terms,投机型
 glossary.speculator.name,投机型投资人
-glossary.speculator.tip,短线投资人。自发项目中按止盈、止损或持仓期限离场；导入项目中最看重近期涨跌。
+glossary.speculator.tip,短线投资人。在自发项目中，达到止盈、止损条件或持仓期限时离场。在导入项目中，最看重近期涨跌。
 glossary.cautious.terms,稳健型
 glossary.cautious.name,稳健型投资人
 glossary.cautious.tip,保守的投资人，主要依据估值买卖，交易意愿偏低。
 glossary.funding.terms,外部资金
 glossary.funding.name,外部资金
-glossary.funding.tip,场外资金预算，用于新投资人入场及部分特性委托，每 7 晚按规则续拨。外部资金越多，新投资人的钱包越大。加成合计上限 1.8 倍。
+glossary.funding.tip,用于新投资人入场和部分特性委托的场外资金，每 7 晚按规则续拨。资金越多，新投资人的可用资金越多。合计加成上限为 1.8 倍。
 glossary.reserve.terms,预备金
 glossary.reserve.name,预备金
 glossary.reserve.tip,外部资金中尚未分配给投资人的部分。
 glossary.hype.terms,炒作值
 glossary.hype.name,炒作值
-glossary.hype.tip,推广在各类人群中积累的关注度（0～100），提高来客、钱包规模和买入倾向，每晚按人群衰减。与监管风险分开计算。
+glossary.hype.tip,推广按人群积累的关注度（0～100），提高来客人数、新投资人的入场资金和买入倾向。每晚按人群衰减，与监管风险分别计算。
 glossary.heat.terms,热度
 glossary.heat.name,热度
-glossary.heat.tip,导入项目的市场关注度（0～150），影响估值、来客和买卖倾向，基础衰减为每晚 6%。低于 10 的普通夜晚，持有人停止买入，并可能卖出持仓。
+glossary.heat.tip,导入项目的市场关注度（0～150），影响估值、来客人数和买卖倾向，基础衰减率为每晚 6%。普通夜晚低于 10 时，持有人停止买入，可能卖出。
 glossary.shock.terms,热度冲击
 glossary.shock.name,热度冲击
-glossary.shock.tip,导入项目每隔 5～12 晚发生一次，使热度一次性升降，基础幅度 15～35 点，上升概率 55%。特性可调整冲击幅度。
+glossary.shock.tip,导入项目每隔 5～12 晚发生一次热度冲击，基础幅度为 15～35 点，向上冲击的概率为 55%。特性可调整冲击幅度。
 glossary.placement.terms,配售概率|配售
 glossary.placement.name,配售
-glossary.placement.tip,公司以折扣价定向认购项目份额，认购后锁定一段时间。配售概率影响提案出现的机会，规模调整认购预算。
+glossary.placement.tip,公司以折扣价定向认购项目份额，到期解锁。配售概率影响提案出现频率，配售规模调整认购预算。
 glossary.company_trust.terms,公司信任
 glossary.company_trust.name,公司信任
-glossary.company_trust.tip,各公司对发起人的信任度（0～100）。信任越高，公司来访越频繁，背约概率越低。增幅提高后，每次加分按比例放大。
+glossary.company_trust.tip,各公司对发起人的信任度（0～100）。信任越高，来访越频繁，背约概率越低。信任增幅提高时，每次加分按比例增加。
 glossary.regulation.terms,监管风险
 glossary.regulation.name,监管风险
-glossary.regulation.tip,监管部门对项目的关注度，由发起人大量卖出、大额推广、异常提款等行为累积，无新增时每晚回落。偏高时每晚扣减信誉，并可能被立案罚款。
+glossary.regulation.tip,监管部门对项目的关注度。发起人大量卖出、大额推广或异常提款等会增加风险，无新增时每晚回落。风险偏高时每晚扣减信誉，可能立案罚款。
 glossary.reputation.terms,信誉
 glossary.reputation.name,信誉
 glossary.reputation.tip,项目的公信力（0～100），影响来客人数、估值、公司提案和项目规模增长。
 glossary.trust.terms,信任
 glossary.trust.name,信任
-glossary.trust.tip,导入项目的公信力，中值为 50。高于中值时提高估值和买入意愿，低于中值时降低两者；每晚向中值回归。
+glossary.trust.tip,导入项目的公信力。高于中值 50 时提高估值和买入意愿，低于时降低两者。每晚向 50 回归。
 glossary.treasury_share.terms,金库分成
 glossary.treasury_share.name,金库分成
 glossary.treasury_share.tip,外部成交手续费中划入项目金库的比例，上限 95%。
@@ -5039,13 +5128,13 @@ glossary.treasury.name,金库
 glossary.treasury.tip,项目自有资金，收取手续费分成等收入，用于回购和分红；自发项目还以此支付运营成本。
 glossary.interest.terms,买入意愿
 glossary.interest.name,买入意愿
-glossary.interest.tip,加在持有人夜间买卖倾向上的调整值，正值推动买入，负值推动卖出。倾向越过门槛（自发项目 ±0.25，导入项目 +0.20／−0.22）才会下单。常规调整合计限于 ±0.6，特殊夜晚另计。
+glossary.interest.tip,持有人夜间买卖倾向的调整值。正值利于买入，负值利于卖出。总倾向越过阈值（自发项目 ±0.25，导入项目 +0.20／−0.22）才会下单。常规调整合计限于 ±0.6，特殊夜晚的调整另行叠加。
 glossary.link.terms,联动|挂钩|系数
 glossary.link.name,联动
-glossary.link.tip,每晚将联动指数乘以（1 ＋ 系数 × 涨跌幅），单晚乘数不低于 0.5，每项指数限于 0.4～2.5，并按倍数计入估值。市场资产取当日涨跌，其他项目取前一晚涨跌；系数为负时反向变动。
+glossary.link.tip,联动指数每晚乘以（1 ＋ 系数 × 涨跌幅），单晚乘数至少为 0.5。各指数限于 0.4～2.5，作为估值乘数。市场资产取当日涨跌，其他项目取前一晚涨跌。负系数反向联动。
 glossary.sell_fraction.terms,卖出比例
 glossary.sell_fraction.name,卖出比例
-glossary.sell_fraction.tip,持有人每次卖出可售持仓的比例，普通卖单最高约八成（导入项目约八成五），自发项目的投机型持有人离场时按全部可售持仓计算。比例降低后每次卖得更少，抛压减轻。
+glossary.sell_fraction.tip,持有人单次卖出的可售持仓比例。普通卖单的基础上限约八成（导入项目约八成五）。自发项目投机型持有人离场时按全部可售持仓计算。比例越低，卖压越小。
 glossary.price_limit.terms,涨跌限幅|跌幅上限|上涨上限|下跌上限
 glossary.price_limit.name,涨跌限幅
 glossary.price_limit.tip,以前一晚收盘价为基准，限制当晚价格的涨跌幅度。越过边界的委托缩减至可成交的数量。
@@ -5054,19 +5143,19 @@ glossary.buy_cap.name,买入合计上限
 glossary.buy_cap.tip,普通持有人当晚共用的买入预算，按撮合开始时的池中现金计算，基础比例为自发项目 25%、导入项目 35%。
 glossary.order_cap.terms,单笔上限
 glossary.order_cap.name,单笔上限
-glossary.order_cap.tip,普通夜间委托的单笔限额，基础比例为：自发项目买单池中现金的 8%、卖单池中代币的 8%；导入项目买单池中现金的 13%。
+glossary.order_cap.tip,普通夜间委托的单笔基础上限：自发项目买单为池中现金的 8%，卖单为池中代币的 8%。导入项目买单为池中现金的 13%。
 glossary.vesting.terms,自留解禁|团队解禁|自留份额|团队份额|解禁
 glossary.vesting.name,解禁
-glossary.vesting.tip,发起人自留份额（导入项目为原作者团队的份额）按计划分批解锁、可以卖出。自发项目解禁当晚，稳健型持有人倾向卖出；导入项目的团队按各自条件陆续卖出。
+glossary.vesting.tip,发起人自留份额（导入项目为原团队份额）按期分批解禁后可出售。自发项目解禁当晚，稳健型持有人倾向卖出。导入项目团队依计划或价格与概率条件陆续卖出。
 glossary.jump.terms,暴涨或暴跌夜|暴涨夜|暴跌夜|暴涨|暴跌
 glossary.jump.name,暴涨／暴跌夜
-glossary.jump.tip,按概率触发的特殊夜晚，当晚所有持有人的买入意愿一起大幅升降，不受常规 ±0.6 的限制。
+glossary.jump.tip,随机触发的特殊夜晚。所有持有人的买入意愿同步大幅升降，不受常规 ±0.6 的限制。
 glossary.moon.terms,登月夜
 glossary.moon.name,登月夜
-glossary.moon.tip,每隔固定晚数按概率触发的特殊夜晚，买入意愿大幅提高，买入合计上限成倍放大；之后数晚获利了结增强。
+glossary.moon.tip,每隔固定晚数按概率触发。买入意愿大幅提高，买入合计上限按倍数提高。随后数晚获利了结增强。
 glossary.swan.terms,黑天鹅夜
 glossary.swan.name,黑天鹅夜
-glossary.swan.tip,按概率触发的极端夜晚，买入意愿大幅升降、方向各半，买入合计上限放大，当晚涨跌限幅失效。
+glossary.swan.tip,随机触发的极端夜晚。买入意愿大幅升降，方向各半。当晚买入合计上限提高，涨跌限幅失效。
 glossary.revival.terms,涅槃
 glossary.revival.name,涅槃
 glossary.revival.tip,单晚跌幅超过阈值后的次晚，买入意愿提高，买入合计上限放大，并永久提高估值（有累计上限）。
@@ -5078,7 +5167,7 @@ glossary.news.name,项目消息
 glossary.news.tip,特性随机发布的项目公告，利好、利空各半，当晚影响买入意愿，并记入项目记录。
 glossary.buyback.terms,回购
 glossary.buyback.name,回购
-glossary.buyback.tip,用项目金库的资金从池中买入代币并销毁，推高价格，减少总量。
+glossary.buyback.tip,以金库资金从池中买入代币并销毁，使价格上涨、总量减少。
 glossary.burn.terms,销毁
 glossary.burn.name,销毁
 glossary.burn.tip,代币被永久移除，总量随之减少。NPC 买卖时销毁的部分既不归买方，也不进入流动性池，卖压相应减轻。
@@ -5090,18 +5179,152 @@ glossary.pool_cash.name,池中现金
 glossary.pool_cash.tip,流动性池中的现金。大单金额按其比例计算。
 glossary.maker.terms,做市商
 glossary.maker.name,做市商
-glossary.maker.tip,储备充足且价格在限幅内时，先买入再卖回（扣除销毁的部分），价格基本不变，但增加成交额和手续费。
+glossary.maker.tip,储备充足且价格在限幅内时，买入代币后卖回未销毁部分。价格基本不变，成交额和手续费增加。
 glossary.stop_loss.terms,投机止损
 glossary.stop_loss.name,投机止损
 glossary.stop_loss.tip,价格不高于平均持仓成本的 90% 时，自发项目的投机型持有人转为卖出；导入项目中，此时卖出不受「低于估值不卖」的限制。
 glossary.history.terms,经历
 glossary.history.name,经历
-glossary.history.tip,导入码记录的原项目经营情况，包括信誉、经营晚数、配售次数、最高市值和持有人数。导入后折算为初始信任、名气资金、附加热度、首晚来客和较低的噪声。
+glossary.history.tip,导入码中的原项目经营记录：信誉、经营晚数、配售次数、最高市值和持有人数。导入后用于计算初始信任、名气资金、附加热度、首晚来客和噪声降幅。
 glossary.rug_record.terms,卷款撤离记录
 glossary.rug_record.name,卷款撤离记录
-glossary.rug_record.tip,导入码记录的原发起人卷款撤离次数。每次使初始信任降低 15、来客减少 15%；前一晚跌幅超过 10% 时，当晚买入意愿另降 0.12（后两项最多计 3 次）。以上影响均可被特性减轻。
+glossary.rug_record.tip,导入码记录的原发起人卷款撤离次数。每次使初始信任降低 15、来客减少 15%，并在前一晚跌幅超过 10% 时使当晚买入意愿另降 0.12。来客和买入意愿的降幅最多按 3 次计算。特性可减轻这三项影响。
 glossary.celebrity.terms,名人项目
 glossary.celebrity.name,名人项目
 glossary.celebrity.tip,带有名人特性的项目导出时附有名人标记，导入时获得额外热度。
 wn.glossary.s1.title,特性术语说明
-wn.glossary.s1.body,特性描述中的估值、噪声、买入意愿等术语以青色标出，鼠标移到术语上即显示其含义。图鉴、槽位和抽取记录的悬停提示在描述后附有相关术语的说明。
+wn.glossary.s1.body,悬停特性描述中以青色标出的术语（如估值、噪声、买入意愿），可查看定义。图鉴、槽位和抽取记录的悬停提示也附有定义。
+lstock.title,实时股市
+lstock.class,实时股市
+lstock.link,实时股市 ▶
+lstock.pick_link,选择股市版本 ▶
+lstock.link_tip,本存档的股市为实时版。五家公司股价按现实时间变动，与游戏日期无关。每日休市一小时，有公司消息、财报及每周派息。请在实时股市页交易。
+lstock.pick_tip,本存档尚未选择股市版本。可选日 K 版或实时版，选定后不能更改。
+lstock.pick_row,尚未选择股市版本，点击选择日 K 版或实时版
+lstock.pick_title,选择股市版本
+lstock.pick_intro,本存档的五只股票仅可按一种行情交易：按游戏日结算的日 K 行情，或实时行情。
+lstock.pick_name.daily,日 K 版
+lstock.pick_name.live,实时版
+lstock.pick_tag.daily,按游戏日结算的日 K 行情
+lstock.pick_tag.live,按现实时间连续变化的行情
+lstock.pick_line.daily.0,价格每个游戏日结算一次，就寝时生成一根日 K
+lstock.pick_line.daily.1,可用于期权、借贷抵押和散布消息，股息每晚计提
+lstock.pick_line.daily.2,持股人权益按日 K 持仓计算
+lstock.pick_line.daily.3,与 1.9.25 及更早版本的股市相同
+lstock.pick_line.live.0,价格每 5 秒更新，游戏关闭期间继续运行；每天 {0}～{1} 休市
+lstock.pick_line.live.1,公司消息随时发布，财报每 28 天一次，股息每周派发
+lstock.pick_line.live.2,杠杆 1～100 倍，高于 {2} 倍的仓位在休市前自动平仓
+lstock.pick_line.live.3,持股人权益按实时持仓计算；不能用于期权、借贷抵押和散布消息
+lstock.pick_button,选择
+lstock.pick_confirm,确认选择
+lstock.pick_note,本存档的股市版本选定后不可更改。另一版本股票不可新开仓。按 Esc 暂缓，之后可从股票入口选择。
+lstock.pick_warn,本存档的股市将设为「{0}」，之后不能更改。点击「确认选择」生效。
+lstock.chosen.daily,本存档的股市已设为日 K 版。
+lstock.chosen.live,本存档的股市已设为实时版，股票入口改为实时股市页。
+lstock.err.daily_live,本存档的股市为实时版，日 K 股票不可新开仓。请在实时股市页交易。
+lstock.err.daily_unset,本存档尚未选择股市版本，请先点击股票入口选择日 K 版或实时版。
+lstock.err.max_positions,实时股票最多同时持有 {0} 笔仓位。
+live.err.stock_mode,本存档未使用实时版股市，不可新开实时股票仓位。
+live.err.stock_challenge,10U战神存档只能交易日 K 股票。
+live.err.market_closed,休市中，{0} 开盘后才能交易。
+live.kind6,股息
+live.kind7,休市平仓
+lstock.info,行情每 5 秒（现实时间）更新，游戏关闭期间亦然。每日 {0}～{1} 休市：价格不变，暂停开平仓，开盘跳空。杠杆高于 {2} 倍的仓位于休市开始时自动平仓。
+lstock.status_open,交易中，距休市 {0}
+lstock.status_break,休市中，{0} 开盘（{1}后）
+lstock.left_hm,{0} 小时 {1} 分
+lstock.left_m,{0} 分
+lstock.desc,{0}：{1}\n实时版：价格按现实时间连续变化，每天休市一小时。
+lstock.perk_tip,持股人权益按实时持仓和实时价计算。点击查看各公司的档位和股息。
+lstock.perk_value_tip,当日持股本金＝持股量 × 股价，两项均取开店时与当前的较低值。\n持股量为各实时多头的（数量 ÷ 杠杆）之和，上限为同股多头减空头的数量，最低为零。
+lstock.col_rate,年化股息率
+lstock.col_next_pay,下次派息
+lstock.col_mine_short,本期估算
+lstock.div_rule,五家公司每周于不同日期的休市开始时派息。计息股数按各仓位的数量 ÷ 杠杆和持有时间折算，且不超过多空对冲后的净股数；净空头支付股息，高于 {0} 倍的仓位不计。股息率随近 7 天基础股价涨跌调整。
+lstock.tab_news,公司消息
+lstock.tab_calendar,财报与股息
+lstock.tab_intro,公司介绍
+lstock.col_stock,股票
+lstock.col_news,消息
+lstock.col_next_earn,下次财报
+lstock.col_last_earn,上次财报
+lstock.col_per_share,本期每股（估）
+lstock.col_mine,本存档本期（估）
+lstock.cal_next,{0}（{1} 天后）
+lstock.cal_next_hours,{0}（{1} 小时后）
+lstock.cal_note,财报日期固定，结果反映在当日开盘跳空。每股股息按基础股价及其近 7 天涨跌估算，派息时按届时基础股价重算。本存档股息按现有仓位和持有时间估算，高于 {0} 倍的仓位不计。
+lstock.stats,浮动盈亏 {0}　已实现盈亏 {1}　手续费合计 {2}　强平 {3} 次　股息 {4}
+lstock.no_positions,暂无实时股票持仓。
+lstock.no_trades,暂无实时股票成交记录。
+lstock.no_news,近 30 天无公司消息。
+lstock.intraday,杠杆高于 {0} 倍的仓位于 {1} 休市时自动平仓，不可隔夜持有。
+lstock.hover_more,（该 K 线共 {0} 条，详见「公司消息」）
+lstock.hover_div,派息
+lstock.hover_idle,{0} K 线每秒刷新。滚轮缩放，拖动查看历史。▲▼ 公司消息，E 财报，D 派息。4 小时及以上 K 线按交易日划分。
+lstock.intro_rules,日波动率约 {0}，年化股息率 {1}，每 {2} 天发布财报。近 30 天共 {3} 条公司消息及财报。
+lstock.intro_perk,持股人权益：{0}。当前档位 {1}，当日持股本金 {2}。
+lstock.list_positions,另有 {0} 笔实时股票持仓未列于此表，可在实时股市页查看和平仓。
+lstock.btn_view,实时股市
+lstock.notify_tp,实时股票 {0} 止盈成交，成交价 {1}，净盈亏 {2}。
+lstock.notify_sl,实时股票 {0} 止损成交，成交价 {1}，净盈亏 {2}。
+lstock.notify_liq,实时股票 {0} 仓位已强平，强平价 {1}，净盈亏 {2}。
+lstock.notify_close,实时股票 {0} 已平仓，成交价 {1}，净盈亏 {2}。
+lstock.notify_cap,实时股票 {0} 盈利达上限，触发自动减仓，仓位全部平仓。平仓价 {1}，净盈亏 {2}。
+lstock.notify_session,实时股票 {0} 杠杆高于隔夜上限，已于休市时自动平仓，成交价 {1}，净盈亏 {2}。
+lstock.notify_div,实时股票 {0} 派息：{1}。
+lstock.notify_offline,游戏关闭期间实时股票结算：止盈 {0} 笔、止损 {1} 笔、强平 {2} 笔、休市自动平仓 {3} 笔。净盈亏合计 {4}，股息合计 {5}。详见实时股市页的成交记录。
+lstock.notify_news,实时股票快讯｜{0}（{1}）：{2}
+lstock.notify_news_many,实时股市有 {0} 条新的公司消息和财报，详见实时股市页的「公司消息」。
+lstock.notify_news_offline,游戏关闭期间，实时股市发布 {0} 条公司消息及财报。最新（{1}）：{2}｜{3} 详见实时股市页的「公司消息」。
+lstock.earn_beat,{0}公布财报，业绩好于预期。
+lstock.earn_miss,{0}公布财报，业绩不及预期。
+lstock.ev_beat,好于预期 {0}
+lstock.ev_miss,不及预期 {0}
+lstock.news.upgrade,{1}将{0}评级上调至「买入」。
+lstock.news.downgrade,{1}将{0}评级下调至「卖出」。
+lstock.news.buyback,{0}宣布 {2} 的股票回购计划。
+lstock.news.offering,{0}宣布增发新股，募资 {2}。
+lstock.news.order,{0}获得 {2} 的大额订单。
+lstock.news.lawsuit,{0}卷入索赔 {2} 的诉讼。
+lstock.news.probe,{1}对{0}展开调查。
+lstock.news.recall,{0}宣布召回部分产品。
+lstock.news.product,{0}发布新产品，市场反响良好。
+lstock.news.guidance_up,{0}上调全年业绩预期。
+lstock.news.guidance_down,{0}下调全年业绩预期。
+lstock.news.exec_join,{0}聘任新首席执行官，市场看好。
+lstock.news.exec_leave,{0}首席财务官突然离职。
+guide.lstock.nav,实时股市
+guide.lstock.title,实时股市：现实时间股票
+guide.lstock.body,本存档采用实时版。五只股票按现实时间交易，独立于游戏日期和夜间结算。日 K 股票不可新开仓。入口为行情列表「实时股市 ▶」或顶部「股票」页签。\n· <color=#a9e3dc>版本</color>：新存档首次打开终端时选择日 K 版或实时版（可按 Esc 暂缓），选定后不可更改。1.9.25 及更早存档、10U战神存档固定为日 K 版。\n· <color=#a9e3dc>交易时段</color>：每日休市一小时（本地时段见页首），价格冻结，禁止开平仓。开盘跳空后随即检查止盈、止损和强平。其余时段可交易，含周末。\n· <color=#a9e3dc>杠杆</color>：1、2、5、10、20、50、100 倍，1 倍仅做多。高于 10 倍不可隔夜，休市开始时自动平仓。\n· <color=#a9e3dc>公司消息</color>：每只股票每日最多一条，在交易时段内随机发布。价格一次跳变，影响不再扩大或回撤。K 线标注 ▲（利好）、▼（利空）。\n· <color=#a9e3dc>财报</color>：每 28 天发布，日期提前公布。结果反映在开盘跳空中，K 线标注 E。\n· <color=#a9e3dc>股息</color>：五家公司每周错开派息日，均于休市开始时派发，K 线标注 D。计息股数按各仓位的数量 ÷ 杠杆和持有时间折算，且不超过多空对冲后的净股数；净空头付息，高于 10 倍不计。股息率随近 7 天基础股价涨跌调整，倍率可在 Mod 设置中调整。\n· <color=#a9e3dc>持股人权益</color>：按实时持仓和价格计算，档位和效果沿用日 K 版。\n· <color=#a9e3dc>其他</color>：成交冲击、强平、手续费、存档及系统时间规则沿用实时币（见上一页）。实时股票与实时币各限 20 笔仓位，均不适用期权、借贷抵押及散布消息。
+wn.lstock.s1.title,实时股市
+wn.lstock.s1.body,实时版股市的五只股票按现实时间交易，每日休市一小时，提供公司消息、财报和每周股息。新存档首次打开终端时选定日 K 版或实时版，选定后不可更改。1.9.25 及更早存档和 10U战神存档固定为日 K 版。
+ledger.reason.live_close.div,实时币股息
+ledger.reason.live_close.session,实时币休市平仓
+ledger.reason.live_stock_open,实时股票开仓
+ledger.reason.live_stock_close.close,实时股票平仓
+ledger.reason.live_stock_close.tp,实时股票止盈
+ledger.reason.live_stock_close.sl,实时股票止损
+ledger.reason.live_stock_close.cap,实时股票达到收益上限
+ledger.reason.live_stock_close.liq,实时股票强平
+ledger.reason.live_stock_close.div,实时股票股息
+ledger.reason.live_stock_close.session,实时股票休市平仓
+ledger.reason.live_stock_dividend,实时股票股息
+kind.session,休市平仓
+lstock.notify_held,交易终端：{0} 笔实时股票仓位数据无法识别，暂予保留且不参与结算。详见 Mod 日志。
+
+# Mod 设置页（1.9.26）：分组标题、下拉选项的显示名。配置文件里存的仍是「中文 / English」原值，这里只改显示
+set.section,交易终端
+set.terminal_spot.choice.auto,自动
+set.terminal_spot.choice.window,窗户下
+set.terminal_spot.choice.bin,垃圾桶旁
+set.terminal_spot.choice.right_wall,右侧墙面
+set.terminal_spot.choice.custom,自定义（拖动）
+set.terminal_spot.choice.hidden,不挂（只用快捷键）
+set.terminal_layout.choice.zones,分区
+set.terminal_layout.choice.classic,经典
+set.terminal_layout.choice.combined,全览
+set.terminal_mode.choice.full,完整模式
+set.terminal_mode.choice.stocks,股市模式
+set.terminal_mode.choice.crypto,虚拟币模式
+set.ui_language.choice.game,跟随游戏
+set.ui_language.choice.ko,韩语

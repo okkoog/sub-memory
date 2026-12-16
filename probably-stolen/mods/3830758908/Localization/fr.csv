@@ -26,10 +26,10 @@ text_025,Ne vous inquiétez pas. mes crédits devraient durer jusqu'à notre pro
 text_026,"Je vous laisserai dans votre travail, je m'arrêterai quand j'ai quelque chose de nouveau à vous montrer."
 text_027,Merci d'avoir pris le temps de regarder. je vais vous laisser revenir au travail. voir la prochaine fois!
 text_028,Kit d’extension de logements pour puces
-text_029,Kit à usage unique ajoutant un emplacement de puce à une imprimante 3D ou à un décodeur de mots de passe. Maximum : 3 emplacements pour les imprimantes et 5 pour les décodeurs.
-text_030,Module de résonance
-text_031,Synchronisation résonante
-text_032,"Absorbe 20 % de l’attribut de base de plus grande amplitude de chaque [module] adjacent, positif ou négatif. Chaque module de résonance supplémentaire dans la même machine augmente l’absorption de 10 points de pourcentage. Les modules de résonance ne s’absorbent pas mutuellement leurs attributs."
+text_029,"Ajoute un emplacement de puce à une imprimante 3D, à un décodeur de mots de passe ou à un drone récupérateur industriel. Limite de 3 emplacements pour l’imprimante, de 5 pour le décodeur et de 6 pour le drone."
+text_030,Module de résonance α
+text_031,Résonance coordonnée
+text_032,"Hérite de 35 % de la statistique de base la plus élevée en valeur absolue de chaque [module] adjacent, en conservant son signe. Les modules de résonance sont exclus."
 text_033,Sélectionner
 text_034,Lecture en cours
 text_035,Puce d’imprimante 3D (carte d’accès jetable vierge × 2)
@@ -40,7 +40,7 @@ text_039,Une source d’énergie disponible de faible qualité compatible avec l
 text_040,"Une simple batterie disposable d’« origine inconnue », fabriquée par Gabrielle."
 text_041,La visite de Gabrielle (Test)
 text_042,Niveau supérieur de la réputation 20 (Test)
-text_043,Modules de résonance (trois formes)
+text_043,Modules de résonance α et β (trois formes chacun)
 text_044,Étiquette 3D (Test)
 text_045,Nouveaux chips et matériaux de recettes (Test)
 text_046,Batterie facile à utiliser (Test)
@@ -128,7 +128,7 @@ compiler_next_overwrite_upgrade,À suivre : remplacer pour augmenter le niveau d
 compiler_next_overwrite_downgrade,À suivre : remplacer pour réduire le niveau de {0} → {1}
 compiler_working_overwrite_upgrade,Remplacement avec hausse de niveau : {0} → {1}
 compiler_working_overwrite_downgrade,Remplacement avec baisse de niveau : {0} → {1}
-compiler_full,L’écriture de cet effet dépasse 100 % de l’utilisation.
+compiler_full,L’écriture de cet effet dépasserait la capacité du module.
 compiler_unknown,Cet effet n’est pas soutenu pour la compilation.
 compiler_conflict,Les effets sont incompatibles.
 compiler_type,Cet effet est incompatible avec ce type de module.
@@ -168,27 +168,27 @@ compiler_working_enhance,Amélioration : {0}
 compiler_enhance_risk,Chaque tentative utilise une source d'écriture ; les écriture de destination restent inchangées.
 compiler_enhanced,L’amélioration a réussi.
 compiler_enhance_failed,L’amélioration a échoué ; le disque de destination est inchangé.
-compiler_learning_desc_level,Ce module conserve ses attributs de base initiaux et gagne {0} points de pourcentage après chaque utilisation. Les attributs positifs sont plafonnés à {1} fois leur valeur initiale ; les attributs négatifs peuvent progresser jusqu’à zéro.
-compiler_degrading_desc_level,"Les attributs de base initiaux sont multipliés par {0}, mais les attributs positifs perdent {1} points de pourcentage à chaque utilisation."
+compiler_learning_desc_level,Ce module conserve ses attributs de base initiaux et gagne {0}% après chaque utilisation. Les attributs positifs sont plafonnés à {1} fois leur valeur initiale ; les attributs négatifs peuvent progresser jusqu’à zéro.
+compiler_degrading_desc_level,"Les attributs de base initiaux sont multipliés par {0}, mais les attributs positifs perdent {1}% à chaque utilisation."
 compiler_overvolted_desc_level,"Les attributs de base initiaux sont multipliés par {0}, mais chaque utilisation a {1} % de chances de détruire le module."
 compiler_premium_desc,Les attributs de base de ce module augmentent de {0} %.
 compiler_inferior_desc,Les attributs de base de ce module diminuent de {0} %.
 compiler_receiver_desc,Chaque [nœud] adjacent confère à ce module un bonus temporaire de {0} % à ses attributs.
 compiler_top_desc,"Si le module touche le bord supérieur du compartiment, il reçoit un bonus temporaire de {0} %."
 compiler_side_desc,"Si le module touche le bord gauche du compartiment, il reçoit un bonus temporaire de {0} %."
-compiler_learning_desc,Ce module conserve ses attributs de base initiaux et gagne {0} points de pourcentage après chaque utilisation. Les attributs positifs sont plafonnés à {1} fois leur valeur initiale ; les attributs négatifs peuvent progresser jusqu’à zéro.
+compiler_learning_desc,Ce module conserve ses attributs de base initiaux et gagne {0}% après chaque utilisation. Les attributs positifs sont plafonnés à {1} fois leur valeur initiale ; les attributs négatifs peuvent progresser jusqu’à zéro.
 compiler_feedback_desc,"Les attributs de base initiaux augmentent de 25 %, mais le module absorbe temporairement {0} % des attributs de base négatifs des [modules] adjacents."
 compiler_not_compilable,Cet effet spécial ne peut pas être compilé.
 compiler_fixed_effect,Non compilable
-compiler_no_compilable_effect,"Aucun effet spécial ne peut être exporté, ou l'exportation serait supérieur à 100% d'utilisation."
-compiler_extract_capacity,L’exportation de cet effet négatif dépasse 100 % de l’utilisation du module.
+compiler_no_compilable_effect,"Aucun effet spécial à extraire, ou l’extraction dépasserait la capacité du module."
+compiler_extract_capacity,L’extraction de cet effet négatif dépasserait la capacité du module.
 tuning_matrix_name,Module de matrice de réglage
-tuning_matrix_desc,"Utilise des disques de compilation pour renforcer les caractéristiques de base du module cible. Un niveau d’effet plus élevé améliore davantage les caractéristiques, avec moins de chances de réussite. Chaque réglage remplace le précédent."
+tuning_matrix_desc,"Règle un module à l’aide d’un disque de compilation. Les effets purement négatifs augmentent sa capacité de 25 % par niveau. Les effets positifs et mixtes améliorent les trois caractéristiques de base. Les deux réglages peuvent coexister et ne remplacent que ceux du même type. Plus le niveau est élevé, plus le bonus est fort et les chances de réussite faibles."
 tuning_matrix_blank,Pas à tonner.
-tuning_matrix_current,Niveau de réglage : {0}
-compiler_next_tune,À suivre : régler au niveau {0} et ajouter {1} points de pourcentage aux trois attributs de base
+tuning_matrix_current,Niveau de réglage positif : {0}
+compiler_next_tune,À suivre : régler au niveau {0} et ajouter {1}% aux trois attributs de base
 compiler_working_tune,Réglage avec : {0}
-compiler_tune_risk,Le succès remplace le tonage précédent; l'échec le laisse inchangé. Chaque tentative coûte un disque à écrire.
+compiler_tune_risk,"En cas de réussite, seul le réglage du même type est remplacé. Un échec ne change rien. Chaque tentative consomme une utilisation du disque."
 compiler_tuned,Tuning a réussi.
 compiler_tune_failed,Tuning a échoué ; le bonus existant est inchangé.
 compiler_copy_failed,La copie a échoué ; le disque blanc a été consommé.
@@ -227,7 +227,7 @@ debug_items_nodes,Les trois nœuds de l’atelier
 debug_items_compiler,Compiler + 4 disques blancs + matrice de tuning
 debug_items_printer,L’imprimante 3D de l’atelier
 debug_items_materials,"Atelier | Puces, modules et matériaux de test"
-debug_items_resonance,Le kit d'essai du module de résonance
+debug_items_resonance,Atelier | Modules de résonance α et β (trois formes chacun)
 debug_items_battery,Bataille simple à disposer x3
 debug_story_status,L'histoire de l'atelier dépenses et l'état des événements
 debug_story_visit,Histoire de l'atelier Queue introduction ou visite régulière
@@ -632,7 +632,7 @@ drone_upgrade_hint,"Travail : récupère pendant ton sommeil et revient au compt
 drone_last_result,"Dernière sortie : {0} fouilles, {1} objets conservés, {2} abandonnés, {3} kJ consommés."
 drone_night_result,Le drone a terminé sa mission de récupération et rapporté {0} objets. Il n’a subi aucune attaque.
 debug_items_drone,"Drone | Machine, batterie et pistolet"
-debug_items_drone_upgrades,Drone | Tous les matériaux d’amélioration
+debug_items_drone_upgrades,Drone | Matériaux et outil d’amélioration industrielle standard
 drone_defense,Défense : {0}%
 drone_upgrade_armament,Armement ({0}) : {1}/{2}
 aui_section_attributes,Attributs
@@ -704,7 +704,7 @@ aui_power_draw,Consommation d’énergie
 aui_nightly_learning,Apprentissages par nuit
 aui_nightly_grades,Rangs par nuit
 machine_storage_kit_name,Outil d’amélioration industrielle standard
-machine_storage_kit_desc,Agrandit les compartiments du four et ajoute des emplacements pour les modules de fusion et les additifs. Peut aussi ajouter une seconde ligne de production à une imprimante 3D. Une amélioration par machine.
+machine_storage_kit_desc,"Agrandit le four et ajoute des compartiments de fusion et d’additifs, ou transforme le drone récupérateur en modèle industriel. Sur une imprimante 3D, la première utilisation ajoute une deuxième ligne, la seconde une troisième et des compartiments communs pour les modules d’impression et les matériaux."
 furnace_auxiliary_input,Additifs
 furnace_specialist_modules,Modules de fusion
 furnace_compact_modules_hint,Libérez les anciennes cases et rouvrez le four pour mettre à jour la disposition.
@@ -1066,3 +1066,45 @@ vi_partner_bye,Bye-bye~
 vi_partner_space,"Tu me fais un peu de place pour les puces ?\nSi j’en laisse tomber une, on va passer la journée à la chercher."
 sword_ron_hilt_chip_name,Puce d’imprimante 3D (poignée réglementaire Ron)
 sword_ron_hilt_chip_desc,Cette puce renferme un modèle numérique destiné aux imprimantes 3D.
+adult_tourist_name,Touriste en quête de plaisirs
+adult_tourist_intro,Mon vaisseau repart demain.
+adult_tourist_request,Des clopes ! De l’alcool ! Des petits jouets ! J’ai envie de rapporter un peu de tout. Un de chaque me suffit.
+adult_worker_name,Accro au sexe du niveau intermédiaire
+adult_worker_intro,"Tu as un petit truc pas trop cher ? En ce moment, dès que je stresse, je ne pense plus qu’à ça.\nDis-moi d’abord le prix. Il faut qu’il me reste de quoi manger."
+resonance_beta_name,Module de résonance β
+resonance_beta_effect,Résonance collective
+resonance_beta_desc,"Les valeurs de base de performance, d’efficacité et de qualité sont de 15% chacune. Chaque module de résonance supplémentaire (α ou β) sur la même machine ajoute 15% à ces trois valeurs."
+drone_industrial_name,Drone récupérateur industriel
+drone_industrial_desc,"Le compartiment intelligent accepte les modules universels. La puce de la décharge est intégrée et ne peut pas être retirée. Le nombre de lecteurs de puces de carte peut passer de 1 à 6. À chaque recherche, la chance de trouver un objet épinglé est de 25 %, ou de 7,5 % pour les produits de luxe volés au port des contrebandiers. Chaque taux est divisé par le nombre de types valides. Les doublons ne comptent pas."
+drone_map_bay,Puces de carte
+drone_smart_bay,Modules intelligents
+drone_target_bay,Butin épinglé
+drone_anchor_label,Épinglage
+drone_anchor_active,Actif
+drone_anchor_other_map,Absent de cette carte
+drone_anchor_unavailable,Impossible à épingler
+drone_map_smuggler,Puce de carte (Port des contrebandiers)
+drone_map_industrial,Puce de carte (Ancienne zone industrielle)
+drone_worn_engineering_crate,Vieille caisse de ravitaillement (service mécanique)
+drone_map_dump,Puce de carte (Décharge)
+drone_map_dump_desc,Une puce contenant les coordonnées de la décharge. Les déchets de toute la station s’y entassent.\nIntégrée au drone récupérateur industriel.\nDanger  Modéré
+drone_map_dump_flavor,"Ici, un déchet est une marchandise qui n’a pas encore trouvé preneur."
+drone_map_industrial_desc,"Une puce contenant les coordonnées de l’ancienne zone industrielle. Des matériaux industriels, des pièces mécaniques et des outils de réparation jonchent encore les ateliers abandonnés.\nDanger  Faible"
+drone_map_industrial_flavor,"À l’arrêt de la production, les ouvriers ont reçu l’ordre d’évacuer sur-le-champ. Ils n’ont visiblement pas eu le temps de tout emporter."
+drone_map_smuggler_desc,"Une puce contenant les coordonnées du port des contrebandiers. Près des quais de fret, on trouve souvent de l’alcool et des médicaments, parfois même de la contrebande.\nDanger  Élevé"
+drone_map_smuggler_flavor,"À chaque contrôle surprise des cargos par la patrouille, les déchets du port prennent soudain de la valeur."
+tuning_matrix_negative_current,Niveau de réglage négatif : {0} (capacité {1} %)
+compiler_next_tune_negative,"À suivre : réglage négatif au niveau {0}, capacité fixée à {1} %"
+compiler_tune_over_capacity,L’occupation actuelle dépasse la nouvelle capacité. Réglage impossible.
+printer_specialist_modules,Modules d’impression
+production_load_name,Module de production en surcharge
+production_load_effect,Production en surcharge
+production_load_desc,Le four traite un lot de plus par nuit pour chaque tranche de 75 points de performance. Les lots supplémentaires ne consomment que des matériaux.\nL’imprimante reporte le travail restant sur le lot suivant. Toutes les lignes partagent une seule dépense d’énergie par cycle.
+production_precision_name,Module d’impression de précision
+production_precision_effect,Impression de précision
+production_precision_desc,L’impression utilise 50% de moins de chaque matériau. Les quantités sont arrondies à l’entier supérieur.
+debug_items_production_modules,Atelier | Surcharge + impression de précision
+drone_gift_hello,"Alors, les affaires marchent bien ? Tiens, tu as déjà transformé ton drone récupérateur en modèle industriel ?"
+drone_gift_offer,Alors je tombe bien. Ce serait dommage de l’envoyer toujours à la décharge.
+drone_gift_handoff,"Tiens, une puce de carte de l’ancienne zone industrielle et un kit d’extension de logements pour puces. Je t’offre les deux !"
+drone_gift_bye,"Ajoute d’abord un logement avec le kit, puis glisse la puce dedans.\nLa prochaine fois, tu me raconteras ce qu’il a déniché !"

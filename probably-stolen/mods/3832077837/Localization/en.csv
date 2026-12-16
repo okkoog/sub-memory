@@ -48,7 +48,7 @@ label_blended,Blended
 category_blended_wine,Wine Quality
 category_wine_blend,Production
 making_notes_name,Blended Wine Recipe
-making_1,"[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- Attach a liquid container to the Blender\n- Add anything that gives plant matter, such as edible Dream Caps, Dream Caps or Nightmare Caps\n- Blend them; Dream Cap and Nightmare Cap mush also turn into plant matter when heated\n[[section:Step 8: Make acetic acid]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- Take the container from the previous step\n- Put it on the Heating Plate\n- Boil it dry above 100°C, then dry-distill it above 150°C: the plant matter turns into acetic acid and char"
+making_1,"[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- Attach a liquid container to the Blender\n- Add anything that gives plant matter, such as edible Dream Caps, Dream Caps or Nightmare Caps\n- Blend them; Dream Cap and Nightmare Cap mush also turn into plant matter when heated\n[[section:Step 8: Make acetic acid]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- Take the container from the previous step\n- Put it on the Heating Plate\n- Boil it dry above 100°C, then dry-distill it above 130°C: the plant matter turns into acetic acid (30%) and char (60%); above 150°C char turns to ash"
 making_2,"[[section:Step 9: Make ethyl acetate]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- Add as much alcohol as there is acetic acid\n- Add acid making up 1% of all the liquid\n- Heat the mix to 60-75°C: the acetic acid and alcohol form ethyl acetate"
 making_3,"[[section:Step 10: Purify the product (optional)]]\n- Once esterification is done, neutralize with base: it takes the acid first, then any acetic acid left\n- Filter out the debris with a Water Filter; the ethyl acetate, alcohol and water left can all be used as they are"
 making_4,"- Blend to 20-25% alcohol of all the liquid, with 1-2 mL of ethyl acetate per 1000 mL of liquid, and other impurities no more than 1% of the liquid"
@@ -64,7 +64,7 @@ selling_6,"- Trade board orders catch any false label"
 selling_7,"- When caught, it sells as blended wine of its real quality\n- False labels that are sold without being caught add up to fraud"
 making_alcohol,"[[section:Step 1: Ingredients]]"
 making_alcohol_1,"[[image:vanilla_chem_ext:blender_b|w=24|h=24|gap=6|float=left]]\n- Attach a liquid container to the Blender\n- Add a few Nutrifruit\n- Blend them into nutrifruit mash"
-making_alcohol_2,"[[section:Step 2: Make sugar]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- Take the container from the previous step\n- Put it on the Heating Plate\n- Add acid making up 0.5%-1% of the liquid\n- Heat the mix above 90°C to hydrolyse the starch into sugar\n[[gap:8]]\n[[text:Note: the heat of this step also kills microbes|color=#3D823F|align=center]]"
+making_alcohol_2,"[[section:Step 2: Make sugar]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- Take the container from the previous step\n- Put it on the Heating Plate\n- Add acid making up 0.5%-1% of the liquid (keep total acid and base at 10% or below, or sugar precipitates into debris)\n- Heat the mixture above 90°C to hydrolyse the starch into sugar\n[[gap:8]]\n[[text:Note: the heat of this step also kills microbes|color=#3D823F|align=center]]"
 making_alcohol_3,"[[gap:-4]]\n[[section:Step 3: Neutralize]]\n- Add base until acid and base together are under 1% of the liquid\n[[section:Step 4: Ferment]]\n[[image:vanilla_chem_ext:heating_plate_b|w=24|h=24|gap=6|float=left]]\n- Cool it below 45°C"
 making_alcohol_4,"- Dissolve yeast in the container and keep it at 20-35°C overnight: the yeast grows and ferments the sugar into alcohol 1:1 by volume\n- Wine Yeast stops fermenting at 12% alcohol, Super Yeast at 18%\n- For sugary mash, Super Yeast is recommended\n[[gap:8]]\n[[text:Note: Red Yeast and mash that was not fully sterilised make methanol while fermenting; heat to 65-75°C to boil it off|color=#853737]]"
 making_alcohol_5,"[[gap:-4]]\n[[section:Step 5: Concentrate the alcohol]]\n[[image:vanilla_chem_ext:fridge|w=24|h=24|gap=6|float=left]]\n- Put the container in the fridge Freeze Zone and let the water freeze; take it out once everything else is about 25% of the liquid (ice not counted)\n- Filter out the ice with Kotton Fabric; the alcohol is concentrated to at most about 25% of the total\n[[section:Step 6: Purify the alcohol (optional)]]\n[[image:vanilla_chem_ext:evaporator_b|w=24|h=24|gap=6|float=left]]\n- Put the container in an Evaporator with an Evaporator Solvent Recovery Module\n- Make sure the Evaporator has an Energy Cell for power\n- Wait until the next day for the Evaporator to finish"
@@ -453,32 +453,51 @@ electrolyzer_lines_no,"Feed slot empty: nitric oxide from air (A), 375 mL a nigh
 liquid_nitric_acid,Nitric Acid
 liquid_tnt,Trinitrotoluene
 dynamite_name,Bundle of Dynamite
-dynamite_desc,"Three sticks of TNT taped together, fuses showing. Made in the Chem Finisher from 250 mL of dry trinitrotoluene."
+dynamite_desc,"Three sticks of explosive taped together, fuses showing. Made in the Chem Finisher from 250 mL of dry TNT or HMX (octogen); 80%+ HMX grants High Explosive (+50% value)."
 dynamite_flavor,"The packaging never got finished."
+dynamite_tooltip_high_explosive,High Explosive (+{0}%)
 nitrocellulose_s_name,Small Nitrocellulose
 nitrocellulose_name,Nitrocellulose
 nitrocellulose_l_name,Large Nitrocellulose
 nitrocellulose_desc,"Kotton fiber treated with nitric acid: a white, fluffy clump that catches fire easily."
 reloading_press_name,Reloading Press
-reloading_press_desc,"A small hand press for pistol rounds. Nitrocellulose goes into the hopper as propellant, each round taking as much as its price; armour-piercing rounds also take TNT from the liquid container."
+reloading_press_desc,"Why use outdated black powder?\nA military-grade press for .22, 10mm, 12 gauge and 25mm grenades. Takes matching-calibre projectiles, casings and nitrocellulose propellant, plus TNT for AP rounds and grenades, or U-238 for depleted uranium rounds. All output carries a +15% military-grade markup (+35% more for DU)."
 reloading_press_label_powder,Nitrocellulose
 reloading_press_label_container,Container
 reloading_press_label_output,Output
+reloading_press_label_projectile,Projectiles
+reloading_press_label_casing,Casings
 reloading_press_label_control,Control
 reloading_press_btn_press,Press
 reloading_press_caliber_small,Calibre: .22 pistol
-reloading_press_caliber_heavy,Calibre: heavy pistol
+reloading_press_caliber_heavy,Calibre: 10mm
+reloading_press_caliber_12ga,Calibre: 12 Gauge
+reloading_press_caliber_25mm,Calibre: 25mm Grenade
 reloading_press_type_0,Type: non-lethal
 reloading_press_type_1,Type: normal
 reloading_press_type_2,Type: armour-piercing
+reloading_press_type_3,Type: airburst
+reloading_press_type_4,Type: depleted uranium
 reloading_press_count,Batch: ×{0}
-reloading_press_made_some,Pressed {0} of {1}: out of propellant or TNT
+reloading_press_made_some,"Pressed {0} of {1}: out of propellant, components or filler"
 reloading_press_cost,"{0} propellant a round"
 reloading_press_cost_tnt,"{0} propellant and {1} mL TNT a round"
+reloading_press_cost_du,"{0} propellant and {1} mL U-238 a round"
+reloading_press_cost_tnt_du,"{0} propellant, {1} mL TNT and {2} mL U-238 a round"
 reloading_press_hopper,"Hopper: {0} / {1}"
 reloading_press_status_ready,Ready
 reloading_press_status_no_powder,Not enough propellant
 reloading_press_status_no_tnt,Not enough TNT
+reloading_press_status_no_du,Not enough U-238
+reloading_press_status_no_projectile,Missing matching projectile
+reloading_press_status_no_casing,Missing matching casing
+reloading_press_du_name,DU {0}
+reloading_press_du_22,.22 SR Depleted Uranium
+reloading_press_du_10,10mm Depleted Uranium
+reloading_press_du_12,12 Gauge Depleted Uranium
+reloading_press_du_25,25mm Depleted Uranium Grenade
+reloading_press_tooltip_military,Military-Grade (+{0}%)
+reloading_press_tooltip_du,Depleted Uranium (+{0}%)
 reloading_press_status_full,The output is full.
 explosives_notes_name,Explosives Production Notes
 explosives_1,"[[section:Step 1: Make nitric oxide]]\n[[image:vanilla_chem_ext:icon_electrolyzer|w=24|h=24|gap=6|float=left]]\n- Leave the Electrolyzer's feed slot empty\n- Put an Empty Gas Canister in product A\n- Make sure the Electrolyzer has an Energy Cell for power, and turn on the switch at the top right of the feed panel\n- Wait until the next day, then collect the nitric oxide from the canister in product A\n[[gap:4]]\n[[text:Note: the Electrolyzer's switch starts off (red); turn it on (blue) by hand|color=#853737]]"

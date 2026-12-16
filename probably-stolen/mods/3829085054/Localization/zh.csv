@@ -18,10 +18,13 @@ is_cfg_zero_count_name,优先取出0次数
 is_cfg_zero_count_desc,手动取出时，优先出0次数的物品。
 is_cfg_zero_water_name,优先取出空水瓶
 is_cfg_zero_water_desc,手动取出时，优先出空水瓶。
+is_cfg_compacted_first_name,优先取出不完整的压块
+is_cfg_compacted_first_desc,手动取出时，优先取出没有装满的压块。
 
 # ===== 物品与通用提示 =====
 is_item_box_name,收纳箱
 is_msg_not_owned,请先购买后再操作
+is_msg_hopper_manual,「{0}」不能直接放进收纳箱，请手动拖到具体格子中存放
 
 # ===== 存入拒绝（BoxTransfer）=====
 is_msg_store_not_owned,请先购买后再存
@@ -134,6 +137,7 @@ is_gp_pull,吸纳同类
 is_gp_guard,禁止被吸纳
 is_gp_restock_guard,不参与全箱上架
 is_gp_keep_one,上货至少留一件
+is_gp_even_restock,自动上货均摊
 is_gp_capturing,按键绑定中，Esc取消
 is_gp_bind_fail,快捷键绑定失败，{0}
 is_gp_conflict_own_stow,该键已被本箱一键收纳占用
@@ -169,7 +173,7 @@ is_msg_link_list_in_store,请回到店内再打开配对清单
 is_msg_link_cancel,已退出容器配对
 is_msg_link_bad_not_container,这不是容器
 is_msg_link_bad_locked,这个容器上锁了，打不开
-is_msg_link_bad_bay,储藏区/机器区/走私格用开关设置，不需要配对或排除
+is_msg_link_bad_bay,储藏区/机器区/走私格/物资箱用开关设置，不需要配对
 is_msg_link_bad_box,不能选收纳箱
 is_msg_link_bad_self,不能选收纳箱本体
 is_msg_link_bad_owned,这不是你的容器
@@ -240,6 +244,8 @@ is_tip_uses,次数：{0}
 is_tip_next_battery,下一件电量：{0}/{1} kJ
 is_tip_next_durability,下一件耐久：{0}/{1}
 is_tip_next_uses,下一件次数：{0}/{1}
+is_tip_compacted,份数：{0}/{1}
+is_tip_compacted_total,（共 {0} 份）
 is_tip_next_water,下一瓶水量：{0}
 is_tip_water_total,（总计{0}）
 is_tip_value,价值：{0}
@@ -257,6 +263,8 @@ is_cfg_allow_animals_name,允许存放动物
 is_cfg_allow_animals_desc,"开启后老鼠、鱼等动物可存入。每只动物都单独保存年龄、体重、基因，为了保住这些属性，这类数据无法合并。十箱塞满（10 箱 × 125 格 × 999 只）约占 4.2 GB 存档，会非常非常卡。正常游玩建议存入的动物不要超过 200 只（约 0.7 MB）。关闭时（默认）拒收动物，箱内原有的仍可取出。"
 is_cfg_doctor_no_box_name,博士不卖收纳箱
 is_cfg_doctor_no_box_desc,"开启后，杰克逊博士的货源里不再出现收纳箱（地图拜访与来访都不补）。已有的收纳箱不受影响，新档仍会配发 1 个。"
+is_cfg_fresh_box_name,崭新的开局收纳箱
+is_cfg_fresh_box_desc,"开局收纳箱不再带有破旧标签，已有的收纳箱不受影响。"
 is_cfg_request_box_name,市场委托可识别收纳箱库存
 is_cfg_request_box_desc,"开启后，市场委托的交付按钮会统计所有收纳箱内的物品，点交付时直接从箱内扣件。收纳箱放在背包里也算。"
 is_cfg_keep_cold_name,保留冰镇标签
@@ -272,6 +280,7 @@ is_cfg_grape_mix_desc,"默认关闭，葡萄按品质（霉变 / 差 / 好 / 优
 is_gp_bay_storage,可吸纳储藏区
 is_gp_bay_machine,可吸纳机器区
 is_gp_bay_smuggler,可吸纳走私格
+is_gp_bay_crate,可吸纳物资箱
 
 # ===== 开关开启提示（2026-11-10，只在开启时弹）=====
 is_toast_opt_pull,吸纳同类，一键收纳会从其他收纳箱取货
@@ -282,6 +291,7 @@ is_toast_opt_baystor,可吸纳储藏区（所有存档生效）
 is_toast_opt_baymach,可吸纳机器区（所有存档生效）
 is_toast_opt_baysmug,可吸纳走私格（所有存档生效）
 is_toast_opt_hidename,已隐藏所有收纳箱的名字
+is_toast_opt_evenrestock,自动上货均摊，每格轮流各上一件（所有收纳箱生效）
 
 # ===== 开关关闭提示（2026-11-10 用户要求：开启/关闭都弹）=====
 is_toast_off_pull,吸纳同类，一键收纳不再从其他收纳箱取货
@@ -291,7 +301,10 @@ is_toast_off_keepone,自动上货不再保留最后一件
 is_toast_off_baystor,不再吸纳储藏区（所有存档生效）
 is_toast_off_baymach,不再吸纳机器区（所有存档生效）
 is_toast_off_baysmug,不再吸纳走私格（所有存档生效）
+is_toast_opt_baycrate,可吸纳物资箱（所有存档生效）
+is_toast_off_baycrate,不再吸纳物资箱（所有存档生效）
 is_toast_off_hidename,已显示所有收纳箱的名字
+is_toast_off_evenrestock,自动上货不再均摊，一格出完再换下一格（所有收纳箱生效）
 
 # ===== 手册（2026-11-16）=====
 # 手册与入口。手册由 Books/itemstorage_manual.json 定义，从齿轮面板标题栏的
@@ -308,9 +321,11 @@ is_gp_pull_desc,一键收纳时，从其他收纳箱把这件物品取过来
 is_gp_guard_desc,其他收纳箱的一键收纳不许从本箱取货
 is_gp_restock_guard_desc,全箱上货跳过本箱；本箱按钮和快捷键照常能用
 is_gp_keep_one_desc,自动出口给同类留最后 1 件，保住开格记录；手动取走不受限
+is_gp_even_restock_desc,上货时每格轮流各上一件，先把种类铺开；关掉则一格出完再换下一格。所有收纳箱生效
 is_gp_bay_storage_desc,一键收纳会把储藏区里的东西一起收进来（所有分页）。所有收纳箱生效
 is_gp_bay_machine_desc,收机器区里玩家丢进去的散件，机器本身不会被收走。所有收纳箱生效
 is_gp_bay_smuggler_desc,收走私格里的物品。所有收纳箱生效
+is_gp_bay_crate_desc,一键收纳已解锁物资箱内的物品。所有收纳箱生效
 is_gp_hide_name_desc,所有收纳箱都不显示名字（所有存档生效），箱子照常使用
 
 # ===== 手册正文（4 页 × 标题/小节/正文）=====

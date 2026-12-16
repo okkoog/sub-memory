@@ -26,10 +26,10 @@ text_025,私のクレジットは次の取引まで続くべきです!周りを�
 text_026,私はあなたをあなたの仕事に置き去りにします. 私はあなたに何か新しいことを示すときに止めます。
 text_027,おかげさまで、仕事に戻って来てくれてありがとう!次回もお会いしましょう!
 text_028,チップスロット拡張キット
-text_029,3Dプリンターまたはパスワード解読機のチップスロットを1つ増やす使い捨てキット。プリンターは最大3枠、解読機は最大5枠まで拡張できる。
-text_030,共振モジュール
-text_031,共振同期
-text_032,隣接する各［モジュール］から、正負を問わず絶対値が最大の基礎ステータスを20%吸収する。同じ機械内に共振モジュールが1個増えるごとに吸収率が10ポイント上昇する。共振モジュール同士では吸収しない。
+text_029,3Dプリンター、パスワード解読機、産業用回収ドローンのチップ枠を1つ増設する。プリンターは最大3枠、解読機は最大5枠、ドローンは最大6枠。
+text_030,共振モジュールα
+text_031,協調共振
+text_032,隣接する共振以外の各［モジュール］から、絶対値が最大の基礎能力値の35%を符号を保ったまま引き継ぐ。
 text_033,選択
 text_034,読み取り中
 text_035,3Dプリンターチップ（空の使い捨てキーカード × 2）
@@ -40,7 +40,7 @@ text_039,ほとんどの機械と互換性のある低級利用可能な電源�
 text_040,ガブリエルによって作られた「未知の起源」の単純な放出可能なバッテリー。
 text_041,ガブリエル訪問(テスト)
 text_042,トップレベルの評判20(テスト)
-text_043,レソンモジュール(三形)
+text_043,共振モジュールα・β（各3形状）
 text_044,3Dプリンター(テスト)
 text_045,新しいチップとレシピ材料(テスト)
 text_046,シンプルな使用可能なバッテリー(テスト)
@@ -128,7 +128,7 @@ compiler_next_overwrite_upgrade,次の処理：上書きでレベルを上げる
 compiler_next_overwrite_downgrade,次の処理：上書きでレベルを下げる（{0} → {1}）
 compiler_working_overwrite_upgrade,上書きでレベルを上昇中：{0} → {1}
 compiler_working_overwrite_downgrade,上書きでレベルを低下中：{0} → {1}
-compiler_full,この効果を書くことは100%の使用量を超えるでしょう。
+compiler_full,この効果を書き込むと、モジュールの使用率が上限を超えます。
 compiler_unknown,この効果は、編集のためにサポートされていません。
 compiler_conflict,効果は不一致です。
 compiler_type,この効果は、このタイプのモジュールと不一致です。
@@ -168,27 +168,27 @@ compiler_working_enhance,強化中：{0}
 compiler_enhance_risk,それぞれの試みは、一つのソースの書き込みを使用し、目的の書き込みは変わらない。
 compiler_enhanced,改善が成功した。
 compiler_enhance_failed,アップグレードが失敗し、目的地ディスクは変わらない。
-compiler_learning_desc_level,このモジュールは初期の基礎ステータスを維持し、使用するたびに{0}ポイント上昇する。正の基礎ステータスの上限は初期値の{1}倍。負の基礎ステータスは最大0まで上昇する。
-compiler_degrading_desc_level,初期の基礎ステータスが{0}倍になるが、使用するたびに正の基礎ステータスが{1}ポイント低下する。
+compiler_learning_desc_level,このモジュールは初期の基礎ステータスを維持し、使用するたびに{0}%上昇する。正の基礎ステータスの上限は初期値の{1}倍。負の基礎ステータスは最大0まで上昇する。
+compiler_degrading_desc_level,初期の基礎ステータスが{0}倍になるが、使用するたびに正の基礎ステータスが{1}%低下する。
 compiler_overvolted_desc_level,初期の基礎ステータスが{0}倍になるが、使用するたびに{1}%の確率でモジュールが壊れる。
 compiler_premium_desc,このモジュールの基礎ステータスが{0}%上昇する。
 compiler_inferior_desc,このモジュールの基礎ステータスが{0}%低下する。
 compiler_receiver_desc,隣接する［ノード］1個につき、このモジュールのステータスが一時的に{0}%上昇する。
 compiler_top_desc,モジュール区画の上端に接している間、一時的に{0}%のステータスボーナスを得る。
 compiler_side_desc,モジュール区画の左端に接している間、一時的に{0}%のステータスボーナスを得る。
-compiler_learning_desc,このモジュールは初期の基礎ステータスを維持し、使用するたびに{0}ポイント上昇する。正の基礎ステータスの上限は初期値の{1}倍。負の基礎ステータスは最大0まで上昇する。
+compiler_learning_desc,このモジュールは初期の基礎ステータスを維持し、使用するたびに{0}%上昇する。正の基礎ステータスの上限は初期値の{1}倍。負の基礎ステータスは最大0まで上昇する。
 compiler_feedback_desc,初期の基礎ステータスが25%上昇するが、隣接する［モジュール］の負の基礎ステータスを一時的に{0}%吸収する。
 compiler_not_compilable,この特別効果は作り出せない。
-compiler_fixed_effect,コンパクトできない
-compiler_no_compilable_effect,特別効果は輸出することはできず、または輸出は100%の使用量を超えるでしょう。
-compiler_extract_capacity,このネガティブな効果を輸出すると、100%モジュールの使用量を超えるでしょう。
+compiler_fixed_effect,コンパイル不可
+compiler_no_compilable_effect,抽出できる特殊効果がないか、抽出後の使用率が上限を超えます。
+compiler_extract_capacity,このマイナス効果を抽出すると、モジュールの使用率が上限を超えます。
 tuning_matrix_name,調整マトリクスモジュール
-tuning_matrix_desc,コンパイルディスクを使って対象モジュールの基礎値を強化する。効果レベルが高いほど強化幅が大きくなり、成功率は下がる。新しい調整結果は以前の結果を上書きする。
+tuning_matrix_desc,コンパイルディスクでモジュールを調整する。マイナス効果のみのディスクはレベルごとに使用率の上限を25%引き上げ、プラス効果と複合効果は3種の基礎値を強化する。両方を併用でき、同種の調整だけが上書きされる。レベルが高いほど効果が大きく、成功率は下がる。
 tuning_matrix_blank,トンネスしない。
-tuning_matrix_current,調整レベル：{0}
-compiler_next_tune,次の処理：レベル{0}に調整し、基礎ステータス3種をそれぞれ{1}ポイント上げる
+tuning_matrix_current,プラス調整レベル：{0}
+compiler_next_tune,次の処理：レベル{0}に調整し、基礎ステータス3種をそれぞれ{1}%上げる
 compiler_working_tune,調整中：{0}
-compiler_tune_risk,成功は前回のトーニングを置き換え、失敗はそれを変わらないままにします。
+compiler_tune_risk,成功すると同種の調整のみ上書きし、失敗しても調整は変わりません。毎回ディスクの使用回数を1回消費します。
 compiler_tuned,トーニングが成功。
 compiler_tune_failed,トニングは失敗し、既存のボーナスは変わらない。
 compiler_copy_failed,コピーが失敗し、白いディスクが消耗されました。
@@ -227,7 +227,7 @@ debug_items_nodes,トップ > ワークショップ > すべての3つのノー�
 debug_items_compiler,ワークショップ ： コンパイラー + 4 ホワイト ディスク + トゥニング マトリックス
 debug_items_printer,ワークショップ 3Dプリンター
 debug_items_materials,工房｜印刷チップ・モジュール・テスト素材
-debug_items_resonance,ワークショップ レソナンス モジュール テスト キット
+debug_items_resonance,工房｜共振モジュールα・β（各3形状）
 debug_items_battery,シンプルな放置可能なバッテリー x3
 debug_story_status,ワークショップのストーリー 支出とイベントの状態
 debug_story_visit,ワークショップ ストーリー クイー 紹介または定期訪問
@@ -632,7 +632,7 @@ drone_upgrade_hint,稼働中は就寝時に探索し、外カウンターへ戻�
 drone_last_result,前回の作業：探索{0}回、回収{1}個、廃棄{2}個、消費電力{3} kJ。
 drone_night_result,ドローンは回収任務を終え、{0}個の品物を持ち帰った。襲撃は受けなかった。
 debug_items_drone,ドローン｜本体・電池・拳銃
-debug_items_drone_upgrades,ドローン｜全強化素材
+debug_items_drone_upgrades,ドローン｜強化素材・標準工業化アップグレードツール
 drone_defense,自衛能力：{0}%
 drone_upgrade_armament,武装（{0}）：{1}/{2}
 aui_section_attributes,属性
@@ -704,7 +704,7 @@ aui_power_draw,消費電力
 aui_nightly_learning,夜間学習回数
 aui_nightly_grades,夜間の上昇段階数
 machine_storage_kit_name,標準工業化アップグレードツール
-machine_storage_kit_desc,溶鉱炉の搬入・搬出区画を広げ、精錬モジュールと補助材料の区画を追加する。3Dプリンターに使うと生産ラインが2本になる。機械1台につき1回まで。
+machine_storage_kit_desc,溶鉱炉の容量拡張と精錬モジュール・補助材料枠の増設、または回収ドローンの産業用への改造に使える。3Dプリンターには2回使え、1回目で第2ライン、2回目で第3ラインと共用の印刷モジュール枠・補助材料枠を増設する。
 furnace_auxiliary_input,補助材料
 furnace_specialist_modules,精錬モジュール
 furnace_compact_modules_hint,旧配置のマスを空けてから溶鉱炉を開き直すと、新しい配置に切り替わる。
@@ -1066,3 +1066,45 @@ vi_partner_bye,バイバ〜イ。
 vi_partner_space,チップを置く場所、ちょっと空けてくれる？\nこんなに小さいと、落としたら探すのが大変よ。
 sword_ron_hilt_chip_name,3Dプリンターチップ（ロン制式柄）
 sword_ron_hilt_chip_desc,3Dプリンターの設計図が記録されたチップ。
+adult_tourist_name,星間の遊び客
+adult_tourist_intro,明日には船が出るんだ。
+adult_tourist_request,タバコ！ 酒！ 大人のおもちゃ！ どれも持って帰りたいね。一種類につき一つでいいよ。
+adult_worker_name,中層区のセックス依存者
+adult_worker_intro,何か安めのやつ、ある？ 最近イライラすると、そのことしか頭に浮かばなくて。\n先に値段を聞いてもいい？ 食費は残しときたいんだ。
+resonance_beta_name,共振モジュールβ
+resonance_beta_effect,団結共振
+resonance_beta_desc,性能・効率・品質の基礎値は各15%。同じ機械に共振モジュール（αまたはβ）を1個追加するごとに、3つの基礎値がそれぞれ15%上昇する。
+drone_industrial_name,産業用回収ドローン
+drone_industrial_desc,スマートモジュール欄は汎用モジュールに対応。内蔵のゴミ捨て場チップは取り外せない。マップチップ欄は1枠から最大6枠まで増設可能。固定回収の確率は探索ごとに25%、密輸港で盗まれた高級品は7.5%。それぞれの確率を有効な種類数で割る。同種の効果は重複しない。
+drone_map_bay,マップチップ
+drone_smart_bay,スマートモジュール
+drone_target_bay,固定回収品
+drone_anchor_label,固定状態
+drone_anchor_active,固定有効
+drone_anchor_other_map,このマップでは入手不可
+drone_anchor_unavailable,固定不可
+drone_map_smuggler,マップチップ（密輸港）
+drone_map_industrial,マップチップ（旧工業区）
+drone_worn_engineering_crate,古びた工学鋳造所の物資箱
+drone_map_dump,マップチップ（ゴミ捨て場）
+drone_map_dump_desc,ゴミ捨て場の座標を記録したチップ。ステーション中から集まる廃棄物が山積みになっている。\n産業用回収ドローンの内蔵チップ。\n危険度　普通
+drone_map_dump_flavor,ここでは、ゴミとはまだ買い手のついていない商品のことだ。
+drone_map_industrial_desc,旧工業区の座標を記録したチップ。廃工場には今も工業資材や機械部品、修理工具が散らばっている。\n危険度　低め
+drone_map_industrial_flavor,工場の操業が止まると、作業員には即時退避の命令が下った。どうやら全部を持ち出す暇はなかったらしい。
+drone_map_smuggler_desc,密輸港の座標を記録したチップ。貨物船の停泊所では酒や医薬品がよく見つかる。時には禁制品も拾える。\n危険度　高め
+drone_map_smuggler_flavor,巡回隊が貨物船の抜き打ち検査をするたびに、ここのゴミは急に値打ちが上がる。
+tuning_matrix_negative_current,マイナス調整レベル：{0}（使用率上限{1}%）
+compiler_next_tune_negative,次の処理：マイナス調整をレベル{0}にし、使用率の上限を{1}%に変更
+compiler_tune_over_capacity,現在の使用率が調整後の上限を超えるため、調整できません。
+printer_specialist_modules,印刷モジュール
+production_load_name,過負荷生産モジュール
+production_load_effect,過負荷生産
+production_load_desc,炉は性能75ごとに毎晩1回追加で生産する。追加生産で消費するのは材料のみ。\nプリンターは余った作業量を次の生産に回す。各回の電力消費は全ライン合わせて1回分。
+production_precision_name,精密印刷モジュール
+production_precision_effect,精密印刷
+production_precision_desc,印刷時に各材料の使用量を50%削減する。端数は切り上げ。
+debug_items_production_modules,工房｜過負荷生産＋精密印刷
+drone_gift_hello,最近、お店の調子はどう？ あれ、回収ドローン、もう産業用に改造したの？
+drone_gift_offer,ちょうどよかった。せっかくなのに、ゴミ捨て場にばかり行かせるのはもったいないもの。
+drone_gift_handoff,はい、旧工業区のマップチップとチップスロット拡張キット。両方ともプレゼントだよ。
+drone_gift_bye,まずはキットでスロットを一つ増やして、そこにチップを挿してね。\n何かいいものを拾ってきたら、今度聞かせてね！

@@ -26,10 +26,10 @@ text_025,No worries. My credits should last until our next deal. See you around!
 text_026,I will leave you to your work. I will stop by when I have something new to show you.
 text_027,Thanks for taking the time to look. I will let you get back to work. See you next time!
 text_028,Chip Slot Expansion Kit
-text_029,A single-use kit that adds one chip slot to a 3D printer or password desequencer. Up to 3 slots for printers and 5 for desequencers.
-text_030,Resonance Module
-text_031,Resonant Synchronization
-text_032,"Absorbs 20% of the strongest base stat from each adjacent [module], whether positive or negative. Each additional Resonance Module in the same machine increases the absorption rate by 10 percentage points. Resonance Modules do not absorb stats from one another."
+text_029,"Adds one chip slot to a 3D printer, password desequencer or industrial scavenging drone. Printers support up to 3 slots, desequencers 5 and drones 6."
+text_030,Resonance Module α
+text_031,Coordinated Resonance
+text_032,"Inherits 35% of the largest base stat by absolute value from each adjacent non-resonance [module], keeping its sign."
 text_033,Select
 text_034,Reading
 text_035,3D Printer Chip (Blank Disposable Keycard × 2)
@@ -40,7 +40,7 @@ text_039,A low-grade disposable power source compatible with most machines.
 text_040,"A simple disposable battery of ""unknown origin,"" made by Gabrielle."
 text_041,Gabrielle Visit (Test)
 text_042,Upper-Level Reputation 20 (Test)
-text_043,Resonance Modules (Three Shapes)
+text_043,Resonance Modules α and β (three shapes each)
 text_044,3D Printer (Test)
 text_045,New Chips and Recipe Materials (Test)
 text_046,Simple Disposable Battery (Test)
@@ -128,7 +128,7 @@ compiler_next_overwrite_upgrade,Next: overwrite to upgrade {0} → {1}
 compiler_next_overwrite_downgrade,Next: overwrite to downgrade {0} → {1}
 compiler_working_overwrite_upgrade,Overwriting to upgrade: {0} → {1}
 compiler_working_overwrite_downgrade,Overwriting to downgrade: {0} → {1}
-compiler_full,Writing this effect would exceed 100% usage.
+compiler_full,Writing this effect would exceed the module’s capacity.
 compiler_unknown,This effect is not supported for compilation.
 compiler_conflict,The effects are incompatible.
 compiler_type,This effect is incompatible with this module type.
@@ -168,27 +168,27 @@ compiler_working_enhance,Enhancing: {0}
 compiler_enhance_risk,Each attempt uses one source write; destination writes remain unchanged.
 compiler_enhanced,Enhancement succeeded.
 compiler_enhance_failed,Enhancement failed; the destination disk is unchanged.
-compiler_learning_desc_level,This module retains its initial base stats and gains {0} percentage points after each use. Positive base stats are capped at {1} times their initial values; negative base stats can grow up to zero.
-compiler_degrading_desc_level,"Initial base stats are multiplied by {0}, but positive base stats lose {1} percentage points per use."
+compiler_learning_desc_level,This module retains its initial base stats and gains {0}% after each use. Positive base stats are capped at {1} times their initial values; negative base stats can grow up to zero.
+compiler_degrading_desc_level,"Initial base stats are multiplied by {0}, but positive base stats lose {1}% per use."
 compiler_overvolted_desc_level,"Initial base stats are multiplied by {0}, but each use has a {1}% chance to destroy the module."
 compiler_premium_desc,This module gains {0}% to its base stats.
 compiler_inferior_desc,This module loses {0}% of its base stats.
 compiler_receiver_desc,Each adjacent [Node] grants this module a temporary {0}% stat bonus.
 compiler_top_desc,"If this module touches the top edge of the module bay, it gains a temporary {0}% stat bonus."
 compiler_side_desc,"If this module touches the left edge of the module bay, it gains a temporary {0}% stat bonus."
-compiler_learning_desc,This module retains its initial base stats and gains {0} percentage points after each use. Positive base stats are capped at {1} times their initial values; negative base stats can grow up to zero.
+compiler_learning_desc,This module retains its initial base stats and gains {0}% after each use. Positive base stats are capped at {1} times their initial values; negative base stats can grow up to zero.
 compiler_feedback_desc,"This module gains 25% to its initial base stats, but temporarily absorbs {0}% of adjacent [Module] negative base stats."
 compiler_not_compilable,This special effect cannot be compiled.
 compiler_fixed_effect,Not compilable
-compiler_no_compilable_effect,"No special effect can be exported, or exporting it would exceed 100% usage."
-compiler_extract_capacity,Exporting this negative effect would exceed 100% module usage.
+compiler_no_compilable_effect,"No special effect can be exported, or exporting it would exceed the module’s capacity."
+compiler_extract_capacity,Exporting this negative effect would exceed the module’s capacity.
 tuning_matrix_name,Tuning Matrix Module
-tuning_matrix_desc,A module that uses compilation disks to enhance the base stats of the target module. Higher-level disk effects grant stronger enhancements but have a lower success rate. Each subsequent tuning enhancement replaces the previous one.
+tuning_matrix_desc,Tunes a module using a compilation disk. Purely negative effects raise its capacity by 25% per level. Positive and mixed effects boost all three base stats. Both types of tuning can coexist. Each replaces only its own type. Higher levels grant stronger bonuses but reduce the chance of success.
 tuning_matrix_blank,Not tuned.
-tuning_matrix_current,Tuning level: {0}
-compiler_next_tune,"Next: tune to {0}, granting {1} percentage points to all three base stats"
+tuning_matrix_current,Positive tuning level: {0}
+compiler_next_tune,"Next: tune to {0}, granting {1}% to all three base stats"
 compiler_working_tune,Tuning with: {0}
-compiler_tune_risk,Success replaces the previous tuning; failure leaves it unchanged. Each attempt costs one disk write.
+compiler_tune_risk,Success replaces only the same type of tuning. Failure changes nothing. Each attempt costs one disk write.
 compiler_tuned,Tuning succeeded.
 compiler_tune_failed,Tuning failed; the existing bonus is unchanged.
 compiler_copy_failed,Copy failed; the blank disk was consumed.
@@ -227,7 +227,7 @@ debug_items_nodes,Workshop | All three nodes
 debug_items_compiler,Workshop | Compiler + 4 blank disks + tuning matrix
 debug_items_printer,Workshop | 3D printer
 debug_items_materials,Workshop | Printer chips and modules with test materials
-debug_items_resonance,Workshop | Resonance module test kit
+debug_items_resonance,Workshop | Resonance Modules α and β (three shapes each)
 debug_items_battery,Workshop | Simple disposable batteries x3
 debug_story_status,Workshop story | Spending and event status
 debug_story_visit,Workshop story | Queue introduction or regular visit
@@ -632,7 +632,7 @@ drone_upgrade_hint,"Work: scavenge when you sleep and return to the front counte
 drone_last_result,"Last operation: {0} searches, {1} items kept, {2} discarded, {3} kJ used."
 drone_night_result,The drone completed its scavenging mission and brought back {0} items. It was not attacked.
 debug_items_drone,"Drone | Machine, battery and pistol"
-debug_items_drone_upgrades,Drone | All upgrade materials
+debug_items_drone_upgrades,Drone | Upgrade materials and Standard Industrial Upgrade Tool
 drone_defense,Defense: {0}%
 drone_upgrade_armament,Armament ({0}): {1}/{2}
 aui_section_attributes,Attributes
@@ -704,7 +704,7 @@ aui_power_draw,Power consumption
 aui_nightly_learning,Learning uses per night
 aui_nightly_grades,Grades per night
 machine_storage_kit_name,Standard Industrial Upgrade Tool
-machine_storage_kit_desc,Expands furnace storage and adds bays for smelting modules and additives. Can also add a second production line to a 3D Printer. One upgrade per machine.
+machine_storage_kit_desc,"Expands furnace storage and adds bays for smelting modules and additives, or upgrades a scavenging drone to industrial grade. Use twice on a 3D printer to add a second line, then a third with shared bays for print modules and materials."
 furnace_auxiliary_input,Additives
 furnace_specialist_modules,Smelting Modules
 furnace_compact_modules_hint,This save uses legacy slots. Clear them and reopen the Furnace to update the layout.
@@ -1066,3 +1066,45 @@ vi_partner_bye,Bye-bye~
 vi_partner_space,"Clear me a little space for the chips, would you?\nIf one falls, we’ll be looking for it all day."
 sword_ron_hilt_chip_name,3D printer chip (Ron service hilt)
 sword_ron_hilt_chip_desc,A chip that contains the 3D printer blueprint.
+adult_tourist_name,Interstellar Pleasure Seeker
+adult_tourist_intro,My ship heads out tomorrow.
+adult_tourist_request,Smokes! Booze! Toys! I want a little of everything to take back. One of each will do.
+adult_worker_name,Midlevel Sex Addict
+adult_worker_intro,"Got anything cheap? Lately, whenever I get stressed, it’s all I can think about.\nHow much? I still need to eat."
+resonance_beta_name,Resonance Module β
+resonance_beta_effect,United Resonance
+resonance_beta_desc,"Base performance, efficiency and quality are 15% each. Each additional resonance module (α or β) in the same machine adds 15% to all three base values."
+drone_industrial_name,Industrial Scavenging Drone
+drone_industrial_desc,"The smart bay accepts universal modules. The built-in Dumping Grounds chip cannot be removed. Map chip slots expand from 1 to 6. An anchored item has a 25% chance per search, or 7.5% for stolen luxuries at Smuggler’s Harbor. Divide each chance by the number of eligible types. Duplicates do not stack."
+drone_map_bay,Map chips
+drone_smart_bay,Smart modules
+drone_target_bay,Anchored finds
+drone_anchor_label,Anchor status
+drone_anchor_active,Active
+drone_anchor_other_map,Unavailable on this map
+drone_anchor_unavailable,Cannot be anchored
+drone_map_smuggler,Map chip (Smuggler’s Harbor)
+drone_map_industrial,Map chip (Old Industrial District)
+drone_worn_engineering_crate,Worn Engineering Foundry Supply Crate
+drone_map_dump,Map chip (Dumping Grounds)
+drone_map_dump_desc,A chip with the coordinates of the Dumping Grounds. Waste from all over the station piles up here.\nBuilt into the Industrial Scavenging Drone.\nDanger  Moderate
+drone_map_dump_flavor,Trash is just merchandise that hasn’t found a buyer yet.
+drone_map_industrial_desc,"A chip with the coordinates of the Old Industrial District. Industrial materials, machine parts and repair tools still litter the abandoned factory floors.\nDanger  Low"
+drone_map_industrial_flavor,"When production stopped, the workers were ordered to evacuate immediately. Clearly, they didn’t have time to take everything."
+drone_map_smuggler_desc,"A chip with the coordinates of Smuggler’s Harbor. The cargo docks often turn up liquor and medicine, and occasionally a little contraband.\nDanger  High"
+drone_map_smuggler_flavor,"Every time the patrol runs a surprise cargo inspection, the trash here gets a lot more valuable."
+tuning_matrix_negative_current,Negative tuning level: {0} (capacity {1}%)
+compiler_next_tune_negative,"Next: negative tuning to {0}, setting capacity to {1}%"
+compiler_tune_over_capacity,Current usage exceeds the new capacity. Tuning is unavailable.
+printer_specialist_modules,Print Modules
+production_load_name,Overdrive Production Module
+production_load_effect,Overdrive production
+production_load_desc,Furnaces run one extra batch per night for every 75 performance points. Extra batches use only materials.\nPrinters use leftover work for the next batch. All lines share one power charge per round.
+production_precision_name,Precision Printing Module
+production_precision_effect,Precision printing
+production_precision_desc,"Printing uses 50% less of each material, rounded up."
+debug_items_production_modules,Workshop | Overdrive + Precision Printing
+drone_gift_hello,"How’s business? Oh, you’ve upgraded your scavenging drone to the industrial model already?"
+drone_gift_offer,Then I’m just in time. It’d be a shame to send it to the Dumping Grounds every night.
+drone_gift_handoff,Here’s a map chip for the Old Industrial District and a Chip Slot Expansion Kit. They’re both yours!
+drone_gift_bye,"Use the kit to add a slot first, then pop the chip in.\nNext time I’m here, tell me what it found!"

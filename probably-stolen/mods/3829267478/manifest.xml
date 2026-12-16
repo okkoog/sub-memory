@@ -3,11 +3,13 @@
   <ID>bargain_panel_left</ID>
   <Name>Bargain Panel On The Left</Name>
   <Author>Smash</Author>
-  <ModVersion>1.1.0</ModVersion>
+  <ModVersion>1.1.1</ModVersion>
   <Description>Moves the haggling / markup popup from the right side of the negotiation tablet to the left, mirrors its chrome, keeps the tablet decoration on the right, and adds a close button to the panel.</Description>
 
+  <!-- 1.0 covers every 1.0.x.y build: ModGameVersion.Check does a prefix match,
+       and "0.46" would now be read as pre-1.0 numbering and ignored. -->
   <GameVersions>
-    <Version>0.46</Version>
+    <Version>1.0</Version>
   </GameVersions>
 
   <Assemblies>
@@ -15,9 +17,9 @@
   </Assemblies>
 
   <!-- Empty on purpose: the mod scanner only flags specific BCL / engine calls
-       (file I/O, network, process, dynamic code, native, external reflection).
-       Harmony patching, Unity object creation and calling public game API are
-       not capability-gated. Do NOT ship 0Harmony.dll here: duplicating a game
-       assembly name trips the "bundled-framework" hard flag. -->
+       (file I/O, network, process, dynamic code, native, external reflection,
+       steam, steam-auth, threads). Harmony patching, Unity object creation and
+       calling public game API are not capability-gated. Do NOT ship 0Harmony.dll
+       here: duplicating a game assembly name trips the "bundled-framework" flag. -->
   <Capabilities />
 </Mod>

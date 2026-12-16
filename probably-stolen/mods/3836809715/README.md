@@ -5,9 +5,8 @@ Every vanilla and modded night destination on one customizable transit screen.
 ### Features:
 - 5 display styles: Line, Grid, List, Groups and Gallery
 - Destination tags that you can add, rename and remove
-- Favorite your frequent stops with the star on each card
+- Favorite your frequent stops with the star on each card: they come first and are kept across all your saves
 - Search and filter by mod, tag, or destination text
-- Other mods' card info stays on the cards
 - Works with controller support mods
 - Every part of the screen can be turned off
 
@@ -16,8 +15,8 @@ By default the UI stays close to vanilla: the Line layout with only search and f
 ### Tags:
 Every place gets tags from a built-in list, its own mod, or what it is. Turn on Tag edit buttons in the settings to add, rename or remove tags with the ... button on each card.
 
-### Favorites:
-Favorites come first in every style, get their own filter and Groups section, and are kept across all your saves. The settings can hide the stars or clear every favorite.
+### What's new in 1.0.4:
+- Updated for version 1.0.1.5
 
 ## Mod compatibility
 Should work with these mods:
@@ -52,10 +51,13 @@ If you like this mod, a rating is much appreciated.
 + [Brewing & Winemaking](https://steamcommunity.com/sharedfiles/filedetails/?id=3834518086)
 + [Grow Rack](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513637)
 + [Fortune Aquarium](https://steamcommunity.com/sharedfiles/filedetails/?id=3834518140)
++ [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)
 + [After Hours Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3832002697)
 + [Point of No Return](https://steamcommunity.com/sharedfiles/filedetails/?id=3833834455)
 + [Automated Vending](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513599)
 
-All my mods I make for myself to play the game with. If you find any bugs, compatibility issues, want the mod in your language, or want to request a feature, please comment or start a discussion.
+If you find any bugs, compatibility issues, want the mod in your language, or want to request a feature, please comment or start a discussion!
+
+**Found a bug? Please report it in the [Bug reports discussion](https://steamcommunity.com/workshop/filedetails/discussion/3836809715/574932244729416381/).**
 
 Built with AI assistance.

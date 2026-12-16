@@ -56,7 +56,7 @@
     },
     {
       "key": "guide.text.qs_b2",
-      "text": "Box 9 roe of one species, fertilized or not. Pack 9 BloomBerries per bucket or 6 fish scraps per pile.\n\nFresh meat, fish fillets, eel fillets, and selected produce mix sizes and pack once 90% full.\nExample: 6×6 packs need at least 33 cells; 4×4 eel packs need at least 15;\non a tie, larger pieces are preferred."
+      "text": "Box 9 roe of one species, fertilized or not. Pack 9 BloomBerries per bucket or 6 fish scraps per pile.\n\nPacks of fresh meat, fillets and similar items use occupied cells to measure capacity. Full Pack Output requires at least 90% fill.\n\nA pack holds 24 screws, wires or printer plastic, or 12 electronics, gun parts, scrap metal, common ore, junk or metal ingots."
     },
     {
       "key": "guide.text.qs_h3",
@@ -80,11 +80,11 @@
     },
     {
       "key": "guide.text.st_1",
-      "text": "· Double-Click to Unpack New Packs (Off)"
+      "text": "· Double-Click a Pack (Default: Open Pack)"
     },
     {
       "key": "guide.text.st_1b",
-      "text": "Regular packs open a window for taking items out one by one.\nWhen enabled, newly created container packs empty all contents on double-click while older packs keep their original behavior. If a pack stays put, free up inventory space and try again."
+      "text": "By default, double-click a sealed pack to take out or add items. Activate takes out one item; Unload takes out all.\nSelect Unpack to take out all items on double-click. Items that do not fit in your inventory stay inside; free up space to take out the rest."
     },
     {
       "key": "guide.text.st_2",
@@ -92,7 +92,7 @@
     },
     {
       "key": "guide.text.st_2b",
-      "text": "Automatically clears empty workshop packs after the last item is taken or used.\nTurn off to keep empty packs for reuse."
+      "text": "Empty sealed packs are removed automatically. If the window is open, they remain until it closes.\nThis setting only affects container packs, such as lottery ticket packs."
     },
     {
       "key": "guide.title.st_opt_h",
@@ -104,11 +104,11 @@
     },
     {
       "key": "guide.text.st_3",
-      "text": "· Seal Packs (Off)"
+      "text": "· Sealed Packs"
     },
     {
       "key": "guide.text.st_3b",
-      "text": "Switch below Auto Pack in the Packaging Machine. Applies immediately to new Workshop container packs from the machine, the Chem Finisher, and visitors. Sealed packs are stored as single items to reduce lag. Activate the pack to unpack everything once there is enough space."
+      "text": "Recipes that support sealing always produce sealed packs. Refill partial packs in Output or drop items onto them. Fill with Same Size restricts grid refills to the same item and size. Eligible old regular packs are converted when loading a save."
     },
     {
       "key": "guide.text.st_4",
@@ -164,7 +164,7 @@
     },
     {
       "key": "guide.text.toc_intro",
-      "text": "Select a category below to jump to its first page, or use the bottom arrows to browse.\nPacking pages show 1 sample input (count badge) → output; mixed-size packs show largest size + MAX."
+      "text": "Select a category to jump to its first page, or use the bottom arrows to browse.\nBlue shows item count. The red grid shows total slots. Items in a brace can be packed separately or mixed."
     },
     {
       "key": "guide.text.toc_lbl_sec_original",
@@ -180,7 +180,7 @@
     },
     {
       "key": "guide.text.toc_lbl_sec_drinks",
-      "text": "4. Drinks (4)"
+      "text": "4. Drinks (13)"
     },
     {
       "key": "guide.text.toc_lbl_sec_produce",
@@ -188,15 +188,15 @@
     },
     {
       "key": "guide.text.toc_lbl_sec_farming",
-      "text": "6. Farming & Brewing (10)"
+      "text": "6. Farming & Brewing (11)"
     },
     {
       "key": "guide.text.toc_lbl_sec_household",
-      "text": "7. Household (7)"
+      "text": "7. Household (10)"
     },
     {
       "key": "guide.text.toc_lbl_sec_water",
-      "text": "8. Water Supplies (4)"
+      "text": "8. Water Supplies (5)"
     },
     {
       "key": "guide.text.toc_lbl_sec_medical",
@@ -204,11 +204,11 @@
     },
     {
       "key": "guide.text.toc_lbl_sec_industrial",
-      "text": "10. Industrial Materials (12)"
+      "text": "10. Industrial Materials (17)"
     },
     {
       "key": "guide.text.toc_lbl_sec_weapons",
-      "text": "11. Weapons & Ammunition (9)"
+      "text": "11. Weapons & Ammunition (28)"
     },
     {
       "key": "guide.title.orig_txt",
@@ -255,6 +255,18 @@
       "text": "3. Food (2/4)"
     },
     {
+      "key": "guide.text.mix_raw_meat",
+      "text": "Any raw meat"
+    },
+    {
+      "key": "guide.text.mix_large_fish_fillet",
+      "text": "Any fish fillet"
+    },
+    {
+      "key": "guide.text.mix_eel_fillet",
+      "text": "Any eel fillet"
+    },
+    {
       "key": "guide.title.aw_sec_food_p3_img",
       "text": "3. Food (3/4)"
     },
@@ -264,23 +276,59 @@
     },
     {
       "key": "guide.title.aw_sec_drinks_p1_img",
-      "text": "4. Drinks"
+      "text": "4. Drinks (1/3)"
+    },
+    {
+      "key": "guide.title.aw_sec_drinks_p2_img",
+      "text": "4. Drinks (2/3)"
+    },
+    {
+      "key": "guide.title.aw_sec_drinks_p3_img",
+      "text": "4. Drinks (3/3)"
     },
     {
       "key": "guide.title.aw_sec_produce_p1_img",
       "text": "5. Produce (1/2)"
     },
     {
+      "key": "guide.text.mix_nutrifruit",
+      "text": "Any nutrifruit"
+    },
+    {
+      "key": "guide.text.mix_fillerweed",
+      "text": "Any fillerweed"
+    },
+    {
+      "key": "guide.text.mix_kotton_fiber",
+      "text": "Any kotton fiber"
+    },
+    {
+      "key": "guide.text.mix_meal_cap",
+      "text": "Edible caps"
+    },
+    {
       "key": "guide.title.aw_sec_produce_p2_img",
       "text": "5. Produce (2/2)"
     },
     {
+      "key": "guide.text.mix_dream_cap",
+      "text": "Inedible dream caps"
+    },
+    {
       "key": "guide.title.aw_sec_farming_p1_img",
-      "text": "6. Farming & Brewing (1/2)"
+      "text": "6. Farming & Brewing (1/3)"
     },
     {
       "key": "guide.title.aw_sec_farming_p2_img",
-      "text": "6. Farming & Brewing (2/2)"
+      "text": "6. Farming & Brewing (2/3)"
+    },
+    {
+      "key": "guide.title.aw_sec_farming_p3_img",
+      "text": "6. Farming & Brewing (3/3)"
+    },
+    {
+      "key": "guide.text.mix_feces_medium",
+      "text": "Any animal dung"
     },
     {
       "key": "guide.title.aw_sec_household_p1_img",
@@ -289,6 +337,10 @@
     {
       "key": "guide.title.aw_sec_household_p2_img",
       "text": "7. Household (2/2)"
+    },
+    {
+      "key": "guide.text.mix_blank_keycard",
+      "text": "Any keycard"
     },
     {
       "key": "guide.title.aw_sec_water_p1_img",
@@ -316,23 +368,59 @@
     },
     {
       "key": "guide.title.aw_sec_industrial_p1_img",
-      "text": "10. Industrial Materials (1/3)"
+      "text": "10. Industrial Materials (1/4)"
     },
     {
       "key": "guide.title.aw_sec_industrial_p2_img",
-      "text": "10. Industrial Materials (2/3)"
+      "text": "10. Industrial Materials (2/4)"
     },
     {
       "key": "guide.title.aw_sec_industrial_p3_img",
-      "text": "10. Industrial Materials (3/3)"
+      "text": "10. Industrial Materials (3/4)"
+    },
+    {
+      "key": "guide.title.aw_sec_industrial_p4_img",
+      "text": "10. Industrial Materials (4/4)"
     },
     {
       "key": "guide.title.aw_sec_weapons_p1_img",
-      "text": "11. Weapons & Ammunition (1/2)"
+      "text": "11. Weapons & Ammunition (1/6)"
     },
     {
       "key": "guide.title.aw_sec_weapons_p2_img",
-      "text": "11. Weapons & Ammunition (2/2)"
+      "text": "11. Weapons & Ammunition (2/6)"
+    },
+    {
+      "key": "guide.title.aw_sec_weapons_p3_img",
+      "text": "11. Weapons & Ammunition (3/6)"
+    },
+    {
+      "key": "guide.text.mix_mag_10mm",
+      "text": "Any magazine"
+    },
+    {
+      "key": "guide.text.mix_rds",
+      "text": "Rail & underbarrel"
+    },
+    {
+      "key": "guide.text.mix_stock",
+      "text": "Stocks & barrels"
+    },
+    {
+      "key": "guide.text.mix_internal_springs",
+      "text": "Special parts"
+    },
+    {
+      "key": "guide.title.aw_sec_weapons_p4_img",
+      "text": "11. Weapons & Ammunition (4/6)"
+    },
+    {
+      "key": "guide.title.aw_sec_weapons_p5_img",
+      "text": "11. Weapons & Ammunition (5/6)"
+    },
+    {
+      "key": "guide.title.aw_sec_weapons_p6_img",
+      "text": "11. Weapons & Ammunition (6/6)"
     }
   ]
 }

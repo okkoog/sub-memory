@@ -23,6 +23,8 @@ Each opened stone has a 30% chance of arriving with one cut. You can see its act
 
 You can sell a stone before starting polish. All nautilites are materials. A revealed gem core adds the gemstone tag, and an opened stone with an appraisal above 1,000 credits qualifies as a luxury item. For quotes, odds and valuation, see chapter 11 of the [reference tables](#nautilite-values).
 
+Once a cut exposes a mineral, you can recover it at the [Nautilite Workbench](08-Nautilite-Workbench.md).
+
 ## Reference tables and values
 
 <a id="nautilite-values"></a>

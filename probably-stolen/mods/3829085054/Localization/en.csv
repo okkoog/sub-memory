@@ -31,10 +31,13 @@ is_cfg_zero_count_name,0 Uses First
 is_cfg_zero_count_desc,"When taking items out by hand, used-up items come out first."
 is_cfg_zero_water_name,Empty Bottles First
 is_cfg_zero_water_desc,"When taking items out by hand, empty bottles come out first."
+is_cfg_compacted_first_name,Partial Compacted First
+is_cfg_compacted_first_desc,When taking items out by hand, compacted items that are not full come out first.
 
 # ===== 物品与通用提示 =====
 is_item_box_name,Storage Box
 is_msg_not_owned,Buy this item first.
+is_msg_hopper_manual,{0} cannot go straight into a storage box; drag it onto a specific slot manually
 
 # ===== 存入拒绝（BoxTransfer）=====
 is_msg_store_not_owned,Buy this item before storing it.
@@ -49,6 +52,8 @@ is_cfg_allow_animals_name,Allow animals
 is_cfg_allow_animals_desc,"Lets rats, fish and other animals be stored. Each animal keeps its own age, weight and genes, and to preserve these attributes this data cannot be merged. Ten full boxes (10 boxes x 125 slots x 999 each) take about 4.2 GB of save data and will be very laggy. For normal play keep the number of stored animals under 200 (~0.7 MB). Off by default: animals are rejected, but ones already inside can still be taken out."
 is_cfg_doctor_no_box_name,Dr. Jackson Won't Sell Storage Box
 is_cfg_doctor_no_box_desc,"When on, Dr. Jackson no longer stocks storage boxes for sale (neither map visits nor shop visits). Existing boxes are unaffected, and new saves still receive 1 box."
+is_cfg_fresh_box_name,Brand-New Starter Box
+is_cfg_fresh_box_desc,"The starter storage box no longer carries the shabby tag. Existing boxes are unaffected."
 is_cfg_request_box_name,Market Requests See Box Stock
 is_cfg_request_box_desc,"When on, market request deliveries count items inside every storage box and take them straight out of the box. Boxes in your backpack count too."
 is_cfg_keep_cold_name,Keep Chilled Tags
@@ -163,6 +168,7 @@ is_gp_pull,Pull Same
 is_gp_guard,No Pull
 is_gp_restock_guard,Skip Stock All
 is_gp_keep_one,Keep 1 when stocking
+is_gp_even_restock,Even stocking
 is_gp_capturing,Press a key - Esc to cancel
 is_gp_bind_fail,Bind failed, {0}
 is_gp_conflict_own_stow,Key already used by this box's Stow.
@@ -198,7 +204,7 @@ is_msg_link_list_in_store,Go back inside the store to open the pairing list
 is_msg_link_cancel,Container pairing closed
 is_msg_link_bad_not_container,That is not a container
 is_msg_link_bad_locked,That container is locked
-is_msg_link_bad_bay,Storage/machine/smuggler bays use the toggle switches, not pairing
+is_msg_link_bad_bay,Storage/machine/smuggler bays and supply crates use the toggle switches, not pairing
 is_msg_link_bad_box,Storage boxes cannot be selected
 is_msg_link_bad_self,Cannot select the box itself
 is_msg_link_bad_owned,That container is not yours
@@ -269,6 +275,8 @@ is_tip_uses,Uses: {0}
 is_tip_next_battery,Next: {0}/{1} kJ
 is_tip_next_durability,Next: {0}/{1}
 is_tip_next_uses,Next: {0}/{1}
+is_tip_compacted,Contents: {0}/{1}
+is_tip_compacted_total,({0} in total)
 is_tip_next_water,Next bottle: {0}
 is_tip_water_total,(total {0})
 is_tip_value,Value: {0}
@@ -285,6 +293,7 @@ is_cfg_slot_mode_desc,"Changes the slots per page to 16 or 25. Total capacity = 
 is_gp_bay_storage,Storage Bays
 is_gp_bay_machine,Machine Bays
 is_gp_bay_smuggler,Smuggler Bays
+is_gp_bay_crate,Supply Crates
 
 # ===== Toggle-on notices (2026-11-10, shown only when turning on) =====
 is_toast_opt_pull,Pulls matching items from other boxes
@@ -295,6 +304,7 @@ is_toast_opt_baystor,Pulls from storage bays (all saves)
 is_toast_opt_baymach,Pulls from machine bays (all saves)
 is_toast_opt_baysmug,Pulls from smuggler bays (all saves)
 is_toast_opt_hidename,Hides the names on every box
+is_toast_opt_evenrestock,Stocking now spreads evenly - one item per slot in turn (applies to every box)
 
 # ===== Toggle-off notices (2026-11-10, both directions) =====
 is_toast_off_pull,No longer pulls matching items from other boxes
@@ -304,7 +314,10 @@ is_toast_off_keepone,Auto-stocking takes the last item too
 is_toast_off_baystor,No longer pulls from storage bays (all saves)
 is_toast_off_baymach,No longer pulls from machine bays (all saves)
 is_toast_off_baysmug,No longer pulls from smuggler bays (all saves)
+is_toast_opt_baycrate,Pulls from supply crates (all saves)
+is_toast_off_baycrate,No longer pulls from supply crates (all saves)
 is_toast_off_hidename,Shows the names on every box
+is_toast_off_evenrestock,Stocking no longer spreads evenly - one slot is emptied before the next (applies to every box)
 
 # ===== Manual (2026-11-16) =====
 is_manual_name,Storage Box Manual
@@ -317,9 +330,11 @@ is_gp_pull_desc,One-key stow also pulls this item from other boxes
 is_gp_guard_desc,Other boxes may not pull from this one
 is_gp_restock_guard_desc,Stock-all skips this box; its own buttons and keys still work
 is_gp_keep_one_desc,Auto exits keep one item per slot; manual takeout is unlimited
+is_gp_even_restock_desc,Stocking takes one item per slot in turn so item types spread first; turn off to empty one slot before moving on. Applies to every box
 is_gp_bay_storage_desc,One-key stow also collects from storage bays (all pages). Applies to every box
 is_gp_bay_machine_desc,Collects loose items left in machine bays; machines themselves stay. Applies to every box
 is_gp_bay_smuggler_desc,Collects items from smuggler bays. Applies to every box
+is_gp_bay_crate_desc,One-key stow collects items inside unlocked supply crates. Applies to every box
 is_gp_hide_name_desc,Hides the names on every box in every save; boxes work as usual
 
 # ===== Manual pages (4 x title / section / body) =====

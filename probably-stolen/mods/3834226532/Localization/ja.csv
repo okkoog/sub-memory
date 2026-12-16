@@ -1,6 +1,6 @@
 ﻿# 開始時の専精：ディストリビューター
 # 用語は公式英語に準拠：Wild's Favor / Red Imp Brewery / Lower Levels Chemist / Upper Level Pharmacist / GP Mining Coop / Showcase Expansion I
-dsp_distributor_name,ディストリビューター
+dsp_distributor_name,自メディア商人
 dsp_distributor_description,"導師のもとで修業していた頃から、すでに取引先の担当者たちと懇意にしていた。供給網を握れば、一歩先を行ける。"
 dsp_distributor_tag,もっと特性：たぶん変人
 
@@ -11,12 +11,12 @@ dsp_smelting_name,精錬
 dsp_smelting_description,"高炉モジュールを取り付けた粗末な炉と、金属くず6個を持って始める。"
 dsp_ecommerce_name,ネット通販
 dsp_ecommerce_description,開始時から市場依頼が解禁される。毎日買い手が1人減るが、市場依頼は2日に1件多く届く。追加の依頼は既にある種類とは重複しない。
-dsp_built_on_dump_name,廃棄場の上に建てて
-dsp_built_on_dump_description,"ゴミ箱に入れた物品はすぐに廃棄場の地面へ移され、夜が明ける前に取り戻せる。夜間の清掃サービスとそれに類するものは一切機能しなくなる。掃除は自分でやること。"
+dsp_built_on_dump_name,ゴミ投入口
+dsp_built_on_dump_description,最初から廃棄場の隠し収納が解放されます。ゴミ箱に右クリック項目「排出」が追加され、中の物を即座に廃棄場の隠し収納へ移せます。
 dsp_tacit_understanding_name,暗黙の了解
 dsp_tacit_understanding_description,"抜き打ち検査が増える。ただし治安部の評判が0より上である限り、検査は必ず腐敗した検査官が行う。泥棒、スリ、食料泥棒の来店がわずかに増える。"
 dsp_no_trash_name,密輸ゴミ箱
-dsp_no_trash_description,ゴミ箱は密輸用の隠し場所に改造され、清掃サービスでは片付けられなくなる。閉店前にカウンターの外へ物を置いておけば、これまで通り持ち去られる。
+dsp_no_trash_description,ゴミ箱は密輸用の隠し区画に改造されます。清掃サービスに中の物を処分させるかどうかを選べます。
 dsp_former_assistant_name,元助手
 dsp_former_assistant_discount_name,元助手
 dsp_former_assistant_description,最初からジャクソン投資Iが解放される。ジャクソン博士との取引で10%の取引ボーナスを得る。3日に1回、彼に電話して店へ来てもらえる。
@@ -39,7 +39,7 @@ dsp_newspaper_recipe_description,"新聞は融剤、合成イースト、そし�
 dsp_newspaper_recipe_taste,飲み込みにくい
 dsp_newspaper_recipe_tooltip_flux,"融剤（ベーシック）：精錬時に使うと金属鉱石の純度を高める実用的な添加物。使用すると消費される。"
 dsp_newspaper_recipe_tooltip_yeast,"合成イースト：イーストの代わりに使える違法物質。ごく安価に、わずかに発がん性のある酒を造れる。必要なのは水だけ。"
-dsp_mortgage_description,開始時に7000クレジットの借金で店を買い取ります。
+dsp_mortgage_description,"開始時に7000クレジットの借金で店を買い取る。借金は14週かけて毎週500クレジットずつ返済する。"
 dsp_self_built_name,"自前物件"
 dsp_self_built_description,最初から店舗の所有権を持つが、電力と清掃サービスの基本費用は10クレジットになり、基本難易度より1段階ごとに5クレジット加算される。不動産紛争を解決して権利書を得るには2000クレジットが必要。
 dsp_selfbuilt_dispute_paid,ここに2000クレジット。権利書はもらった。
@@ -96,11 +96,11 @@ dsp_share_cigarette_line_fake_1,"……ちょっと味が変だな。"
 dsp_share_cigarette_line_fake_2,"まあいい、タダだし。文句は言わないよ。"
 dsp_share_cigarette_line_fake_3,"これは……まあ、悪くない。"
 dsp_share_cigarette_menu,煙草を差し出す
-dsp_distributor_supplies_1,"レッドインプ醸造所、下層街の化学者、上層区の薬剤師、GP採掘協同組合を解放する。"
-dsp_distributor_supplies_2,"陳列ケース拡張 Iを解放する。"
-dsp_distributor_supplies_3,追加設備：保管庫
-dsp_distributor_supplies_5,"開始クレジット：200。"
-dsp_distributor_supplies_4,各社の無料サンプルは保管庫に収納済み。
+dsp_distributor_supplies_1,"追加のユニークな供給元4名の電話"
+dsp_distributor_supplies_2,"主要な職業を解放すると、対応する供給元の電話を獲得"
+dsp_distributor_supplies_3,"「ショーケース拡張I」を解放"
+dsp_distributor_supplies_5,"ワイルドの恩寵400"
+dsp_distributor_supplies_4,"追加設備（倉庫区）"
 dsp_better_broker_name,忠実なブローカー
 dsp_better_broker_description,"マーケット依頼と客は、あなたがすでに持っているかさばる品を求める傾向が強くなる。とくに家賃の日は顕著だ。マーケット依頼は同じ品を二度要求しない。"
 dsp_notorious_villain_name,札付きの悪党
@@ -160,10 +160,12 @@ dsp_snack_addiction_menu,食べる
 # ワイルドの情報屋：電話のセリフ（再構築）
 dsp_meeting_room_name,低い天井
 dsp_meeting_room_description,メインのインベントリが二列減る。
+dsp_huge_storage_name,巨大倉庫
+dsp_huge_storage_description,メインの所持欄が 24×10 から 25×11 に広がります。
 dsp_rat_infestation_name,鼠害
 dsp_rat_infestation_description,清掃サービスの費用が10クレジット高くなる。毎日メインのインベントリが……ネズミの糞で埋まっていく。夜間サービスで駆除業者を雇えば、この特性を外せる。
 dsp_cold_shop_name,冷蔵品の店
-dsp_cold_shop_description,粗末な冷蔵庫1台、レッドインプビール1箱、ベイズ特級バニラアイス2箱を持って始める。
+dsp_cold_shop_description,ボロボロの冷蔵庫とレッドインプビール5本を持って開始する。
 dsp_godzilla_name,ゴジラ
 dsp_godzilla_description,1日1回、核廃棄物を食べると夜間行動が3回増える。毎週月曜日、企業廃棄物管理官が核廃棄物を1缶持って店に来る。
 dsp_godzilla_menu,食べる
@@ -432,7 +434,7 @@ dsp_blood_donor_redeem_done,交換完了：血液バッグが40フードスタ�
 dsp_around_world_80_name,80日間世界一周
 dsp_around_world_80_description,80日目からゲームが始まる。その後一週間で、最初の80日間に起きたすべてのイベントを経験する。開始時に1000クレジットと全派閥の声望15を得る。警告：バグの可能性あり。
 dsp_universal_liquid_name,万能液体
-dsp_universal_liquid_description,NUDKAをドライバー・プラズマカッター・ワイヤーカッター・モジュール取り出し機として使える。開始時にNUDKAを二瓶所持する。
+dsp_universal_liquid_description,ヌトカはドライバー・プラズマカッター・ワイヤーカッター・モジュール抽出器として使え、工具箱にも入ります。開始時にヌトカを1本持っています。
 dsp_beer_hall_orator_name,ビアホールの演説家
 dsp_beer_hall_orator_description,開始時にレッド・インプのビールケースを1箱所持。ビールを一瓶売るごとに声望0.1を得る。
 dsp_manifest_destiny_name,マニフェスト・デスティニー
@@ -445,7 +447,7 @@ dsp_double_minded_bonus,性別一致
 dsp_berserker_name,バーサーカー
 dsp_berserker_description,夢の粉を服用すると夜に夢遊する。軽傷は行動を妨げない。
 dsp_vampire_name,吸血鬼
-dsp_vampire_description,定期的に血液バッグを飲まないと-8%の取引ペナルティを受けます。青い血を飲むと「開店祝い」パークを獲得します。このパークは治癒できません。
+dsp_vampire_description,"定期的に血液バッグを飲むか、哺乳類の生肉を食べなければ、取引に-8%のペナルティを受ける。青い血を飲むと「開幕ボーナス」特性を獲得する。この依存症は治せない。"
 dsp_vampire_penalty,渇き
 dsp_vampire_bc_soon,吸血鬼：{0}日後に渇き
 dsp_vampire_bc_now,吸血鬼：渇き中
@@ -453,7 +455,7 @@ dsp_vampire_bc_bags,血液パック {0}
 dsp_tainted_witness_name,訳あり証人
 dsp_tainted_witness_description,改造体を殺害するか有効な通報をした後、調査進捗-10
 dsp_summon_anytime_name,呼べば即来
-dsp_summon_anytime_description,すべての連絡先がすぐに店に来ます。連絡先のクールダウンが1日短くなります。
+dsp_summon_anytime_description,"すべての連絡先がすぐに店に来ます。連絡先のクールダウンが1日短くなります。"
 dsp_summon_anytime_line,どけ。
 dsp_fifth_republic_name,第五共和国
 dsp_fifth_republic_description,毎週「治安部の予算増加」イベントが発生する。そのイベントが発生した日は必ず抜き打ち検査がある。
@@ -546,7 +548,7 @@ dsp_lagging_market_description,市場イベントの持続が1日延び、初日
 dsp_keen_nose_name,鋭い嗅覚
 dsp_keen_nose_description,発動中のイベント1つにつき2%の取引ボーナスを得る。開始時にSYNCニューロアクティブ香水を半分使用した状態で所持する。
 dsp_money_laundering_name,資金洗浄
-dsp_money_laundering_description,夜間サービスとして、15クレジット（時間とともに増加）を支払うと、その2倍のワイルドの恩恵を得て、支払額と同額の犯罪容疑が消えます。
+dsp_money_laundering_description,夜間サービスでクレジットを使うと、同額の犯罪容疑が消えます。夜間サービスとして、15クレジット（時間とともに増加）を費やしてその二倍のワイルドの恩寵を得られます。
 dsp_perk_tab_all,すべて
 dsp_perk_tab_uncategorized,未分類
 dsp_perk_filter_point_all,すべて
@@ -566,7 +568,7 @@ dsp_mission_covers_description,掃除屋・証拠隠滅の価格と効果が半�
 dsp_civic_duty_name,市民の義務
 dsp_civic_duty_description,強化人間を殺してもクレジットと治安の評判の報酬は得られず、見逃すと100クレジットの罰金を科される。
 dsp_bulk_recharge_name,まとめチャージ
-dsp_bulk_recharge_description,ワイルドの人脈ネットワークでクレジットを1使うごとに、ワイルドの恩恵が1点入る。
+dsp_bulk_recharge_description,"ワイルドのネットワークでクレジットを使うと、その半分のワイルドの恩寵を得る。"
 dsp_civic_duty_spare_fine,市民の義務：改造体を見逃したため、罰金 100 クレジット。
 dsp_fa_call_come,来てください。
 dsp_fa_call_quit,まちがえました。
@@ -574,12 +576,73 @@ dsp_fa_call_quit_reply,ああ、それならいいです。
 
 dsp_prohibition_crime_alcohol,不法密輸（酒類）
 dsp_jackson_college_name,ジャクソン（短大卒）
-dsp_jackson_college_description,ジャクソンの卸値上乗せが半分になり、バッテリーと電流変換器には一切上乗せされない。ジャクソンは低品質モジュールをより多く売り、20%引きで提供する。
+dsp_jackson_college_description,ジャクソンの卸値上乗せが半分になる。ジャクソンは低品質モジュールをより多く売り、20%引きで提供する。
 dsp_star_crossed_pick_title,星を掴め：第{0}週 —— 特質を1つ選ぶ
 dsp_perk_chooser_title,星を掴め：特質を1つ選ぶ
 dsp_perk_chooser_confirm,決定
 dsp_perk_chooser_skip,今週は飛ばす
 dsp_preset_rename_label,名前：
 dsp_option_jackie_ring_len_tooltip,オン：呼び出し音の長さがバニラの1～5秒ランダムに戻ります（旋律は変わりません）。オフ：既定の7秒固定。ジャッキー・チェンの通話にのみ影響します。
-dsp_option_share_cigarette_menu_off_tooltip,オン：メニューに「煙草を分ける」の行が残ります。オフ：右クリックメニューに行を一切追加しません（特性本来の予算/評判効果は有効です）。メニューに余分な「-」が出る問題の回避に使えます。
 dsp_option_vanessa_off_tooltip,オン：AI MODを売る商人が来なくなります。オフ：「彼らは数百万」は従来どおり彼女が来ます。特性自体の効果（改造の倍化など）は変わりません。
+dsp_vampire_eat_meat,生肉を食べる
+dsp_vampire_ate_meat,生肉を食べた。
+
+dsp_ration_branch_name,配給所分所
+dsp_ration_branch_description,月曜に配給の配達員が来て、食料と飲料を大量に一律2割引で売る（先に配給券の残高から引かれる）。日曜に回収員が来て、食料を一律3割引で買い取る（クレジット払い）。
+dsp_ration_courier_hello,今週の食料配給が届きました。残りの食品配额は{0}です。いくつ買いますか？
+dsp_ration_courier_again,まだ必要ですか？残りの食品配额は{0}です。
+dsp_ration_choice_none,要らない
+dsp_ration_choice_amount,{0} クレジット
+dsp_ration_recycler_intro,私は糧站の責任者で、配給所分所の余った食料を回収している。予算が尽きたら寄付も歓迎だ——食品配额の増加にもつながる。
+dsp_ration_donate,寄付する
+dsp_ration_week_log,配給所分所：今週の配额 +{0}、現在 {1}。
+dsp_supplier_order_line,"わかった。また明日。"
+dsp_supplier_cooldown,まだ忙しい。{0} 日後にかけ直してくれ。
+dsp_supplier_no_answer,（相手は出ない。）
+dsp_butcher_greet,"いい品がある。いるか？"
+dsp_butcher_ready,"明日届ける。"
+dsp_butcher_refuse,"腹の脂を切り落として、お前の肉をそこで焼いてやる。"
+dsp_butcher_deliver_1,"品を持ってきた。"
+dsp_butcher_deliver_2,"選べ。"
+dsp_butcher_done,"また電話しろ。"
+dsp_li_greet,"何が必要だ？"
+dsp_li_ready,"明日届ける。"
+dsp_li_deliver_1,"品が届いた。"
+dsp_li_deliver_2,"ゆっくり見てくれ。"
+dsp_li_done,"取引できてよかった。"
+dsp_ashish_takeover_1,"李北文はもういない。彼の古い電話カードを手に入れた。"
+dsp_ashish_takeover_2,"オコモ吸の商売は、これから俺のものだ。"
+dsp_cartel_intro_1,"うちの『化学者』がお前のことを話していた。"
+dsp_cartel_intro_2,"信用できる相手だと言っていた。"
+dsp_cartel_intro_3,"そうだとありがたい。"
+dsp_cartel_ready,"明日だ。静かにしろ。"
+dsp_cartel_deliver_1,"品はここだ。"
+dsp_cartel_deliver_2,"終わったら言え。"
+dsp_cartel_done,"誰にも見せるな。"
+dsp_cartel_report_line,"おや？ 教訓を覚えたほうがいいぞ。"
+dsp_officer_line_1,"どうした？"
+dsp_officer_line_2,"署で一杯やってから帰ろう。"
+dsp_georgio_greet,"やあ、友よ！今日はツイてるな！"
+dsp_georgio_ready,"ジョルジオが明日届けてやる！"
+dsp_georgio_deliver_1,"ジョルジオが来たぞ！"
+dsp_georgio_deliver_2,"この宝を見ろ！"
+dsp_georgio_done,"またな、友よ！"
+dsp_cartel_greet,"品はある。何が要る？"
+dsp_job_phone_greet,"品がある。いるか？"
+dsp_job_phone_order,"明日持ってきてくれ。"
+dsp_job_phone_ready,"わかった、また明日。"
+dsp_job_phone_decline,"今はいい。"
+dsp_job_phone_bye,"必要なら電話してくれ。"
+dsp_supplier_already_coming,"もう来る途中だ。明日には着く。"
+dsp_hydro_menu_row,水耕栽培
+dsp_shutter_morning_failed,今朝の精算でエラーが発生しました。配当や鑑定書など一部の処理が今日は適用されていない可能性があります。店は通常どおり開けられます。
+dsp_trash_dump_menu,排出
+dsp_no_trash_clear_service,ゴミ箱の中身を処分
+dsp_jackie_no_candidate,今回は適合する武器が見つからず、作成できませんでした。
+dsp_jackie_create_failed,武器を生成できませんでした（別の MOD に変更されている可能性）。今回の合成は失敗です。
+dsp_jackie_merge_failed,今回の合成は成功しませんでした。
+dsp_trash_chute_no_stash,廃棄場の隠し収納が使えません（見つからない、または未修理）。今回の排出は行われませんでした。
+dsp_byproduct_tail_goods,在庫処分
+dsp_supplier_hello,もしもし？
+dsp_supplier_order,注文したい
+dsp_supplier_wrong_number,間違い電話

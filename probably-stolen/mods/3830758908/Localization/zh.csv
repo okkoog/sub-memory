@@ -26,10 +26,10 @@ text_025,没关系，我手头的信用点应该能撑到下一次交易，我�
 text_026,今天就先不打扰啦，等有新东西，我再来给你看看。
 text_027,感谢你抽时间看这些东西。你先忙，我们下次再见！
 text_028,芯片插槽扩展套件
-text_029,允许你扩展3D打印机或密码解序器芯片槽位的一次性套件。每次增加1槽，打印机最多3槽，解序器最多5槽。
-text_030,共振模组
-text_031,共振同步
-text_032,此模组会吸收每个相邻[模组]20%的最高基础属性，不论正向与负面，同个机器内，每额外有1个共振模组，便会增加10%的吸收率，共振模组之间不会互相吸收。
+text_029,为3D打印机、密码解序器或工业拾荒无人机增加1个芯片槽。打印机最多3槽，解序器最多5槽，无人机最多6槽。
+text_030,共振模组α
+text_031,协调共振
+text_032,从每个相邻的非共振[模组]继承绝对值最高的基础属性的35%，保留正负号。
 text_033,选择
 text_034,读取中
 text_035,3D打印机芯片（一次性钥匙卡（空白） × 2）
@@ -40,7 +40,7 @@ text_039,兼容多数机器的一次性低级电源。
 text_040,“来路不明”的一次性简易电池，伽百莉制作。
 text_041,伽百莉来访（测试）
 text_042,上层区声望20（测试）
-text_043,共振模组（三种形状）
+text_043,共振模组α、β（各三种形状）
 text_044,3D打印机（测试）
 text_045,新芯片与配方材料（测试）
 text_046,一次性简易电池（测试）
@@ -128,7 +128,7 @@ compiler_next_overwrite_upgrade,下一步：覆写升级（{0} → {1}）
 compiler_next_overwrite_downgrade,下一步：覆写降级（{0} → {1}）
 compiler_working_overwrite_upgrade,正在覆写升级：{0} → {1}
 compiler_working_overwrite_downgrade,正在覆写降级：{0} → {1}
-compiler_full,录入后占用率会超过100%。
+compiler_full,录入后占用率会超过模组上限。
 compiler_unknown,此效果尚不支持编译。
 compiler_conflict,特殊效果互斥，无法录入。
 compiler_type,此效果不兼容该模组类型。
@@ -168,27 +168,27 @@ compiler_working_enhance,正在增强：{0}
 compiler_enhance_risk,每次消耗录入盘1次，导出盘剩余次数不变
 compiler_enhanced,增强成功。
 compiler_enhance_failed,增强失败，导出盘保持原样。
-compiler_learning_desc_level,此模组保留初始基础属性，每次使用后增长{0}个百分点，正向基础属性上限为初始值的{1}倍，负向基础属性最多成长至0。
-compiler_degrading_desc_level,初始基础属性提高至原来的{0}倍，但每次使用后正向基础属性减少{1}个百分点。
+compiler_learning_desc_level,此模组保留初始基础属性，每次使用后增长{0}%，正向基础属性上限为初始值的{1}倍，负向基础属性最多成长至0。
+compiler_degrading_desc_level,初始基础属性提高至原来的{0}倍，但每次使用后正向基础属性减少{1}%。
 compiler_overvolted_desc_level,初始基础属性提高至原来的{0}倍，但每次使用有{1}%概率烧毁模组。
 compiler_premium_desc,此模组的基础属性提高{0}%。
 compiler_inferior_desc,此模组的基础属性降低{0}%。
 compiler_receiver_desc,每个相邻[节点]会使此模组获得{0}%的临时属性加成。
 compiler_top_desc,如果此模组接触到模组舱的顶部边缘，它将获得{0}%的临时属性加成。
 compiler_side_desc,如果此模组接触到模组舱的左侧边缘，它将获得{0}%的临时属性加成。
-compiler_learning_desc,此模组保留初始基础属性，每次使用后增长{0}个百分点，正向基础属性上限为初始值的{1}倍，负向基础属性最多成长至0。
+compiler_learning_desc,此模组保留初始基础属性，每次使用后增长{0}%，正向基础属性上限为初始值的{1}倍，负向基础属性最多成长至0。
 compiler_feedback_desc,此模组的初始基础属性提高25%，但会吸收相邻[模组]{0}%的负面基础属性作为临时属性。
 compiler_not_compilable,此特殊效果不可编译。
 compiler_fixed_effect,不可编译
-compiler_no_compilable_effect,没有可导出的特殊效果，或导出后占用率会超过100%。
-compiler_extract_capacity,导出此负面效果后，模组占用率会超过100%。
+compiler_no_compilable_effect,没有可导出的特殊效果，或导出后占用率会超过模组上限。
+compiler_extract_capacity,导出此负面效果后，模组占用率会超过上限。
 tuning_matrix_name,调谐矩阵模组
-tuning_matrix_desc,一种可以使用编译盘强化待编译模组基础属性的模组，编译盘的效果等级越高，强化效果越好，但强化概率也更低，后调谐的强化效果会覆盖之前的调谐效果。
+tuning_matrix_desc,使用编译盘调谐模组。纯负面效果每级将占用率上限提高25%，正面和混合效果强化三项基础属性。两种调谐可以共存，同类调谐会覆盖前一次。效果等级越高，强化越强，成功率越低。
 tuning_matrix_blank,尚未调谐。
-tuning_matrix_current,调谐等级：{0}
-compiler_next_tune,下一步：调谐至{0}，三项基础属性各提高{1}个百分点
+tuning_matrix_current,正向调谐等级：{0}
+compiler_next_tune,下一步：调谐至{0}，三项基础属性各提高{1}%
 compiler_working_tune,正在调谐：{0}
-compiler_tune_risk,成功覆盖原有调谐，失败保持原样；每次消耗编译盘1次
+compiler_tune_risk,成功只覆盖同类调谐，失败保持原样。每次消耗编译盘1次
 compiler_tuned,调谐成功。
 compiler_tune_failed,调谐失败，原有强化保持不变。
 compiler_copy_failed,拷贝失败，空白盘已消耗。
@@ -227,7 +227,7 @@ debug_items_nodes,工坊｜三种节点
 debug_items_compiler,工坊｜编译器＋4空白盘＋调谐矩阵
 debug_items_printer,工坊｜3D打印机
 debug_items_materials,工坊｜打印芯片、模组与测试耗材
-debug_items_resonance,工坊｜共振模组测试包
+debug_items_resonance,工坊｜共振模组α、β（各三种形状）
 debug_items_battery,工坊｜一次性简易电池×3
 debug_story_status,工坊剧情｜查看消费和事件进度
 debug_story_visit,工坊剧情｜安排初见或普通来访
@@ -632,7 +632,7 @@ drone_upgrade_hint,工作时睡觉自动拾荒，次日返回外柜台。待机�
 drone_last_result,上次作业：拾荒{0}次，带回{1}件，丢弃{2}件，耗电{3} kJ。
 drone_night_result,无人机完成了拾荒任务，共计带回{0}件物品，没有受到袭击。
 debug_items_drone,无人机｜机器、电池与手枪
-debug_items_drone_upgrades,无人机｜全部强化材料
+debug_items_drone_upgrades,无人机｜强化材料与标准工业化升级工具
 drone_defense,自卫能力：{0}%
 drone_upgrade_armament,武装（{0}）：{1}/{2}
 aui_section_attributes,属性
@@ -704,7 +704,7 @@ aui_power_draw,功耗
 aui_nightly_learning,每晚学习次数
 aui_nightly_grades,每晚提升档数
 machine_storage_kit_name,标准工业化升级工具
-machine_storage_kit_desc,扩充熔炉的进出料空间，增设熔炼模组区和辅助材料区。也可将3D打印机升级为双生产线。每台限用一次。
+machine_storage_kit_desc,可扩充熔炉仓位并增设熔炼模组区和辅助材料区，或将拾荒无人机升级为工业型。3D打印机可使用两次，依次加装第二、第三条生产线。第二次同时增设打印模组区和辅助材料区。
 furnace_auxiliary_input,辅助材料
 furnace_specialist_modules,熔炼模组
 furnace_compact_modules_hint,旧档仍有物品占用兼容格。清空这些格子后重新打开熔炉即可更新布局。
@@ -1066,3 +1066,45 @@ vi_partner_bye,拜拜~
 vi_partner_space,给我腾个地方摆芯片，好不好？\n这点小东西，掉下去可就难找了。
 sword_ron_hilt_chip_name,3D打印芯片（罗恩制式剑柄）
 sword_ron_hilt_chip_desc,一枚存有3D打印蓝图的芯片。
+adult_tourist_name,星际寻欢客
+adult_tourist_intro,明天飞船就要开拔了。
+adult_tourist_request,烟！酒！小玩具！我都想带点回去。每样来一份就好。
+adult_worker_name,中层区性瘾者
+adult_worker_intro,有便宜点的小东西吗？最近一烦起来，满脑子都是那回事。\n你先说价吧，我还得留点饭钱。
+resonance_beta_name,共振模组β
+resonance_beta_effect,团结共振
+resonance_beta_desc,性能、效率和质量基础值均为15%。同一台机器每多安装1块共振模组（α或β），三项基础值均增加15%。
+drone_industrial_name,工业拾荒无人机
+drone_industrial_desc,智能模组区可装通用模组。自带的垃圾场芯片不可卸下。地图芯片槽可由1格扩至6格。每次搜索的锚定概率为25%，走私港湾的赃物奢侈品为7.5%。混放时各自除以有效种类数，同种不叠加。
+drone_map_bay,地图芯片
+drone_smart_bay,智能模组
+drone_target_bay,锚定拾取物
+drone_anchor_label,锚定状态
+drone_anchor_active,锚定生效
+drone_anchor_other_map,当前地图不产出
+drone_anchor_unavailable,不可锚定
+drone_map_smuggler,地图芯片（走私港湾）
+drone_map_industrial,地图芯片（旧工业区）
+drone_worn_engineering_crate,陈旧的工程铸造厂物资箱
+drone_map_dump,地图芯片（垃圾场）
+drone_map_dump_desc,一枚存有垃圾场坐标的芯片。空间站各处的废弃物在这里堆成了山。\n工业拾荒无人机的内置芯片。\n危险程度　一般
+drone_map_dump_flavor,在这里，垃圾只是还没找到买家的商品。
+drone_map_industrial_desc,一枚存有旧工业区坐标的芯片。废弃的厂房里还散落着工业材料、机械零件和维修工具。\n危险程度　较低
+drone_map_industrial_flavor,工厂停产时，工人们被要求立即撤离。显然，他们没来得及带走所有东西。
+drone_map_smuggler_desc,一枚存有走私港湾坐标的芯片。货船停靠的地方常能捡到酒水和药品，偶尔还有违禁品。\n危险程度　较高
+drone_map_smuggler_flavor,每当巡逻队临时检查货船时，这里的垃圾就会变得格外值钱。
+tuning_matrix_negative_current,负向调谐等级：{0}（占用率上限{1}%）
+compiler_next_tune_negative,下一步：负向调谐至{0}，占用率上限调至{1}%
+compiler_tune_over_capacity,当前占用率超过调谐后的上限，无法调谐。
+printer_specialist_modules,打印模组
+production_load_name,负荷生产模组
+production_load_effect,负荷生产
+production_load_desc,熔炉每75点性能，每晚额外生产1次，只消耗材料。\n打印机将剩余工作量用于下一批，每轮整机耗电1次。
+production_precision_name,精校打印模组
+production_precision_effect,精校打印
+production_precision_desc,打印时，每种材料的用量减少50%，向上取整。
+debug_items_production_modules,工坊｜负荷生产模组＋精校打印模组
+drone_gift_hello,最近生意怎么样？咦，你的拾荒无人机已经改成工业型啦？
+drone_gift_offer,那我来得正好。光让它往垃圾场跑，多可惜呀。
+drone_gift_handoff,喏，旧工业区的地图芯片，还有一套芯片插槽扩展套件。都送给你啦。
+drone_gift_bye,先用套件给它多装个插槽，再把芯片插进去。\n捡到什么好东西，下次记得跟我说说！

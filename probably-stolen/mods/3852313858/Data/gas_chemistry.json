@@ -1,0 +1,90 @@
+{
+  "version": 3,
+  "referenceTempC": 26,
+  "kelvinOffset": 273.15,
+  "oldMicrolitersPerMbarL": 5,
+  "legacyAerosolUgPerMbarL": 100,
+  "gases": [
+    {"id":"helium","condensationC":-269},
+    {"id":"hydrogen","condensationC":-253},
+    {"id":"buoyant_gas","condensationC":-223},
+    {"id":"plasma_fuel_gas","condensationC":-216},
+    {"id":"nitrogen","condensationC":-196},
+    {"id":"carbon_monoxide","condensationC":-192},
+    {"id":"argon","condensationC":-186},
+    {"id":"oxygen","condensationC":-183},
+    {"id":"methane","condensationC":-162},
+    {"id":"glaze_lumin_gas","condensationC":-128},
+    {"id":"glaze_vapor","condensationC":-115},
+    {"id":"opal_vapor","condensationC":-106},
+    {"id":"ethylene_gas","condensationC":-104},
+    {"id":"prism_gas","condensationC":-96},
+    {"id":"carbon_dioxide","condensationC":-78},
+    {"id":"dull_vapor","condensationC":-72},
+    {"id":"chlorine_gas","condensationC":-34},
+    {"id":"spent_vapor","condensationC":null}
+  ],
+  "aerosols": [
+    "silica_aerosol",
+    "organic_aerosol"
+  ],
+  "legacyGasIds": {"chlorine":"chlorine_gas","chlorine_halide":"chlorine_gas","etching_vapor":"chlorine_gas","oxygen_rich":"oxygen","inert_nitrogen":"nitrogen","raw_hydro_precursor":"methane","biogas":"methane","syngas":"carbon_monoxide","raw_glaze_mist":"glaze_vapor","raw_buoyant_vapor":"buoyant_gas","bio_spore_vapor":"organic_aerosol","hydrogen_sulfide":"spent_vapor","sulfur_dioxide":"spent_vapor","raw_sulfur_fume":"spent_vapor","sulfur_acid_gas":"spent_vapor","sour_sulfide":"spent_vapor","turbid_waste":"spent_vapor"},
+  "legacyWasteGas": "spent_vapor",
+  "containers": [
+    {"id":"gas_cylinder_s","width":1,"height":3,"baseValue":55,"liters":1,"maxBar":80},
+    {"id":"gas_cylinder_m","width":2,"height":3,"baseValue":110,"liters":2,"maxBar":80},
+    {"id":"gas_cylinder_l","width":2,"height":4,"baseValue":210,"liters":4,"maxBar":80},
+    {"id":"gas_cylinder_hp","width":2,"height":4,"baseValue":420,"liters":2,"maxBar":160}
+  ],
+  "buoyantRelease": {"smallMbarL":12000,"totalMbarL":18000,"largeMbarL":27000,"primaryGas":"buoyant_gas","minPurity":55,"maxPurity":75,"impurities":["nitrogen","carbon_dioxide","hydrogen"],"aerosols":{"organic_aerosol":200000}},
+  "pyrolysisLimits": {"solids":4,"waterBatches":50,"qualityWeight":2},
+  "pyrolysisRecipes": [
+    {"inputs":["graphite"],"waterMicroliters":250000,"gases":{"hydrogen":11000,"carbon_monoxide":9000},"aerosols":{"silica_aerosol":200000}},
+    {"inputs":["stasis_ice_small"],"waterMicroliters":0,"gases":{"hydrogen":14000,"oxygen":7000},"aerosols":{}},
+    {"inputs":["stasis_ice_medium"],"waterMicroliters":0,"gases":{"hydrogen":28000,"oxygen":14000},"aerosols":{}},
+    {"inputs":["stasis_ice_large"],"waterMicroliters":0,"gases":{"hydrogen":56000,"oxygen":28000},"aerosols":{}},
+    {"inputs":["organic_matter"],"waterMicroliters":0,"gases":{"methane":3000,"carbon_dioxide":1500,"nitrogen":500},"aerosols":{"organic_aerosol":25000}},
+    {"inputs":["rock_salt"],"waterMicroliters":0,"gases":{"chlorine_gas":18000,"nitrogen":2000},"aerosols":{"silica_aerosol":200000}},
+    {"inputs":[],"waterMicroliters":3000,"gases":{"hydrogen":80,"oxygen":40},"aerosols":{}}
+  ],
+  "scrubRecipe": {"filter":"activated_carbon_filter","batchUg":40000,"ugPerDurability":20000,"seconds":1},
+  "fractionation": {"minTemp":-270,"maxTemp":0,"step":5,"fastStep":20,"throughputMbarL":20000},
+  "reactor": {"minTemp":30,"maxTemp":1500,"tempStep":10,"tempFastStep":100,"pressStep":5,"maxTargetBar":160,"heatPerSec":50,"coolPerSec":80,"passiveCoolPerSec":40,"powerPerCycle":1,"powerSeconds":5,"maxPressureFactor":1.5,"pumpMbarL":[4000,6000,9000,12000,18000],"ventMbarL":[20000,25000,30000,35000,40000],"rateMultipliers":[0.8,1,1.5,2,3],"tempMultipliers":[1,1.1,1.2,1.35,1.5]},
+  "reactorRecipes": [
+    {"id":"synth_plasma_fuel","tempMin":900,"tempMax":1200,"inputs":[{"gas":"hydrogen","ratio":1,"minBar":7},{"gas":"helium","ratio":1,"minBar":7}],"output":"plasma_fuel_gas","outputRatio":2,"rate":1500,"minTotalBar":0},
+    {"id":"synth_glaze_lumin","tempMin":350,"tempMax":500,"inputs":[{"gas":"glaze_vapor","ratio":3,"minBar":4},{"gas":"argon","ratio":2,"minBar":3}],"output":"glaze_lumin_gas","outputRatio":5,"rate":1500,"minTotalBar":0},
+    {"id":"synth_prism","tempMin":1100,"tempMax":1400,"inputs":[{"gas":"opal_vapor","ratio":2,"minBar":60},{"gas":"argon","ratio":1,"minBar":30}],"output":"prism_gas","outputRatio":3,"rate":1200,"minTotalBar":90},
+    {"id":"synth_ethylene","tempMin":650,"tempMax":850,"inputs":[{"gas":"methane","ratio":2,"minBar":8},{"gas":"oxygen","ratio":1,"minBar":4}],"output":"ethylene_gas","outputRatio":3,"rate":1500,"minTotalBar":0}
+  ],
+  "sideReactions": [
+    {"id":"crack_plasma","tempMin":1000,"tempMax":null,"inputs":[{"gas":"plasma_fuel_gas","ratio":1,"minBar":12}],"output":"spent_vapor","outputRatio":1,"rate":800,"minTotalBar":66},
+    {"id":"quench_glaze","tempMin":350,"tempMax":null,"inputs":[{"gas":"glaze_lumin_gas","ratio":1,"minBar":5}],"output":"dull_vapor","outputRatio":1,"rate":600,"minTotalBar":58},
+    {"id":"foul_prism","tempMin":1200,"tempMax":null,"inputs":[{"gas":"prism_gas","ratio":1,"minBar":6},{"gas":"glaze_vapor","ratio":1,"minBar":4}],"output":"dull_vapor","outputRatio":2,"rate":800,"minTotalBar":130},
+    {"id":"crack_ethylene","tempMin":950,"tempMax":null,"inputs":[{"gas":"ethylene_gas","ratio":1,"minBar":4}],"output":"spent_vapor","outputRatio":1,"rate":500,"minTotalBar":0}
+  ],
+  "bottling": {"contaminationPercent":[12,6,3,1,0],"air":{"nitrogen":78,"oxygen":21,"argon":1},"dustPenaltyPerMgBarL":2.5,"power":1,"commercialFuel":{"plasma_fuel_gas":92,"nitrogen":8}},
+  "bottlingRecipes": [
+    {"product":"plasma_fuel_canister","activeIngredient":"plasma_fuel_gas","sampleMbarL":10000,"consumeItem":"plasma_fuel_canister","itemCount":1,"baseValue":120},
+    {"product":"glaze_lumina_tube","activeIngredient":"glaze_lumin_gas","sampleMbarL":20000,"consumeItem":"moss_frond","itemCount":1,"baseValue":380,"maxAerosolMgPerBarL":2},
+    {"product":"prism_lumina_tube","activeIngredient":"prism_gas","sampleMbarL":12000,"consumeItem":"glass_batch","itemCount":1,"baseValue":480,"maxAerosolMgPerBarL":2},
+    {"product":"bio_catalyst_ampoule","activeIngredient":"buoyant_gas","sampleMbarL":15000,"baseValue":150},
+    {"product":"ripening_gas_canister","activeIngredient":"ethylene_gas","sampleMbarL":10000,"baseValue":100},
+    {"product":"water_tablet","activeIngredient":"chlorine_gas","sampleMbarL":4000,"outputCount":4,"baseValue":6}
+  ],
+  "fuelTiers": [
+    {"id":"air","minPurity":0,"distancePerFuel":0,"priceMult":0.01,"canIgnite":false},
+    {"id":"waste","minPurity":50,"distancePerFuel":0,"priceMult":0.2,"canIgnite":false},
+    {"id":"low","minPurity":70,"distancePerFuel":18,"priceMult":0.7,"canIgnite":true},
+    {"id":"standard","minPurity":90,"distancePerFuel":24,"priceMult":1,"canIgnite":true},
+    {"id":"refined","minPurity":95,"distancePerFuel":27,"priceMult":1.5,"canIgnite":true},
+    {"id":"high","minPurity":99,"distancePerFuel":30,"priceMult":2,"canIgnite":true}
+  ],
+  "productTiers": [
+    {"id":"air","minPurity":0,"priceMult":0.01,"growthMultiplier":0,"restoreHealth":false},
+    {"id":"waste","minPurity":50,"priceMult":0.5,"growthMultiplier":0.5,"restoreHealth":false},
+    {"id":"standard","minPurity":80,"priceMult":1,"growthMultiplier":1,"restoreHealth":false},
+    {"id":"refined","minPurity":95,"priceMult":1.5,"growthMultiplier":1.5,"restoreHealth":false},
+    {"id":"high","minPurity":99,"priceMult":2,"growthMultiplier":2,"restoreHealth":true}
+  ],
+  "legacyMbarLPerUnit": 200
+}

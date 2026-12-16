@@ -1,20 +1,38 @@
-Pawnshop Assistant  0.3.16
+Pawnshop Assistant  0.38.5
+
+Work and overnight care
+
+• Assistants tend to their needs first, then look for workflows, professional tasks, general jobs and leisure, in that order. With specialization chips installed, assistants wait for a job that matches a chip.
+• An assistant will not choose the same book twice in a day. Hand it to her yourself to study it again. When she finishes, the book loses one use. She earns at least 1 XP for each skill it teaches that she has yet to max out.
+• Browse commission pages on the terminal. Pay depends on skill requirements and duration. Assistants who can learn gain the relevant XP on return. Research counts residents present at the shop, including overnight scavengers.
+• At bedtime, select each patient to pay 200 credits for one night of treatment. Unpaid nights give no treatment or progress. After three consecutive missed nights, referred assistants return with progress reset. Sponsored patients revert to community care.
 
 Quick Controls
 
-• Right-click your assistant to open Assistant Info and check her food, water, energy, mood, and affection. The right pane has tabs for chat, equipment, skills, and the activity journal. If AI is enabled, use the Chat tab to talk to her.
+• Right-click your assistant to open Assistant Info and check her food, water, energy, mood, and affection. The right pane has tabs for chat, equipment, skills, live stats, and the activity journal. If AI is enabled, use the Chat tab to talk to her.
 • A green broken link beside her name means she has been released from control. A gray lock means she is fully controlled.
 • Open Skills in a released assistant's info to see her skill levels and Writing progress. Beside the trade panel, you can choose an assistant for the current customer and set a random or fixed default. Negotiation improves prices on success and worsens them on a critical failure.
 • Released assistants show moods, needs, and daydreams in little cloud bubbles. Fully controlled assistants walk more steadily and wait for you to start a conversation.
 • Use "Allow assistant to work" in Assistant Info to decide whether she takes jobs. The shop-wide switch is in Pocket Watch Settings.
 • Turn on Command Mode in Assistant Info, then left-click a reachable spot. She resumes her previous work after waiting there for three seconds. Click another spot to redirect her, or exit Command Mode in the same panel.
 • Tap her head to pet her. She may wake if she's asleep. Hold to pick her up. The translucent preview shows where she will land.
+• In Workflows, add Use scratcher under Item operations. Connect the item output of Find first matching item or Specific item instance to Scratcher. Each run scratches one ticket and keeps it by default. Auto-redeem exchanges winning tickets for credits and leaves losing tickets in place.
 • Double-click the Pocket Watch to open the main panel. The top-left tabs are Storage, Workflows, Assistants, Skills, and Settings. Review and edit configured areas in Storage, or create and manage tasks in Workflows. In Skills, choose a default negotiator or switch assistants for the current customer. The gear tab holds work, energy, and tripping options, along with AI Connection and the Assistant Profile Editor.
 • AI Connection lets you turn dialogue generation on or off. The assistant’s journal uses local templates in the background. Finished entries appear in the journal and are kept in the game save. Opening or closing Assistant Info creates no entry.
 • Click the watch once, then click an item, container, or counter to open settings for that target. Right-click to cancel the selection. You can keep the watch in a toolbox.
 • Select the Signal Generator, then left-click an assistant while she is standing, walking, asleep, or collapsed. Choose a command and confirm. If you lose the generator, wait for the Sapience Institute member's next visit.
 • Once you learn about The Midnight Mutual Aid, visit its meeting place after closing. Check your standing in the Reputation screen. To leave, use Return to the Pawnshop in the bottom right and confirm.
-• Click an assistant in the plaza to talk. Assistants who used to work for you show their names above their heads. Click the Never Sleep Shop or the bookshop to enter. Drag goods from the stock on the right to the counter to buy them. Your inventory is below the counter. Use Back to return to the plaza. Click the building with a cross to enter the aid station. The training center and cafeteria are temporarily closed.
+• Click a passerby in the plaza or at the aid station to hear what's been happening at Mutual Aid. You can also stop and listen to the assistants talking to each other. Assistants who used to work for you show their names above their heads.
+• Click the Never Sleep Shop or the bookshop to enter. Drag goods from the stock on the right to the counter to buy them. Your inventory is below the counter. Use Back to return to the plaza. Click the building with a cross to enter the aid station. The training center and cafeteria are temporarily closed.
+
+Crafting and Care
+
+• Use the watch to mark a storage area as a room. Right-click to equip furniture and click in a house or marked room to install it. Equip it again and click an open space to pack it up.
+• Saves that have a Quantum Chamber share one room on this computer. Make sure assistants are inside when you save. Taking an item or assistant out and saving removes them from the room across all saves. Loading an older save alone will not rewind the shared room.
+• To back up or move your game, exit first and copy both your saves and ModData\desktopmaid\QuantumChamber from the local data folder. Include any custom appearance packs you use.
+• Choose a recipe at the Assembly Workbench or Carpentry Workbench. Furniture recipes unlock by Crafting level. Tool rolls do not unlock furniture early. Automatic mode favors the most valuable eligible product that fits. Place empty furniture in the dismantle slot to process it in order.
+• Right-click an assistant and open Live stats for craftable blueprints and quality chances. Idle assistants show base chances. During crafting, the current bench's lamp determines the bonus.
+• Dismantling homemade furniture made from one unit returns 60% over time, tracked per material. Using the Amber-Inlaid Grooming Comb grants Clear Mind. Each skill earns one extra point per five base XP gained while the effect is active.
 
 Installation and Your First Assistant
 
@@ -47,7 +65,7 @@ The Lab Member sells Improved and Advanced Mobility Units. Either unit fits eith
 
 The Lab Member also rotates body augments. They can improve appraisal, show work locations and obstructions, speed up operations and climbing, reduce trips, extend reach, carry more units per trip, or reuse borrowed tools across consecutive jobs.
 
-Fully controlled assistants can install specialization chips in general slots. Each chip has a base value of 1,000 and provides a fixed level 8 in one skill. Assistants with chips accept work only for their installed specializations. Duplicate chips cannot be installed. The original tool, material, and workstation requirements still apply. Negotiation, appraisal, writing, and scavenging currently have jobs. Other chips identify the skills that have no jobs yet.
+Fully controlled assistants can install specialization chips in general slots. Each chip has a base value of 1,000 and provides a fixed level 8 in one skill. Assistants with chips accept work only for their installed specializations. Duplicate chips cannot be installed. The original tool, material, and workstation requirements still apply. Negotiation, appraisal, writing, scavenging, and crafting currently have jobs. Other chips identify the skills that have no jobs yet.
 
 Every assistant has a control core slot. Hover over the core to see its program and status. To remove a core or another installed augment, drag a Surgery Toolset onto its occupied slot. Drag the replacement onto the empty slot.
 
@@ -88,14 +106,3 @@ In the mod menu, select Pawnshop Assistant and open its settings gear. Choose Or
 Press Win+R and enter %USERPROFILE%\AppData\LocalLow\Questing Goose Studio\Probably Stolen to open the local data folder. Put PNGs or folders containing numbered frames in ModData\desktopmaid\CompanionImport. Open "Assistant Profile Editor" from the watch’s Settings tab. Profiles are stored in ModData\desktopmaid\CompanionProfiles. A profile needs a standing sprite before you can receive it when opening a box.
 
 To replace a single texture, put it under ModData\desktopmaid\TexturesOverride with the original relative path, file name, and dimensions, then restart the game. For example, put the bundled assistant's standing sprite at TexturesOverride\Actors\stand.png. See AssistantProfilePacks.en.md for profile packs, animation frames, texture overrides, and sharing.
-
-Debug Appendix
-
-Create an empty dev.txt beside the game executable and restart. Use a separate test save, then open F9 → Modding → "Pawnshop Assistant · Debug".
-
-• To test interactions and movement, use "Little Assistant · Queue the Lab Member as the next customer", "Assistant: Simulate a trip", or "Assistant: Action and Sound Test".
-• After welcoming your first assistant, use "Place another Mystery Box" to practice bringing in a second one.
-• To test hauling, use "Assistant: Set up a delivery exercise", "Assistant: Set up a delivery into a container", "Assistant: Set up a rotation and packing exercise", "Assistant: Set up a delivery to a hidden tab", or "Assistant: Set up a loaded-container delivery". Use "Assistant: Inspect the last storage exercise (read-only)" to check the result.
-• Use "Story test: Trigger collapse and replace the next customer" to stage the visit. Once you have received the gift, use "Assistant: Stage a lab sale" to check the merchant's goods. To see only the animation, choose "Preview collapse animation (about 4 sec)".
-• Use "Test: Lab Member assistant sale" or "Test: Lab Researcher assistant sale" to see the assistant boxes available at your current story stage.
-• After reaching the later recruitment stage, use "Test: Researcher sells a defective KL1" to reproduce the defective box and refund scene.

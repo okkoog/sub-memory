@@ -391,7 +391,7 @@ wilde_reject_budget,"太贵了，超我预算。"
 wilde_occ_rev_propagandist,革命军宣传员
 wilde_occ_rev_courier,革命军联络员
 wilde_item_anti_fatigue_lite_name,疲惫轻
-wilde_item_anti_fatigue_lite_desc,成分不足街头标准的稀释制剂，仅可出售，无法清除派遣疲惫。
+wilde_item_anti_fatigue_lite_desc,"稀释制剂，有机会缩短派遣疲惫。"
 wilde_item_anti_fatigue_lite_flavor,疲惫轻——提神不做保证，售价负责到底。
 
 # === 归还台词族（RETURN_LINES：单人 12 + 集体 8 + 员工侧回归 13） ===
@@ -561,7 +561,7 @@ wilde_scenario_desc,"你在文化部有点关系，决定把这间铺子做成�
 wilde_scenario_tag,"进阶流派"
 wilde_scenario_start_1,"自动解锁科技：文化部人脉 1"
 wilde_scenario_start_2,"营养膏发放机 ×1 + {0} kJ 电池 ×1"
-wilde_scenario_start_3,"高能营养包 ×3 + 饮用水口粮 ×{0}"
+wilde_scenario_start_3,"高能营养包 ×{1} + 饮用水口粮 ×{0}"
 wilde_scenario_start_4,"双态人力灯牌 ×1 + 员工管理手册 ×1"
 wilde_scenario_start_5,"卫生与避孕护理耗材全套"
 wilde_scenario_activated_log,"[劳务派遣] 人脉 1 已激活，启动物资入库。|灯牌挂上橱窗，雇主与求职者自会上门。"
@@ -569,7 +569,7 @@ wilde_starter_repeat_block,"物资包发过了。|一份存档只发一次。"
 wilde_starter_summary_log,"[劳务派遣] 启动物资已送达前台（{0} 件）。"
 wilde_starter_window_title,"文化部人脉 · 启动物资送达"
 wilde_starter_window_header,"文化部人脉 1 已激活"
-wilde_starter_window_body,"首批物资已上柜台：|· 营养膏发放机 ×1、{0} kJ 电池 ×1|· 高能营养包 ×3、饮用水口粮 ×{1}|· 员工管理手册 ×1（F10 随时打开）、双态灯牌 ×1（放入展示橱窗生效）|· 避孕套 ×3、避孕药 ×3、牙膏 ×2、卫生纸 ×2"
+wilde_starter_window_body,"首批物资已上柜台：|· 营养膏发放机 ×1、{0} kJ 电池 ×1|· 高能营养包 ×{2}、饮用水口粮 ×{1}|· 员工管理手册 ×1（F10 随时打开）、双态灯牌 ×1（放入展示橱窗生效）|· 避孕套 ×3、避孕药 ×3、牙膏 ×2、卫生纸 ×2"
 wilde_sanye_name,"三叶"
 wilde_sanye_window_title,"特殊来访 · 三叶的请求"
 wilde_sanye_window_header,"「老板……求您收留我吧。」"
@@ -608,7 +608,7 @@ wilde_brief_recruit_done,"[人力招募] 支付 {0} 信用点签下 [{1}]（{2}�
 wilde_renewal_title,"{0}（续约）"
 wilde_line_renewal_greeting,"老板，我的契约今天到期了（当前满意度 {0}/100）。|您打算继续续约，还是和平解约？"
 wilde_ui_renew_window_title,"契约续约确认 · {0}"
-wilde_ui_renew_header,"[{0}] 契约到期（派遣费 {1}/天 | 满意度 {2}/100）"
+wilde_ui_renew_header,"[{0}] 契约到期（续约基数 {1:0.##} | 满意度 {2}/100）"
 wilde_brief_renew_fail,"[续约失败] 信用点不足（需 {0}，当前 {1}）。"
 wilde_brief_renew_done,"[续约成功] 已与 [{0}] 续签 {1}（费用 {2}）。"
 
@@ -1002,3 +1002,161 @@ wilde_sanye_return_greeting,"老板，我按约回来了。你想好了吗？"
 wilde_return_security_officer,"治安官"
 wilde_return_security_single,"我们在一桩谋杀现场发现了这个，大概是你的东西。"
 wilde_return_security_batch,"我们在谋杀现场找到了 {0} 份档案，请你签收。"
+wilde_quote_difficulty_markup,"难度零售加价 {0}"
+wilde_tip_pack_kcal,"发放机可用热量 {0:N0} kcal"
+wilde_tip_lite_effect,"{0:P0} 概率消除 {1} 天疲惫（每周期安全用量 {2} 瓶）"
+wilde_feedback_lite_no_effect,"已消耗这瓶稀释制剂，疲惫未减轻。"
+wilde_ui_dispenser_expanded,"储料格已扩至 Lv.{0}/{1}。"
+wilde_ui_dispenser_expanded_detail,"发放机 Lv.{0}/{1}。网络储量上限 {2:N0} kcal 和 {3:N0} mL。"
+wilde_hopper_empty,"储料仓为空"
+wilde_hopper_limit,"(已达上限)"
+wilde_hopper_loaded,"装料完成{0}: +{1:N0}kcal / +{2:N0}mL"
+wilde_hopper_full,"储料池已满(可用电子元件升级扩容)"
+wilde_feed_all_full,"在库全员已满饱食/水分(0耗电)"
+wilde_feed_no_power,"未通电或电量不足(至少需 1kJ)"
+wilde_feed_start_failed,"电量不足，无法启动投喂"
+wilde_feed_interrupted,"(电量耗尽中止)"
+wilde_feed_result,"喂满 {0}/{1}人{2}: -{3:N0}kcal/-{4:N0}mL/-{5}kJ"
+wilde_feed_toast,"[手动投喂] {0}"
+wilde_support_skipped,"系统未解锁且无员工，跳过维生结算。"
+wilde_support_energy,"耗电 -{0}kJ"
+wilde_support_notice,"[劳务维生] {0}"
+wilde_roster_pledged,"{0}(典身)"
+wilde_buyer_wrong_fallback,"这位状态不对，换一个。"
+wilde_buyer_accept_fallback,"合作愉快！到期我会按时送回来的。"
+wilde_reason_invalid_order,"无效的外派交易"
+wilde_reason_container_only,"仅租借员工档案箱"
+wilde_reason_unbound,"未绑定员工档案"
+wilde_reason_species,"雇主要求种族：{0}"
+wilde_reason_dead_vendor,"已死亡（灰字，仅可出售给同行商/职业商回收）"
+wilde_reason_expired,"契约已到期，需先完成续约方可外派"
+wilde_reason_fatigued,"疲惫中（剩 {0} 天），顾客 100% 拒单"
+wilde_reason_injury,"受伤/药物过量内伤，顾客 100% 拒单"
+wilde_reason_starving,"极度饥渴（数值归 0），顾客 100% 拒单"
+wilde_reason_quota,"本次雇主仅需租借 {0} 人，名额已满"
+wilde_reason_special,"不满足特殊客户前置校验条件"
+wilde_reason_counter_full,"本单限租 {0} 人，台面上已有合格员工"
+wilde_reason_budget,"超出雇主当前预算（报价 {0} > 预算 {1}）"
+wilde_buyer_request_fallback,"急活，缺人手，借个靠谱的 {0} 天。|要求在平板上。"
+wilde_buyer_disliked_fallback,"我不喜欢这个人的风格，我不会给很多钱。"
+wilde_buyer_liked_fallback,"太合我胃口了！价格我已经开在交易平板上了。"
+wilde_buyer_neutral_fallback,"这位还可以，报价已经在交易平板上算好了。"
+wilde_return_staff,"归队员工"
+wilde_return_expiring,"到期员工"
+wilde_return_counter_loss,"柜台击毙员工类来访者({0})"
+wilde_reason_invalid_employee,"无效员工档案"
+wilde_reason_dead_specialist,"已死亡（灰字，仅可出售给屠夫/职业商回收）"
+wilde_reason_away,"当前正在外派中"
+wilde_quote_like,"喜好[{0}]+{1:P0}"
+wilde_quote_dislike,"厌恶[{0}]{1:P0}"
+wilde_quote_comfort,"绿字舒适+{0:P0}"
+wilde_quote_insomnia,"失眠体虚{0:P0}"
+wilde_quote_hunger,"轻度饥渴{0:P0}"
+wilde_quote_sentinel,"哨兵超期{0:P0}"
+wilde_quote_prorated,"按剩余契约折算{0}/{1}天"
+wilde_quote_base,"标准日薪"
+wilde_reason_unavailable,"外派条件不满足。"
+wilde_rep_away_defection,"外派叛逃({0})"
+wilde_roster_deceased,"{0}(已故)"
+wilde_faction_upper,"上层区"
+wilde_faction_market,"黑市/中层"
+wilde_faction_revolution,"革命军"
+wilde_faction_lower,"下层区"
+wilde_sentinel_none,"当前无哨兵综合征超期事件。"
+wilde_reason_not_found,"未找到该员工。"
+wilde_rep_neglect,"在库饥渴致死({0})"
+wilde_rep_desert,"在库叛逃({0})"
+wilde_reason_dismiss_away,"该员工正在外派中，无法辞退。"
+wilde_rep_early_dismissal,"主动提前辞退({0})"
+wilde_tag_missing,"无"
+wilde_debug_buyer_store,"当前未在营业商店内，无法召唤外派雇主。"
+wilde_debug_buyer_added,"已将 1 位原生【人力外派雇主】排入队首（限租 1 人、带预算与偏好 Tag，红字疲惫将硬拒收）。"
+wilde_debug_recruit_store,"当前未在营业商店内，无法召唤求职签约客。"
+wilde_debug_recruit_added,"已将 1 位原生【路人求职签约客】排入队首（到店自动把 2×3 容器摆上柜台）。"
+wilde_debug_store_closed,"当前未在营业商店内。"
+wilde_debug_return_queued,"待归还的员工已在今日访客队列或柜台中，无需重复召唤。"
+wilde_debug_return_empty,"当前没有正在外派中或待归还的真实员工（请先通过外派雇主外派 1 位员工后再测试归还）。"
+wilde_debug_return_added,"已将真实外派员工（共 {0} 人）的原生归还代表排入队首（已加防重锁，不会重复归还）。"
+wilde_hopper_no_supply,"无可提取的食物或饮水"
+wilde_feed_low_supply,"维生池粮/水不足，请先装料"
+wilde_support_unpowered,"发放机未通电(停止投喂!)"
+wilde_support_summary,"维生结算完成（{0}）：床位 {1}/{2} | 供粮 {3} 人 / 供水 {4} 人 | 失眠触发 {5} 人 | 剩余 {6:N0} kcal / {7:N0} mL"
+wilde_return_group,"{0}（共{1}人归队）"
+wilde_roster_exit,"[{0}] 已执行退场({1})，声望 {2}。"
+wilde_roster_separator,"、"
+wilde_quote_separator,"，"
+wilde_brief_separator,"；"
+wilde_candidate_name_1,"林雾"
+wilde_candidate_name_2,"苏汐"
+wilde_candidate_name_3,"白露"
+wilde_candidate_name_4,"沈星"
+wilde_candidate_name_5,"江晚"
+wilde_candidate_name_6,"顾念"
+wilde_candidate_name_7,"叶蓁"
+wilde_candidate_name_8,"温梨"
+wilde_candidate_name_9,"程雪"
+wilde_candidate_name_10,"许清"
+wilde_candidate_name_11,"夏栀"
+wilde_candidate_name_12,"陆瑶"
+wilde_candidate_name_13,"南枝"
+wilde_candidate_name_14,"周眠"
+wilde_candidate_name_15,"宋瓷"
+wilde_candidate_name_16,"季安"
+wilde_growth_change,"{0} {1} → {2}"
+wilde_growth_promoted,"{0} 的{1}晋升至[{2}]，本体值 {3}。"
+wilde_growth_daily_limit,"今天已培育过该员工，物品已保留。"
+wilde_growth_at_cap,"已达到该物品的培育上限，物品已保留。"
+wilde_growth_requires_item,"（需培育）"
+wilde_growth_bottleneck,"（瓶颈）"
+wilde_growth_progress,"{0} [{1}] {2}{3}"
+wilde_market_normal,"劳动力市场平稳"
+wilde_market_unemployment,"大规模失业 · 剩余 {0} 天 · 签约费 {1:+0%;-0%;0%}，求职客增多"
+wilde_market_shortage,"用工荒 · 剩余 {0} 天 · 签约费 {1:+0%;-0%;0%}，报价与小费 {2:+0%;-0%;0%}"
+wilde_evac_beacon_name,"紧急撤离信标"
+wilde_evac_beacon_desc,"放入员工随身补给槽。高危外派遭遇致命事故时消耗一个，员工重伤撤离，次日归队。"
+wilde_evac_beacon_flavor,"平安归队时，信标原样带回。"
+wilde_beacon_rescued,"{0} 遭遇险情，消耗 1 个紧急撤离信标，已重伤撤离，等待归队。"
+wilde_auto_care_cabinet_name,"自动护理柜"
+wilde_auto_care_cabinet_desc,"每夜优先用普通药品治疗在库员工，再用卫生纸护理满意度偏低的员工。可接进出料口。"
+wilde_auto_care_cabinet_flavor,"每个电子元件可扩容一级，最多两级。"
+wilde_cabinet_supply,"护理用品"
+wilde_cabinet_expanded,"护理柜升至 {0} 级，容量 {1}×{2}。"
+wilde_cabinet_report,"自动护理 {0} 人 · 消耗 {1} · 余量 {2} 件"
+wilde_group_order_title,{0} [{1}人团单]
+wilde_group_order_request,这次要个 {0} 人小队干 {1} 天，打包溢价 +{2:P0}，有合适的都摆上来！
+wilde_group_order_bonus,{0}人团单 +{1:P0}
+wilde_group_order_rep_log,[劳务团单] {0}人打包交付完成，{1} 声望额外 +{2}。
+wilde_tip_sign_synergy,在职 {0} 人｜保底 1 单 / 至少 2 单 {1}% / 3 单 {2}%
+wilde_tip_sign_synergy_shared,双灯牌同摆（在职 {0} 人）｜保底各 1 单（≥2 单 {1}% / 3 单 {2}%）
+wilde_tip_sign_recruit_keep_buyer,招人期间保留基础招客保底，不耽误老员工开工。
+wilde_cultivation_guide_title,员工培育手册
+wilde_cultivation_guide_body,"员工签回来不是一成不变的，多干活、舍得喂好东西，普通人也能养出顶配王牌。||【1. 干活就能长本事】|每次外派平安回来，雇主这次要哪项，员工就长哪项（体格、口才、灵巧、仪态都能练）。|但光靠干活最多练到 90 分就封顶了，想冲 91 分以上的极品得喂好东西；而且长相干活不涨，只能靠保养。||【2. 喂好东西冲极品】|把东西直接拖到员工档案箱上（或放进档案箱使用槽里点使用），每人每天限喂 1 次，不耽误打绷带治伤和用卫生纸。|- 涨长相：洗发水（最多收拾到 70 分）、美容膏（直接冲极品！）|- 涨体格：蓝血袋、高级瓶装水、鱼子酱、鲟鱼籽、大块鱼排、鳗鱼排|- 涨灵巧：黑色注射器（顺带还能涨点体格）|- 涨仪态：品相完好的老磁带（破磁带不行；仪态满了会转去涨口才）|- 涨口才：自己酿的 3~5 档好酒（口才满了会转去涨仪态）|* 注意：各种香水是留着给客人喷着做买卖的，不能拿来养员工。||【3. 省心装备小贴士】|- 自动护理柜（找杰克逊博士买）：晚上自动给全店员工打绷带和清洁，放心，绝不乱吃你的美容膏、蓝血袋和好酒。|- 紧急撤离信标（博士和同行商人都有卖）：派去高危雇主那儿时塞进员工档案箱，平安回来不消耗；真出人命能救回一条命（变成重伤归队）。"
+wilde_cultivation_guide_sig,老同行留
+wilde_stamp_growth_max,当前进度：100/100（已满级）
+wilde_stamp_growth_appearance,当前进度：{0}/{1}（干活不涨，可用洗发水或美容膏提升）
+wilde_stamp_growth_bottleneck,当前进度：{0}/{1}（干活已练到顶，需喂对应好东西冲极品）
+wilde_stamp_growth_normal,当前进度：{0}/{1}（距下一档还差 {2} 点，干活可继续涨）
+wilde_negot_liked_bonus_only,偏好：{0}（仅加成）
+wilde_tag_unpunctual,不守时间
+wilde_tag_unpunctual_tip,老爱迟到磨洋工，讲究交期的雇主最烦这个。
+wilde_tag_unpunctual_disliked_1,动不动迟到误事，价格得压一压。
+wilde_tag_loudmouth,大嘴巴
+wilde_tag_loudmouth_tip,心里藏不住话，做私密或黑市活的雇主很忌讳。
+wilde_tag_loudmouth_disliked_1,嘴巴不严实可不行，得扣钱。
+wilde_tag_impatient,性子急躁
+wilde_tag_impatient_tip,一点就着没耐心，服务类或上层区雇主不太待见。
+wilde_tag_impatient_disliked_1,脾气这么冲，上层区那边不好交代，压点价吧。
+wilde_tag_technophobe,机器盲
+wilde_tag_technophobe_tip,见了机器仪表就发怵，工坊和工程活的雇主嫌碍事。
+wilde_tag_technophobe_disliked_1,连开关都摸不明白，只能按打杂的价给。
+wilde_tag_picky,挑三拣四
+wilde_tag_picky_tip,干活爱嫌环境差、挑肥拣瘦，雇主用着费心。
+wilde_tag_picky_disliked_1,活还没干先嫌这嫌那，价钱得往下降。
+wilde_ui_dispenser_auto_convert_on,"拖入转化：开"
+wilde_ui_dispenser_auto_convert_off,"拖入转化：关"
+wilde_ui_dispenser_tip_auto_convert,"开启后，往储料仓拖入或通过出料口送入的食物、营养包、饮水会自动转进池子里（满仓不浪费，水桶抽干后保留空桶）；关闭后只暂存，点「一键提取/转化」再处理。"
+wilde_tip_dispenser_auto_convert_label,拖入自动转化：
+wilde_tip_dispenser_hopper_size,储料仓大小：{0}×{1}
+wilde_tip_dispenser_upgrade_grid,扩容后储料仓扩大至 {0}×{1}
+wilde_tip_sign_synergy_shared_cap1,双灯牌共享（在职 {0} 人）｜每日限 1 单，双方各有 50% 机会获得该单
+

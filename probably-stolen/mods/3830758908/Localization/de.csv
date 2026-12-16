@@ -26,10 +26,10 @@ text_025,Keine Sorge. Meine Kredite sollten bis zu unserem nächsten Deal dauern
 text_026,"Ich werde dich zu deinem Job verlassen. ich werde aufhören, wenn ich etwas Neues zu zeigen habe."
 text_027,"Danke für die Zeit, um zu sehen. ich werde Sie zurück zur Arbeit lassen. Nächste Mal sehen Sie!"
 text_028,Erweiterungssatz für Chipsteckplätze
-text_029,"Ein Einweg-Kit, das einem 3D-Drucker oder Passwort-Desequenzer einen Chip-Steckplatz hinzufügt. Maximal 3 Steckplätze für Drucker und 5 für Desequenzer."
-text_030,Resonanzmodul
-text_031,Resonanzsynchronisation
-text_032,"Übernimmt 20 % des betragsmäßig stärksten Basiswerts jedes benachbarten [Moduls], ob positiv oder negativ. Jedes weitere Resonanzmodul in derselben Maschine erhöht die Übernahmerate um 10 Prozentpunkte. Resonanzmodule übernehmen keine Werte voneinander."
+text_029,"Erweitert einen 3D-Drucker, Passwort-Desequenzer oder eine Industrie-Sammeldrohne um einen Chipplatz. Drucker haben bis zu 3 Plätze, Desequenzer bis zu 5 und Drohnen bis zu 6."
+text_030,Resonanzmodul α
+text_031,Koordinierte Resonanz
+text_032,Übernimmt 35 % des betragsmäßig stärksten Basiswerts jedes benachbarten [Moduls] mit seinem Vorzeichen. Resonanzmodule sind ausgenommen.
 text_033,Auswählen
 text_034,Wird gelesen
 text_035,3D-Druckerchip (leere Einweg-Schlüsselkarte × 2)
@@ -40,7 +40,7 @@ text_039,"Eine niedrig verfügbare Stromquelle, die mit den meisten Maschinen ko
 text_040,"Ein einfacher, abgeschnittene Batterie ""unbekannter Herkunft"", von Gabrielle hergestellt."
 text_041,Gabrielle Besichtigung (Test)
 text_042,Top-Level Reputation 20 (Test)
-text_043,Resonanzmodule (drei Formen)
+text_043,Resonanzmodule α und β (je drei Formen)
 text_044,3D Drucker (Test)
 text_045,Neue Chips und Rezeptmaterial (Test)
 text_046,Einfaches verfügbare Batterie (Test)
@@ -128,7 +128,7 @@ compiler_next_overwrite_upgrade,Nächster Schritt: überschreiben und hochstufen
 compiler_next_overwrite_downgrade,Nächster Schritt: überschreiben und herabstufen ({0} → {1})
 compiler_working_overwrite_upgrade,Überschreiben mit Hochstufung: {0} → {1}
 compiler_working_overwrite_downgrade,Überschreiben mit Herabstufung: {0} → {1}
-compiler_full,Das Schreiben dieser Wirkung würde 100 % der Verwendung überschreiten.
+compiler_full,Dieser Effekt würde die Kapazität des Moduls überschreiten.
 compiler_unknown,Dieser Effekt wird für die Sammlung nicht unterstützt.
 compiler_conflict,Die Auswirkungen sind unvereinbar.
 compiler_type,Dieser Effekt ist mit diesem Modultyp nicht kompatibel.
@@ -168,27 +168,27 @@ compiler_working_enhance,Verbessert: {0}
 compiler_enhance_risk,Jedes Versuch verwendet eine Quellschrift; Zielschriften bleiben unverändert.
 compiler_enhanced,Die Verbesserung erfolgte.
 compiler_enhance_failed,Verbesserung fehlte; der Zieldisk ist unverändert.
-compiler_learning_desc_level,Dieses Modul behält seine ursprünglichen Basiswerte und gewinnt nach jedem Einsatz {0} Prozentpunkte hinzu. Positive Basiswerte sind auf das {1}-Fache ihres Ausgangswerts begrenzt; negative Basiswerte können bis null steigen.
-compiler_degrading_desc_level,"Die anfänglichen Basiswerte werden mit {0} multipliziert, positive Basiswerte sinken jedoch pro Einsatz um {1} Prozentpunkte."
+compiler_learning_desc_level,Dieses Modul behält seine ursprünglichen Basiswerte und gewinnt nach jedem Einsatz {0}% hinzu. Positive Basiswerte sind auf das {1}-Fache ihres Ausgangswerts begrenzt; negative Basiswerte können bis null steigen.
+compiler_degrading_desc_level,"Die anfänglichen Basiswerte werden mit {0} multipliziert, positive Basiswerte sinken jedoch pro Einsatz um {1}%."
 compiler_overvolted_desc_level,"Die anfänglichen Basiswerte werden mit {0} multipliziert, doch jeder Einsatz zerstört das Modul mit einer Wahrscheinlichkeit von {1} %."
 compiler_premium_desc,Die Basiswerte dieses Moduls steigen um {0} %.
 compiler_inferior_desc,Die Basiswerte dieses Moduls sinken um {0} %.
 compiler_receiver_desc,Jeder benachbarte [Knoten] gewährt diesem Modul vorübergehend {0} % Bonus auf seine Werte.
 compiler_top_desc,"Berührt das Modul den oberen Rand des Modulfachs, erhält es vorübergehend {0} % Bonus."
 compiler_side_desc,"Berührt das Modul den linken Rand des Modulfachs, erhält es vorübergehend {0} % Bonus."
-compiler_learning_desc,Dieses Modul behält seine ursprünglichen Basiswerte und gewinnt nach jedem Einsatz {0} Prozentpunkte hinzu. Positive Basiswerte sind auf das {1}-Fache ihres Ausgangswerts begrenzt; negative Basiswerte können bis null steigen.
+compiler_learning_desc,Dieses Modul behält seine ursprünglichen Basiswerte und gewinnt nach jedem Einsatz {0}% hinzu. Positive Basiswerte sind auf das {1}-Fache ihres Ausgangswerts begrenzt; negative Basiswerte können bis null steigen.
 compiler_feedback_desc,"Die anfänglichen Basiswerte steigen um 25 %, doch das Modul übernimmt vorübergehend {0} % der negativen Basiswerte benachbarter [Module]."
 compiler_not_compilable,Dieser besondere Effekt kann nicht zusammengefasst werden.
 compiler_fixed_effect,nicht kompilierbar
-compiler_no_compilable_effect,"Keine spezielle Wirkung kann exportiert werden, oder exportieren würde es über 100% Gebrauch überschreiten."
-compiler_extract_capacity,Der Ausfuhr dieser negativen Wirkung würde den Modulverbrauch 100 % überschreiten.
+compiler_no_compilable_effect,Kein Spezialeffekt kann exportiert werden oder der Export würde die Modulkapazität überschreiten.
+compiler_extract_capacity,Der Export dieses negativen Effekts würde die Modulkapazität überschreiten.
 tuning_matrix_name,Abstimmmatrix-Modul
-tuning_matrix_desc,"Verwendet Kompilierdatenträger, um die Basiswerte des Zielmoduls zu erhöhen. Höherstufige Effekte bringen stärkere Verbesserungen bei geringerer Erfolgschance. Jede Abstimmung ersetzt die vorherige."
+tuning_matrix_desc,Stimmt ein Modul mit einem Kompilierdatenträger ab. Rein negative Effekte erhöhen die Kapazität um 25 % pro Stufe. Positive und gemischte Effekte verbessern alle drei Basiswerte. Beide Abstimmungen können gleichzeitig bestehen und ersetzen nur die eigene Art. Höhere Stufen verstärken den Bonus und senken die Erfolgschance.
 tuning_matrix_blank,nicht tuned.
-tuning_matrix_current,Abstimmungsstufe: {0}
-compiler_next_tune,Nächster Schritt: auf {0} abstimmen; alle drei Basiswerte steigen um {1} Prozentpunkte
+tuning_matrix_current,Positive Abstimmung: Stufe {0}
+compiler_next_tune,Nächster Schritt: auf {0} abstimmen; alle drei Basiswerte steigen um {1}%
 compiler_working_tune,Abstimmung mit: {0}
-compiler_tune_risk,Erfolg ersetzt die vorherige Tuning; Versagen lassen sie unverändert. Jeder Versuch kostet einen Schreibschirm.
+compiler_tune_risk,Erfolg ersetzt nur die gleiche Abstimmungsart. Bei Fehlschlag bleibt alles erhalten. Jeder Versuch kostet eine Diskettennutzung.
 compiler_tuned,Tuning ist erfolgreich.
 compiler_tune_failed,Tuning fehlte; der bestehende Bonus ist unverändert.
 compiler_copy_failed,Die Kopie fehlte; der weiße Disk wurde verbraucht.
@@ -227,7 +227,7 @@ debug_items_nodes,Workshop Alle drei Knoten
 debug_items_compiler,Werkstücke Compiler + 4 weiße Platten + Tuning Matrix
 debug_items_printer,Workshop mit 3D-Drucker
 debug_items_materials,"Werkstatt | Druckchips, Module und Testmaterial"
-debug_items_resonance,Workshop Resonanz Module Test-Kit
+debug_items_resonance,Werkstatt | Resonanzmodule α und β (je drei Formen)
 debug_items_battery,Aktivitäten in der Nähe von Simple Disposable Batteries x3
 debug_story_status,Workshop-Historie — Ausgaben und Veranstaltungsstatus
 debug_story_visit,Workshop-Historie Queue Einführung oder regelmäßige Besuche
@@ -632,7 +632,7 @@ drone_upgrade_hint,"Arbeit: Beim Schlafen sammeln und zum Außentresen zurückke
 drone_last_result,"Letzter Einsatz: {0} Suchgänge, {1} Gegenstände behalten, {2} verworfen, {3} kJ verbraucht."
 drone_night_result,Die Drohne hat ihren Sammelauftrag abgeschlossen und {0} Gegenstände mitgebracht. Sie wurde nicht angegriffen.
 debug_items_drone,"Drohne | Maschine, Batterie und Pistole"
-debug_items_drone_upgrades,Drohne | Alle Ausbaumaterialien
+debug_items_drone_upgrades,Drohne | Material und Standardwerkzeug für Industrie-Upgrades
 drone_defense,Verteidigung: {0}%
 drone_upgrade_armament,Bewaffnung ({0}): {1}/{2}
 aui_section_attributes,Attribute
@@ -704,7 +704,7 @@ aui_power_draw,Energieverbrauch
 aui_nightly_learning,Lernvorgänge pro Nacht
 aui_nightly_grades,Stufen pro Nacht
 machine_storage_kit_name,Standardwerkzeug für Industrie-Upgrades
-machine_storage_kit_desc,Vergrößert Ein- und Ausgabe des Schmelzofens und ergänzt Fächer für Schmelzmodule und Zusätze. Rüstet alternativ einen 3D-Drucker mit einer zweiten Fertigungslinie aus. Ein Upgrade pro Gerät.
+machine_storage_kit_desc,"Erweitert den Ofen um Stauraum, Schmelzmodule und Zusätze oder rüstet die Sammeldrohne zur Industrieversion auf. Beim 3D-Drucker fügt der erste Einsatz eine zweite Linie hinzu, der zweite eine dritte sowie gemeinsame Fächer für Druckmodule und Zusatzmaterial."
 furnace_auxiliary_input,Zusätze
 furnace_specialist_modules,Schmelzmodule
 furnace_compact_modules_hint,"Räume die alten Plätze und öffne den Schmelzofen erneut, um das Layout zu aktualisieren."
@@ -1066,3 +1066,45 @@ vi_partner_bye,Tschüss~
 vi_partner_space,"Machst du mir ein bisschen Platz für die Chips?\nWenn einer runterfällt, suchen wir ewig."
 sword_ron_hilt_chip_name,3D-Druckchip (Ron-Dienstgriff)
 sword_ron_hilt_chip_desc,"Ein Chip, der den Bauplan für einen 3D-Drucker enthält."
+adult_tourist_name,Vergnügungsreisender
+adult_tourist_intro,Mein Schiff legt morgen ab.
+adult_tourist_request,Kippen! Schnaps! Spielzeug! Ich will von allem was mitnehmen. Eins von jeder Sorte reicht.
+adult_worker_name,Sexsüchtiger Gast aus der Mittelebene
+adult_worker_intro,"Hast du irgendwas Günstiges? Wenn ich Stress hab, denk ich in letzter Zeit nur noch an das eine.\nSag mir erst mal den Preis. Fürs Essen muss noch was übrig bleiben."
+resonance_beta_name,Resonanzmodul β
+resonance_beta_effect,Gemeinsame Resonanz
+resonance_beta_desc,"Die Basiswerte für Leistung, Effizienz und Qualität betragen je 15%. Jedes weitere Resonanzmodul (α oder β) in derselben Maschine erhöht alle drei Basiswerte um je 15%."
+drone_industrial_name,Industrie-Sammeldrohne
+drone_industrial_desc,"Das Smart-Fach nimmt Universalmodule auf. Der Kartenchip für die Müllhalde ist fest eingebaut. Die Zahl der Kartenchipplätze lässt sich von 1 auf 6 erhöhen. Pro Suche beträgt die Chance für einen fixierten Fund 25 %, für gestohlene Luxusgüter im Schmugglerhafen 7,5 %. Jede Chance wird durch die Anzahl gültiger Arten geteilt. Duplikate zählen nur einmal."
+drone_map_bay,Kartenchips
+drone_smart_bay,Smart-Module
+drone_target_bay,Fixierte Funde
+drone_anchor_label,Fixierung
+drone_anchor_active,Aktiv
+drone_anchor_other_map,Auf dieser Karte nicht verfügbar
+drone_anchor_unavailable,Nicht fixierbar
+drone_map_smuggler,Kartenchip (Schmugglerhafen)
+drone_map_industrial,Kartenchip (Altes Industrieviertel)
+drone_worn_engineering_crate,Abgenutzte Materialkiste (Fertigungstechnik)
+drone_map_dump,Kartenchip (Müllhalde)
+drone_map_dump_desc,Ein Chip mit den Koordinaten der Müllhalde. Hier türmt sich der Abfall der ganzen Station.\nFest in die Industrie-Sammeldrohne eingebaut.\nGefahr  Mittel
+drone_map_dump_flavor,"Hier ist Müll nur Ware, die noch keinen Käufer gefunden hat."
+drone_map_industrial_desc,"Ein Chip mit den Koordinaten des alten Industrieviertels. In den verlassenen Werkhallen liegen noch Industriematerial, Maschinenteile und Reparaturwerkzeug herum.\nGefahr  Gering"
+drone_map_industrial_flavor,"Als die Produktion eingestellt wurde, mussten alle sofort das Werk verlassen. Fürs Aufräumen blieb wohl keine Zeit."
+drone_map_smuggler_desc,"Ein Chip mit den Koordinaten des Schmugglerhafens. An den Liegeplätzen der Frachter findet man oft Alkohol und Medikamente, manchmal auch Schmuggelware.\nGefahr  Hoch"
+drone_map_smuggler_flavor,"Jedes Mal, wenn die Patrouille unangekündigt die Frachter kontrolliert, wird der Müll hier plötzlich wertvoller."
+tuning_matrix_negative_current,Negative Abstimmung: Stufe {0} (Kapazität {1} %)
+compiler_next_tune_negative,"Nächster Schritt: negative Abstimmung auf Stufe {0}, Kapazität auf {1} %"
+compiler_tune_over_capacity,Die aktuelle Belegung überschreitet die neue Kapazität. Abstimmung nicht möglich.
+printer_specialist_modules,Druckmodule
+production_load_name,Überlast-Produktionsmodul
+production_load_effect,Überlastbetrieb
+production_load_desc,Öfen verarbeiten je 75 Leistungspunkte nachts eine weitere Charge. Diese kostet nur Material.\nDrucker nutzen die übrige Arbeitsleistung für die nächste Charge. Alle Linien teilen sich den Stromverbrauch einer Runde.
+production_precision_name,Präzisionsdruckmodul
+production_precision_effect,Präzisionsdruck
+production_precision_desc,Beim Drucken werden von jedem Material 50% weniger benötigt. Die Menge wird aufgerundet.
+debug_items_production_modules,Werkstatt | Überlastbetrieb + Präzisionsdruck
+drone_gift_hello,"Wie läuft das Geschäft? Oh, du hast deine Sammeldrohne schon zum Industriemodell umgebaut?"
+drone_gift_offer,"Dann komme ich ja genau richtig. Wär doch schade, wenn sie immer nur zur Müllhalde fliegt."
+drone_gift_handoff,"Hier, ein Kartenchip fürs alte Industrieviertel und ein Erweiterungssatz für Chipsteckplätze. Beides für dich!"
+drone_gift_bye,"Bau mit dem Satz erst einen weiteren Steckplatz ein und steck dann den Chip rein.\nErzähl mir beim nächsten Mal, was sie gefunden hat!"

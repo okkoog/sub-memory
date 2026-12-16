@@ -1,6 +1,6 @@
 # 曙光：原版拓展 | Dawn: Vanilla Expansion
 
-游戏内文案覆盖 0.46D 正式支持的八种语言。简体中文、English、Русский、Deutsch、日本語、Français、Español、Polski。模组按游戏当前语言加载 `Localization` 里的语言表。
+适配游戏 1.0.1。游戏内文案支持简体中文、English、Русский、Deutsch、日本語、Français、Español 和 Polski。模组按游戏当前语言加载 `Localization` 里的语言表。
 
 用原版酒瓶酿造六款酒。放入两个同种原料、750 毫升酿造用水，并可加入一份兼容酵母。荧光莓果酿继续按游戏本来的规则结算。可独立启用，同时启用酿酒拓展时，原版酒瓶上的 7 分酒沿用其「云液玉髓」机制。
 

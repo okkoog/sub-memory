@@ -2,24 +2,25 @@
 
 Run a farm line without lifting a finger: the Grow Rack hosts 4 hydroponic racks on one battery and one water container, and plants, feeds and harvests them overnight.
 
-# Check out my newest mod: [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)!
-
 ### Features:
 - Hosts 4 vanilla racks you supply, which grow crops just as they would by hand
 - Hoppers bring in seeds and tablets and carry the harvest away
 - Each rack grows any seed, or locks to one plant
 - Replant keeps a returned seed to plant again
 - Doses nutrient tablets into the shared water
+- Output Bay and Seed Locker kits each add 1 row to its output or input grid, up to 4 of each per Grow Rack
 - Sold by Dr. Jackson, or by the Greenhouse with Better Merchants
 
-The Grow Rack's price, nutrient tablets per night and restock chance can be changed under the gear button in the Mods menu.
+The Grow Rack's price, nutrient tablets per night and restock chance can be changed under the gear button in the Mods menu, which also has a switch to destroy the seeds Replant does not keep.
 
 The pipes in the screenshots are from [Water Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513542), and its Algae Biofilter keeps a Grow Rack topped up with water and nutrients, no tablets needed.
 
-### What's new in 1.2.10:
+### What's new in 1.4.0:
+- Setting to destroy surplus Replant seeds
+- Output Bay and Seed Locker capacity kits
+- Updated for version 1.0.1.5
 - Dr. Jackson sells the Grow Rack without Better Merchants
 - Swap a seed in a hosted rack
-- Turbo Boosters speed up hosted racks
 
 ## Mod compatibility
 Should work with these mods:
@@ -29,6 +30,7 @@ Should work with these mods:
 - [Agri Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3832249311)
 - [Pen's QoL Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=3829957165): its automatic hydroponic replant also replants hosted racks, even with the Grow Rack's Replant off
 - [More Device Upgrades](https://steamcommunity.com/sharedfiles/filedetails/?id=3831439549): its Expanded Farm works in the Grow Rack. The second bed is filled automatically and follows the first bed's seed choice, and the output grows to fit
+- [Collapsible Workspace](https://steamcommunity.com/sharedfiles/filedetails/?id=3838282562)
 
 ---
 

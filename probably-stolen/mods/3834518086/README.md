@@ -4,6 +4,8 @@ Brew beer and make new wines from new crops in this expansion mod. Automate your
 
 ### Brew beer:
 - Brew 9 beers, graded by their ingredients
+- Brew by hand in a Beer Bottle, or in the Brewery
+- A Speed Module gets the Brewery's beer ready sooner
 - Brew Barley Ale, Rust Cider, Nectar Ale and Hydrohop IPA, the best ordinary beer
 - Dream Cap Beer is contraband and sells high
 
@@ -14,6 +16,7 @@ Brew beer and make new wines from new crops in this expansion mod. Automate your
 - Some say a Grandmaster bottle never stops getting better
 - Quality Yeast is a yeast bred for better wine
 - Reusable Super Yeast and Reusable Quality Yeast are never used up, and rare
+- 4 new pages in the vanilla wine book cover brewing, wines, beer and aging
 
 ### Age your wine:
 - Age Well Expansion Kits add two rows to an Age Well
@@ -35,12 +38,12 @@ Brew beer and make new wines from new crops in this expansion mod. Automate your
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 1.2.2:
+### What's new in 1.5.0:
+- Beer ferments like wine, Brewery Speed Module
+- 4 new pages in the wine book
+- Brew beer by hand in a Beer Bottle
+- Updated for version 1.0.1.5
 - Wider Bottling Line, bottling all in one night
-- Reusable yeast slots, and one yeast is enough at the Winery
-- Age Well Expansion Kit and Hopper Port
-- One Quality Yeast of either kind is enough
-- 3 beers and 9 wines from 6 crops, Lumen Cap now 2x2
 
 ## Mod compatibility
 Should work with these mods:
@@ -62,6 +65,7 @@ If you like this mod, a rating is much appreciated.
 + [Grow Rack](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513637)
 + [Fortune Aquarium](https://steamcommunity.com/sharedfiles/filedetails/?id=3834518140)
 + [Unified Transit Hub](https://steamcommunity.com/sharedfiles/filedetails/?id=3836809715)
++ [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)
 + [After Hours Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3832002697)
 + [Point of No Return](https://steamcommunity.com/sharedfiles/filedetails/?id=3833834455)
 + [Automated Vending](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513599)

@@ -49,6 +49,18 @@
       "w": 20,
       "h": 20,
       "sprite": "deepspace.popsicle:paper_arrow_right"
+    },
+    {
+      "type": "button",
+      "id": "manual_toggle",
+      "action": "manual_toggle",
+      "x": 230,
+      "y": 4,
+      "w": 70,
+      "h": 18,
+      "text": "文字版",
+      "style": "button",
+      "fontSize": 9
     }
   ],
   "templates": [],
@@ -300,8 +312,8 @@
           "sprite": "popsicle_hover_blank",
           "fit": "stretch",
           "raycast": true
-        }
-        ,{
+        },
+        {
           "type": "image",
           "id": "tip16",
           "x": 270,
@@ -353,16 +365,302 @@
           "sprite": "deepspace.popsicle:recipe_page6",
           "fit": "stretch"
         },
-                { "type": "image", "id": "ice0", "x": 28, "y": 78, "w": 88, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true },
-        { "type": "image", "id": "ice1", "x": 145, "y": 78, "w": 88, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true },
-        { "type": "image", "id": "ice2", "x": 255, "y": 78, "w": 80, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true },
-        { "type": "image", "id": "ice3", "x": 28, "y": 165, "w": 88, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true },
-        { "type": "image", "id": "ice4", "x": 145, "y": 165, "w": 88, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true },
-        { "type": "image", "id": "ice5", "x": 255, "y": 165, "w": 80, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true },
-        { "type": "image", "id": "ice6", "x": 28, "y": 250, "w": 88, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true },
-        { "type": "image", "id": "ice7", "x": 145, "y": 250, "w": 88, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true },
-        { "type": "image", "id": "ice8", "x": 255, "y": 250, "w": 80, "h": 80, "sprite": "popsicle_hover_blank", "fit": "stretch", "raycast": true }
-]
+        {
+          "type": "image",
+          "id": "ice0",
+          "x": 28,
+          "y": 78,
+          "w": 88,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        },
+        {
+          "type": "image",
+          "id": "ice1",
+          "x": 145,
+          "y": 78,
+          "w": 88,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        },
+        {
+          "type": "image",
+          "id": "ice2",
+          "x": 255,
+          "y": 78,
+          "w": 80,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        },
+        {
+          "type": "image",
+          "id": "ice3",
+          "x": 28,
+          "y": 165,
+          "w": 88,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        },
+        {
+          "type": "image",
+          "id": "ice4",
+          "x": 145,
+          "y": 165,
+          "w": 88,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        },
+        {
+          "type": "image",
+          "id": "ice5",
+          "x": 255,
+          "y": 165,
+          "w": 80,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        },
+        {
+          "type": "image",
+          "id": "ice6",
+          "x": 28,
+          "y": 250,
+          "w": 88,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        },
+        {
+          "type": "image",
+          "id": "ice7",
+          "x": 145,
+          "y": 250,
+          "w": 88,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        },
+        {
+          "type": "image",
+          "id": "ice8",
+          "x": 255,
+          "y": 250,
+          "w": 80,
+          "h": 80,
+          "sprite": "popsicle_hover_blank",
+          "fit": "stretch",
+          "raycast": true
+        }
+      ]
+    },
+    {
+      "name": "文字版：基础",
+      "elements": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 278,
+          "h": 24,
+          "text": "基础：从原料到冰棍",
+          "style": "title",
+          "align": "left",
+          "fontSize": 12
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 60,
+          "w": 278,
+          "h": 378,
+          "text": "首先：先在王尔德那里开通订货服务，然后用订购单或电话 45510 买模具。\n\n把原料放进模具，封盖，再放进冰箱过夜；\n第二天打开模具，就能拿到袋装或盒装冰棍。\n\n水质会影响价格：低于基础水的水不能进模具。\n水质越好，做出来的清水冰棍越值钱。\n\n用葡萄酒做冰棍时，封盖后会把空酒瓶还给你。\n葡萄酒冰棍固定是上品。",
+          "style": "body",
+          "wrap": true,
+          "autoHeight": true,
+          "fontSize": 10
+        }
+      ]
+    },
+    {
+      "name": "文字版：模具、冷冻和包装",
+      "elements": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 278,
+          "h": 24,
+          "text": "模具、冷冻和包装",
+          "style": "title",
+          "align": "left",
+          "fontSize": 12
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 60,
+          "w": 278,
+          "h": 378,
+          "text": "单支模具一次做 1 根，三支模具一次做 3 根，冰淇淋模具一次做 1 盒。\n\n封盖后，成品会出现在模具的成品区。\n\n袋和盒能放进冰柜、展示柜或自动售货机。\n\n冰柜只储藏做好的成品，不能储藏模具；\n*在目前的版本也没有实际的冷冻效果。",
+          "style": "body",
+          "wrap": true,
+          "autoHeight": true,
+          "fontSize": 10
+        }
+      ]
+    },
+    {
+      "name": "文字版：冰淇淋",
+      "elements": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 278,
+          "h": 24,
+          "text": "冰淇淋",
+          "style": "title",
+          "align": "left",
+          "fontSize": 12
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 60,
+          "w": 278,
+          "h": 378,
+          "text": "冰淇淋模具要放一份乳基（代乳或奶酪），再放一份口味原料，封盖后放进冰箱。\n\n第二天得到一盒冰淇淋。\n\n做好的冰淇淋还可以把梦帽菇、能量棒或巧克力直接拖上去当小料；\n已经加过小料的不能再加。",
+          "style": "body",
+          "wrap": true,
+          "autoHeight": true,
+          "fontSize": 10
+        }
+      ]
+    },
+    {
+      "name": "文字版：品质、标签和订货",
+      "elements": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 278,
+          "h": 24,
+          "text": "品质、标签和订货",
+          "style": "title",
+          "align": "left",
+          "fontSize": 12
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 60,
+          "w": 278,
+          "h": 378,
+          "text": "原料组合和加料会决定评分。\n评分越高，品质越好：普通、优质、上品。品质会影响售价。\n\n带违禁、医疗或奢侈品标签的成品会继承对应标签；\n只有纯梦帽菇冰棍使用违禁折扣，混合口味和基因编辑带来的违禁按全额计算。\n\n电话 45510 可以订食物、零食、代乳和奶酪，也可以选“我全都要”。\n订货不预付，第二天送货员会带库存到店，买不买都行。\n\n已经有一笔预订时再次拨号，可以保留、取消或重新选择。\n送货员一次只处理一笔预订。\n下单后供货商要隔两天才会再接新单。",
+          "style": "body",
+          "wrap": true,
+          "autoHeight": true,
+          "fontSize": 10
+        }
+      ]
+    },
+    {
+      "name": "文字版：原料介绍（冰棍）",
+      "elements": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 278,
+          "h": 24,
+          "text": "原料介绍（冰棍）",
+          "style": "title",
+          "align": "left",
+          "fontSize": 12
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 60,
+          "w": 278,
+          "h": 378,
+          "text": "主料区：营养果（繁星果糊），填料草，荧光莓，能量棒，猫咪巧克力棒。\n（在大部分时候影响口味）\n（当使用三支模具时，需要三种同一种口味的物品放进主料区）\n\n加料区：梦帽菇，汽水，香草冰淇淋，牙膏，能量饮料，咖啡豆，代乳，果汁，奶酪，葡萄酒，啤酒，努特加，水（除了水瓶装的水之外，还包括水配给以及瓶装泉水）。\n（在无主料或部分基因作物起效时替代主料区决定口味）",
+          "style": "body",
+          "wrap": true,
+          "autoHeight": true,
+          "fontSize": 10
+        }
+      ]
+    },
+    {
+      "name": "文字版：原料介绍（冰淇淋）",
+      "elements": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 278,
+          "h": 24,
+          "text": "原料介绍（冰淇淋）",
+          "style": "title",
+          "align": "left",
+          "fontSize": 12
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 60,
+          "w": 278,
+          "h": 378,
+          "text": "基料：代乳，奶酪。\n\n主料区：牙膏，努特加，营养果，填料草，香草冰淇淋，果汁，荧光莓，咖啡豆，葡萄酒。\n\n冰淇淋没有口味主料时默认香草；\n冰淇淋没有“主料命名”这一层，只有基料 + 口味槽，当没有基料时无法制作。\n\n基因作物：带有梦帽菇或咖啡因成分的作物，会让成品带上违禁或医疗标签；带“美味”特性的作物，成品也会继承“美味”。",
+          "style": "body",
+          "wrap": true,
+          "autoHeight": true,
+          "fontSize": 10
+        }
+      ]
+    },
+    {
+      "name": "文字版：反馈",
+      "elements": [
+        {
+          "type": "text",
+          "x": 28,
+          "y": 28,
+          "w": 278,
+          "h": 24,
+          "text": "反馈",
+          "style": "title",
+          "align": "left",
+          "fontSize": 12
+        },
+        {
+          "type": "text",
+          "x": 28,
+          "y": 60,
+          "w": 278,
+          "h": 378,
+          "text": "如果出现bug，请优先收集player.log的日志内容报告，并且确保没有受到其他mod的影响，且确认并非游戏原版机制的情况下再发送至steam创意工坊讨论区，我将会在看到的时候在我能力内解决问题。\n\n请在提供任何功能建议前阅读mod所在创意工坊的简介页和公告。\n\n*本mod完全免费提供，并且仅在创意工坊发行，不在n网等其他平台发布。\n\n如果你并非在创意工坊订阅获得该mod，那么说明你被骗了或者有人恶意偷取我的mod制作整合包。请你向售卖方退款并且向我反馈。\n\n沟通渠道：\nxhs/xhh：蛇女孟浩然\nb站：蛇女孟依然\nsteam：Snake girl Meng Yiran",
+          "style": "body",
+          "wrap": true,
+          "autoHeight": true,
+          "fontSize": 10
+        }
+      ]
     }
   ]
 }

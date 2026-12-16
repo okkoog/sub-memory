@@ -391,7 +391,7 @@ wilde_reject_budget,"Too steep—over my budget."
 wilde_occ_rev_propagandist,Revolution Propagandist
 wilde_occ_rev_courier,Revolution Liaison
 wilde_item_anti_fatigue_lite_name,Fatigue-Lite Vial
-wilde_item_anti_fatigue_lite_desc,Diluted stimulant below street-standard purity. For resale only—cannot clear dispatch fatigue.
+wilde_item_anti_fatigue_lite_desc,"Diluted stimulant. May shorten dispatch fatigue."
 wilde_item_anti_fatigue_lite_flavor,Fatigue-Lite—no promises on waking up, full commitment to the sticker price.
 
 # === Return Lines (RETURN_LINES: Solo 12 + Batch 8 + Employee Return 13) ===
@@ -561,7 +561,7 @@ wilde_scenario_desc,"You've got ties in the Ministry and decided to turn this pa
 wilde_scenario_tag,"Advanced"
 wilde_scenario_start_1,"Pre-unlocked Tech: Ministry Contacts 1"
 wilde_scenario_start_2,"Nutrient Dispenser ×1 + {0} kJ Battery ×1"
-wilde_scenario_start_3,"High-Energy Pack ×3 + Water Ration ×{0}"
+wilde_scenario_start_3,"High-Energy Pack ×{1} + Water Ration ×{0}"
 wilde_scenario_start_4,"Dual-Mode Neon Sign ×1 + Employee Manual ×1"
 wilde_scenario_start_5,"Full hygiene & contraceptive supply kit"
 wilde_scenario_activated_log,"[Human Resources] Ministry Contacts 1 active and starter kit stocked.|Hang the sign in the showcase and clients will come."
@@ -569,7 +569,7 @@ wilde_starter_repeat_block,"Starter kit already delivered.|Once per save."
 wilde_starter_summary_log,"[Human Resources] Starter kit delivered to the front counter ({0} items)."
 wilde_starter_window_title,"Ministry Contacts · Starter Kit Delivered"
 wilde_starter_window_header,"Ministry Contacts 1 Active"
-wilde_starter_window_body,"Initial supplies are on your counter:|· Nutrient Dispenser ×1, {0} kJ Battery ×1|· High-Energy Pack ×3, Water Ration ×{1}|· Employee Manual ×1 (F10 anytime), Dual-Mode Sign ×1 (place in showcase)|· Condoms ×3, Birth Control Pills ×3, Toothpaste ×2, Toilet Paper ×2"
+wilde_starter_window_body,"Initial supplies are on your counter:|· Nutrient Dispenser ×1, {0} kJ Battery ×1|· High-Energy Pack ×{2}, Water Ration ×{1}|· Employee Manual ×1 (F10 anytime), Dual-Mode Sign ×1 (place in showcase)|· Condoms ×3, Birth Control Pills ×3, Toothpaste ×2, Toilet Paper ×2"
 wilde_sanye_name,"Sanye"
 wilde_sanye_window_title,"Special Visitor · Sanye's Plea"
 wilde_sanye_window_header,"“Boss... please take me in.”"
@@ -608,7 +608,7 @@ wilde_brief_recruit_done,"[Recruit] Paid {0} cr to sign [{1}] ({2}, rate {3}/d).
 wilde_renewal_title,"{0} (Renewal)"
 wilde_line_renewal_greeting,"Boss, my contract expires today (Satisfaction {0}/100).|Want to renew, or part ways peacefully?"
 wilde_ui_renew_window_title,"Contract Renewal · {0}"
-wilde_ui_renew_header,"[{0}] Contract Expired (Rate {1}/d | Sat {2}/100)"
+wilde_ui_renew_header,"[{0}] Contract expired (renewal base {1:0.##} | Sat {2}/100)"
 wilde_brief_renew_fail,"[Renewal Failed] Not enough credits (need {0}, have {1})."
 wilde_brief_renew_done,"[Renewed] Extended [{0}] for {1} (cost {2})."
 
@@ -1002,3 +1002,161 @@ wilde_sanye_return_greeting,"I came back as promised, boss. Have you had a chanc
 wilde_return_security_officer,"Security Officer"
 wilde_return_security_single,"We found this at a murder scene. Pretty sure it belongs to you."
 wilde_return_security_batch,"We found {0} files at the scene. Please sign for them."
+wilde_quote_difficulty_markup,"Difficulty retail markup {0}"
+wilde_tip_pack_kcal,"Dispenser energy: {0:N0} kcal"
+wilde_tip_lite_effect,"{0:P0} chance to clear {1}d fatigue (safe limit: {2} per cycle)"
+wilde_feedback_lite_no_effect,"The diluted dose was consumed without reducing fatigue."
+wilde_ui_dispenser_expanded,"Hopper expanded to Lv. {0}/{1}."
+wilde_ui_dispenser_expanded_detail,"Dispenser Lv. {0}/{1}. Network capacity: {2:N0} kcal and {3:N0} mL."
+wilde_hopper_empty,"Hopper empty"
+wilde_hopper_limit," (at capacity)"
+wilde_hopper_loaded,"Loaded{0}: +{1:N0} kcal / +{2:N0} mL"
+wilde_hopper_full,"Buffer full. Use electronic parts to expand it."
+wilde_feed_all_full,"Everyone in the store is full and hydrated (0 kJ)."
+wilde_feed_no_power,"No power or insufficient charge (at least 1 kJ required)."
+wilde_feed_start_failed,"Insufficient power to start feeding."
+wilde_feed_interrupted," (power depleted)"
+wilde_feed_result,"Fully fed {0}/{1}{2}: -{3:N0} kcal / -{4:N0} mL / -{5} kJ"
+wilde_feed_toast,"[Manual feeding] {0}"
+wilde_support_skipped,"Life support skipped. The system is locked and there are no employees."
+wilde_support_energy,"Power used: {0} kJ"
+wilde_support_notice,"[Life support] {0}"
+wilde_roster_pledged,"{0} (pledged)"
+wilde_buyer_wrong_fallback,"This one isn't fit for the job. Send someone else."
+wilde_buyer_accept_fallback,"Deal! I'll bring them back on time."
+wilde_reason_invalid_order,"Invalid dispatch order."
+wilde_reason_container_only,"Employee files only."
+wilde_reason_unbound,"No employee is linked to this file."
+wilde_reason_species,"Required species: {0}"
+wilde_reason_dead_vendor,"Deceased. Only peer merchants or specialist traders will buy this file."
+wilde_reason_expired,"Contract expired. Renew it before dispatch."
+wilde_reason_fatigued,"Fatigued ({0} days left). The client will refuse."
+wilde_reason_injury,"Injury or overdose damage. The client will refuse."
+wilde_reason_starving,"Hunger or hydration is at zero. The client will refuse."
+wilde_reason_quota,"All {0} positions are filled."
+wilde_reason_special,"Special client requirements not met."
+wilde_reason_counter_full,"Limit: {0}. Eligible employees already on the counter fill this order."
+wilde_reason_budget,"Quote {0} exceeds the client's remaining budget of {1}."
+wilde_buyer_request_fallback,"Urgent job. I need someone reliable for {0} days.|Requirements are on the tablet."
+wilde_buyer_disliked_fallback,"Not my style. I won't pay much."
+wilde_buyer_liked_fallback,"Just what I wanted! My offer is on the tablet."
+wilde_buyer_neutral_fallback,"This one will do. The quote is on the tablet."
+wilde_return_staff,"Returning employee"
+wilde_return_expiring,"Employee at end of contract"
+wilde_return_counter_loss,"Employee visitor killed at the counter ({0})"
+wilde_reason_invalid_employee,"Invalid employee file."
+wilde_reason_dead_specialist,"Deceased. Only a butcher or specialist trader will buy this file."
+wilde_reason_away,"Already on assignment."
+wilde_quote_like,"Preferred [{0}] +{1:P0}"
+wilde_quote_dislike,"Disliked [{0}] {1:P0}"
+wilde_quote_comfort,"Comfortable +{0:P0}"
+wilde_quote_insomnia,"Insomnia {0:P0}"
+wilde_quote_hunger,"Mild hunger or thirst {0:P0}"
+wilde_quote_sentinel,"Sentinel overdue {0:P0}"
+wilde_quote_prorated,"Prorated for contract time remaining: {0}/{1} days"
+wilde_quote_base,"Standard daily rate"
+wilde_reason_unavailable,"Dispatch requirements not met."
+wilde_rep_away_defection,"Deserted on assignment ({0})"
+wilde_roster_deceased,"{0} (deceased)"
+wilde_faction_upper,"Upper Level"
+wilde_faction_market,"Black Market / Middle Level"
+wilde_faction_revolution,"Revolutionaries"
+wilde_faction_lower,"Lower Level"
+wilde_sentinel_none,"No overdue Sentinel Syndrome cases."
+wilde_reason_not_found,"Employee not found."
+wilde_rep_neglect,"Died of hunger or thirst in store ({0})"
+wilde_rep_desert,"Deserted from the store ({0})"
+wilde_reason_dismiss_away,"Cannot dismiss an employee on assignment."
+wilde_rep_early_dismissal,"Early dismissal ({0})"
+wilde_tag_missing,"None"
+wilde_debug_buyer_store,"Open the store before summoning a dispatch client."
+wilde_debug_buyer_added,"A dispatch client is first in line. They have a budget and preferences, need one worker and refuse fatigued employees."
+wilde_debug_recruit_store,"Open the store before summoning an applicant."
+wilde_debug_recruit_added,"An applicant is first in line. Their 2×3 file will be placed on the counter on arrival."
+wilde_debug_store_closed,"No active store."
+wilde_debug_return_queued,"A return is already queued or at the counter."
+wilde_debug_return_empty,"No employees are away or awaiting return. Dispatch someone first."
+wilde_debug_return_added,"Return representative queued first for {0} employees. Duplicate returns are blocked."
+wilde_hopper_no_supply,"No food or water to extract."
+wilde_feed_low_supply,"Not enough food or water. Load supplies first."
+wilde_support_unpowered,"No power. Feeding stopped."
+wilde_support_summary,"Life support ({0}): beds {1}/{2} | fed {3}, hydrated {4} | insomnia cases {5} | remaining {6:N0} kcal / {7:N0} mL"
+wilde_return_group,"{0} ({1} returning)"
+wilde_roster_exit,"[{0}] Left ({1}). Reputation {2}."
+wilde_roster_separator,", "
+wilde_quote_separator,", "
+wilde_brief_separator,"; "
+wilde_candidate_name_1,"Lin Wu"
+wilde_candidate_name_2,"Su Xi"
+wilde_candidate_name_3,"Bai Lu"
+wilde_candidate_name_4,"Shen Xing"
+wilde_candidate_name_5,"Jiang Wan"
+wilde_candidate_name_6,"Gu Nian"
+wilde_candidate_name_7,"Ye Zhen"
+wilde_candidate_name_8,"Wen Li"
+wilde_candidate_name_9,"Cheng Xue"
+wilde_candidate_name_10,"Xu Qing"
+wilde_candidate_name_11,"Xia Zhi"
+wilde_candidate_name_12,"Lu Yao"
+wilde_candidate_name_13,"Nan Zhi"
+wilde_candidate_name_14,"Zhou Mian"
+wilde_candidate_name_15,"Song Ci"
+wilde_candidate_name_16,"Ji An"
+wilde_growth_change,"{0} {1} → {2}"
+wilde_growth_promoted,"{0} improved {1} to [{2}] at {3} base points."
+wilde_growth_daily_limit,"Already trained today. The item was kept."
+wilde_growth_at_cap,"Training limit reached for this item. The item was kept."
+wilde_growth_requires_item," (training item required)"
+wilde_growth_bottleneck," (training cap)"
+wilde_growth_progress,"{0} [{1}] {2}{3}"
+wilde_market_normal,"Labor market stable"
+wilde_market_unemployment,"Mass unemployment · {0} days left · Signing fees {1:+0%;-0%;0%}, more applicants"
+wilde_market_shortage,"Labor shortage · {0} days left · Signing fees {1:+0%;-0%;0%}, quotes and tips {2:+0%;-0%;0%}"
+wilde_evac_beacon_name,"Emergency Evac Beacon"
+wilde_evac_beacon_desc,"Pack in an employee supply slot. A fatal high-risk assignment accident consumes one beacon and brings the employee back injured the next day."
+wilde_evac_beacon_flavor,"Returns unused after a safe assignment."
+wilde_beacon_rescued,"{0} used one emergency beacon to escape a fatal accident and will return injured."
+wilde_auto_care_cabinet_name,"Automatic Care Cabinet"
+wilde_auto_care_cabinet_desc,"Each night, treats injuries first, then uses toilet paper for staff in the store with low satisfaction. Supports intake and outlet hoppers."
+wilde_auto_care_cabinet_flavor,"Each electronic part adds one level of storage, up to two levels."
+wilde_cabinet_supply,"Care supplies"
+wilde_cabinet_expanded,"Care cabinet upgraded to level {0}. Capacity {1}×{2}."
+wilde_cabinet_report,"Automatic care for {0} staff · Used {1} · {2} supplies left"
+wilde_group_order_title,{0} [{1}-Person Group]
+wilde_group_order_request,Need a {0}-person team for {1} days with a +{2:P0} group bonus. Put your best folks on the counter!
+wilde_group_order_bonus,{0}-Person Group +{1:P0}
+wilde_group_order_rep_log,[Group Order] Delivered {0}-person team to {1}: bonus reputation +{2}.
+wilde_tip_sign_synergy,Staff {0} | Min 1 / 2+ orders {1}% / 3 orders {2}%
+wilde_tip_sign_synergy_shared,Dual signs ({0} staff) | Guaranteed 1 each (2+ orders {1}% / 3 orders {2}%)
+wilde_tip_sign_recruit_keep_buyer,Recruiting keeps baseline buyer traffic so existing staff stay busy.
+wilde_cultivation_guide_title,Staff Cultivation Guide
+wilde_cultivation_guide_body,"Your hires aren't stuck the way you signed them. Put them to work and treat them right, and even a rough recruit can become a top earner.||[1. Growing on the Job]|When someone gets back safely, they improve in whatever dimension the client asked for (Physique, Eloquence, Dexterity, or Presentability).|Work alone tops out at 90—to break past 91 into top tier, you'll need good items. Looks never grow from work; only grooming raises them.||[2. Feeding Good Items]|Drag an item straight onto a staff dossier (or drop it in the Use slot). Each person can take 1 cultivation item a day—it never eats into bandages or daily hygiene.|- Looks: Shampoo (up to 70), Skincare Cream (pushes straight into top tier!)|- Physique: Blue Blood Bag, Premium Water, Caviar, Sturgeon Roe, Large Fish Fillet, Eel Fillet|- Dexterity: Black Injector (also adds a bit of Physique)|- Presentability: Mint-condition old cassettes (worn ones don't work; overflows to Eloquence at 100)|- Eloquence: Home-brewed Tier 3-5 wine (overflows to Presentability at 100)|* Note: Perfumes are for selling to customers, not for training staff.||[3. Handy Gear Tips]|- Auto-Care Cabinet (from Dr. Jackson): handles bandages and cleanup overnight for everyone in the shop—and never touches your skincare cream, blue blood bags, or good wine.|- Emergency Evac Beacon (Dr. Jackson & Peer Merchant): pack one for high-risk jobs. Safe return keeps it intact; if things turn fatal, it burns up to bring them back injured instead of dead."
+wilde_cultivation_guide_sig,— An Old Hand
+wilde_stamp_growth_max,Progress: 100/100 (Maxed)
+wilde_stamp_growth_appearance,Progress: {0}/{1} (Doesn't grow from work; use Shampoo or Skincare Cream)
+wilde_stamp_growth_bottleneck,Progress: {0}/{1} (Work cap reached; feed a matching luxury item to break through)
+wilde_stamp_growth_normal,Progress: {0}/{1} ({2} pts to next tier; keeps growing on matching jobs)
+wilde_negot_liked_bonus_only,Prefers: {0} (Bonus Only)
+wilde_tag_unpunctual,Unpunctual
+wilde_tag_unpunctual_tip,Always late and drags their feet. Clients on tight schedules hate this.
+wilde_tag_unpunctual_disliked_1,Always showing up late? I'm knocking the price down.
+wilde_tag_loudmouth,Loudmouth
+wilde_tag_loudmouth_tip,Can't keep a secret. Discreet and black-market clients steer clear.
+wilde_tag_loudmouth_disliked_1,Loose lips are bad for business—take a cut on the rate.
+wilde_tag_impatient,Impatient
+wilde_tag_impatient_tip,Short-tempered and snaps easily. Upper-level and service clients dislike this.
+wilde_tag_impatient_disliked_1,Too hot-headed for refined clients. Price comes down.
+wilde_tag_technophobe,Technophobe
+wilde_tag_technophobe_tip,Panics around machinery and gauges. Workshops and crews dock pay for it.
+wilde_tag_technophobe_disliked_1,Can't even touch a control panel? You're getting laborer pay at best.
+wilde_tag_picky,Picky
+wilde_tag_picky_tip,Complains about rough conditions and fusses over tasks.
+wilde_tag_picky_disliked_1,Complaining before the shift even starts? I'm paying less.
+wilde_ui_dispenser_auto_convert_on,"Auto-Convert: ON"
+wilde_ui_dispenser_auto_convert_off,"Auto-Convert: OFF"
+wilde_ui_dispenser_tip_auto_convert,"When ON, food, nutrient packs, and water dropped in or fed by an outlet hopper convert into the buffer right away (stops at cap, keeps empty water containers). When OFF, items stay stored until you click Extract/Convert."
+wilde_tip_dispenser_auto_convert_label,Auto-Convert on Drop: 
+wilde_tip_dispenser_hopper_size,Hopper Size: {0}x{1}
+wilde_tip_dispenser_upgrade_grid,Next upgrade expands hopper to {0}x{1}
+wilde_tip_sign_synergy_shared_cap1,Shared signs ({0} staff) | Daily cap: 1 order / 50% chance per side
+

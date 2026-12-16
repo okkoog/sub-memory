@@ -24,6 +24,8 @@ bg_ui_verdict_success,success
 bg_ui_verdict_fail,failure
 bg_ui_verdict_pending,pending
 bg_ui_reroll,"Re-dispatch (new roll, fee not refunded)"
+bg_cfg_hotkey_name,Hotkey to reopen the contract panel after closing
+bg_cfg_hotkey_tip,Default F9. Only works after the store is closed. Takes effect immediately.
 bg_ui_close,Close
 bg_exec_merc,Mercenary
 bg_exec_wilde,Wilde's man
@@ -144,7 +146,7 @@ bg_cfg_rep_tip,How much reputation one completed contract grants (default 10). R
 bg_servant_fail_3,You made me a joke in front of the people upstairs.\nLeave the keys. We're taking the shop back - and you're getting out.
 bg_wilde_bomb_line_2,And by the way - I already locked the door. Do not bother running.
 bg_bomb_end_reason,The Price of Picking the Wrong Side
-bg_bomb_end_desc,"Wilde and the boss have been settling scores for years. You ran errands for the boss, you made that deal with him - as far as Wilde is concerned, you are one of his people now. The bomb is for you, and it is for the boss too."
+bg_bomb_end_desc,"Wilde has run out of patience with the crimes you have piled up, and you have just thrown away the last chance to make amends. (Tip: you can reload the previous day and look for the boss from the Upper Level - he looks like an Upper Level resident, and his name gives it away.)"
 bg_target_11,the remnants of the upper district boss
 bg_wilde_praise_4,The remnants are still down there. They are your first contract - my people will come for the result in seven days.
 bg_target_12,an elusive thief
@@ -265,6 +267,21 @@ bg_cfg_dev_assassin_tip,The disguised assassin shows up on the next opening and 
 bg_cfg_dev_preview,Dev: preview every custom NPC
 bg_cfg_dev_preview_tip,On the next opening all nine custom NPCs queue up at the counter so you can check their portrait and bubble colour; the log lists each sprite and colour. Turns itself off after use.
 bg_butcher_name,The Butcher
+bg_bw_line1,Friend, a witness may be coming to your door soon.
+bg_bw_line2,Tell you what - pay me a little and I will find some fresh meat, treat our friend well, so he will not come looking for trouble.
+bg_bw_opt_pay,Pay {0} credits (20% of the bounty)
+bg_net_exempt_title,Punishment Waiver
+bg_net_exempt_sub,Fence
+bg_net_exempt_desc,Spend 2000 credits for one extra waiver when a job fails. It stacks with the built-in grace so you survive two failures in a row. Single use.
+bg_net_exempt_bought,Purchased (single use)
+bg_net_reroll_title,Roll Reroll
+bg_net_reroll_sub,Fence
+bg_net_reroll_desc,Reroll the last failed check. Cooldown 3 days and the price rises by 50 each use. If it fails again, you can return to the assassination panel and reroll once more.
+bg_ui_reroll,Reroll ({0} left)
+bg_bw_opt_self,I can handle this myself
+bg_bw_pay_reply,Wait for my word.
+bg_bw_refuse_reply,All right, friend. I will be back.
+bg_bw_note_body,This is the meat left over from treating that friend. I bring the meat, you sell it. Nobody asks where the meat came from.
 bg_event_none,no incident this week
 bg_event_rival,rival contract
 bg_event_witness,a witness
@@ -466,6 +483,10 @@ bg_servant_warn_2,The people upstairs do not know yet. I am not telling them thi
 bg_servant_warn_3,"Upstairs doesn't have that much patience.\nI can't cover for you twice.\nNext week, don't send me back empty-handed., do not send me back empty-handed."
 bg_cfg_dev_witness,Dev: witness visits today
 bg_cfg_dev_witness_tip,"The next customer is the witness, for testing the shoot-the-witness crime amount."
+bg_cfg_dev_bw,Dev: butcher treats the witness
+bg_cfg_dev_bw_tip,Schedule the witness for tomorrow so the butcher comes today and offers to handle him.
+bg_cfg_dev_bw_reset,Dev: reset butcher treat state
+bg_cfg_dev_bw_reset_tip,Clears the paid flag and the offered-today flag so the flow can be tested again.
 bg_badge_title,Black Glove
 bg_badge_button,Open tonight's service
 bg_cfg_dev_items,Dev: give one of each item
@@ -1323,6 +1344,30 @@ bg_mentor_note_prev,Previous
 bg_mentor_note_close,Close
 bg_cfg_dev_note_now,Dev: grant the mentor's notes
 bg_cfg_dev_note_now_tip,When enabled the mentor's notes are placed on the front counter (or into your bag). Auto-clears after one use.
+bg_cfg_dev_cartel_now,Dev: cartel handler visits today
+bg_cfg_dev_cartel_now_tip,Dev: reset the cartel line to locked and make the handler come today.
+bg_cfg_dev_cartel_settle,Dev: cartel settles today
+bg_cfg_dev_cartel_settle_tip,Dev: mark the current stage done and make the handler settle today.
+bg_cfg_dev_cartel_chemist,Dev: chemist begs today
+bg_cfg_dev_cartel_chemist_tip,Dev: skip the third-stage refusal and let the chemist come today.
+bg_cfg_dev_cartel_protect,Dev: grant cartel protection
+bg_cfg_dev_cartel_protect_tip,Dev: instantly gain cartel protection (no night insurance).
+bg_cfg_dev_cartel_reset,Dev: reset the cartel line
+bg_cfg_dev_cartel_reset_tip,Dev: clear all cartel and chemist progress.
+bg_cfg_dev_dream_oxy,Dev: 5 dream dust (OxyMore solution)
+bg_cfg_dev_dream_oxy_tip,Dev: spawn 5 dream-dust items whose content is the OxyMore solution.
+bg_cfg_dev_dream_night,Dev: 5 dream dust (nightmare extract)
+bg_cfg_dev_dream_night_tip,Dev: spawn 5 dream-dust items whose content is nightmare cap extract.
+bg_item_prayer_beads_name,Prayer Bead Bracelet
+bg_item_prayer_beads_desc,A string of blue prayer beads, polished smooth by years of handling. While you own it, crime from selling contraband is halved.
+bg_cfg_dev_dream_repair,Dev: repair existing dream dust contents
+bg_cfg_dev_dream_repair_tip,Rewrites the chemical contents of dream dust items you already own.
+bg_cfg_dev_cleanup,Dev: clean up broken placeholder items (?)
+bg_cfg_dev_cleanup_tip,Removes leftover question-mark placeholders from older versions of this mod.
+bg_cfg_dev_perf,Dev: frame time sampling
+bg_cfg_dev_perf_tip,Times every frame and logs any frame over 50ms, to locate stutter.
+bg_cfg_dev_prayer_beads,Dev: give prayer bead bracelet
+bg_cfg_dev_prayer_beads_tip,Dev: spawn one prayer bead bracelet (3x3).
 bg_pop_purple_no_client,No customer is buying right now, so nobody would smell it (not consumed).
 bg_pop_purple_done,You spray once. A sickly-sweet violet note fills the air — this deal is going to look much better.
 bg_cfg_dev_purple_now,Dev: grant one "Amethyst" Pheromone Perfume
@@ -1413,3 +1458,147 @@ bg_chen_ui_skip_pre,Give up this job
 bg_chen_ui_skip_done,The job is dropped; Chenchen will never mention it again.
 bg_chen_abort_line,Sorry, I can't wait any longer. Let's just drop it.
 bg_chen_fail_line,You can't even finish this? Honestly.
+bg_ca_name,Cartel Handler
+bg_ca_chemist_name,Chemist
+bg_ca_intro_1,Hello. I am the cartel handler. No offense intended.
+bg_ca_intro_2,I would like a favor. The last dream dust maker failed our quota and has been dealt with.
+bg_ca_intro_3,We need new hands now. Find one for us.
+bg_ca_intro_4,Completion brings 2000 credits.
+bg_ca_accept_yes,I am in.
+bg_ca_accept_ok,Very good. Excellent.
+bg_ca_accept_no,I refuse.
+bg_ca_disappointed,Hm. Hm. I am truly disappointed.
+bg_ca_opt_yes,Accept
+bg_ca_opt_no,Refuse
+bg_ca_task_detain,Detain the chemist (dispatch after closing)
+bg_ca_task_kill,Execute the chemist (dispatch after closing)
+bg_ca_r1_settle_1,Here are the {0} credits as agreed.
+bg_ca_r1_settle_2,That chemist was valuable but refused to work with us. He ended like the last one.
+bg_ca_r1_settle_3,He also made dream dust that cures addiction. Destroy it.
+bg_ca_r1_settle_4,The organization still trusts your eye. Find another for {0} credits.
+bg_ca_r2_yes,Continue.
+bg_ca_r2_go,Very good. Excellent.
+bg_ca_r2_settle_1,Here are the {0} credits as agreed.
+bg_ca_r2_settle_2,This one was capable and very sly.
+bg_ca_r2_settle_3,He produced lab grade dream dust. While our clients indulged he dosed them with pure poison.
+bg_ca_r2_settle_4,He escaped in the chaos. Our reputation collapsed. Demand for dream dust is almost zero now.
+bg_ca_r2_settle_5,The higher ups want one last job. Find that chemist and kill him.
+bg_ca_r3_yes,I will handle it.
+bg_ca_r3_go,Very good. Excellent.
+bg_ca_r3_settle_1,Fine work. Here are {0} credits.
+bg_ca_r3_settle_2,From now on the cartel of District 13 protects you.
+bg_ca_chem_1,I knew you would not kill me. Thank you so much.
+bg_ca_chem_2,Cartel eyes are everywhere. I could only come when you were closing.
+bg_ca_chem_3,I have nowhere to go. Help me with travel money and I will repay you.
+bg_ca_chem_pay,Take these 3000 credits and go.
+bg_ca_chem_pay_ok,Thank you so much. I will leave now.
+bg_ca_chem_no,I cannot help you.
+bg_ca_chem_no_reply,I understand... I will go.
+bg_ca_chem_betray,(You signal the handler.)
+bg_ca_chem_betray2,Please no... help me!
+bg_ca_chem_betray3,A correct choice. I am pleased. This 3000 credits is my personal thanks.
+bg_ca_chem_opt_pay,Pay travel money (3000 credits)
+bg_ca_chem_opt_no,Refuse
+bg_ca_betray_1,Handler: I see him. Shaking behind your counter.
+bg_ca_betray_2,Good work. A man like that is not worth keeping.
+bg_ca_betray_3,Here is the 3000 credits we agreed on. You are more decisive than I expected.
+bg_ca_chem_opt_betray,Call the cartel handler
+bg_ca_gift_1,Thank you again. I now make medicine for rich upper district kids and earn well.
+bg_ca_gift_2,This piece I kept for years. I meant to take it to my grave. Now it is yours as thanks.
+bg_ca_slip_title,Cartel
+bg_ca_slip_detained,The chemist has been taken by the cartel.
+bg_ca_slip_killed,The chemist has been executed. He seemed to mumble something.
+bg_ca_slip_fail_detain,He threw hallucinogens and ran away.
+bg_ca_slip_fail_kill,That cunning bastard slipped away again.
+bg_ca_ui_title,Cartel Job
+bg_ca_ui_money,Reward: {0} credits
+bg_ca_ui_hint,Dispatch after closing. Success leaves a note and 5 chemicals. The handler settles in a week.
+bg_ca_ui_none,Pick at least one person first.
+bg_item_chemist_gift_name,Chemist's Treasure
+bg_item_chemist_gift_desc,A collector piece the chemist kept for years and now gave you in gratitude.
+bg_item_dream_oxy_name,Dream Dust
+bg_item_dream_oxy_desc,It looks like a packet of dream dust. Analysis says it is 2ml of oxycodone solution.
+bg_item_dream_night_name,Dream Dust
+bg_item_dream_night_desc,It looks like a packet of dream dust. Analysis says it is 2ml of nightmare cap extract.
+bg_mentor_note_h1,Mentor's Notes: A Few Pointers on Fencing
+bg_mentor_note_h2,Answers
+bg_mentor_note_s1,First riddle: 0271
+bg_mentor_note_s2,Second riddle: 193896
+network_BG_REROLL_already_bought,Already purchased (repeatable)
+network_BG_EXEMPTION_already_bought,Already purchased
+network_bg_reroll_already_bought,Already purchased (repeatable)
+network_bg_exemption_already_bought,Already purchased
+bg_net_reroll_owned,Already purchased (repeatable)
+bg_cfg_dev_net_charge,Grant 1 reroll charge
+bg_cfg_dev_net_charge_tip,Dev: +1 reroll charge
+bg_cfg_dev_net_exempt,Grant 1 exemption
+bg_cfg_dev_net_exempt_tip,Dev: +1 failure exemption (free)
+bg_ui_reroll_free,Reroll
+bg_cfg_dev_force_fail,Force a failed roll
+bg_cfg_dev_force_fail_tip,Dev: the next mission check always fails (once)
+bg_bh_name,Blackheart Dealer
+bg_bh_intro_1,Hello. I know of you. They say you killed the big boss lately - you had better watch your back.
+bg_bh_intro_2,But never mind that. I have my eye on a meat-processing plant. You know what they really use as raw material?
+bg_bh_intro_3,"Rats. Filthy rats. But they have one special rat that produces hundreds of pups a night, each several kilos."
+bg_bh_intro_4,"To ruin them, we kill their rats first."
+bg_bh_intro_5,"I give you a batch of rats. Keep a few of them diseased - the sicker the better, but none of them dead. When it is done, 4000 credits. Fine deal, eh?"
+bg_bh_opt_accept,I will do it.
+bg_bh_opt_refuse,I do not take dirty work.
+bg_bh_rep_accept_1,Good. Straight to the point. Here are your rats.
+bg_bh_rep_accept_2,"Two weeks from now, I will come for five diseased rats."
+bg_bh_rep_refuse,Hmph. A hypocrite.
+bg_bh_count_line,Hello. I came for my diseased rats. Put them on the counter and I will count them.
+bg_bh_opt_count,They are all here.
+bg_bh_count_ok,...Not bad. I will take these. Here are the 4000 credits.
+bg_bh_count_bad,"Useless. You cannot even handle this little thing. You had better watch yourself."
+bg_cfg_dev_blackheart_now,Dev: Blackheart Dealer visits today
+bg_cfg_dev_blackheart_now_tip,Queue the Blackheart Dealer now (or move the pickup to today). Auto-resets after use.
+bg_cfg_dev_bh_rats,Dev: give 5 diseased rats
+bg_cfg_dev_bh_rats_tip,"Placed on the front counter, already diseased, for testing the count."
+bg_cfg_dev_bh_reset,Dev: reset Blackheart Dealer quest
+bg_cfg_dev_bh_reset_tip,Clears state back to not-seen so it can trigger again.
+bg_item_shell_fossil_name,Shell Fossil
+bg_item_shell_fossil_desc,It looks indestructible; you wonder what kind of creature once owned a part like this. While you own it, the first time the investigation progress reaches 100 it is reset to 0 and the relic goes inert — it dims and is worth only 1.
+bg_cfg_dev_shell_fossil,Dev: give a shell fossil
+bg_cfg_dev_shell_fossil_tip,Places a shell fossil on the front counter (while owned, the first time investigation progress hits 100 it resets and the relic goes inert).
+bg_bh_gift_line,A token of my appreciation. Pleasure doing business.
+bg_item_shell_fossil_desc_used,(Triggered) It looks indestructible; you wonder what kind of creature once owned a part like this. Its power is spent — now it is just an ordinary fossil.
+bg_bh_opt_notenough,I don't have that many
+bg_item_cursed_pearl_name,Cursed Pearl
+bg_item_cursed_pearl_desc,Each night it eats one adjacent item worth 100 or more. If none is adjacent, it eats one worth 100 or more from the back room. If neither exists it does not trigger. After 10 triggers it transforms.
+bg_item_golden_pearl_name,Golden Pearl
+bg_item_golden_pearl_desc,Each night, it eats one adjacent item and produces an item worth 100 or more.
+bg_cfg_dev_cursed_pearl,Dev: grant a Cursed Pearl
+bg_cfg_dev_cursed_pearl_tip,Places one Cursed Pearl on the front counter (inventory if it does not fit). Resets after use.
+bg_cfg_dev_golden_pearl,Dev: grant a Golden Pearl
+bg_cfg_dev_golden_pearl_tip,Places one Golden Pearl on the front counter (inventory if it does not fit). Resets after use.
+
+bg_cfg_dev_drjackson,Dev: Dr. Jackson visits today
+bg_cfg_dev_drjackson_tip,Makes Dr. Jackson visit today with the testing offer; turns itself off after one use.
+bg_drjackson_1,How have you been? I recently developed a batch of new tech, but none of it is fully functional yet.
+bg_drjackson_2,I need someone to test the new tech for me. Each device has its own... little quirk.
+bg_drjackson_3,But if you can meet their requirements, they might just work. No rush to answer; call me when you have decided.
+bg_drjackson_4,I already saved my number in your phone book before coming. If you agree, I will deliver it to your counter the next day. What exactly it is, you will know then.
+bg_drjackson_phone,Have you decided? Will you test that batch of new tech for me?
+bg_drjackson_phone_yes,I agree to test it.
+bg_drjackson_phone_ok,Good. I will bring it to your counter tomorrow. Remember to use it under the stated conditions.
+bg_drjackson_phone_no,Let me think about it.
+bg_drjackson_phone_bye,No hurry. Call me when you are ready.
+bg_drjackson_phone_busy,Get the last thing I gave you working first, then come back for something new.
+bg_drjackson_phone_nothing,No other new prototypes right now. Wait until I build something else.
+bg_item_burning_blood_name,Burning Blood
+bg_item_burning_blood_desc,Each night it adds 300 to the suspected murder crime amount. After 10 days it transforms.
+bg_item_dark_blood_name,Dark Blood
+bg_item_dark_blood_desc,Each night it reduces the crime amount by 150.
+bg_cfg_dev_burning_blood,Dev: grant a Burning Blood
+bg_cfg_dev_burning_blood_tip,Places one Burning Blood on the front counter (inventory if it does not fit). Resets after use.
+bg_cfg_dev_dark_blood,Dev: grant a Dark Blood
+bg_cfg_dev_dark_blood_tip,Places one Dark Blood on the front counter (inventory if it does not fit). Resets after use.
+bg_item_stone_sword_name,Stone Sword
+bg_item_stone_sword_desc,Each night it deducts 10% of your current credits. After 10 triggers it transforms.
+bg_item_jade_sword_name,Jade Sword
+bg_item_jade_sword_desc,Each night it increases your current credits by 5%.
+bg_cfg_dev_stone_sword,Dev: grant a Stone Sword
+bg_cfg_dev_stone_sword_tip,Places one Stone Sword on the front counter (inventory if it does not fit). Resets after use.
+bg_cfg_dev_jade_sword,Dev: grant a Jade Sword
+bg_cfg_dev_jade_sword_tip,Places one Jade Sword on the front counter (inventory if it does not fit). Resets after use.

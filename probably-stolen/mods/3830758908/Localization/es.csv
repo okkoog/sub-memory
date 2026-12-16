@@ -26,10 +26,10 @@ text_025,No pasa nada. Creo que mis créditos aguantarán hasta el próximo trat
 text_026,Te dejo seguir con lo tuyo. Volveré cuando tenga algo nuevo que enseñarte.
 text_027,Gracias por tomarte el tiempo de echar un vistazo. Te dejo trabajar. ¡Hasta la próxima!
 text_028,Kit de ampliación de ranuras para chips
-text_029,Kit de un solo uso que añade una ranura de chip a una impresora 3D o un descodificador de contraseñas. Máximo: 3 ranuras en impresoras y 5 en descodificadores.
-text_030,Módulo de resonancia
-text_031,Sincronización resonante
-text_032,"Absorbe el 20 % del atributo base de mayor magnitud de cada [módulo] adyacente, sea positivo o negativo. Cada módulo de resonancia adicional en la misma máquina aumenta la absorción en 10 puntos porcentuales. Los módulos de resonancia no se absorben atributos entre sí."
+text_029,"Añade una ranura de chip a una impresora 3D, un descodificador de contraseñas o un dron carroñero industrial. Las impresoras admiten hasta 3 ranuras, los descodificadores hasta 5 y los drones hasta 6."
+text_030,Módulo de resonancia α
+text_031,Resonancia coordinada
+text_032,"Hereda el 35 % del atributo básico con mayor valor absoluto de cada [módulo] adyacente, conservando el signo. Se excluyen los módulos de resonancia."
 text_033,Seleccionar
 text_034,En lectura
 text_035,Chip de impresora 3D (tarjeta de acceso desechable en blanco × 2)
@@ -40,7 +40,7 @@ text_039,"Una fuente de energía desechable de baja gama, compatible con la mayo
 text_040,"Una pila desechable sencilla de «origen desconocido», fabricada por Gabrielle."
 text_041,Visita de Gabrielle (prueba)
 text_042,Reputación de los Niveles Superiores a 20 (prueba)
-text_043,Módulos de resonancia (tres formas)
+text_043,Módulos de resonancia α y β (tres formas cada uno)
 text_044,Impresora 3D (prueba)
 text_045,Chips nuevos y materiales de fabricación (prueba)
 text_046,Pila desechable sencilla (prueba)
@@ -128,7 +128,7 @@ compiler_next_overwrite_upgrade,Siguiente: sobrescribir para subir de nivel {0} 
 compiler_next_overwrite_downgrade,Siguiente: sobrescribir para bajar de nivel {0} → {1}
 compiler_working_overwrite_upgrade,Sobrescribiendo para subir de nivel: {0} → {1}
 compiler_working_overwrite_downgrade,Sobrescribiendo para bajar de nivel: {0} → {1}
-compiler_full,Grabar este efecto superaría el 100% de ocupación.
+compiler_full,Grabar este efecto superaría la capacidad del módulo.
 compiler_unknown,Este efecto no se apoya para la compilación.
 compiler_conflict,Los efectos son incompatibles.
 compiler_type,Este efecto es incompatible con este tipo de módulo.
@@ -168,27 +168,27 @@ compiler_working_enhance,Mejorando: {0}
 compiler_enhance_risk,Cada intento utiliza una escritura de fuente; los escritos de destino permanecen inalterados.
 compiler_enhanced,La mejora ha logrado.
 compiler_enhance_failed,La mejora ha fallado; el disco de destino está inalterado.
-compiler_learning_desc_level,Este módulo conserva sus atributos base iniciales y gana {0} puntos porcentuales tras cada uso. Los atributos base positivos tienen un límite de {1} veces su valor inicial; los negativos pueden mejorar hasta cero.
-compiler_degrading_desc_level,"Los atributos base iniciales se multiplican por {0}, pero los positivos pierden {1} puntos porcentuales por uso."
+compiler_learning_desc_level,Este módulo conserva sus atributos base iniciales y gana {0}% tras cada uso. Los atributos base positivos tienen un límite de {1} veces su valor inicial; los negativos pueden mejorar hasta cero.
+compiler_degrading_desc_level,"Los atributos base iniciales se multiplican por {0}, pero los positivos pierden {1}% por uso."
 compiler_overvolted_desc_level,"Los atributos base iniciales se multiplican por {0}, pero cada uso tiene un {1} % de probabilidad de destruir el módulo."
 compiler_premium_desc,Los atributos base de este módulo aumentan un {0} %.
 compiler_inferior_desc,Los atributos base de este módulo disminuyen un {0} %.
 compiler_receiver_desc,Cada [nodo] adyacente concede a este módulo una bonificación temporal del {0} % a sus atributos.
 compiler_top_desc,"Si el módulo toca el borde superior del compartimento, obtiene una bonificación temporal del {0} %."
 compiler_side_desc,"Si el módulo toca el borde izquierdo del compartimento, obtiene una bonificación temporal del {0} %."
-compiler_learning_desc,Este módulo conserva sus atributos base iniciales y gana {0} puntos porcentuales tras cada uso. Los atributos base positivos tienen un límite de {1} veces su valor inicial; los negativos pueden mejorar hasta cero.
+compiler_learning_desc,Este módulo conserva sus atributos base iniciales y gana {0}% tras cada uso. Los atributos base positivos tienen un límite de {1} veces su valor inicial; los negativos pueden mejorar hasta cero.
 compiler_feedback_desc,"Los atributos base iniciales aumentan un 25 %, pero el módulo absorbe temporalmente el {0} % de los atributos base negativos de los [módulos] adyacentes."
 compiler_not_compilable,Este efecto especial no puede ser compilado.
 compiler_fixed_effect,No compilable
-compiler_no_compilable_effect,"No se puede exportar ningún efecto especial, o la exportación excedería el 100% de uso."
-compiler_extract_capacity,La exportación de este efecto negativo superaría el 100% del uso del módulo.
+compiler_no_compilable_effect,No hay efectos especiales que exportar o su exportación superaría la capacidad del módulo.
+compiler_extract_capacity,Exportar este efecto negativo superaría la capacidad del módulo.
 tuning_matrix_name,Módulo de matriz de ajuste
-tuning_matrix_desc,"Usa discos de compilación para mejorar los atributos base del módulo objetivo. Cuanto mayor sea el nivel del efecto, mayor será la mejora y menor la probabilidad de éxito. Cada ajuste sustituye al anterior."
+tuning_matrix_desc,"Ajusta un módulo con un disco de compilación. Los efectos puramente negativos aumentan su capacidad un 25% por nivel. Los positivos y mixtos mejoran los tres atributos base. Ambos ajustes pueden coexistir y solo sustituyen a los de su mismo tipo. A mayor nivel, mayor mejora y menor probabilidad de éxito."
 tuning_matrix_blank,No se tonta.
-tuning_matrix_current,Nivel de ajuste: {0}
-compiler_next_tune,Siguiente: ajustar al nivel {0} y añadir {1} puntos porcentuales a los tres atributos base
+tuning_matrix_current,Nivel de ajuste positivo: {0}
+compiler_next_tune,Siguiente: ajustar al nivel {0} y añadir {1}% a los tres atributos base
 compiler_working_tune,Ajustando con: {0}
-compiler_tune_risk,El éxito sustituye el tono anterior; el fracaso lo deja inalterado. Cada intento cuesta un disco para escribir.
+compiler_tune_risk,El éxito solo sustituye el ajuste del mismo tipo. El fallo no cambia nada. Cada intento consume un uso del disco.
 compiler_tuned,Tuning ha logrado.
 compiler_tune_failed,Tuning fracasó; el bonus existente es inalterado.
 compiler_copy_failed,La copia falleció; el disco blanco fue consumido.
@@ -227,7 +227,7 @@ debug_items_nodes,Taller de trabajo Todos los tres nodos
 debug_items_compiler,Compilador de talleres + 4 discos blancos + matriz de tonificación
 debug_items_printer,Taller de imprenta 3D
 debug_items_materials,"Taller | Chips, módulos y materiales de prueba"
-debug_items_resonance,Curso de Resonancia Modulo Test Kit
+debug_items_resonance,Taller | Módulos de resonancia α y β (tres formas cada uno)
 debug_items_battery,Página de trabajo Baterías sencillas de uso x3
 debug_story_status,Historia del taller El gasto y el estado del evento
 debug_story_visit,Historia del taller Queue introducción o visita regular
@@ -632,7 +632,7 @@ drone_upgrade_hint,"Trabajo: recolecta al dormir y vuelve al mostrador exterior.
 drone_last_result,"Última operación: {0} búsquedas, {1} objetos recogidos, {2} descartados, {3} kJ consumidos."
 drone_night_result,El dron completó su misión de búsqueda y trajo {0} objetos. No sufrió ataques.
 debug_items_drone,"Dron | Máquina, batería y pistola"
-debug_items_drone_upgrades,Dron | Todos los materiales de mejora
+debug_items_drone_upgrades,Dron | Materiales y herramienta de mejora industrial estándar
 drone_defense,Defensa: {0}%
 drone_upgrade_armament,Armamento ({0}): {1}/{2}
 aui_section_attributes,Atributos
@@ -704,7 +704,7 @@ aui_power_draw,Consumo de energía
 aui_nightly_learning,Aprendizajes por noche
 aui_nightly_grades,Niveles por noche
 machine_storage_kit_name,Herramienta de mejora industrial estándar
-machine_storage_kit_desc,Amplía la entrada y la salida del horno y añade espacios para módulos de fundición y aditivos. También puede añadir una segunda línea de producción a la impresora 3D. Una mejora por máquina.
+machine_storage_kit_desc,"Amplía el horno y añade espacios para módulos de fundición y aditivos, o convierte el dron carroñero en industrial. En la impresora 3D, el primer uso añade una segunda línea y el segundo, una tercera y espacios comunes para módulos de impresión y materiales."
 furnace_auxiliary_input,Aditivos
 furnace_specialist_modules,Módulos de fundición
 furnace_compact_modules_hint,Vacía las casillas antiguas y vuelve a abrir el horno para actualizar la distribución.
@@ -1066,3 +1066,45 @@ vi_partner_bye,Chao~
 vi_partner_space,"¿Me haces un huequito para los chips?\nComo se caiga uno, nos pasamos el día buscándolo."
 sword_ron_hilt_chip_name,Chip de impresora 3D (empuñadura reglamentaria Ron)
 sword_ron_hilt_chip_desc,Un microchip que contiene el plano para la impresora 3D.
+adult_tourist_name,Turista en busca de placer
+adult_tourist_intro,Mi nave zarpa mañana.
+adult_tourist_request,¡Tabaco! ¡Alcohol! ¡Juguetitos! Quiero llevarme un poco de todo. Con uno de cada me basta.
+adult_worker_name,Cliente del nivel medio con adicción al sexo
+adult_worker_intro,"¿Tienes alguna cosita barata? Últimamente, en cuanto me agobio, solo pienso en eso.\nDime primero cuánto cuesta. Tengo que guardar algo para comer."
+resonance_beta_name,Módulo de resonancia β
+resonance_beta_effect,Resonancia conjunta
+resonance_beta_desc,"Los valores básicos de rendimiento, eficiencia y calidad son del 15% cada uno. Cada módulo de resonancia adicional (α o β) en la misma máquina suma un 15% a los tres valores básicos."
+drone_industrial_name,Dron carroñero industrial
+drone_industrial_desc,"La bahía inteligente admite módulos universales. El chip del vertedero está integrado y no se puede extraer. El número de ranuras para chips de mapa se puede ampliar de 1 a 6. Cada búsqueda tiene un 25% de probabilidad de obtener el objeto fijado, o un 7,5% si es un artículo de lujo robado del puerto de contrabandistas. Cada probabilidad se divide entre el número de tipos válidos. Los duplicados no cuentan."
+drone_map_bay,Chips de mapa
+drone_smart_bay,Módulos inteligentes
+drone_target_bay,Botín fijado
+drone_anchor_label,Fijación
+drone_anchor_active,Activa
+drone_anchor_other_map,No aparece en este mapa
+drone_anchor_unavailable,No se puede fijar
+drone_map_smuggler,Chip de mapa (Puerto de contrabandistas)
+drone_map_industrial,Chip de mapa (Antiguo distrito industrial)
+drone_worn_engineering_crate,Caja de suministros de ingeniería desgastada
+drone_map_dump,Chip de mapa (Vertedero)
+drone_map_dump_desc,Un chip con las coordenadas del vertedero. Aquí se amontonan los desechos de toda la estación.\nIntegrado en el dron carroñero industrial.\nPeligro  Moderado
+drone_map_dump_flavor,Aquí la basura es mercancía que aún no ha encontrado comprador.
+drone_map_industrial_desc,"Un chip con las coordenadas del antiguo distrito industrial. En las fábricas abandonadas aún quedan materiales industriales, piezas de maquinaria y herramientas de reparación.\nPeligro  Bajo"
+drone_map_industrial_flavor,"Al cesar la producción, los trabajadores recibieron la orden de evacuar de inmediato. Está claro que no les dio tiempo a llevárselo todo."
+drone_map_smuggler_desc,"Un chip con las coordenadas del puerto de contrabandistas. En los muelles de carga suelen encontrarse bebidas alcohólicas y medicamentos, y a veces hasta contrabando.\nPeligro  Alto"
+drone_map_smuggler_flavor,"Cada vez que la patrulla hace una inspección sorpresa a los cargueros, la basura de aquí se revaloriza."
+tuning_matrix_negative_current,Nivel de ajuste negativo: {0} (capacidad {1}%)
+compiler_next_tune_negative,"Siguiente: ajuste negativo al nivel {0}, capacidad del {1}%"
+compiler_tune_over_capacity,La ocupación actual supera la nueva capacidad. No se puede ajustar el módulo.
+printer_specialist_modules,Módulos de impresión
+production_load_name,Módulo de producción en sobrecarga
+production_load_effect,Producción en sobrecarga
+production_load_desc,El horno procesa un lote adicional por noche por cada 75 puntos de rendimiento. Los lotes extra solo consumen materiales.\nLa impresora dedica el trabajo sobrante al siguiente lote. Todas las líneas comparten un único consumo de energía por ronda.
+production_precision_name,Módulo de impresión de precisión
+production_precision_effect,Impresión de precisión
+production_precision_desc,La impresión usa un 50% menos de cada material. Las cantidades se redondean hacia arriba.
+debug_items_production_modules,Taller | Sobrecarga + impresión de precisión
+drone_gift_hello,¿Qué tal el negocio? ¡Anda! ¿Ya has convertido tu dron carroñero en un modelo industrial?
+drone_gift_offer,Llego justo a tiempo. Sería una pena mandarlo siempre al vertedero.
+drone_gift_handoff,"Toma, un chip de mapa del Antiguo distrito industrial y un kit de ampliación de ranuras para chips. ¡Te regalo las dos cosas!"
+drone_gift_bye,Usa el kit para añadir una ranura y luego mete el chip.\n¡La próxima vez me cuentas qué ha encontrado!

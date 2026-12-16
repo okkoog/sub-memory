@@ -1,0 +1,231 @@
+# Gene Selective Butcher - English
+toggle_label,Gene selection
+toggle_desc,Each night the best-scoring females and males stay as breeders (counts on the Keep sliders) and the other adults are slaughtered. Marked or renamed animals are never touched and the vanilla switches still apply. The harvest mode and the weight and age ranges are not used.
+notify_on,Gene selection is on: {0} animal(s) would go tonight with the current settings
+notify_on_zero,Gene selection is on: nothing to slaughter for now
+notify_off,Gene selection is off, the vanilla butcher rules are back
+notify_error,Gene selection failed and was skipped tonight, see the log
+machine_on,Gene selection: on
+tip_score,Gene score {0}
+tip_rank,{1}/{2} adult {0} here
+tip_breeder,> kept as breeder
+tip_cull,> slaughtered tonight
+tip_spared,> pregnant, spared for now
+tip_hold,> slaughtered in {0} day(s), at the better cut tier
+tip_young,> competes in {0} day(s)
+tip_protected,> protected, not ranked
+tip_neutered,neutered
+sex_female,female
+sex_male,male
+cfg_preset,Breeding goal
+cfg_preset_tip,How much each trait counts in the gene score. Custom uses the weight sliders below.
+cfg_w_growth,Weight: growth rate
+cfg_w_hunger,Weight: hunger rate (lower is better)
+cfg_w_fertility,Weight: fertility
+cfg_w_litter,Weight: litter size
+cfg_w_immunity,Weight: immunity
+cfg_w_health,Weight: max health
+cfg_w_longevity,Weight: longevity
+cfg_start,Competes from
+cfg_start_tip,When animals start to compete. Adult is day 5; mature is day 3 and yields more meat.
+cfg_start_age,Custom competing age
+cfg_hold,Cross-tier fattening
+cfg_hold_tip,Rejected adults are kept until their weight crosses a better cut tier (e.g. 400 g for the standard cut) before being slaughtered; off means slaughtering on the night they start to compete.
+cfg_pressure,Overcrowding release
+cfg_pressure_tip,"When a cage the rack manages is over the release line, the worst young or leftover is slaughtered first. Above the vanilla fighting line (70 %) the random cage attack is replaced by the rack, which puts down its lowest-scoring young or leftover, at most one per cage and night; a cage holding only marked or named rats keeps the vanilla rule."
+cfg_release_line,Release line
+cfg_release_line_tip,"The rack plans room around this line: cages over it are released first, grown rats of a crowded meat cage ship tonight instead of being held for a better cut, and sorting does not pack a cage past it. Mating control reserves room by it too. 70 % is the line where vanilla rats start fighting and holds the most rats; 55 % has no red warning and leaves more room for growth and birth."
+cfg_mating_gate,Mating control (breeding racks)
+cfg_mating_gate_tip,"A powered breeding rack only lets rats mate when the litter has a place: the cage must hold its rats, the litters on the way and this one, and the pups of a breeding cage need meat cages able to take them. Otherwise mating pauses until there is room; rats already pregnant give birth as usual."
+cfg_closed_birth,Closed birth (breeding racks)
+cfg_closed_birth_tip,"Newborn pups that do not fit a cage of the rack no longer drop into the back inventory or the shop: they are born into another cage of the rack with room (when pups are sorted at birth), and only when every cage is full are they not born. Off restores vanilla."
+cfg_young_cap,Young cap (per species)
+cfg_young_cap_tip,0 means unlimited. Above the cap the worst young are slaughtered.
+cfg_night_cap,Max slaughtered per night
+cfg_night_cap_tip,0 means unlimited.
+cfg_tooltip,Score in tooltips
+cfg_tooltip_tip,Always shows the score and rank of every animal; Gene cages only in cages whose butcher runs gene selection.
+cfg_young_sort,Rack pup sorting age
+cfg_young_sort_tip,"Rat alleles are fixed at birth. At birth moves ordinary pups to meat cages right away, keeping breeding cages uncrowded and genetically clean."
+cfg_repair,Auto repair threshold (health %)
+cfg_repair_tip,"When a cage in a breeding rack drops to this health percentage or lower, the rack spends one scrap metal from its scrap store each night to repair it (50% of max health). The store needs no power, and with little scrap left the worst cage is repaired first."
+cfg_bin_empty,Empty bottles to trash (breeding racks)
+cfg_bin_empty_tip,"Serum bottles of a breeding rack's serum bay that are used up go to the shop's trash can by themselves: every morning, after a save is loaded, and when you click Maintain now. It needs no power. When the trash can is full or missing they stay in the bay. The trash can is only emptied each night while the janitorial service is hired."
+rack_name,Rat Breeding Controller
+rack_desc,"Automated multi-cage rat rack holding vanilla animal cages, or vanilla machine bays used as cages. Install one feed dispenser and one auto-butcher to manage every slotted cage together. Automatically pairs elite breeders in breeding cages, moves ordinary rats to meat cages for fattening and neuters them, and doses the best-growing meat rats with growth steroid and the weak or sick breeders with immunity serum from the built-in serum bay. Rats mate only when the litter has room and pups are born only inside the rack, so nothing spills into the shop. Food put in the feed store is blended into feed before the night; each night the cages' feces go into a socketed cleaning robot and worn cages are repaired with the scrap metal of the scrap store. Upgrade with scrap metal, metal ingots and common electronics."
+rack_flavor,Welded together by the Retired Rancher out of surplus steel racks and a scavenged gene analyzer.
+rack_on,on
+rack_off,off
+rack_btn_clean,Clean now
+rack_robot_tip,"Socket for the vanilla cleaning robot: each night the rack sweeps the feces of every cage straight into its storage, power or not (its incinerator upgrade works as usual)"
+rack_robot_status,"Robot storage: {0}/{1} cells"
+rack_robot_cells,"storage {0}/{1} cells"
+rack_robot_none,"No cleaning robot: feces stay in the cages"
+rack_robot_full,storage full
+rack_scrap_caption,Scrap {0} / {1}
+rack_feed_caption,Raw food · {0} item(s)
+rack_state_ok,Running normally
+rack_state_issues,Needs attention
+rack_alert_btn,{0} cage(s) to check
+rack_header_cages,Cages {0} / {1}
+rack_btn_maintain,Maintain now
+rack_btn_maintain_tip,"Sorts the rats, neuters the meat rats and doses the serums now, as the rack does by itself every morning. It does not advance the night and it does not blend raw food."
+rack_bay_title,<b>Cages</b>
+rack_card_no,Cage {0}
+rack_card_locked,Locked
+rack_card_need_scrap,Scrap unlocks
+rack_card_need_ingot,Ingot unlocks
+rack_card_empty,Empty
+rack_card_put_cage,Cage or bay
+rack_card_stock,{0} · {1}%
+rack_card_stock_bay,{0} bay {1}%
+rack_card_ok,OK
+rack_card_nopower,No power
+rack_card_worn,Worn cage
+rack_card_escape,Escape risk
+rack_card_crowded,Crowded
+rack_card_packed,Packed
+rack_summary_title,<b>Overview</b>
+rack_sum_power_ok,Powered · {0} power/day
+rack_sum_power_no,No power · needs {0}/day
+rack_sum_feed,Feed {0} kcal · tonight needs {1} kcal
+rack_sum_upg,Frame {0}/{1} · Meat slots {2}/{3} · Power saving {4}/{5}
+rack_sum_last,Last night: moved {0} · released {1} · pups not born {2}
+rack_slot_open_tip,"Cage {0}: put in a vanilla animal cage, or a vanilla machine bay to use as a cage. Click its button to select it, then switch its role on the Rules page"
+rack_slot_lock_scrap,Locked breeding slot: apply Scrap Metal to reinforce the rack and unlock it
+rack_slot_lock_ingot,Locked meat slot: apply Metal Ingot to expand the rack and unlock it
+rack_tab_cage,Selected cage
+rack_tab_rules,Rules
+rack_tab_feed,Feed
+rack_tab_overview,Overview
+rack_tab_role,Rules
+rack_sel_title,<b>Cage {0}</b> · {1}
+rack_sel_none,Breeding starts once an animal cage or a machine bay is put in
+rack_sel_load,Load {0} / {1} cells · {2}%
+rack_sel_crowd_0,Crowding: roomy
+rack_sel_crowd_1,"Crowding: tight (breeding -20%, +20% disease if dirty)"
+rack_sel_crowd_2,Crowding: crowded (past the fight line: rats fight tonight)
+rack_sel_crowd_3,Crowding: packed (more fighting)
+rack_sel_cage,Cage health {0} / {1} ({2}%)
+rack_sel_bay,Machine bay {0}x{1} cells · never wears, no rat escapes
+rack_sel_rats,Males {0} · Females {1} · Pregnant {2} · Sick {3}
+rack_sel_dead, · Corpses {0}
+rack_sel_neutered, · Neutered {0}
+rack_sel_night,Tonight: about {0} pups born · {1} rat(s) feeding · {2} kcal
+rack_sel_warn_escape,Health below 20%: rats may escape into the shop tonight
+rack_sel_warn_repair,Health low: one scrap metal repairs it automatically tonight
+rack_sel_warn_noscrap,Health low, but the scrap store is empty: nothing can repair it
+rack_sel_warn_crowd,Over the release line: a rat is culled or released tonight
+rack_sel_warn_power,"No power: no sorting, no serums and no mating tonight"
+rack_sel_warn_quar,"Quarantine cage: left out of sorting, mating control and serums"
+rack_btn_open_cage,Open cage window
+rack_role_rule_title,<b>Rules of this cage</b>
+rack_role_cur,[ {0} ]
+rack_role_hint,Click to switch what cage {0} is for
+rack_role_breed_1,Breeding cage: the best-scoring breeders are paired here daily
+rack_role_breed_2,Per cage at most {0} female(s) and {1} male(s)
+rack_role_breed_3,Immunity serum only for the weak or sick here
+rack_role_meat_1,Meat cage: surplus and low-scoring young are fattened here
+rack_role_meat_2,The rack's auto-butcher ships them
+rack_role_meat_3,Auto-neuter on: no mating here; grown-up rats are neutered
+rack_role_quar_1,Quarantine cage: no sorting, no mating control, no serums
+rack_role_quar_2,"For sick rats, or for rats you want to keep apart"
+rack_role_quar_3,Rats stay in it until you move them
+rack_role_breed_s,Breed
+rack_role_meat_s,Meat
+rack_role_quar_s,Hold
+rack_role_breed,Breeding Cage
+rack_role_meat,Meat Cage
+rack_role_quar,Quarantine
+rack_serum_red_s,Growth steroid
+rack_serum_red_tip,"Growth steroid goes only to the best-growing meat rats of the meat cages, never to one that is slaughtered tonight."
+rack_serum_green_s,Immunity serum
+rack_serum_green_tip,"Immunity serum goes only to breeders of the breeding cages whose health is below the line, or that are sick; the weakest first. One dose lasts four nights, and a rat is never dosed twice in that time."
+rack_serum_red_line,Growth steroid {0}
+rack_serum_green_line,Immunity serum {0}
+rack_doses,<b>{0}</b> dose(s)
+rack_serum_empty_bottles,<b>empty bottle</b> x{0}
+rack_serum_note,Dosed before the nightly mating · needs power
+rack_lbl_serum_top_s,Top {0}
+rack_lbl_serum_hp_s,HP < {0}%
+rack_auto_sort,Auto-sort daily
+rack_auto_sort_tip,"Every morning and before the nightly mating the rack sorts its rats and doses the serums. Off: no rat is moved; meat rats are still neutered and the serums are still dosed."
+rack_auto_neuter,Neuter meat rats
+rack_auto_neuter_tip,"On, the rats of the meat cages never mate: after every sorting the grown-up rats of the meat cages that can still breed are neutered, as the wire cutter does (they never mate again). Young rats stay whole until they are grown up, because the sorting may still choose them as breeders. Marked or renamed rats, and the breeding and quarantine cages, are left alone. It cannot be undone."
+rack_quota_caption,Kept per breeding cage
+rack_lbl_breed_f_s,F {0}
+rack_lbl_breed_m_s,M {0}
+rack_sort_title,<b>Sorting</b>
+rack_gate_ok,Mating control: active
+rack_gate_cage,Mating control: paused (no room for a litter)
+rack_gate_meat,Mating control: paused (meat cages full)
+rack_gate_off,Mating control: off
+rack_auto_repair_s,Auto repair
+rack_auto_repair_tip,"A cage below the health threshold is repaired with one scrap metal from the scrap store each night. Needs no power."
+rack_repair_title,<b>Repair</b>
+rack_repair_line,Scrap {0} / {1} · a cage at or below {2}% is repaired each night
+rack_repair_blocked,"A cage needs a repair, but the scrap store is empty ({0} / {1})"
+rack_config_line,Release line {0}% · Mating control {1} · Closed birth {2} (mod settings)
+rack_feed_none,No feed dispenser
+rack_feed_title,Feed <b>{0}</b> / {1} kcal
+rack_feed_comp,Meat {0} · Other {1} kcal
+rack_feed_pending,To blend {0} kcal · raw food {1} item(s)
+rack_feed_forecast,Tonight about <b>{0}</b> kcal · {1} feeding
+rack_feed_idle,Tonight about 0 kcal · nothing to feed
+rack_feed_need_dispenser,No feed dispenser: the rats get no feed tonight
+rack_feed_shortage,Short by <b>{0}</b> kcal
+rack_feed_shortage_after,Short <b>{0}</b> kcal · {1} kcal left after blending
+rack_feed_low,Feed for only {0} more night(s)
+rack_feed_ok,Enough feed for tonight · lasts {0} night(s)
+rack_note_blended,Blended {0} kcal.
+rack_note_night,Blended {0} kcal for the night.
+rack_note_empty,"Nothing to blend, or the dispenser is full."
+rack_note_wait,Put food in the raw food store at the bottom; it is blended before the night.
+rack_auto_blend_btn,Auto blend · {0}
+rack_auto_blend_tip,"On: food put in the raw food store is blended into feed at once. Off: it stays whole until the night before feeding, when it is always blended. This is the same switch as the dispenser's own auto blend, so food put into the dispenser's own storage behaves the same. Once the dispenser is full (40000 kcal) food waits in the store. Rat meat, live animals and fish feed are never used."
+rack_btn_blend_now,Blend now
+rack_btn_blend_now_tip,Blends the food of the raw food store and of the dispenser's own storage into feed.
+rack_feed_help_1,Put food in the raw food store at the bottom of the window.
+rack_feed_help_2,The dispenser blends it into the feed every cage shares.
+rack_feed_help_3,"Rat meat, live animals and fish feed are never used."
+rack_feed_help_4,With auto blend off, raw food waits for the night.
+rack_tip_maint,"Auto repair: {0} (below {1}% health one scrap restores 50% each night)  Scrap: {2}/{3}  Robot: {4}"
+rack_tip_feed,"Dispenser: feed {0}/{1} kcal  tonight needs {2} kcal  Auto blend: {3}"
+rack_tip_cage_health,Lowest cage health: {0}%
+rack_tip_escape,"Warning: rats leave a cage below 20 % health, every night. One scrap metal in the scrap store repairs it the same night."
+rack_tip_no_scrap,"Warning: a cage is worn but the scrap store has no scrap metal, so nothing can be repaired."
+rack_tip_load,"Cage load: {0} (a * marks a cage over the {1} % release line)"
+rack_tip_cages,Cages {0}/{1} (Breeding {2} / Meat {3})  Live rats: {4}
+rack_tip_serum,Serums stocked: Growth {0} doses  Immunity {1} doses
+rack_tip_upgrades,Upgrades: Frame {0}/{1} (-{2}% wear)  Meat slots {3}/{4}  Power {5}/{6}
+rack_tip_overflow,"Notice: {0} rat(s) could not move because meat cages are full. They stay where they are and mating control pauses with them."
+rack_tip_relieved,"Last night the rack put down {0} rat(s) in cages over the line, in place of random cage attacks."
+rack_tip_birth_lost,"Last night {0} newborn pup(s) were not born because every cage of the rack was full; bigger or more cages avoid this."
+rack_upg_meat_ok,Meat cage slot unlocked ({0}/{1})
+rack_upg_frame_ok,Rack frame reinforced ({0}/{1}): breeding slot unlocked & cage wear reduced
+rack_upg_power_ok,Power efficiency upgraded: now {0} power/day
+rack_notify_no_cages,No vanilla animal cages or machine bays installed in the controller yet
+rack_notify_done,"Sorting complete: moved {0} rat(s), dosed {1} growth / {2} immunity"
+rack_notify_neutered,"Neutered {0} meat rat(s): they can no longer mate"
+rack_notify_spawned,Spawned a Rat Breeding Controller on the back counter
+rack_notify_cleaned,Cleaned up: the robot took {0} feces
+rack_notify_no_robot,"The robot socket is empty, feces stay in the cages"
+rack_notify_no_dispenser,The dispenser socket is empty: install a vanilla feed dispenser first
+cfg_section,Gene selection
+cfg_preset_balanced,Balanced
+cfg_preset_meat,Meat
+cfg_preset_breeding,Breeding
+cfg_preset_custom,Custom
+cfg_start_adult,Adult (Day 5)
+cfg_start_mature,Mature (Day 3)
+cfg_start_custom,Custom days
+cfg_release_line_standard,Standard 70% (vanilla fight line)
+cfg_release_line_safe,Safe 55% (more room to grow & birth)
+cfg_tooltip_always,Always
+cfg_tooltip_cages,Gene cages only
+cfg_tooltip_never,Never
+cfg_young_sort_birth,At birth
+cfg_young_sort_mature,Mature (Day 3)
+cfg_young_sort_adult,Adult (Day 5)
+debug_status,GeneButcher: status
+debug_spawn_rack,GeneButcher: spawn breeding rack

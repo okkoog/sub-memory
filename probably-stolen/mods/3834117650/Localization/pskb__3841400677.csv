@@ -174,11 +174,11 @@ K|book.order.body,"하층 구역 꽃집에.\n\n황금붓꽃 전통 축제가 다
 K|book.order.body.done,축제가 끝났습니다. 조정국 장부는 정산되었으니 이 편지는 영수증으로 보관해 주세요.
 K|client.mallow.greeting.rep,평판 {0}/{1}. 조정국도 저도 이 수치를 지켜보고 있어요. 평판이 충분히 오르면 가게로 인장이 올 겁니다.
 K|gene.double_bloom.name,겹꽃
-K|gene.double_bloom.desc,꽃잎이 겹겹이 피어나고 꽃송이가 빽빽하게 달린다. 수확할 때 일반 꽃잎은 늘고 고급 꽃잎은 줄어든다.
-K|gene.double_bloom.effect,"일반 꽃잎 +{0}, 고급 꽃잎 -{1}"
+K|gene.double_bloom.desc,"겹겹이 꽃잎이 피어나고 꽃송이가 더 풍성해진다."
+K|gene.double_bloom.effect,"수확량 +{0}%"
 K|gene.fine_bloom.name,금테
-K|gene.fine_bloom.desc,꽃이 섬세해지고 가장자리에 옅은 금빛 선이 생긴다. 수확할 때 고급 꽃잎은 늘고 일반 꽃잎은 줄어든다.
-K|gene.fine_bloom.effect,"고급 꽃잎 +{0}, 일반 꽃잎 -{1}"
+K|gene.fine_bloom.desc,"꽃잎이 섬세해지고 가장자리에 옅은 금빛이 감돈다."
+K|gene.fine_bloom.effect,"고급 꽃잎 수확량 +{0}%"
 K|item.iris_tea.name,황금붓꽃 차
 K|item.iris_tea.desc,꽃잎을 우려낸 황금붓꽃 차. 은은한 꽃향에 꿀처럼 달콤한 맛이 살짝 감돈다.
 K|item.tea_timer_module.name,차 타이머
@@ -190,7 +190,7 @@ K|machine.iris_tea_urn.petals,꽃잎 (꺼내기)
 K|machine.iris_tea_urn.water,용액
 K|machine.iris_tea_urn.heat,온도
 K|machine.iris_tea_urn.output,출력
-K|machine.iris_tea_urn.print,한 잔 뽑기
+K|machine.iris_tea_urn.print,"한 잔 뽑기"
 K|machine.iris_tea_urn.mode.0,꺼짐
 K|machine.iris_tea_urn.mode.1,50°C
 K|machine.iris_tea_urn.mode.2,90°C
@@ -207,9 +207,8 @@ K|machine.iris_tea_urn.status_tea_high,90°C · {0} · {1}잔\n곧 식혀야 합
 K|machine.iris_tea_urn.status_tea_low,50°C까지 냉각 중 · {0}\n{1}잔
 K|machine.iris_tea_urn.status_tea_off,꺼짐 · {0} · {1}잔
 K|machine.iris_tea_urn.printed,한 잔 뽑았습니다 · {0}
-K|machine.iris_tea_urn.print_too_little,차 300mL가 필요합니다.
 K|machine.iris_tea_urn.print_no_power,한 잔 뽑는 데 전력 3이 필요합니다.
-K|machine.iris_tea_urn.print_failed,잔을 채우지 못했습니다.\n차는 소모되지 않았습니다.
+K|machine.iris_tea_urn.print_failed,"잔을 채우지 못했습니다.\n차 베이스와 물은 소모되지 않았습니다."
 K|machine.iris_tea_urn.not_settled,아직 다 우러나지 않았습니다.
 K|machine.iris_tea_urn.invalid_solution,차를 우릴 수 없는 액체입니다.
 K|machine.iris_tea_urn.unavailable,이 액체는 처리할 수 없습니다.
@@ -217,7 +216,7 @@ K|machine.iris_tea_urn.inoperable,추출기나 병을 사용할 수 없습니다
 K|machine.iris_tea_urn.failed,추출 실패 · 액체 보존
 K|machine.iris_tea_urn.cancelled,추출 취소 · 액체 보존
 K|machine.iris_tea_urn.stopped,가열 중지 · 액체 보존
-K|machine.iris_tea_urn.finished,한 잔을 더 뽑을 양이 남아 있지 않습니다.
+K|machine.iris_tea_urn.finished,"차 베이스가 한 잔 분량도 남지 않았습니다."
 K|machine.iris_tea_urn.print_hot,가열 중입니다.\n꺼짐 또는 50°C로 바꾼 뒤 뽑으세요.
 K|machine.iris_tea_urn.auto_stopped,자동으로 가열 중지 · {0}
 K|tea.quality.perfect,완벽함
@@ -229,8 +228,6 @@ K|tea.line.content,내용물: 황금붓꽃 차
 K|tea.line.grade,차 등급: {0}
 K|tea.line.oversteep,적정 시간 초과: {0}초
 K|tea.line.overnight,[묵은 차] 하룻밤이 지나 맛이 나빠졌습니다!
-K|tea.line.volume,부피: {0}mL
-K|tea.line.diluted,차 {0}/{1}mL · 다른 액체가 섞여 잔에 뽑을 수 없습니다.
 K|chem.iris.petal.temp,꽃잎은 40~60°C에서만 넣을 수 있습니다. 더 뜨거우면 안토시아닌이 분해됩니다.
 K|chem.iris_anthocyanin.name,황금붓꽃 안토시아닌
 K|chem.iris_tea.name,황금붓꽃 차
@@ -239,8 +236,7 @@ K|chem.iris_tea_light.name,황금붓꽃 차 (살짝 지나침)
 K|chem.iris_tea_over.name,황금붓꽃 차 (너무 우러남)
 K|chem.iris_tea_old.name,황금붓꽃 차 (눌어붙음)
 K|chem.iris_tea_burnt.name,황금붓꽃 차 (탐)
-K|machine.iris_tea_urn.print_not_tea,병에 차가 없습니다.
-K|machine.iris_tea_urn.print_diluted,희석된 차는 잔에 뽑을 수 없습니다.
+K|machine.iris_tea_urn.print_not_tea,"병에 차가 없습니다."
 K|supply.item.heating_plate,가열판
 K|supply.item.chem_module,화학 모듈
 K|item.iris_extract.name,황금붓꽃 추출액
@@ -288,19 +284,19 @@ K|client.pansy.intro.1,"후아, 하! 한 글자도 안 빼고 속사포로 끝�
 K|client.pansy.intro.2,저는 조정국 현장 홍보 담당 팬지예요. 전단 받으세요. 아예 한 뭉치 다 받으실래요? 배포 할당량 좀 채우게 도와줘요!
 K|client.pansy.intro.3,재고가 떨어졌다고요? 1000으로 전화하세요! 24시간 누군가 받아요. 뒤에서 온종일 보고서 독촉하는 제 선배들이요!
 K|client.pansy.intro.4,"이건 확실하게 해 둘게요. 전화는 무료고, 주문은 유료예요!"
-K|client.pansy.intro.5,지원 포인트 환율은 매일 바뀌어요. 1000으로 전화해서 오늘 가격을 알아보세요! 화물에 변동이 생기면 신문에 소식이 실려요.
+K|client.pansy.intro.5,"주문대의 지원 포인트 환율은 날마다 바뀌지만, 제가 파는 실물 이용권의 환율은 고정이에요."
 K|client.pansy.intro.6,사실 맬로 선배들이 오는 길에 한마디 해 줘도 됐는데… 윗분들이 제가 사무실에서 너무 시끄럽대요. 그래서 바람 좀 쐬라고 온 구역을 돌게 한 거 있죠!
 K|client.pansy.intro.7,가끔 들러서 꽃향기도 맡고 다리도 좀 쉴게요! 이 체험권은 제 작은 환영 선물이니까 어서 써 봐요!
 K|client.pansy.intro.manual,"아, 맞다! 주인장님, 꽃떡을 만들어 보실 거면 잭슨 박사에게 가 보세요. 이 동네 안내책자는 다 팔거든요."
 K|client.pansy.named.1,"짜잔! 좋은 소식이에요, 좋은 소식! 주인장님, 등록됐어요!"
 K|client.pansy.named.2,이제 조정국 장부에 익숙한 이름이 됐네요! 하지만 좋은 기계를 받으려면 이름만 알려져선 안 돼요. 허가증이 있어야죠.
-K|client.pansy.named.4,그 서류 통과시키려고 점심시간을 30분이나 날렸어요… 문 앞에서 5분만 숨 좀 돌릴게요. 이건 농땡이 아니죠?
-K|client.pansy.repeat1.1,"주인장님, 주인장님! 팬지 순찰 나왔어요! 오늘은 고정 환율 이용권 받으실래요, 아니면 오늘 시세부터 읽어 드릴까요?"
-K|client.pansy.repeat1.2,그 영감이 발에 불나도록 뛰라잖아요. 배달부는 발로 뛰어야 실적표가 찬다나. 목이 다 쉬겠어요!
+K|client.pansy.named.4,"이 서류 빨리 처리해 달라고 뛰어다니느라 점심시간이 30분이나 날아갔어요… 이따가 문 앞에서 5분만 더 농땡이 피울래요."
+K|client.pansy.repeat1.1,"주인장님, 주인장님! 팬지 순찰 나왔어요! 오늘은 고정 환율 이용권 한 장 사실래요?"
+K|client.pansy.repeat1.2,"선배가 매일 찾아가서 팔아 오라잖아요. 목이 다 타들어 가겠어요! 자기는 온종일 사무실에 앉아서 차나 마시면서요."
 K|client.pansy.repeat2.1,현장 점검 중입니다~ 먼저 문 앞에서 꽃향기로 기운 좀 차릴게요! 그동안 이용권 하나 받아 가실래요?
-K|client.pansy.repeat2.2,대본도 외우래요. ‘황금붓꽃 조달국이 모십니다…’ 혀가 자꾸 꼬인다니까요!
+K|client.pansy.repeat2.2,"선배가 대본까지 외우래요. ‘황금붓꽃 조달국이 언제나 고객님을………………’ 주인장님도 이제 지겹죠?"
 K|client.pansy.repeat3.1,"안녕하세요, 주인장님! 사실 오늘은 다리도 쉬고 잠깐 농땡이도 피울 겸 왔어요~ 이용권 필요하세요?"
-K|client.pansy.repeat3.2,문 앞에 서서 꽃향기 좀 맡을게요. 영감이 전화하면 저 순찰 중이라고 해 주세요!
+K|client.pansy.repeat3.2,"문 앞에서 잠깐 다리 좀 쉴게요. 선배가 확인 전화 하면 저 순찰 중이라고 해 주세요!"
 K|item.coordination_flyer.name,조정국 전단
 K|item.coordination_flyer.desc,조정국 홍보부에서 갓 인쇄한 주문 안내 전단. 앞면에는 상품 목록과 전화번호 1000이 적혀 있다. 뒷면 구석에는 누군가 연필로 ‘틀리게 읽지 마!’라고 썼다가 황급히 그어 지운 흔적이 있다.
 K|supply.locked,아직 전화가 연결되지 않습니다. 조정국 홍보 담당자가 전단을 건네줄 때까지 기다리세요.
@@ -949,13 +945,13 @@ K|supply.need_permit,먼저 배관 메뉴에서 배관 개조 허가증을 사�
 K|supply.item.manual_page,찢어진 안내서 한 장
 K|supply.manual.granted,찢어진 종이를 펼쳐 보니 모든 레시피가 적혀 있습니다.
 K|supply.manual.held,사용함
-K|client.pansy.license.ask,{0} 발급 자리를 하나 잡아 뒀어요. {1}크레딧이면 바로 도장 찍어 드려요. 하실래요?
+K|client.pansy.license.ask,그런데 {0} 허가증은 {1}크레딧이에요. 여기서 바로 도장 찍어 드릴게요. 지금 발급받으실래요?
 K|client.pansy.license.pay,[{0}크레딧 지불]
 K|client.pansy.license.paid,도장 찍었어요! {0}. 잘 간직하세요. 흔들리는 탁자 다리에 받치시면 안 돼요.
 K|client.pansy.license.broke,…크레딧이 모자라네요. 일단 자리는 남겨 두고 다음에 다시 물어볼게요.
 K|client.pansy.license.later,[오늘은 됐다]
 K|client.pansy.license.put_off,"좋아요, {0}일 동안은 자리를 비워 둘게요. 그 뒤에는 끝이에요. 농담이에요, 또 올게요!"
-K|client.pansy.license.open,주인장님! 순찰하다 들렀어요. 본부에서 {0} 얘기 좀 물어보라네요.
+K|client.pansy.license.open,"주인장님! 순찰하는 길에 들렀어요. 그 {0} 건은 생각해 보셨어요?"
 K|codex.learned,노트에 새 페이지가 추가되었습니다: {0}
 K|codex.name.syrup,시럽
 K|codex.name.sweeten,달콤한 차
@@ -964,7 +960,7 @@ K|codex.hint.syrup,달콤한 재료라면 뉴트리프루트인 것 같아요…
 K|codex.hint.nectar,"시럽, 꽃잎, 꽃꿀 단지… 그리고 시간이 필요합니다."
 K|codex.hint.lava,"꽃꿀과 고급 떡, 그리고 손이 필요합니다. 발은 안 돼요!"
 K|codex.hint.cube,"걸쭉한 시럽을 화학 완성기로 압축하거나, 히아신스와 이야기해 보세요."
-K|codex.hint.sweeten,"성 차르가 각설탕을 치켜들고 말하였다. “오, 전능하신 햄스터의 신이여, 이 각설탕을 축복하시어 당신의 지혜로 꽃차를 맛있게 하소서.”\n햄스터의 신이 활짝 웃자 백성들은 베리와 간단한 식사, 고급 식사(채식), 볶은 꽃떡을 먹었느니라…\n햄스터의 신이 이르셨다. “먼저 신성한 각설탕을 꺼내라. 그리고 하나를 세어라. 많지도 적지도 않게. 네가 세어야 할 수는 하나이고, 세는 수 또한 하나니라. 셋을 세어서는 안 되고, 둘 역시 그 뒤에 하나를 셀 경우가 아니면 안 되느니라. 다섯은 말할 것도 없느니라. 첫 번째 수인 하나에 이르거든, 신성한 각설탕을 꽃차 잔에 던져 넣으라. 내 보기에 맛있으니 모두가 즐길 것이니라.”"
+K|codex.hint.sweeten,"성 차르가 각설탕을 치켜들고 말하였다. “오, 전능하신 햄스터의 신이여, 이 각설탕을 축복하시어 당신의 지혜로 꽃차를 맛있게 하소서.”\n햄스터의 신이 활짝 웃자 백성들은 베리와 간단한 식사, 고급 식사(채식), 볶은 꽃떡을 먹었느니라…\n햄스터의 신이 이르셨다. “먼저 신성한 각설탕을 꺼내라. 그리고 하나를 세어라. 많지도 적지도 않게. 네가 세어야 할 수는 하나이고, 세는 수 또한 하나니라. 셋을 세어서는 안 되고, 둘 역시 그 뒤에 하나를 셀 경우가 아니면 안 되느니라. 다섯은 말할 것도 없느니라. 첫 번째 수인 하나에 이르거든, 신성한 각설탕을 이미 잔에 담은 꽃차에 넣어라. 내 보기에 맛있으니 모두가 즐길 것이니라.”"
 K|codex.hint.wine,"상층 구역 연회에 빠지지 않는 술입니다. 진열장에 고급 떡을 놓아 이사벨라의 눈에 띄게 하고, 찾아왔을 때 말을 걸어 보세요. 그냥 병에 꽃잎과 물을 넣어도 되는 것 같지만요…"
 K|codex.hint.extract,【개발 중】
 K|codex.hint.serum,"제국은 특허 화훼 장인에게만 약제 레시피를 내줍니다. 이미 정식 화훼 장인이라면 제국 평판 40을 쌓고, 팬지가 방문할 때 특허 허가증을 받으세요."
@@ -991,8 +987,6 @@ K|iris.concentrate.quality.low,저품질
 K|iris.concentrate.quality.mid,중품질
 K|iris.concentrate.quality.high,고품질
 K|iris.concentrate.too_dilute,정제 붓꽃 세럼 {0}% → {1}%\n{2}% 필요
-K|tea.line.sweet,[가당] 차에 설탕이 들어 있어 더 비싸게 팔립니다.
-K|tea.line.cloying,[너무 달음] 지나치게 달아 일반 차보다 비싸게 팔 수 없습니다.
 K|client.nora.story.s1.1,"아, 주인장님이 새로 들여놓은 이 기계 알아요. 빵집에도 하나 있는데 사장님은 ‘설탕 단지’라고 부르세요."
 K|client.nora.story.s1.2,"뉴트리프루트를 넣고 ‘침출’을 고르면… 당즙이 나와요… 아, 침이 고이네요."
 K|client.nora.story.s1.3,이 뉴트리프루트 세 개로 해 보세요. 시럽을 만들면 한 숟가락만 남겨 주세요. 빵에 찍어 먹고 싶어요.
@@ -1000,7 +994,6 @@ K|client.nora.story.s2.1,맞아요! 위층에서는 당즙을 졸여서 숟가�
 K|client.nora.story.s2.2,"아, 주인장님한테 화학 완성기가 있으니까… 각설탕을 눌러 만들어 보셔도 돼요."
 K|client.nora.story.s2.3,이거 받으세요… 아까워서 그동안 못 먹었지만… 주인장님이 만드는 법을 배우면 앞으로 설탕 사기가 편해질 테니까요.
 K|client.nora.story.s3.1,각설탕을 만드셨네요! 네모 반듯하고 우리 빵집 진열대에 있는 것보다도 깔끔해요.
-K|client.nora.story.s3.2,요령 하나 알려 드릴게요. 꽃차 한 잔에 각설탕 하나를 넣으면 손님들이 기꺼이 값을 더 쳐 줘요. 너무 많이 넣지는 마세요. 두 개면 단맛밖에 안 나요.
 K|client.greytail.story.s1.1,"…주인장, 차광실 냄새가 나네. 이제 붓꽃 세럼도 만들어? 그럼 이건 읽을 수 있겠군."
 K|client.greytail.story.s1.2,의무국 쓰레기통에서 건졌어. 어떻게 들어갔는지는 묻지 마. 안정액을 농축 붓꽃 용액과 섞으면 세럼보다 훨씬 강한 게 나온다네. 결정은 네 몫이야. 난 준 적 없어.
 K|client.greytail.story.s2.1,"…진짜 만들었네. 됐어, 난 아무것도 못 봤어."
@@ -1058,16 +1051,16 @@ K|codex.lava.body,단지를 고급 떡으로 드래그하면 제자리에서 꽃
 K|codex.lava.note,꽃꿀 등급도 떡의 최종 품질에 영향을 줍니다.
 K|codex.name.cube,각설탕
 K|codex.cube.blurb,설탕을 단단하게 눌러 만든 작은 네모 조각. 쥐족이라면 참을 수 없는 간식이다.
-K|codex.cube.inputs,"화학 완성기, 일반 병에 담긴 시럽 25mL 이상\n당 50% 이상, 당과 물의 합계 85% 이상"
-K|codex.cube.body,"시럽을 일반 용기에 붓고 화학 완성기에 넣으세요.\n설정을 열고 ‘각설탕 압축’을 선택하세요.\n‘출력’을 선택하면 시럽 25mL당 한 개를 만들며, 일괄 버튼으로 더 많이 만들 수 있습니다."
-K|codex.cube.note,시럽이 걸쭉해도 당과 물의 합계가 충분히 높아야 합니다. 불순물도 각설탕에 함께 눌려 들어가기 때문입니다.
-K|codex.sweeten.inputs,꽃차를 뽑아 담은 잔 1개\n각설탕 1개.
-K|codex.sweeten.body,차 추출기에서 ‘한 잔 뽑기’를 눌러 꽃차를 꺼내세요.\n각설탕을 추출용 병이 아니라 찻잔에 드래그하세요.
+K|codex.cube.inputs,"화학 완성기, 일반 병에 담긴 시럽\n당 50% 이상, 당과 물의 합계 85% 이상\n시럽의 당 농도가 높을수록 각설탕 한 개에 필요한 시럽이 줄어듭니다."
+K|codex.cube.body,"시럽을 일반 용기에 붓고 화학 완성기에 넣으세요.\n설정을 열고 ‘각설탕 압축’을 선택하세요.\n‘출력’을 누르면 한 개, 일괄 버튼을 누르면 여러 개를 만들 수 있습니다. 압축하면서 짜낸 물은 각설탕에 남지 않습니다."
+K|codex.cube.note,"시럽의 불순물은 그대로 각설탕에 남고, 기계에서 생기는 가루가 조금 섞입니다. 과육 찌꺼기는 필터로 미리 걸러낼 수 있습니다."
+K|codex.sweeten.inputs,"갓 뽑은 꽃차 1잔\n각설탕 1개면 약간 달게, 2개면 달게"
+K|codex.sweeten.body,"차 추출기에서 ‘한 잔 뽑기’를 눌러 꽃차를 꺼내세요.\n각설탕을 차 베이스 병이 아니라 찻잔으로 드래그하세요."
 K|codex.sweeten.note,“너는 하나를 세어야 하느니라. 많지도 적지도 않게. 네가 세어야 할 수는 하나니라… 다섯은 말할 것도 없느니라.” 차를 사던 쥐족 수녀의 말\n“그냥 덜 달게 달라고 하세요.” 짜증이 난 점원의 말
 K|codex.name.tea,꽃차
-K|codex.tea.inputs,"차 추출기, 배터리, 일반 물병\n한 잔 기준: 물 300mL와 붓꽃 꽃잎 1개"
-K|codex.tea.body,배터리를 끼우고 물병을 ‘용액’ 슬롯에 넣으세요.\n50°C로 맞추고 물이 데워지면 꽃잎을 병 위로 드래그하세요.\n90°C로 올리고 온도에 도달한 뒤 약 3초 기다리세요.\n차가 완성되는 즉시 ‘꺼짐’으로 돌리세요.\n완성품 칸을 비운 뒤 ‘한 잔 뽑기’를 누르세요.\n한 잔에 차 300mL와 전력 3이 필요합니다.
-K|codex.tea.note,차를 우리려면 안토시아닌 1.5%가 필요합니다. 물 1000mL에는 꽃잎이 약 세 개 들어갑니다.
+K|codex.tea.inputs,"차 추출기, 배터리, 각각 물이 300 mL 이상 든 병 2개, 꽃잎 약 3장"
+K|codex.tea.body,"물병을 ‘용액’ 칸에 넣고 50°C로 맞추세요.\n물이 데워지면 꽃잎을 병 위로 드래그해 넣고 안토시아닌 농도를 1.5% 이상으로 맞추세요.\n90°C로 올리고 온도에 도달한 뒤 약 3초 기다리세요. 너무 끓여 쓴맛이 나지 않도록 차가 완성되는 즉시 ‘꺼짐’으로 돌리세요.\n손님이 원하는 농도(연함·보통·진함)를 고른 뒤 물 칸에 물병을 하나 넣으세요.\n완성품 칸에 자리를 비우고 ‘한 잔 뽑기’를 누르세요. 한 잔에 전력 3이 듭니다."
+K|codex.tea.note,"모든 손님이 차에 조건을 붙이는 건 아닙니다. 연한 차는 차 베이스가 가장 적게 듭니다.\n꽃잎을 많이 넣을수록 차 베이스가 진해지고, 수질도 판매가에 영향을 줍니다.\n잔에 따르지 않은 차 베이스와 냉장한 완성품은 밤이 지나도 묵은 차가 되지 않으니 잘 보관하세요."
 K|codex.name.wine,꽃잎주
 K|codex.wine.blurb,황금붓꽃 꽃잎으로 담근 옅은 금빛 술.
 K|codex.wine.inputs,"빈 붓꽃주 병 또는 일반 와인병, 물 750mL (물 함량 90% 이상)\n붓꽃 꽃잎 정확히 4개, 효모는 없거나 최대 1개"
@@ -1141,3 +1134,178 @@ K|codex.stage.glass,와인병
 K|codex.stage.hatch,해치
 K|codex.stage.office,조달 창구
 K|iris.concentrate.foreign.detail,{0}이(가) 섞여 있어 밀봉할 수 없습니다. 병을 비우고 증발조에서 용액을 새로 받으세요.
+K|machine.iris_tea_urn.water_slot,"물"
+K|machine.iris_tea_urn.tier.hint.0,"연한 차\n차 베이스를 충분히 넣고 나머지는 물로 채웁니다."
+K|machine.iris_tea_urn.tier.hint.1,"보통 차\n차 베이스를 충분히 넣고 나머지는 물로 채웁니다."
+K|machine.iris_tea_urn.tier.hint.2,"진한 차\n차 베이스를 충분히 넣고 나머지는 물로 채웁니다."
+K|machine.iris_tea_urn.print_base_weak,"차 베이스가 너무 연합니다.\n{0} 농도의 차를 담을 수 없습니다."
+K|machine.iris_tea_urn.print_base_short,"차 베이스가 부족합니다.\n한 잔에 {0} mL가 필요합니다."
+K|machine.iris_tea_urn.print_no_water,"물 칸에 물이 없습니다."
+K|machine.iris_tea_urn.print_water_short,"물 칸에 물이 부족합니다.\n{0} mL가 더 필요합니다."
+K|machine.iris_tea_urn.print_impure,"수질이 좋지 않습니다.\n이 물을 섞으면 {0}에 그칩니다."
+K|machine.iris_tea_urn.status_base,"{0}°C · 차 베이스 {1}"
+K|item.tea_warmer_module.name,"찻잔 보온 모듈"
+K|item.tea_warmer_module.desc,"차 추출기에 장착하면 손잡이 옆 스위치로 차를 따뜻하게도, 차갑게도 유지할 수 있습니다. 낮에는 전력을 쓰지 않지만, 밤새 온도를 유지하려면 전력이 필요합니다."
+K|machine.iris_tea_urn.warmer.0,"꺼짐"
+K|machine.iris_tea_urn.warmer.1,"냉각"
+K|machine.iris_tea_urn.warmer.2,"보온"
+K|machine.iris_tea_urn.warmer.hint.0,"완성품 칸의 온도 유지를 끕니다."
+K|machine.iris_tea_urn.warmer.hint.1,"완성품 칸을 3 °C로 유지합니다. 차를 차갑게 마시거나 밤새 풍미를 보존하기에 좋습니다."
+K|machine.iris_tea_urn.warmer.hint.2,"완성품 칸을 60 °C로 유지해 뜨거운 차가 식지 않게 합니다."
+K|supply.desk.tip.warmer,"꽃차를 한 잔 뽑으려면 차 추출기의 물 칸에 물이 필요합니다. 보온 모듈을 장착하면 조작판에 꺼짐 / 냉각 / 보온 스위치가 생깁니다."
+K|tea.base.light,"연함"
+K|tea.base.normal,"보통"
+K|tea.base.strong,"진함"
+K|tea.base.none,"너무 묽음"
+K|tea.sweetness.none,"무가당"
+K|tea.sweetness.light,"약간 달게"
+K|tea.sweetness.full,"달게"
+K|tea.temperature.room,"상온"
+K|tea.temperature.hot,"뜨거움"
+K|tea.temperature.iced,"차가움"
+K|tea.line.base,"차 베이스: {0}({1})"
+K|tea.line.sweetness,"당도: {0}"
+K|tea.line.temperature,"온도: {0}({1}°C)"
+K|tea.line.strength,"차 베이스 {0} · 연한 차 {1}잔 분량"
+K|tea.order.row,"주문"
+K|tea.order.feature.0,"손님이 주문한 대로"
+K|tea.order.feature.1,"손님 주문과 다름"
+K|tea.order.feature.2,"손님 주문과 다름"
+K|tea.order.feature.3,"손님 주문과 다름"
+K|tea.spoken.base.light,"연한"
+K|tea.spoken.base.normal,"적당히 우린"
+K|tea.spoken.base.strong,"진한"
+K|tea.spoken.sweetness.none,"설탕 없이"
+K|tea.spoken.sweetness.light,"살짝 달게"
+K|tea.spoken.sweetness.full,"설탕 듬뿍"
+K|tea.spoken.temperature.room,"상온으로"
+K|tea.spoken.temperature.hot,"뜨겁게"
+K|tea.spoken.temperature.iced,"차갑게"
+K|client.mint.name,"민트"
+K|client.mint.intro.1,"…하아. 가게가 따뜻하고 꽃향기도 좋네요. 주인장님, 좋은 아침이에요."
+K|client.mint.intro.2,"제복이요? 아, 팬지가 이미 왔다 갔군요. 그 애는 가만히 있질 못한다니까요."
+K|client.mint.intro.3,"네? 이래 봬도 제가 그 애 선배예요. 민트라고 불러 주세요. 일단 차 한 잔 부탁드려도 될까요?"
+K|client.mint.repeat.1,"주인장님, 살려 주세요… 점심시간 끝나자마자 책상에 서류가 반 사람 키만큼 또 쌓였어요."
+K|client.mint.repeat.2,"상사 없는 틈에 기운 좀 차리려고 차 한 잔 사러 몰래 내려왔어요."
+K|client.mint.order,"음… 오늘은 {2}, {1} 해서 {0} 차로 부탁해요."
+K|client.mint.bought.0,"…음! 바로 이 맛이에요. 이거면 오후에도 두 시간은 더 버틸 수 있겠어요."
+K|client.mint.bought.1,"어? 주문한 거랑 좀 다른 것 같은데… 꽃향기가 충분하네요. 맛있으면 됐죠."
+K|client.mint.bought.2,"어라… 맛이 좀 이상한데요? 뭐, 방금 우린 차니까 그냥 이걸로 할게요."
+K|client.mint.bought.3,"…주인장님, 방금 저처럼 졸았어요? 괜찮아요. 탕비실에서 마시는 쇳물보단 맛있네요…"
+K|client.mint.done,"고마워요, 주인장님~ 상사 돌아오기 전에 자리로 슬쩍 돌아가야겠어요. 다음에 또 졸리면 올게요."
+K|tea.office.feature,"오후 회의용 차 구매"
+K|client.mint.office.intro.1,"주인장님, 주인장님! 오늘은 제가 마시려는 게 아니에요. 상사가 오후 정기 회의에 가져갈 차를 사 오라네요!"
+K|client.mint.office.intro.2,"그분들이 무슨 차를 좋아하는지 제가 어떻게 알아요… 있는 걸로 주세요."
+K|client.mint.office.repeat.1,"주인장님, 또 주말에 회의래요…"
+K|client.mint.office.repeat.2,"탕비실 차보다 맛만 좋으면 돼요… 있는 걸로 주세요."
+K|client.mint.office.deal,"더 있으면… 그것도 같이 가져갈게요."
+K|client.mint.office.done,"고마워요, 주인장님~ 회의 시작 전에 가져가야겠어요."
+K|client.nora.accept.snack,이것도 하나 주세요. 스승님이 단것에 쓰는 돈은 낭비가 아니랬어요.
+K|client.greytail.accept.snack,이것도 줘. …단 건 많아도 괜찮아.
+K|client.pansy.license.first.1,"주인장님, 좋은 소식이에요! 도와주신 덕에 이쪽도 점점 활기를 띠고 있어요."
+K|client.pansy.license.first.2,조정국에서 특별히 {0} 배정 자리를 승인했어요.
+K|item.iris_seed.fine_yield,"고급 꽃잎 수확량 {0}%"
+K|item.iris_seed.fine_yield_base,"고급 꽃잎 수확량 {0}% (기본: 100%)"
+K|item.iris_seed.genes,"유전자가 있는 씨앗입니다. 유전자 스캐너를 켜서 확인하세요."
+K|machine.iris_hydroponic.health,"식물 건강도 {0}%"
+K|gene.sparse_bloom.name,"빈약한 개화"
+K|gene.sparse_bloom.effect,"수확량 -{0}%"
+K|gene.dull_bloom.name,"빛바랜 꽃잎"
+K|gene.dull_bloom.effect,"고급 꽃잎 수확량 -{0}%"
+K|codex.name.grow,"씨앗과 꽃잎"
+K|codex.grow.blurb,"금빛을 머금은 씨앗. 오래전 모성의 얼어붙은 땅에 뿌리내렸다."
+K|codex.grow.inputs,"황금붓꽃 수경재배 시스템, 배터리와 물(하룻밤에 150mL)\n황금붓꽃 씨앗 1개"
+K|codex.grow.body,"재배기에 배터리와 물을 채우고 씨앗 칸에 씨앗을 넣으세요.\n이틀 밤이 지나면 꽃잎 4장을 수확하고 씨앗을 돌려받습니다.\n미네랄 함량 0~2%의 물을 사용하세요. 수질이 나쁘면 건강도가 떨어집니다.\n수확 때 건강도가 95 이상이면 고급 꽃잎 1장이 추가됩니다. 85 이상 95 미만이면 확률은 절반입니다."
+K|codex.grow.note,"유전자 스캐너나 분석기로 씨앗의 유전자를 확인할 수 있습니다.\n수확 후 돌아오는 씨앗에도 유전자가 이어집니다."
+K|codex.route.grow,"재배"
+K|codex.stage.hydroponic,"수경재배"
+K|machine.gene_sequencer.name,"황금붓꽃 유전자 분석기"
+K|machine.gene_sequencer.desc,"제국 육종 기록관에서 퇴역한 낡은 기계. 옆면의 제국 인장은 아직 남아 있다. 분석 과정에서 씨앗은 손상되지 않는다."
+K|machine.gene_sequencer.modules,"모듈"
+K|machine.gene_sequencer.seed,"씨앗"
+K|machine.gene_sequencer.disk,"디스크"
+K|machine.gene_sequencer.reagent,"리포본드"
+K|machine.gene_sequencer.digitize,"디지털화"
+K|machine.gene_sequencer.status,"상태"
+K|machine.gene_sequencer.button.sequence,"분석"
+K|machine.gene_sequencer.button.sequence.hint,"씨앗을 분석합니다. 매일 밤 유전되지 않는 잠재 유전자를 발견할 수 있습니다."
+K|machine.gene_sequencer.button.extract,"추출"
+K|machine.gene_sequencer.button.extract.hint,"분석한 씨앗에서 유전자 하나를 추출해 보관합니다. 등급은 무작위이며 씨앗은 소모됩니다."
+K|machine.gene_sequencer.button.install,"삽입"
+K|machine.gene_sequencer.button.install.hint,"보관한 유전자를 씨앗에 삽입합니다. 실패해도 빈 디스크는 소모되지 않습니다."
+K|machine.gene_sequencer.button.digitize,"디지털화"
+K|machine.gene_sequencer.button.digitize.hint,"DNA 디스크의 유전자를 보관하고 디스크는 소모합니다."
+K|machine.gene_sequencer.button.cancel,"취소"
+K|machine.gene_sequencer.cancel.confirm,"작업을 취소할까요? 씨앗과 재료는 그대로 남습니다."
+K|machine.gene_sequencer.state.idle,"씨앗 칸에 씨앗을 넣으세요."
+K|machine.gene_sequencer.state.ready,"{0}: 미분석"
+K|machine.gene_sequencer.state.sequenced,"분석 완료: {0}"
+K|machine.gene_sequencer.state.need_power,"전력 부족: 하룻밤에 {0} 필요"
+K|machine.gene_sequencer.state.sequence,"분석 중 {0}/{1} · {2}일 밤 남음"
+K|machine.gene_sequencer.state.extract,"{0} 추출 중: {1}/{2} · {3}일 밤 남음. 완료 시 씨앗이 소모됩니다."
+K|machine.gene_sequencer.state.extract_ok,"추출 완료: {0} 보관(최고 등급 {1}, 숙련도 +{2}%)."
+K|machine.gene_sequencer.state.install,"{0} 삽입 중: 총 성공률 {1}% · {2}/{3} · {4}일 밤 남음"
+K|machine.gene_sequencer.state.install_ok,"삽입 완료: 씨앗에 {0} 유전자가 추가되었습니다."
+K|machine.gene_sequencer.state.install_fail,"삽입 실패: {0} 유전자가 추가되지 않았습니다. 빈 디스크는 남고 리포본드는 소모되었습니다."
+K|machine.gene_sequencer.latent.none,"발견한 잠재 유전자가 없습니다."
+K|machine.gene_sequencer.latent.chance,"하룻밤에 잠재 유전자를 발견할 확률: {0}%"
+K|machine.gene_sequencer.latent.list,"잠재 유전자: {0}"
+K|machine.gene_sequencer.tooltip.read,"분석 완료"
+K|machine.gene_sequencer.library,"유전자 보관소: {0}개"
+K|machine.gene_sequencer.missing,"부족한 재료: {0}"
+K|machine.gene_sequencer.missing.both,"{0}, {1}"
+K|machine.gene_sequencer.material.reagent,"리포본드 시약 {0}mL"
+K|machine.gene_sequencer.reagent.thin,"용기 속 리포본드 농도가 {1}%로 너무 낮습니다. {0}%가 필요합니다."
+K|machine.gene_sequencer.block.nothing,"삽입할 유전자가 없습니다."
+K|machine.gene_sequencer.block.unknown,"보관소의 {0}은(는) 더 이상 유전자로 인식되지 않습니다."
+K|machine.gene_sequencer.block.set,"{0}과(와) {1}은(는) 같은 씨앗에 삽입할 수 없습니다."
+K|machine.gene_sequencer.page.extract.title,"유전자 추출"
+K|machine.gene_sequencer.page.install.title,"유전자 삽입"
+K|machine.gene_sequencer.page.latent_gene,"{0}(잠재)"
+K|machine.gene_sequencer.page.complexity,"복잡도"
+K|machine.gene_sequencer.page.chance,"성공률"
+K|machine.gene_sequencer.page.percent,"{0}%"
+K|machine.gene_sequencer.page.nights,"소요 기간"
+K|machine.gene_sequencer.page.nights_value,"{0}일 밤"
+K|machine.gene_sequencer.page.install.nights_value,"소요 기간: {0}일 밤"
+K|machine.gene_sequencer.page.extra_power,"시작 전력"
+K|machine.gene_sequencer.page.power_value,"{0} (하룻밤에 {1})"
+K|machine.gene_sequencer.page.extract.spent,"추출이 끝나면 씨앗과 씨앗에 남은 유전자·잠재 유전자가 모두 소모됩니다."
+K|machine.gene_sequencer.page.extract.pick_none,"유전자를 선택하세요."
+K|machine.gene_sequencer.page.extract.start,"추출 시작"
+K|machine.gene_sequencer.page.install.start,"삽입 시작"
+K|machine.gene_sequencer.page.busy,"기계가 작동 중입니다."
+K|machine.gene_sequencer.page.short_battery,"배터리에 전력이 {0} 남아 있습니다. 작업을 시작하려면 {1}이 필요합니다."
+K|machine.gene_sequencer.page.no_power_source,"전력이 부족합니다."
+K|machine.gene_sequencer.page.install.empty,"유전자 보관소가 비어 있습니다."
+K|machine.gene_sequencer.page.seed_gone,"씨앗이 없습니다."
+K|machine.gene_sequencer.page.install.result,"삽입 후 유전자"
+K|machine.gene_sequencer.page.install.materials,"재료"
+K|machine.gene_sequencer.page.install.disk_value,"1 × {0}"
+K|machine.gene_sequencer.block.lower,"{0}의 현재 등급은 {1}입니다. 더 높은 등급으로만 교체할 수 있습니다."
+K|machine.gene_sequencer.block.max,"{0}의 최고 등급은 {1}입니다."
+K|machine.gene_sequencer.block.duplicate,"{0}을(를) 두 번 선택했습니다."
+K|machine.gene_sequencer.digitize.already,"보관한 {0}의 등급이 이 디스크와 같거나 높아 디지털화해도 달라지지 않습니다."
+K|machine.gene_sequencer.page.extract.rank_note,"추출 등급은 씨앗의 기존 유전자 등급이 아니라 기계 품질로 결정됩니다."
+K|machine.gene_sequencer.page.quality,"품질"
+K|machine.gene_sequencer.page.quality_value,"{0}%"
+K|machine.gene_sequencer.page.rank_odds,"등급별 확률"
+K|machine.gene_sequencer.page.library,"보관한 최고 등급"
+K|machine.gene_sequencer.page.familiarity,"숙련도"
+K|machine.gene_sequencer.page.familiarity_value,"+{0}%"
+K|machine.gene_sequencer.page.none,"—"
+K|machine.gene_sequencer.page.install.pool,"선택 가능한 유전자"
+K|machine.gene_sequencer.page.install.pick_none,"유전자를 하나 이상 선택하세요."
+K|machine.gene_sequencer.page.install.factor_positive,"{0} {1}"
+K|machine.gene_sequencer.page.install.factor_negative,"{0} ×{1}"
+K|machine.gene_sequencer.page.install.result_raise,"{0} {1} → {2}"
+K|machine.gene_sequencer.page.install.floor,"최저 성공률 보정이 적용되어 전력과 시간이 크게 늘어납니다."
+K|machine.gene_sequencer.page.install.floor_value,"→ {0}"
+K|codex.name.sequencer,"황금붓꽃 유전자 분석기"
+K|codex.hint.sequencer,"“우리 구식 유전자 분석기가 최신 DNA 편집기를 완전히 뛰어넘었죠.” — 황금붓꽃 제국 부관\n화훼업 허가를 받으면 사용할 수 있습니다."
+K|codex.sequencer.blurb,"제국 육종 기록관의 낡은 분석기. 분석 중 씨앗은 손상되지 않는다."
+K|codex.sequencer.inputs,"황금붓꽃 유전자 분석기, 배터리\n작물 씨앗 1개(종류 무관)\n삽입: 빈 DNA 디스크, 리포본드 시약 30mL"
+K|codex.sequencer.body,"추출 전 분석: 씨앗을 넣으면 최대 사흘 밤이 걸립니다. 매일 밤 잠재 유전자를 발견할 수 있습니다.\n추출: 유전자를 하나 고르면 씨앗이 소모되고, 무작위 등급의 유전자가 보관됩니다.\n삽입: 분석 없이 유전자와 등급을 고릅니다. 등급을 낮추거나 상충하는 유전자를 함께 넣을 수 없습니다. 품질과 숙련도가 성공률에 영향을 줍니다."
+K|codex.sequencer.note,"품질은 작업 성공률, 성능은 진행도, 효율은 시작 전력과 밤마다 드는 전력에 영향을 줍니다.\n잠재 유전자는 유전되지 않습니다. 보관소는 최고 등급만 남기며, 낮은 등급은 숙련도로 전환되어 삽입 성공률을 높입니다."
+K|codex.stage.library,"유전자 보관소"
+K|codex.stage.installed,"새 씨앗"

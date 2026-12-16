@@ -9,6 +9,8 @@ Welcome to the Thieves Guild, a new night location expansion mod that adds a hei
 - Every job ends Clean, Messy, Botched or Busted, and you read the result in the morning report
 - Loot arrives the next morning with a crew runner
 - Stolen goods have a buyer, and every heist draws a little heat
+- Some nights the Guild Peddler sells heist loot in the den, more of it as your rank opens bigger jobs
+- Join the guild and you are handed the Thieves Ledger, a notebook you can read anywhere in the store: the open jobs and their checklists, with how many of each item you already own
 
 ### The Thieves Guild:
 - A new faction on the reputation screen. Climb its ranks for better crews and bigger jobs
@@ -22,13 +24,17 @@ Welcome to the Thieves Guild, a new night location expansion mod that adds a hei
 
 A visit to the den is a normal trip. Put the items in a backpack and pick that backpack when you go out.
 
+### What's new in 1.1.1:
+- Guild Peddler stall and the Thieves Ledger
+- Updated for version 1.0.1.5
+
 ## Mod compatibility
 Should work with these mods:
 - [Probably Stolen: Fence Career Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3833407098)
 
 ---
 
-Safe to add to an existing save. Removing the mod ends any heists in progress. Needs no permissions. English and Chinese.
+Safe to add to an existing save. Removing the mod ends any heists in progress. Needs no permissions. English, Chinese and Spanish (Spanish translation by FastWey).
 
 If you like this mod, a rating is much appreciated.
 

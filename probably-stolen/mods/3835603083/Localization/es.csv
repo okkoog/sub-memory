@@ -1,0 +1,2056 @@
+# Probably Forged (its id is still cigarette_repair) in Spanish (Español), shown when the game's language is Spanish.
+# Each line is key,text. A line starting with # is a note: the note above each line is the English it translates,
+# and the kit tests check that it still matches the code, so a changed English line shows here as a failing check.
+# {0} and {1} are filled in by the mod. \n is a new line. Where the game has its own Spanish word for something
+# (Auténtico, Falsificación, el sello, el logotipo, la tipografía, el color, Tarjeta de alimentos, Economato, Microchip,
+# Inmunivax, inyector, Caducado, Inutilizable, escáner químico, Desecuenciador criptográfico), this uses the game's word:
+# scripts/game_terms.py holds this file to the installed game's own Spanish text.
+# Spanish was asked for by FastWey, who made a Spanish translation of 0.29.5 and offered it: thank you.
+
+# --- the colour card's stripes, the paints and what each stripe is for (paint set, M.'s guide page 2) ---
+# cream
+stripe.cream,crema
+# gold
+stripe.gold,dorado
+# orange
+stripe.orange,naranja
+# red
+stripe.red,rojo
+# maroon
+stripe.maroon,granate
+# spray can: the cream
+stripe.cream.use,espray: el crema
+# pen: gold lines, if none
+stripe.gold.use,rotulador: líneas doradas, si faltan
+# pen: vines, triangles
+stripe.orange.use,rotulador: ramas, triángulos
+# pen: the cross
+stripe.red.use,rotulador: la cruz
+# the stamp has its own
+stripe.maroon.use,el tampón trae el suyo
+# Chalk
+paint.chalk,Tiza
+# Ochre
+paint.ochre,Ocre
+# Moss
+paint.moss,Musgo
+# Brick
+paint.brick,Ladrillo
+# Oxblood
+paint.oxblood,Burdeos
+# Soot
+paint.soot,Hollín
+# chalk
+paint.chalk.recipe,tiza
+# ochre
+paint.ochre.recipe,ocre
+# moss
+paint.moss.recipe,musgo
+# brick
+paint.brick.recipe,ladrillo
+# oxblood
+paint.oxblood.recipe,burdeos
+# soot
+paint.soot.recipe,hollín
+
+# --- grades on the work slip ---
+# FLAWLESS
+grade.flawless,IMPECABLE
+# CONVINCING
+grade.convincing,CONVINCENTE
+# PASSABLE
+grade.passable,PASABLE
+# SLOPPY
+grade.sloppy,CHAPUCERO
+# OBVIOUS
+grade.obvious,EVIDENTE
+
+# --- M. at the counter ---
+# Fresh fakes. A little over their worth: you'll make that back.
+m.fakes.1a,Falsificaciones frescas. Algo por encima de su valor: lo recuperarás.
+# You know what they're for.
+m.fakes.1b,Ya sabes para qué son.
+# Same as last week. Fix them, sell them, don't get caught.
+m.fakes.2a,Lo mismo que la semana pasada. Arréglalos, véndelos y que no te pillen.
+# My cut's in the price.
+m.fakes.2b,Mi parte va en el precio.
+# Packs for the case. They won't fool anyone yet.
+m.fakes.3a,Paquetes para el estuche. Todavía no engañan a nadie.
+# That's your job.
+m.fakes.3b,Eso es cosa tuya.
+# Ten percent over what they're worth. You'll make them worth more.
+m.fakes.4a,Un diez por ciento sobre lo que valen. Tú harás que valgan más.
+# Take what you want.
+m.fakes.4b,Llévate lo que quieras.
+# You sell cigarettes, and some of them are fakes. Don't look so surprised.
+m.offer.a,Vendes cigarros, y algunos son falsos. No pongas esa cara de sorpresa.
+# This case makes a fake pass for genuine. My notes are inside. {0}, once.
+m.offer.b,Este estuche hace pasar un falso por auténtico. Mis notas van dentro. {0}, solo por esta vez.
+# Pleasure. Same time next week.
+m.deal.fakes,Un placer. La semana que viene, a la misma hora.
+# Read the notes. All of them.
+m.deal.offer,Lee las notas. Todas.
+
+# --- the paint set: what M. says about a mix ---
+# Empty cup. Add a few drops.
+mix.empty,Vaso vacío. Echa unas gotas.
+# Spot on.
+mix.spot_on,Clavado.
+# too light
+mix.too_light,demasiado claro
+# too dark
+mix.too_dark,demasiado oscuro
+# too pink
+mix.too_pink,demasiado rosa
+# too red
+mix.too_red,demasiado rojo
+# too green
+mix.too_green,demasiado verde
+# too yellow
+mix.too_yellow,demasiado amarillo
+# too grey
+mix.too_grey,demasiado gris
+# too blue
+mix.too_blue,demasiado azul
+# {0} and {1}
+mix.and,{0} y {1}
+# a touch {0}.
+mix.a_touch,casi: {0}.
+# {0}.
+mix.plain,{0}.
+# way off: {0}.
+mix.way_off,muy lejos: {0}.
+
+# --- the paint set ---
+# PAINT SET
+mix.title,JUEGO DE PINTURAS
+# Pick a stripe to match, then add drops to the cup.
+mix.help,Elige una franja e iguálala echando gotas al vaso.
+# M. says:
+mix.m_says,M. dice:
+# Dump
+mix.dump,Vaciar
+# Fill the pen
+mix.fill_pen,Llenar rotulador
+# Fill the spray can
+mix.fill_can,Llenar el espray
+# Close
+mix.close,Cerrar
+# your mix
+mix.your_mix,tu mezcla
+# empty cup
+mix.empty_cup,vaso vacío
+# {0}/{1} drops
+mix.drops,{0}/{1} gotas
+
+# --- the work slip ---
+# WORK SLIP
+slip.title,HOJA DE TRABAJO
+# Security seal
+slip.part.seal,Sello
+# Emblem
+slip.part.emblem,Logotipo
+# Lettering
+slip.part.lettering,Tipografía
+# Body colour
+slip.part.colour,Color
+# not worked
+slip.not_worked,sin tocar
+# Chance a buyer spots it
+slip.chance,Riesgo de que lo noten
+# Missed faults are always spotted.
+slip.missed,Un fallo omitido siempre se nota.
+# Marked counterfeit: no risk.
+slip.risk.counterfeit,Va como falsificación: sin riesgo.
+# Nothing worked on yet.
+slip.risk.nothing,Aún no has trabajado nada.
+# Mark as
+slip.mark_as,Marcar
+# genuine
+slip.genuine,auténtico
+# counterfeit
+slip.counterfeit,falsificación
+# DONE
+slip.done,LISTO
+
+# --- M.'s guide (two pages) ---
+# M.'s note
+guide.title,Nota de M.
+# How it works
+guide.page1,Cómo funciona
+# How it works
+guide.page1.heading,Cómo funciona
+# You paid for the case. The advice is free.
+guide.page1.tagline,El estuche lo pagaste. El consejo es gratis.
+# Wipe
+guide.step.wipe,Limpiar
+# Stencil
+guide.step.stencil,Plantilla
+# arrow keys
+guide.arrow_keys,flechas
+# Pen
+guide.step.pen,Rotulador
+# keep moving!
+guide.keep_moving,¡no pares!
+# scroll for
+guide.scroll_for,con la rueda:
+# a fine tip
+guide.fine_tip,punta fina
+# Stamp
+guide.step.stamp,Tampón
+# release in green
+guide.release_green,suelta en verde
+# hold Shift:
+guide.hold_shift,mantén Mayús:
+# a steady hand
+guide.steady_hand,pulso firme
+# + and - or the wheel: zoom
+guide.zoom,+ y - o la rueda: zoom
+# Stick
+guide.step.stick,Pegar
+# Spray
+guide.step.spray,Espray
+# one click
+guide.one_click,un clic
+# - M.
+guide.signature,- M.
+# Mixing paint
+guide.page2,Mezclar pintura
+# Mixing paint
+guide.page2.heading,Mezclar pintura
+# pick the stripe
+guide.pick_stripe,elige la franja
+# until M. says "spot on"
+guide.until_spot_on,hasta que M. diga "clavado"
+# the pen: cross, vines, gold lines
+guide.pen_for,rotulador: cruz, ramas, líneas doradas
+# the spray can: the cream
+guide.can_for,espray: el crema
+
+# --- at the counter ---
+# Looks genuine to me.
+counter.fooled.1,A mí me parece auténtico.
+# Seems genuine. I'll take it.
+counter.fooled.2,Parece auténtico. Me lo llevo.
+# Checks out.
+counter.fooled.3,Todo en orden.
+# The buyer looked the pack over and took it as genuine.
+counter.fooled_notice,El comprador examinó el paquete y lo dio por auténtico.
+# The buyer couldn't check the saved work. Try again.
+counter.work_pending,El comprador no pudo comprobar el trabajo guardado. Inténtalo de nuevo.
+# ,
+counter.list_separator,", "
+
+# --- the kit item, notices and the labeler ---
+# Cigarette kit
+kit.name,Kit de cigarros
+# Drag this kit onto one cigarette pack you own. Restore the emblem and lettering, match the colour and replace the seal. Open the guide under the strap for instructions.
+kit.description,Arrastra el kit sobre uno de tus paquetes de cigarros. Restaura el logotipo y la tipografía, iguala el color y cambia el sello. Consulta la guía bajo la correa del kit.
+# The cigarette kit couldn't open on this pack.
+kit.cant_open,El kit de cigarros no pudo abrirse con este paquete.
+# The kit's work couldn't be saved on this pack.
+kit.cant_save,No se pudo guardar el trabajo del kit en este paquete.
+# Won't relabel cigarette packs or food stamps.
+labeler.note,No reetiqueta paquetes de cigarros ni tarjetas de alimentos.
+
+# --- the Tobacco Merchant start ---
+# Tobacco Merchant
+start.title,Estanquero
+# You bought a forger's case from M. and you know how to make a bad pack pass for genuine. Fix fakes, sell them as the real thing, and don't get caught.
+start.body,Le compraste a M. un estuche de falsificador y sabes hacer pasar un mal paquete por auténtico. Arregla falsificaciones, véndelas como buenas y que no te pillen.
+# M.'s cigarette kit and the Hemingway Identification Guide
+start.gear.kit,El kit de cigarros de M. y la Guía de identificación de Hemingway
+# {0} counterfeit cigarette packs to fix
+start.gear.packs,{0} paquetes de cigarros falsificados por arreglar
+# M. comes every week with more fakes, at a premium
+start.gear.m,M. viene cada semana con más falsificaciones, con recargo
+# Less starting cash: {0} went on the kit
+start.gear.cash,Menos dinero inicial: {0} se fueron en el kit
+
+# --- the mod's setting (the section's name, "Testing", is read before this file loads, so it stays English) ---
+# Test supplies (F6)
+setting.test_supplies,Material de prueba (F6)
+# Press F6 in a game for free kits, cigarette packs, food stamps and Immunivax injectors to practice on.
+setting.test_supplies.note,Pulsa F6 en una partida para recibir gratis kits, paquetes de cigarros, tarjetas de alimentos e inyectores de Inmunivax con los que practicar.
+
+# --- food stamps (0.18.0): redeeming at the commissary, the merchant, and why a check caught a forged stamp. The game's
+# own words are used: tarjeta de alimentos (food stamp), economato (commissary), microchip (chip), sello (the seal), valor (the printed value) ---
+# Food stamps can only be redeemed at the commissary.
+stamp.only_commissary,Las tarjetas de alimentos solo se canjean en el economato.
+# Redeem this food stamp only at the Commissary. A programmed chip must be fully loaded first.
+stamp.description,Esta tarjeta de alimentos solo se canjea en el economato. Si has programado el microchip, primero debes cargarlo por completo.
+# Open {0} to redeem food stamps.
+stamp.open_trade,Abre {0} para canjear tarjetas de alimentos.
+# Only the food stamps you brought along can be redeemed.
+stamp.left_behind,Solo se pueden canjear las tarjetas de alimentos que llevas contigo.
+# This stamp's chip holds {0} of {1}. The reader takes it once it is full.
+stamp.not_full,El microchip de esta tarjeta contiene {0} de {1}. El lector la acepta cuando esté lleno.
+# The commissary takes no more stamps from you today.
+commissary.shut,El economato ya no te acepta más tarjetas hoy.
+# The commissary's reader caught the forged stamp and kept it. {0}
+commissary.caught,El lector del economato detectó la tarjeta falsificada y se la quedó. {0}
+# It takes no more stamps from you today.
+commissary.caught.after,Hoy ya no te acepta más tarjetas.
+# It was reported: {0} +{1} on your security record.
+commissary.caught.record,Te han denunciado: {0} +{1} en tu Expediente de Seguridad.
+# This food stamp is forged!
+counter.stamp.forged,¡Esta tarjeta de alimentos es falsa!
+# The chip is cracked.
+stamp.reason.cracked,El microchip está agrietado.
+# There is no chip to read.
+stamp.reason.no_chip,No hay microchip que leer.
+# The chip is blank: no value is set in it.
+stamp.reason.blank,El microchip está en blanco: no tiene ningún valor fijado.
+# The chip says {0} and holds {1}.
+stamp.reason.short,El microchip dice {0} y contiene {1}.
+# The chip reads {0}, the print says {1}.
+stamp.reason.amount,El microchip indica {0}; lo impreso dice {1}.
+# A {0} carries a gold seal.
+stamp.reason.seal_missing,Una de {0} lleva sello dorado.
+# Only a 160 or a 200 carries a gold seal.
+stamp.reason.seal_extra,Solo las de 160 o 200 llevan sello dorado.
+# The {0} gave it away.
+stamp.reason.part,Lo delató {0}.
+
+# --- the stamp kit (0.19.0): the item, its window, the reprogrammer, the work slip, M.'s two pages, M.'s offer.
+# The game's words again: tarjeta de alimentos, economato, microchip, sello (the gold seal: sello dorado), valor, logotipo, tipografía ---
+# Stamp kit
+stampkit.name,Kit de tarjetas
+# Drag this kit onto one food stamp you own. Replace the seal, program the chip or restore the print with the {0} and {1}. Open the guide under the strap for instructions.
+stampkit.description,Arrastra el kit sobre una de tus tarjetas de alimentos. Cambia el sello, programa el microchip o retoca la impresión con el {0} y el {1}. Consulta la guía bajo la correa del kit.
+# The stamp kit couldn't open on this stamp.
+stampkit.cant_open,El kit de tarjetas no pudo abrirse con esta tarjeta.
+# No risk if sold as counterfeit.
+stampslip.mark_rule,Sin riesgo como falsificación.
+# The cigarette kit doesn't recognise this pack's artwork or label.
+kit.unsupported,El kit de cigarros no reconoce el diseño o la etiqueta de este paquete.
+# The stamp kit doesn't recognise this stamp's print, chip or label.
+stampkit.unsupported,"El kit de tarjetas no reconoce la impresión, el chip o la etiqueta de esta tarjeta."
+# The kit can't read this injector's saved work or ampoule. Nothing was changed.
+injectorkit.unreadable,El kit no puede leer el trabajo guardado o la ampolla de este inyector. No se ha cambiado nada.
+# The stamp kit's work couldn't be saved on this stamp.
+stampkit.cant_save,No se pudo guardar el trabajo del kit de tarjetas en esta tarjeta.
+# SET
+stampkit.prog.set,FIJAR
+# REPROGRAM
+stampkit.prog.write,REPROGRAMAR
+# CLOSE
+stampkit.prog.close,CERRAR
+# CHIP {0}
+stampkit.lcd.chip,CHIP {0}
+# WRITTEN
+stampkit.lcd.written,GRABADO
+# SET {0}
+stampkit.lcd.set,FIJA {0}
+# Chip
+stampslip.part.chip,Microchip
+# Gold seal
+stampslip.part.seal,Sello dorado
+# Amount
+stampslip.part.amount,Valor
+# Chance it is caught
+stampslip.chance,Riesgo de detección
+# cracked
+stampslip.note.cracked,agrietado
+# no chip
+stampslip.note.no_chip,sin microchip
+# blank
+stampslip.note.blank,en blanco
+# holds {0} of {1}
+stampslip.note.holds,contiene {0} de {1}
+# holds {0}
+stampslip.note.holds_all,contiene {0}
+# says {0}, chip {1}
+stampslip.note.says,dice {0}, chip {1}
+# a {0} needs one
+stampslip.note.needs_seal,una de {0} lo lleva
+# not on a {0}
+stampslip.note.no_seal,no en una de {0}
+# Amount and seal don't match the chip.
+stampslip.reason.both,Valor y sello no cuadran con el chip.
+# The amount doesn't match the chip.
+stampslip.reason.amount,El valor no cuadra con el chip.
+# The gold seal doesn't match the chip.
+stampslip.reason.seal,El sello no cuadra con el chip.
+# The chip holds {0} of {1}: load it.
+stampslip.reason.load,El chip contiene {0} de {1}: cárgalo.
+# Take off what is wrong. Put on what is right.
+stampguide.tagline,Quita lo que está mal. Pon lo que está bien.
+# Wipe bad print
+stampguide.wipe.note,Borra errores
+# Cut
+stampguide.step.cut,Cortar
+# all the way round
+stampguide.cut.note,todo el contorno
+# Decal
+stampguide.step.decal,Calcomanía
+# three strokes
+stampguide.decal.note,tres pasadas
+# Once over the mask
+stampguide.lettering.note,Una sola pasada
+# Press
+stampguide.step.press,Prensar
+# to the click, no further
+stampguide.press.note,hasta el clic, no más
+# Number
+stampguide.step.number,Número
+# arrow keys: nudge a piece or the mask
+stampguide.arrows,flechas: ajustan una pieza o la plantilla
+# the stamp sways: hold Shift
+stampguide.shift,el tampón oscila: mantén Mayús
+# Values
+stampguide.page2,Valores
+# Print and seal must match the chip, and the chip must be full.
+stampguide.page2.tagline,Lo impreso y el sello deben cuadrar con el microchip, y este debe estar lleno.
+# no seal
+stampguide.no_seal,sin sello
+# a gold seal
+stampguide.gold_seal,sello dorado
+# Set the value, hold it on the chip
+stampguide.set_value,Fija el valor y mantenlo sobre el microchip
+# it sets what the chip says, not what it holds
+stampguide.sets_only,fija lo que el microchip dice, no lo que contiene
+# Cracked or grey: cut it out
+stampguide.cracked,Agrietado o gris: recórtalo
+# press in a new foil: it starts empty
+stampguide.new_foil,prensa una lámina nueva: empieza vacía
+# Green: all agree, the chip is full
+stampguide.green,Verde: todo cuadra, el microchip está lleno
+# red: something doesn't agree
+stampguide.red,rojo: algo no cuadra
+# Amber: the chip is not full yet
+stampguide.amber,Ámbar: el microchip aún no está lleno
+# my skimmer in a Desequencer fills it,
+stampguide.skimmer,mi clonador en un Desecuenciador lo llena,
+# night by night
+stampguide.nightly,noche a noche
+# Loading
+stampguide.page3,Carga
+# The chip must hold what it says. My skimmer fills it.
+stampguide.page3.tagline,El microchip debe contener lo que dice. Mi clonador lo llena.
+# a charged cell
+stampguide.p3.cell,una batería cargada
+# my skimmer
+stampguide.p3.skimmer,mi clonador
+# the stamp, its value set
+stampguide.p3.stamp,la tarjeta, con el valor fijado
+# set, still empty
+stampguide.p3.empty,fijado, aún vacío
+# one night: {0} more
+stampguide.p3.night,una noche: {0} más
+# full
+stampguide.p3.full,lleno
+# Performance modules load faster
+stampguide.p3.modules,Los módulos de rendimiento cargan más rápido
+# 1 more a night for each point of speed
+stampguide.p3.point,1 más por noche por cada punto de velocidad
+# Not full: the reader won't take it
+stampguide.p3.not_full,Sin llenar: el lector no la acepta
+# Full: redeem it
+stampguide.p3.redeem,Lleno: canjéala
+# no power, no load
+stampguide.p3.power,sin energía no hay carga
+# right click: put it down
+stampguide.right_click,clic derecho: soltarlo
+# Food stamps. Plenty of fakes going round, and the commissary's reader spits them out.
+m.stamp.a,Tarjetas de alimentos. Circulan muchas falsas, y el lector del economato las escupe.
+# This case gets a stamp past the reader. It checks the chip first. {0}, once.
+m.stamp.b,Este estuche cuela una tarjeta por el lector. Lo primero que mira es el microchip. {0}, solo por esta vez.
+# Chip, print and seal: make them agree.
+m.deal.stamp,Microchip, impresión y sello: haz que cuadren.
+# This case sets what a stamp's chip says. This chip fills it in a Cryptographic Desequencer, night by night. {0} for both, once.
+m.stampset.b,Este estuche fija lo que dice el microchip de una tarjeta. Este microchip lo llena en un Desecuenciador criptográfico, noche a noche. {0} por los dos, solo por esta vez.
+# Chip, print and seal: make them agree. The Inventor sells the machine.
+m.deal.stampset,Microchip, impresión y sello: haz que cuadren. La máquina la vende la inventora.
+# --- the machine that loads a stamp (0.22.0): M.'s skimmer chip, the Desequencer's tooltip, M.'s offer.
+# The game's words: Desecuenciador criptográfico (Cryptographic Desequencer), hueco para microchips, entrada, módulos de rendimiento, la inventora. Skimmer chip: microchip clonador. To load: cargar ---
+# Skimmer chip
+skimmer.name,Microchip clonador
+# Fit this chip in the Chip Slot of a powered Cryptographic Desequencer. Put a programmed food stamp in the Input to load {0} credits per night. Performance Modules speed up loading.
+skimmer.description,Usa el hueco para microchips del Desecuenciador criptográfico. Con energía, carga {0} créditos por noche en la tarjeta de alimentos programada de la entrada. Los módulos de rendimiento aceleran la carga.
+# Chip: holds {0} of {1}.
+stamp.tip.holds,Microchip: contiene {0} de {1}.
+# Work-slip estimate: {0}%
+tip.estimate,Estimación de la hoja de trabajo: {0} %
+# Skimmer chip: put a food stamp in the input.
+loader.tip.empty,Microchip clonador: pon una tarjeta de alimentos en la entrada.
+# Skimmer chip: this stamp's chip is not set. Set its value with the stamp kit first.
+loader.tip.unset,Microchip clonador: el microchip de esta tarjeta no tiene valor fijado. Fíjalo antes con el kit de tarjetas.
+# Skimmer chip: the stamp has no chip to load.
+loader.tip.no_chip,Microchip clonador: la tarjeta no tiene microchip que cargar.
+# Skimmer chip: the stamp's chip is cracked. Nothing can be written to it.
+loader.tip.cracked,Microchip clonador: el microchip de la tarjeta está agrietado. No se le puede grabar nada.
+# Skimmer chip: the stamp is full, {0} of {1}.
+loader.tip.full,Microchip clonador: la tarjeta está llena, {0} de {1}.
+# Skimmer chip: loading the stamp, {0} of {1}.
+loader.tip.loading,Microchip clonador: cargando la tarjeta, {0} de {1}.
+# {0} a night: 1 more night.
+loader.tip.rate.one,{0} por noche: 1 noche más.
+# {0} a night: {1} more nights.
+loader.tip.rate,{0} por noche: {1} noches más.
+# No power: nothing loads tonight.
+loader.tip.no_power,Sin energía: esta noche no se carga nada.
+# A food stamp is in the input. It loads only with the skimmer chip in the chip slot.
+loader.tip.need_chip,Hay una tarjeta de alimentos en la entrada. Solo se carga con el microchip clonador en el hueco para microchips.
+# That case of mine sets what a stamp's chip says. It puts no money on it.
+m.skimmer.a,Ese estuche mío fija lo que dice el microchip de una tarjeta. No le pone dinero.
+# This chip does. It goes in a Cryptographic Desequencer and fills the stamp in it, night by night. {0}, once.
+m.skimmer.b,Este microchip sí. Va en un Desecuenciador criptográfico y llena la tarjeta que haya dentro, noche a noche. {0}, solo por esta vez.
+# The Inventor sells the machine. Faster modules, shorter nights.
+m.deal.skimmer,La máquina la vende la inventora. Módulos más rápidos, menos noches.
+
+# Immunivax injector kit
+# Immunivax injector kit
+injectorkit.name,Kit de inyectores de Inmunivax
+# Drag this kit onto one Immunivax injector you own. Repair the casing, reprint the nameplate and serial number, or swap the ampoule. Open the guide under the strap for instructions.
+injectorkit.description,Arrastra el kit sobre uno de tus inyectores de Inmunivax. Repara la carcasa, reimprime la placa y el número de serie o cambia la ampolla. Consulta la guía bajo la correa del kit.
+# The kit couldn't open on this injector.
+injectorkit.open_failed,El kit no pudo abrirse con este inyector.
+# The kit can't work on this injector.
+injectorkit.refused,El kit no puede trabajar este inyector.
+# The injector kit's work couldn't be saved on this injector.
+injectorkit.cant_save,No se pudo guardar el trabajo del kit de inyectores en este inyector.
+# Immunivax with three faults
+injectorkit.test.fake,Inmunivax con tres fallos
+# Includes the kit and the Immunivax Assessment Guide.
+injectorkit.test.tools,Incluye el kit y la Guía de evaluación de Inmunivax.
+# GIVE IMMUNIVAX WITH THREE FAULTS
+injectorkit.test.three,DAR INMUNIVAX CON TRES FALLOS
+# GIVE GENUINE IMMUNIVAX
+injectorkit.test.good,DAR INMUNIVAX AUTÉNTICO
+
+# --- the Immunivax ampoule and its serum (a chem product; the green livestock serum poured into a bottle) ---
+# Immunivax ampoule
+ampoule.name,Ampolla de Inmunivax
+# Check the contents of this 4 mL ampoule with a Chem Scanner. Drop it onto the injector kit to store it in the two-slot rack, or onto a bottle you own with room for the entire fill.
+ampoule.desc,Comprueba el contenido de esta ampolla de 4 ml con un escáner químico. Suéltala en el kit de inyectores para guardarla en la gradilla de dos huecos o en una botella tuya si cabe todo el líquido.
+# Empty Immunivax ampoule
+ampoule.empty.name,Ampolla de Inmunivax vacía
+# This glass ampoule is empty. Drop it onto the injector kit to store it in the rack.
+ampoule.empty.desc,Esta ampolla de vidrio está vacía. Suéltala en el kit de inyectores para guardarla en la gradilla.
+# Immunivax serum
+ampoule.serum.name,Suero de Inmunivax
+# Drag onto a bottle you own to transfer as much as fits, 2 mL per use.
+ampoule.bottle.note,Arrástralo sobre una botella tuya para transferir todo lo que quepa, a razón de 2 ml por uso.
+# Found a knockoff Immunivax? Take a close look at the casing and the print.
+m.injector.a,¿Has dado con un Inmunivax de imitación? Fíjate bien en la carcasa y en lo impreso.
+# This case has the tools for both. {0} for the kit.
+m.injector.b,Este estuche trae las herramientas para las dos cosas. {0} por el kit.
+# Keep the Immunivax Assessment Guide handy. Read those little numbers twice.
+m.deal.injector,Ten a mano la Guía de evaluación de Inmunivax. Comprueba dos veces esos numeritos.
+# This case has the tools for both. This handbook walked out of Carmicheal's plant: it says how the serum is made. {0} for both, once.
+m.injectorset.b,Este estuche trae las herramientas para las dos cosas. Este manual salió por su propio pie de la planta de Carmicheal: explica cómo se hace el suero. {0} por los dos, solo por esta vez.
+# That case of mine mends the outside of an Immunivax. What is inside it is another matter.
+m.handbook.a,Ese estuche mío arregla un Inmunivax por fuera. Lo de dentro es otro cantar.
+# This is Carmicheal's own handbook for the serum, carried out of the plant. My notes are in the margins. {0}, once.
+m.handbook.b,Este es el manual de la propia Carmicheal para el suero, sacado de la planta. Mis notas van en los márgenes. {0}, solo por esta vez.
+# Keep the Immunivax Assessment Guide handy. Read the handbook before mixing anything.
+m.deal.injectorset,Ten a mano la Guía de evaluación de Inmunivax. Lee el manual antes de mezclar nada.
+# Read it through before you mix anything. Mind the heat.
+m.deal.handbook,Léetelo entero antes de mezclar nada. Ojo con el calor.
+# Casing
+injkit.slip.shell,Carcasa
+# Serial
+injkit.slip.serial,Serie
+# Marked counterfeit.
+injkit.marked_fake,Marcado como falsificación.
+# Lay the ampoule down first.
+injkit.swap.hands_full,Deja primero la ampolla.
+# Hold the cap until the ring closes. A click turns it the other way.
+injkit.swap.keep_holding,Mantén pulsado el tapón hasta que se cierre el anillo. Un clic lo gira al revés.
+# Take the ampoule by the end that stands out of the barrel.
+injkit.swap.take_old,Coge la ampolla por el extremo que asoma del cilindro.
+# Draw it out along the barrel, or push it in until it stops.
+injkit.swap.slide,Sácala a lo largo del cilindro, o empújala hasta que haga tope.
+# Lay it in a cradle of the rack. The barrel is shut or full.
+injkit.swap.lay_down,Déjala en un hueco de la gradilla. El cilindro está cerrado o lleno.
+# Bring its tip to the barrel's mouth and push it in, or lay it in a cradle.
+injkit.swap.feed_in,Lleva su punta a la boca del cilindro y empújala, o déjala en un hueco.
+# Take the lit ampoule from the rack.
+injkit.swap.take_new,Coge de la gradilla la ampolla iluminada.
+# No ampoule in the rack to put in. Drop one on the kit in your inventory, or close the cap on the empty barrel.
+injkit.swap.load_rack,No hay ampolla en la gradilla que meter. Suelta una sobre el kit en tu inventario, o cierra el tapón con el cilindro vacío.
+# Hold the cap until it is tight again.
+injkit.swap.close_cap,Mantén pulsado el tapón hasta que vuelva a quedar apretado.
+# The rack is full. Trade it for one in a cradle, or put it back in the barrel.
+injkit.swap.rack_full,La gradilla está llena. Cámbiala por una de un hueco, o devuélvela al cilindro.
+# No room for the ampoule that came out. Free a place in the kit's rack or in your inventory.
+injkit.swap.no_room,No hay sitio para la ampolla que ha salido. Libera un hueco en la gradilla del kit o en tu inventario.
+# Ampoule
+injkit.slip.ampoule,Ampolla
+# expired
+injkit.slip.expired,caducado
+# unusable
+injkit.slip.unusable,inutilizable
+# Marked expired.
+injkit.marked_expired,Marcado como caducado.
+# Marked unusable.
+injkit.marked_unusable,Marcado como inutilizable.
+
+# --- Carmicheal's leaked handbook, the note on brewing an Immunivax ampoule (FormulaNote). Its sheets' lines are
+# written by scripts/make_formula_note.py --zh, which also checks them; the game's own names ({0}) come from the game ---
+# Open Carmicheal's handbook for illustrated instructions on making Immunivax serum and filling ampoules in the Chem Finisher.
+formula.desc,Abre el manual de Carmicheal para consultar la guía ilustrada de producción de suero de Inmunivax y llenado de ampollas en la Estación de acabado.
+# M. left notes in the margins.
+formula.flavor,M. dejó notas en los márgenes.
+# Immunivax Serum Production Handbook
+formula.title,Manual de producción de suero de Inmunivax
+# INTERNAL PROCEDURE CP-114  ·  CONTROLLED COPY 14 OF 20
+formula.meta,PROCEDIMIENTO INTERNO CP-114  ·  COPIA CONTROLADA 14 DE 20
+# For production staff only. The base stock of Immunivax Serum is not to be named to customers, the press or the Commission.
+formula.intro,Solo para personal de producción. La materia base del suero de Inmunivax no debe nombrarse ante clientes, la prensa ni el Registro Mercantil.
+# Step 1: Ingredient Prep
+formula.step1,Paso 1: Preparación de ingredientes
+# - Use a full bottle of {0} on an empty container: 20 ml
+formula.s1.serum,- Usar una botella llena de {0} sobre un recipiente vacío: 20 ml
+# - Add {0}, 1 ml more than the serum: 21 ml
+formula.s1.reducing,- Añadir {0}, 1 ml más que de suero: 21 ml
+# - Add {0} equal to a quarter of the serum: 5 ml
+formula.s1.lipobond,- Añadir {0}, una cuarta parte del suero: 5 ml
+# BATCH CARD: ONE BOTTLE OF BASE STOCK
+formula.card,FICHA DE LOTE: UNA BOTELLA DE MATERIA BASE
+# {0} ml
+formula.ml,{0} ml
+# Base stock = the Rat Rancher's green bottle. Rat medicine.
+formula.m.stock,La botella verde del criador de ratas. Medicina para ratas.
+# Step 2: Reaction
+formula.step2,Paso 2: Reacción
+# - Put the container on the {0}. With two modules, set the target to 40°C.
+formula.s2.plate,- Poner el recipiente en la {0}. Con dos módulos, fijar 40 °C.
+# - Use Low. Serum forms at 33-45°C, twice as fast from 38°C.
+formula.s2.heat,- Usar Baja. El suero se forma a 33-45 °C, al doble de velocidad desde 38 °C.
+# - Stop when raw serum or {0} runs out.
+formula.s2.hold,- Parar al agotarse el suero base o el {0}.
+# forms
+formula.scale.forms,se forma
+# twice as fast
+formula.scale.fast,doble ritmo
+# paused
+formula.scale.pause,en pausa
+# degrades
+formula.scale.degrades,se estropea
+# WARNING: IMMUNIVAX SERUM WILL DEGRADE ABOVE 50°C
+formula.warning,ADVERTENCIA: EL SUERO DE INMUNIVAX SE ESTROPEA A MÁS DE 50 °C
+# No target buttons? Off at 38°C or higher. Low again at 33°C.
+formula.m.plate,¿Sin ajuste? Nada al llegar a 38 °C o más. Baja de nuevo a 33 °C.
+# It keeps reacting as it cools. Allow about a minute in all.
+formula.m.cool,Sigue reaccionando al enfriarse. Tarda un minuto en total.
+# This sheet must not leave the production floor.
+formula.foot1,Esta hoja no debe salir de la zona de producción.
+# Step 3: Evaporation
+formula.step3,Paso 3: Evaporación
+# - Filter the solution from the previous step with a {0} to remove the {1}
+formula.s3.filter,- Usar el {0} para eliminar las {1} de la solución
+# - Insert the container into the {0}
+formula.s3.insert,- Colocar el recipiente en el {0}
+# - Make sure the {0} is powered with an {1}
+formula.s3.power,- Alimentar el {0} con una {1}
+# - Wait until the next day: the {0} dries off
+formula.s3.wait,- Esperar hasta el día siguiente: el {0} se evapora
+# Step 4: Packaging
+formula.step4,Paso 4: Empaquetado
+# - (REQUIRED) When the solution is dry, insert the container into the {0}
+formula.s4.dry,- (OBLIGATORIO) Cuando la solución esté seca, colocar el recipiente en la {0}
+# - Select {0} as the recipe
+formula.s4.recipe,- Seleccionar la receta de {0}
+# - Press the "{0}" button: 4 ml fills one ampoule, three to a bottle
+formula.s4.output,- Pulsar el botón «{0}»: 4 ml llenan una ampolla, tres por botella
+# - Check purity with a {0}
+formula.s4.check,- Comprobar la pureza con el {0}
+# Batch Release
+formula.release,Liberación de lote
+# 80% and above
+formula.release.pass,80% o más
+# Release for filling
+formula.release.pass.do,Apto para el llenado
+# Below 80%
+formula.release.fail,Menos del 80%
+# Reject. Not to be filled.
+formula.release.fail.do,Rechazar. No llenar.
+# A bare {0} adds impurity. Fit a {1}.
+formula.module,Una {0} sin módulos añade impurezas. Instalar un {1}.
+# About half pass without modules. With one, 9 in 10 pass.
+formula.m.finisher,Sin módulos pasa la mitad. Con uno pasan 9 de cada 10.
+# 37 to make. 160 on their shelf.
+formula.m.cost,Hacerla cuesta 37. En su estante, 160.
+# Don't ask where I got it.
+formula.m.source,No preguntes de dónde lo saqué.
+# Do not copy. Do not remove from the plant.
+formula.foot2,Prohibido copiar. Prohibido sacar de la planta.
+
+# --- the trade tablet: a buyer who carries the game's Chemical Scanner. The game's own words for it: its buyers say
+# "escáner químico", and its guide says "verificar el nivel de pureza de tus productos" ---
+# Carries:
+scanner.row,Lleva:
+# Chem Scanner
+scanner.tag,Escáner químico
+# This buyer carries a {0}. It checks labelled purity and the ampoule in a repaired Immunivax injector.
+scanner.tip,Este cliente lleva un {0}. Comprueba la pureza indicada y la ampolla de un inyector de Inmunivax reparado.
+# --- The injector kit's bench (the design suite's, ported in E383): the card, what it reads, the slip, the next step ---
+# M.'s note can't be read.
+injkit.guide_failed,No se puede leer la nota de M.
+# Solvent swab
+injkit.card.swab,Hisopo con disolvente
+# Hot knife
+injkit.card.knife,Cuchilla caliente
+# Putty
+injkit.card.putty,Masilla
+# Heat gun
+injkit.card.gun,Pistola de calor
+# Ink roller
+injkit.card.roller,Rodillo de tinta
+# Marking gel
+injkit.card.gel,Gel de marcado
+# Dye dropper
+injkit.card.drop,Cuentagotas de tinte
+# Indicator
+injkit.card.ind,Indicador de estado
+# Shrink sleeve
+injkit.card.sleeve,Funda retráctil
+# Number stencil
+injkit.card.tape,Plantilla de números
+# Name stencil
+injkit.card.ntape,Plantilla de nombres
+# Number wheels
+injkit.card.wheels,Ruedas numéricas
+# M.'s note
+injkit.card.note,Nota de M.
+# The cap
+injkit.card.cap,El tapón
+# Ampoule
+injkit.card.amp,Ampolla
+# Ampoule rack
+injkit.card.rack,Gradilla de ampollas
+# Chem Scanner
+injkit.card.scan,Escáner químico
+# Scanner dock
+injkit.card.dock,Base del escáner
+# Slit sleeve
+injkit.card.peel,Funda rajada
+# Empty hand
+injkit.card.hand,Mano vacía
+# Rub it over print to take it off: an old name, a bad serial, wet dye, a smear of ink. It also wipes off marking gel left beside the stencil, and then the pale mark it made. Mind the good print next to it.
+injkit.card.swab.use,Frótalo sobre lo impreso para quitarlo: un nombre viejo, un número de serie malo, tinte húmedo, un borrón de tinta. También limpia el gel de marcado que quede junto a la plantilla, y luego la marca pálida que dejó. Cuidado con lo bien impreso que haya al lado.
+# Draw its tip along a sleeve's pale line: it slits there and nowhere else. Slit end to end the sleeve springs open: peel it off by hand, print and all. A click on a bulge pricks it. Its flat scrapes putty flush on the bare barrel.
+injkit.card.knife.use,Pasa su punta por la línea pálida de una funda: raja ahí y en ningún otro sitio. Rajada de punta a punta, la funda se abre de golpe: quítala a mano, con todo lo impreso. Un clic sobre una burbuja la pincha. Con el plano se rasca la masilla hasta enrasarla en el cilindro desnudo.
+# Press it into the opening of a crack in the bare barrel (the old sleeve comes off first): pale dots show what is still open; the scuffs round it need none. Be generous, then scrape it flush with the hot knife. What is left open dents the new sleeve.
+injkit.card.putty.use,Apriétala en la abertura de una grieta del cilindro desnudo (antes se quita la funda vieja): los puntos pálidos señalan lo que sigue abierto; los roces de alrededor no la necesitan. Sé generoso y luego enrásala con la cuchilla caliente. Lo que quede abierto abolla la funda nueva.
+# For a new sleeve. Hold the button and sweep towards an open end, from one end to the other: it tightens under the nozzle, pass by pass, pushing the air out ahead. Air shut in stays as a bulge: the knife pricks it. A crawl browns it; a stop scorches.
+injkit.card.gun.use,Para una funda nueva. Mantén el botón y barre hacia un extremo abierto, de una punta a la otra: se ciñe bajo la boquilla, pasada a pasada, empujando el aire por delante. El aire encerrado queda como burbuja: la cuchilla la pincha. Ir muy lento la tuesta; pararse la quema.
+# Inks the names through the name stencil: lay it on the nameplate first. Hold the button and roll once across it, from one end to the other; the drum is as tall as its three lines. On the stencil it cannot go wrong. Well off it, or with none on, it smears the sleeve.
+injkit.card.roller.use,Entinta los nombres a través de la plantilla de nombres: colócala antes sobre la placa. Mantén el botón y pasa el rodillo una vez, de una punta a la otra; el tambor es tan alto como sus tres líneas. Sobre la plantilla no puede fallar. Muy fuera de ella, o sin plantilla, emborrona la funda.
+# A flat brush: one stroke along the number stencil covers bars and digits. Where it gets through, the green turns the nameplate's grey and stops there. Nothing is timed: peel the stencil off with an empty hand once no green shows. Gel beside the stencil marks the sleeve.
+injkit.card.gel.use,Un pincel plano: una pasada a lo largo de la plantilla de números cubre barras y dígitos. Donde atraviesa, el verde se vuelve del gris de la placa y ahí se queda. No hay tiempo que cuente: despega la plantilla con la mano vacía cuando ya no se vea verde. El gel junto a la plantilla marca la funda.
+# Squeeze it (hold the button) over the indicator's little well: the dye runs in and the level rises. Let go at the brim, or it runs over. The swab takes dye off.
+injkit.card.drop.use,Apriétalo (mantén el botón) sobre el pocillo del indicador de estado: el tinte entra y el nivel sube. Suelta al llegar al borde, o se desborda. El hisopo quita el tinte.
+# With the cap tight it reads the barrel: green for a full ampoule, orange for old medicine, red when it is empty. Dye paints it green and changes nothing inside.
+injkit.card.ind.use,Con el tapón apretado lee el cilindro: verde si la ampolla está llena, naranja si la medicina es vieja, rojo si está vacío. El tinte lo pinta de verde y no cambia nada dentro.
+# Blank stock: green, its nameplate empty. Over the bare barrel it lies where you see it: slide it along and turn it until its opening is on the window, then click. Arrows nudge it. Then the heat gun, and the names and the number through their stencils.
+injkit.card.sleeve.use,Material en blanco: verde, con la placa vacía. Sobre el cilindro desnudo queda donde la ves: deslízala y gírala hasta que su abertura caiga sobre la ventana, y haz clic. Las flechas la ajustan. Después, la pistola de calor, y los nombres y el número a través de sus plantillas.
+# The wheels' number, punched as the serial's bars and digits out of a strip the nameplate's grey. Lay it in the blue marks where the serial goes (arrow keys move it), then brush marking gel along it. Peel it off with an empty hand to see the number.
+injkit.card.tape.use,El número de las ruedas, troquelado como las barras y los dígitos del número de serie en una tira del gris de la placa. Colócala en las marcas azules donde va el número de serie (las flechas la mueven) y pásale gel de marcado. Despégala con la mano vacía para ver el número.
+# The maker's two lines and the model, punched out of a strip of stencil card. Lay it on the nameplate, in the blue marks (arrow keys move it), then roll the ink roller once across it. Peel it off with an empty hand to see the names.
+injkit.card.ntape.use,Las dos líneas del fabricante y el modelo, troquelados en una tira de cartulina. Colócala sobre la placa, en las marcas azules (las flechas la mueven), y pasa el rodillo de tinta una vez. Despégala con la mano vacía para ver los nombres.
+# They set the number the stencil carries. Click the top half of a wheel to turn it up, the bottom half to turn it down, or roll the mouse wheel over it. The guide says which numbers pass.
+injkit.card.wheels.use,Fijan el número que lleva la plantilla. Haz clic en la mitad de arriba de una rueda para subirla, en la de abajo para bajarla, o gira la rueda del ratón sobre ella. La guía dice qué números pasan.
+# Click it to read how each job goes, step by step.
+injkit.card.note.use,Haz clic para leer cómo va cada trabajo, paso a paso.
+# With an empty hand, hold the button on it until the ring over it closes: it unscrews, drawing the ampoule out, and lies on the felt. Hold it there and it goes back on its thread and screws down. Let go and it waits. A click on it partway turns the arrow round.
+injkit.card.cap.use,Con la mano vacía, mantén el botón sobre él hasta que se cierre el anillo que lo rodea: se desenrosca, saca consigo la ampolla y queda sobre el fieltro. Mantenlo ahí y vuelve a su rosca y se aprieta. Si sueltas, espera. Un clic a medias le da la vuelta a la flecha.
+# Held by its end. Lay it in an empty place in the rack, or bring its tip to the open mouth and push it in. A right click lays it down.
+injkit.card.amp.held,La sujetas por el extremo. Déjala en un hueco libre de la gradilla, o lleva su punta a la boca abierta y empújala. Un clic derecho la deja.
+# Take its end with an empty hand and slide it out, or back in. It runs straight along the barrel, and nothing harms the glass.
+injkit.card.amp.use,Cógela por el extremo con la mano vacía y deslízala hacia fuera, o hacia dentro. Corre recta a lo largo del cilindro, y nada daña el vidrio.
+# What the case holds: an ampoule dropped on the kit lies here. Click one to take it. With one in your hand, a click lays it down, or trades it for the one lying there. Put away, the case keeps them.
+injkit.card.rack.use,Lo que guarda el estuche: una ampolla soltada sobre el kit queda aquí. Haz clic en una para cogerla. Con una en la mano, un clic la deja, o la cambia por la que haya ahí. Al guardar el estuche, se quedan en él.
+# Yours, in its dock: it reads the ampoule in each cradle. The bar is how pure the medicine is, and it must reach the pale mark ({0}%) for a genuine injector. A tick: good. An arrow: too weak. A cross: a fake fill. An hourglass: old. A box: empty.
+injkit.card.scan.use,El tuyo, en su base: lee la ampolla de cada hueco. La barra es la pureza de la medicina, y debe llegar a la marca pálida ({0}%) para un inyector auténtico. Una marca de visto: buena. Una flecha: floja. Una cruz: relleno falso. Un reloj de arena: vieja. Un recuadro: vacía.
+# Empty: you own no chem scanner, so nothing tells one fill from another. With the game's scanner docked here, each cradle shows how pure its ampoule is and what is in it.
+injkit.card.dock.use,Vacía: no tienes escáner químico, así que nada distingue un relleno de otro. Con el escáner del juego acoplado aquí, cada hueco muestra la pureza de su ampolla y lo que contiene.
+# Slit end to end, it has sprung open along the slit. With an empty hand press on it and drag it off: it comes away with all that is printed on it. Let go too soon and it springs back on.
+injkit.card.peel.use,Rajada de punta a punta, se ha abierto por el corte. Con la mano vacía, pulsa sobre ella y arrástrala fuera: sale con todo lo que lleva impreso. Si sueltas antes de tiempo, vuelve a cerrarse.
+# Take a tool from a pocket. Point at any pocket, or at the things in the lid, to read here what it is. An empty hand also lifts a loose sleeve, peels off a slit one, and peels a stencil off once it has done its work.
+injkit.card.hand.use,Coge una herramienta de un bolsillo. Señala cualquier bolsillo, o las cosas de la tapa, para leer aquí qué es. La mano vacía también levanta una funda suelta, quita una rajada y despega una plantilla cuando ya ha hecho su trabajo.
+# The cap is not tight: the display is dark, the dye on it dull.
+injkit.read.dark_dyed,El tapón no está apretado: el visor está apagado y el tinte, mate.
+# The cap is not tight: the display is dark.
+injkit.read.dark,El tapón no está apretado: el visor está apagado.
+# Under the dye it reads green.
+injkit.read.dyed.green,Bajo el tinte marca verde.
+# Under the dye it reads orange.
+injkit.read.dyed.orange,Bajo el tinte marca naranja.
+# Under the dye it reads red.
+injkit.read.dyed.red,Bajo el tinte marca rojo.
+# It reads green.
+injkit.read.green,Marca verde.
+# It reads orange.
+injkit.read.orange,Marca naranja.
+# It reads red.
+injkit.read.red,Marca rojo.
+# Empty: the glass shows it, scanner or none.
+injkit.read.amp.empty_seen,Vacía: se ve en el vidrio, con escáner o sin él.
+# No chem scanner: there is no telling what is in it.
+injkit.read.amp.no_scanner,Sin escáner químico: no hay forma de saber qué contiene.
+# Chem Scanners spot bad ampoules.
+injkit.scanner_spots,El escáner químico ve las malas.
+# Chem scanner: good medicine, {0}% pure.
+injkit.read.amp.good,Escáner químico: buena medicina, pureza del {0}%.
+# Chem scanner: good medicine, {0}% pure, {1}.
+injkit.read.amp.good_grade,Escáner químico: buena medicina, pureza del {0}%, {1}.
+# Chem scanner: a fake fill.
+injkit.read.amp.fake,Escáner químico: relleno falso.
+# Chem scanner: old medicine.
+injkit.read.amp.old,Escáner químico: medicina vieja.
+# Chem scanner: nothing, it is empty.
+injkit.read.amp.empty,Escáner químico: nada, está vacía.
+# Chem scanner: a recalled batch.
+injkit.read.amp.bad,Escáner químico: un lote retirado.
+# Maker
+injkit.slip.maker,Fabricante
+# Model
+injkit.slip.model,Modelo
+# Indicator
+injkit.slip.indicator,Estado
+# stencil still on
+injkit.slip.tape_on,plantilla puesta
+# no number
+injkit.slip.no_number,sin número
+# recalled batch
+injkit.slip.recalled,lote retirado
+# no such number
+injkit.slip.no_such_number,no existe
+# no sleeve
+injkit.slip.no_sleeve,sin funda
+# sleeve is loose
+injkit.slip.sleeve_loose,funda suelta
+# sleeve slit open
+injkit.slip.sleeve_open,funda rajada
+# sleeve scorched
+injkit.slip.sleeve_scorched,funda quemada
+# sleeve browned
+injkit.slip.sleeve_browned,funda tostada
+# cap is off
+injkit.slip.cap_off,sin tapón
+# cap is loose
+injkit.slip.cap_loose,tapón flojo
+# no ampoule
+injkit.slip.no_ampoule,sin ampolla
+# ampoule is empty
+injkit.slip.ampoule_empty,ampolla vacía
+# There is no serial on it.
+injkit.slip.why.none,No lleva número de serie.
+# That batch was recalled.
+injkit.slip.why.recalled,Ese lote fue retirado.
+# That is no Immunivax serial.
+injkit.slip.why.wrong,Esa serie no es de Inmunivax.
+# Gel is still on the sleeve beside it: swab it off, and the pale mark under it.
+injkit.next.gel.beside,Queda gel en la funda, al lado: quítalo con el hisopo, y la marca pálida de debajo.
+# Gel is still on the sleeve: swab it off, and the pale mark under it.
+injkit.next.gel.clear,Queda gel en la funda: quítalo con el hisopo, y la marca pálida de debajo.
+# Gel is still on the sleeve beside it: swab it off, and the pale mark under it, clear of the names.
+injkit.next.gel.beside_names,Queda gel en la funda, al lado: quítalo con el hisopo, y la marca de debajo, sin tocar los nombres.
+# Gel is still on the sleeve: swab it off, and the pale mark under it, clear of the names.
+injkit.next.gel.clear_names,Queda gel en la funda: quítalo con el hisopo, y la marca de debajo, sin tocar los nombres.
+# Gel by the names has marked the sleeve: a swab there takes letters too.
+injkit.next.gel.marked,El gel junto a los nombres ha marcado la funda: el hisopo ahí se lleva letras también.
+# Gel lies by the names, where its grey does not show: put the case away to be rid of it.
+injkit.next.gel.hidden,Hay gel junto a los nombres, donde su gris no se ve: guarda el estuche para librarte de él.
+# Slit open: peel the sleeve off with an empty hand, press and drag.
+injkit.next.peel,Rajada: quita la funda con la mano vacía, pulsa y arrastra.
+# Finish the slit with the hot knife: draw it along the pale dots that are left.
+injkit.next.slit,Termina el corte con la cuchilla caliente: pásala por los puntos pálidos que quedan.
+# Bare and cracked: putty the crack where the pale dots are. The scuffs need none.
+injkit.next.putty.held,Desnudo y agrietado: pon masilla en la grieta, donde los puntos pálidos. Los roces no la necesitan.
+# The barrel is bare and cracked: putty the crack.
+injkit.next.putty,El cilindro está desnudo y agrietado: pon masilla en la grieta.
+# Scrape the putty flush with the hot knife: the amber dots stand proud.
+injkit.next.scrape.held,Enrasa la masilla con la cuchilla caliente: los puntos ámbar sobresalen.
+# Scrape the putty flush with the hot knife.
+injkit.next.scrape,Enrasa la masilla con la cuchilla caliente.
+# The barrel is bare: take a sleeve from the lid and lay it on.
+injkit.next.sleeve,El cilindro está desnudo: coge una funda de la tapa y colócala.
+# Line the opening up on the window (arrow keys), the print with it; heat it from one end.
+injkit.next.line_up.printed,Alinea la abertura con la ventana (flechas), y con ella lo impreso; caliéntala desde un extremo.
+# Line the opening up on the window (arrow keys); heat it from one end.
+injkit.next.line_up,Alinea la abertura con la ventana (flechas); caliéntala desde un extremo.
+# The heat scorched the sleeve: slit it off with the hot knife and lay a new one.
+injkit.next.scorched,El calor ha quemado la funda: rájala con la cuchilla caliente y pon una nueva.
+# The heat browned the sleeve: slit it off with the hot knife and lay a new one.
+injkit.next.browned,El calor ha tostado la funda: rájala con la cuchilla caliente y pon una nueva.
+# The number stencil comes off first: empty your hand (right click), then gel it or peel it.
+injkit.next.tape.first,Primero sale la plantilla de números: vacía la mano (clic derecho) y ponle gel o despégala.
+# Brush marking gel over the stencil, in one stroke along it.
+injkit.next.tape.gel,Pasa gel de marcado sobre la plantilla, de una pasada a lo largo.
+# The old stencil comes off first: empty your hand (right click) and peel it off.
+injkit.next.tape.old,Primero sale la plantilla vieja: vacía la mano (clic derecho) y despégala.
+# Green still shows through the stencil: brush gel over the rest of the number.
+injkit.next.tape.more,Aún se ve verde por la plantilla: pasa gel por el resto del número.
+# The number has turned grey: peel the stencil off.
+injkit.next.tape.peel,El número ya está gris: despega la plantilla.
+# The number has turned grey: empty your hand (right click), peel the stencil off.
+injkit.next.tape.peel_hand,El número ya está gris: vacía la mano (clic derecho) y despega la plantilla.
+# The stencil that is on comes off first: empty your hand (right click) and peel it off.
+injkit.next.ntape.first,Primero sale la plantilla que está puesta: vacía la mano (clic derecho) y despégala.
+# Old print is under the name stencil: lift it by hand, swab both names off, lay it again.
+injkit.next.ntape.old_under,Hay impresión vieja bajo la plantilla de nombres: levántala a mano, limpia ambos nombres y colócala otra vez.
+# Lay the name stencil on the nameplate, in the marks; the arrow keys nudge it.
+injkit.next.ntape.lay,Coloca la plantilla de nombres sobre la placa, en las marcas; las flechas la ajustan.
+# Roll once across the name stencil, from one end to the other.
+injkit.next.ntape.roll,Pasa el rodillo una vez por la plantilla de nombres, de una punta a la otra.
+# Take the ink roller and roll once across the name stencil.
+injkit.next.ntape.take_roller,Coge el rodillo de tinta y pásalo una vez por la plantilla de nombres.
+# Some letters are still bare: roll across the name stencil again.
+injkit.next.ntape.again,Quedan letras sin tinta: pasa otra vez el rodillo por la plantilla de nombres.
+# The names are inked: peel the name stencil off.
+injkit.next.ntape.peel,Los nombres ya tienen tinta: despega la plantilla de nombres.
+# The names are inked: empty your hand (right click), peel the name stencil off.
+injkit.next.ntape.peel_hand,Los nombres ya tienen tinta: vacía la mano (clic derecho) y despega la plantilla de nombres.
+# Air is trapped in a bulge: prick it with the hot knife's tip, then heat it tight.
+injkit.next.bulge,Hay aire atrapado en una burbuja: pínchala con la punta de la cuchilla caliente y luego cíñela con calor.
+# The sleeve is not tight all along: sweep the heat gun over it again, towards an open end.
+injkit.next.heat,La funda no está ceñida del todo: pasa otra vez la pistola de calor, hacia un extremo abierto.
+# Old print is in the way: swab both names off, then lay the name stencil.
+injkit.next.ntape.in_way,Estorba la impresión vieja: limpia ambos nombres y luego coloca la plantilla de nombres.
+# The names are gone: lay the name stencil in the marks and roll ink across it.
+injkit.next.names.gone,Los nombres ya no están: coloca la plantilla de nombres en las marcas y pásale el rodillo de tinta.
+# One name is gone: swab the other off too, then lay the name stencil in the marks.
+injkit.next.names.one_gone,Falta un nombre: limpia también el otro y luego coloca la plantilla de nombres en las marcas.
+# The serial is gone: set the wheels, lay the number stencil in the marks, brush gel on it.
+injkit.next.serial.gone,El número de serie ya no está: fija las ruedas, coloca la plantilla de números en las marcas y pásale gel.
+# Some of the old names is left: swab the rest off, all three lines.
+injkit.next.names.partly,Queda parte de los nombres viejos: limpia el resto, las tres líneas.
+# A smear or old ink shows: swab it off; print the names again if they go with it.
+injkit.next.names.smear,Se ve un borrón o tinta vieja: límpialo; vuelve a imprimir los nombres si se van con él.
+# Part of the names is missing: swab them off and print them again, in one roll end to end.
+injkit.next.names.missing,Falta parte de los nombres: límpialos e imprímelos otra vez, de una pasada de punta a punta.
+# The names lie off their marks: swab them off and lay the name stencil again, in the marks.
+injkit.next.names.off,Los nombres están fuera de sus marcas: límpialos y coloca otra vez la plantilla de nombres, en las marcas.
+# That number will not pass: swab it off, change the wheels, lay a new stencil.
+injkit.next.serial.wrong,Ese número no pasará: límpialo, cambia las ruedas y coloca una plantilla nueva.
+# The number lies off its marks: swab it all off and stencil it again, in the marks.
+injkit.next.serial.off,El número está fuera de sus marcas: límpialo entero y vuelve a estarcirlo, en las marcas.
+# Part of the number is missing: lay its stencil on it, holes on its digits; brush the gap.
+injkit.next.serial.missing,Falta parte del número: coloca encima su plantilla, los huecos sobre sus dígitos; pasa gel por lo que falta.
+# Stray ink shows by the number: swab it all off and stencil it again.
+injkit.next.serial.stray,Hay tinta suelta junto al número: límpialo entero y vuelve a estarcirlo.
+# The number is too faint: swab it off and stencil it again.
+injkit.next.serial.faint,El número está demasiado tenue: límpialo y vuelve a estarcirlo.
+# Dye is spilt on the injector: swab it off.
+injkit.next.dye.spilt,Hay tinte derramado en el inyector: límpialo con el hisopo.
+# The well is part full: squeeze the dropper over it until the level reaches the brim.
+injkit.next.dye.more,El pocillo está a medias: aprieta el cuentagotas sobre él hasta que el nivel llegue al borde.
+# Squeeze the dropper over the well, in the marks, until the level reaches the brim.
+injkit.next.dye,Aprieta el cuentagotas sobre el pocillo, en las marcas, hasta que el nivel llegue al borde.
+# Compare the injector with the guide, then fix what is wrong.
+injkit.next.compare,Compara el inyector con la guía y arregla lo que esté mal.
+# Happy with the slip? Mark it, then DONE.
+injkit.next.done,¿Conforme con la hoja? Márcalo y pulsa LISTO.
+# --- M.'s guide to the injector kit (BenchGuide): three pages, four steps a page, in his hand ---
+# How it works
+injkit.guide.p1.title,Cómo funciona
+# A wrong colour, or a crack: the old sleeve comes off, a new one goes on.
+injkit.guide.p1.sub,Un color equivocado, o una grieta: fuera la funda vieja, y se pone una nueva.
+# Slit
+injkit.guide.slit,Rajar
+# along its pale line, end to end
+injkit.guide.slit.1,por su línea pálida, de punta a punta
+# It springs open. Peel it off by hand.
+injkit.guide.slit.2,Se abre de golpe. Quítala a mano.
+# Putty
+injkit.guide.putty,Masilla
+# a crack: where the pale dots are
+injkit.guide.putty.1,una grieta: donde los puntos pálidos
+# Be generous, then scrape it flush with the knife.
+injkit.guide.putty.2,Sé generoso y luego enrásala con la cuchilla.
+# Sleeve
+injkit.guide.sleeve,Funda
+# from the lid: it lies where you see it
+injkit.guide.sleeve.1,de la tapa: queda donde la ves
+# Slide and turn it: its opening on the window.
+injkit.guide.sleeve.2,Deslízala y gírala: su abertura sobre la ventana.
+# Shrink
+injkit.guide.shrink,Encoger
+# from one end, the air out ahead
+injkit.guide.shrink.1,desde un extremo, el aire por delante
+# A bulge: prick it. A stop scorches.
+injkit.guide.shrink.2,Una burbuja: pínchala. Pararse la quema.
+# then the names and the number go on again, each through its stencil
+injkit.guide.p1.foot,luego vuelven los nombres y el número, cada uno con su plantilla
+# The print
+injkit.guide.p2.title,La impresión
+# A wrong name or number: wipe it off, print it again through a stencil.
+injkit.guide.p2.sub,Un nombre o número equivocado: límpialo e imprímelo otra vez con una plantilla.
+# Wipe all three lines of both names.
+injkit.guide.wipe.1,Borra las tres líneas de los dos nombres.
+# The old number, bars and digits: two passes.
+injkit.guide.wipe.2,El número viejo, barras y dígitos: dos pasadas.
+# Align the name stencil with the marks.
+injkit.guide.name.1,Alinea la plantilla de nombres con las marcas.
+# Roll once across all three lines, then lift the stencil.
+injkit.guide.name.2,Pasa el rodillo una vez por las tres líneas y levanta la plantilla.
+# Number
+injkit.guide.number,Número
+# set the wheels to a number the guide allows
+injkit.guide.number.1,fija las ruedas en un número que la guía admita
+# Then its stencil, from under them, in the marks.
+injkit.guide.number.2,Luego su plantilla, de debajo de ellas, en las marcas.
+# Gel
+injkit.guide.gel,Gel
+# one stroke along it: the number turns grey and stops
+injkit.guide.gel.1,una pasada a lo largo: el número se vuelve gris y ahí se queda
+# Peel the stencil when you like: the gel goes too.
+injkit.guide.gel.2,Despega la plantilla cuando quieras: el gel se va con ella.
+# arrow keys: nudge a sleeve or a stencil
+injkit.guide.p2.foot.nudge,flechas: ajustan una funda o una plantilla
+# right click: put it down
+injkit.guide.p2.foot.put_down,clic derecho: soltarlo
+# Inside
+injkit.guide.p3.title,Por dentro
+# The indicator reads what is inside. A chem scanner tells the fills apart.
+injkit.guide.p3.sub,El indicador de estado lee lo que hay dentro. Un escáner químico distingue los rellenos.
+# Dye
+injkit.guide.dye,Tinte
+# Squeeze over its square, let go at the brim
+injkit.guide.dye.1,Aprieta sobre su cuadro, suelta al llegar al borde
+# Run over? Swab it off. A red one is empty: it needs an ampoule, not dye.
+injkit.guide.dye.2,¿Se desbordó? Límpialo. Uno rojo está vacío: necesita una ampolla, no tinte.
+# Cap
+injkit.guide.cap,Tapón
+# empty hand: hold the button until the ring closes
+injkit.guide.cap.1,mano vacía: mantén el botón hasta que se cierre el anillo
+# It comes off, drawing the ampoule out, and lies on the felt.
+injkit.guide.cap.2,Sale, sacando consigo la ampolla, y queda sobre el fieltro.
+# Draw
+injkit.guide.draw,Sacar
+# by its end: it slides straight along the bore
+injkit.guide.draw.1,por el extremo: se desliza recta por el hueco
+# It shows through the barrel on its way. Lay it in the rack.
+injkit.guide.draw.2,Se la ve a través del cilindro al pasar. Déjala en la gradilla.
+# Swap
+injkit.guide.swap,Cambiar
+# Yours lies in the rack: drop it on the kit to load it
+injkit.guide.swap.1,La tuya está en la gradilla: suéltala sobre el kit para cargarla
+# Its tip to the mouth, and push. Then hold the cap on the felt to seat it.
+injkit.guide.swap.2,La punta a la boca, y empuja. Luego mantén el tapón sobre el fieltro para asentarlo.
+# + and - or the wheel: zoom
+injkit.guide.p3.foot.zoom,+ y - o la rueda: zoom
+# - M.
+injkit.guide.signature,- M.
+
+# --- the Display Case's signs (0.30.0): the game's own words, neón de comida (its Food Neon Sign), expositor (Display Case),
+# and its description of the water sign (Al colocar este letrero de neón dentro del expositor, aparecerán más clientes
+# dispuestos a comerciar con agua.) ---
+# Cigarette Neon Sign
+sign.cigarettes.name,Neón de cigarros
+# Place this sign in the Display Case to attract cigarette sellers. Some bring food stamps or injectors instead.
+sign.cigarettes.description,Coloca este neón en el expositor para atraer a vendedores de cigarros. Algunos traen tarjetas de alimentos o inyectores en su lugar.
+# Cigarettes
+sign.cigarettes.type,Cigarros
+# Food Stamp Neon Sign
+sign.stamps.name,Neón de tarjetas de alimentos
+# Place this sign in the Display Case to attract food stamp sellers. Check each stamp before you buy.
+sign.stamps.description,Coloca este neón en el expositor para atraer a vendedores de tarjetas de alimentos. Revisa cada tarjeta antes de comprarla.
+# Food Stamps
+sign.stamps.type,Tarjetas de alimentos
+# --- the signs' tooltips: the game's Clientes normales (Expected Normal Customers, its Clientele window); the chance line
+# as its appraisal certificate's (Probabilidad de cliente en busca de tasación: {0} % al día.) ---
+# No seller answers it until fake packs are about.
+sign.cigarettes.nobody,Ningún vendedor acude hasta que haya paquetes falsificados en circulación.
+# No seller answers it until food stamps are about.
+sign.stamps.nobody,Ningún vendedor acude hasta que haya tarjetas de alimentos en circulación.
+# The stamp seller comes at the next opening anyway.
+sign.stamps.anyway,El vendedor de tarjetas vendrá de todos modos en la próxima apertura.
+# Seller chance at the next opening: {0}%
+sign.tip.chance,Probabilidad de vendedor en la próxima apertura: {0} %
+# Its seller comes on {0}% of days while a customer slot is free: the lines above it under Expected Normal Customers take the slots first.
+sign.tip.rule,Su vendedor viene el {0} % de los días mientras quede libre un hueco de cliente: las líneas que tiene por encima en Clientes normales ocupan los huecos primero.
+
+# --- injector field guide. Run scripts/field_guides/print.cjs after changes. ---
+# CARMICHEAL
+field.injector.brand,FARMA CARMICHEAL
+# PHARMACEUTICAL
+field.injector.pharma,SERVICIO TÉCNICO
+# SERVICE COPY
+field.injector.copy,COPIA TÉCNICA
+# DEPOT  06
+field.injector.depot,DEPÓSITO 06
+# Immunivax casing repair
+field.injector.title,Carcasa de Inmunivax
+# Wrong colour or a crack? Start here. Bad print alone? Page 2.
+field.injector.problem,¿Color o grieta? Empieza aquí. ¿Solo la impresión? Pág. 2.
+# Cap
+field.injector.cap,Tapón
+# Ampoule window
+field.injector.window,Visor de la ampolla
+# Nameplate
+field.injector.plate,Placa
+# Slit the sleeve along the pale dots
+field.injector.knife.slit,Corta la funda por la línea de puntos
+# from one end to the other.
+field.injector.knife.end,claros, de extremo a extremo.
+# Put the knife down. Peel by hand.
+field.injector.knife.peel,Deja la cuchilla. Retírala a mano.
+# Putty tube
+field.injector.putty,Tubo de masilla
+# Fill the pale dots in the crack. Scrape
+field.injector.putty.fill,Rellena los puntos de la grieta.
+# the putty flush with the hot knife.
+field.injector.putty.scrape,Alisa con la cuchilla caliente.
+# The amber spots still stick up.
+field.injector.putty.amber,Los puntos ámbar aún sobresalen.
+# Take a sleeve from the lid. Align its
+field.injector.sleeve.take,Toma una funda de la tapa. Alinea
+# opening with the window. Click to lay.
+field.injector.sleeve.fit,el hueco con el visor y haz clic.
+# Nudge with the arrows before heating.
+field.injector.sleeve.nudge,Ajusta con flechas antes de calentar.
+# Hold and sweep towards an open end.
+field.injector.gun.hold,Mantén pulsado y desliza hacia
+# Keep moving or the sleeve scorches.
+field.injector.gun.move,un extremo. Si paras, se quema.
+# Prick any bulges with the hot knife.
+field.injector.gun.bulges,Pincha los bultos con la cuchilla.
+# Fresh sleeves come blank. Both stencils are in the lid.
+field.injector.fresh,Las fundas vienen en blanco. Ambas plantillas están en la tapa.
+# PROPERTY OF CARMICHEAL
+field.injector.property,PROPIEDAD DE FARMA CARMICHEAL
+# BODY
+field.injector.body,CUERPO
+# PRINT
+field.injector.print,TEXTO
+# FILL
+field.injector.fill,CARGA
+# Nameplate and serial
+field.injector.serial,Placa y número de serie
+# The first three wheels set the batch. Check it against the recall list.
+field.injector.batch,Las tres primeras ruedas indican el lote. Revisa la lista de retiradas.
+# Set all seven digits. Check
+field.injector.wheels.digits,Pon las siete cifras según la Guía
+# the Immunivax Assessment
+field.injector.wheels.choose,de evaluación de Inmunivax.
+# Guide for valid numbers.
+field.injector.wheels.guide,Evita los lotes retirados.
+# Scroll or click top / bottom.
+field.injector.wheels.click,Rueda o clic arriba o abajo.
+# Wipe all three lines for a new name.
+field.injector.swab.name,Borra las tres líneas del nombre.
+# For a serial, clear the bars and digits.
+field.injector.swab.serial,Para la serie, borra barras y cifras.
+# Two passes on the old number.
+field.injector.swab.twice,Dos pasadas sobre el número viejo.
+# Fit the name stencil to the plate.
+field.injector.roller.fit,Alinea la plantilla con la placa.
+# Roll once across all three lines.
+field.injector.roller.roll,Pásalo una vez por las tres líneas.
+# Right-hand strip. Lift with an empty hand.
+field.injector.roller.lift,Tira derecha. Retira con la mano libre.
+# Take the left strip under the wheels.
+field.injector.number.strip,Toma la tira izquierda bajo las ruedas.
+# Place it in the blue corner marks.
+field.injector.number.place,Colócala en las esquinas azules.
+# Arrow keys nudge it while it’s dry.
+field.injector.number.nudge,En seco, ajusta con las flechas.
+# Brush once along the whole stencil.
+field.injector.gel.brush,Pincela la plantilla de una pasada.
+# Wait for the green cuts to turn grey.
+field.injector.gel.wait,Espera a que el verde se vuelva gris.
+# Peel it off. The gel comes with it.
+field.injector.gel.lift,Al quitarla, el gel sale con ella.
+# Ink for the names. Gel for the number. I learnt that the hard way.
+field.injector.hard,Tinta para los nombres. Gel para la serie. Lo aprendí por las malas.
+# Indicator and ampoule
+field.injector.inside,Estado y ampolla
+# Check the little square at the right end with the cap on tight.
+field.injector.square,Con el tapón bien cerrado, mira el cuadrado de la derecha.
+# Full
+field.injector.full,Llena
+# Expired
+field.injector.expired,Caducada
+# Empty
+field.injector.empty,Vacía
+# Hold over the indicator. Release at
+field.injector.drop.hold,Pulsa en el indicador de estado.
+# the brim. Swab away any overflow.
+field.injector.drop.release,Suelta al ras. Limpia con el hisopo.
+# Red means empty. Get an ampoule.
+field.injector.drop.red,Rojo = vacía. Busca otra ampolla.
+# Release the cap
+field.injector.release,Suelta el tapón
+# With an empty hand, hold the cap
+field.injector.cap.hold,Con la mano libre, sujeta el tapón
+# until the ring closes. It lands on the felt.
+field.injector.cap.felt,hasta cerrar el aro. Cae al fieltro.
+# Let go and it waits for you.
+field.injector.cap.wait,Si sueltas, puedes continuar luego.
+# Draw out the ampoule
+field.injector.draw,Extrae la ampolla
+# Take the exposed end. Slide it straight
+field.injector.draw.pull,Tira del extremo visible en línea
+# out and lay it in an empty rack slot.
+field.injector.draw.store,recta y déjala en un hueco libre.
+# The two slots are under the sleeves.
+field.injector.draw.slots,Los dos huecos están bajo las fundas.
+# Fit a replacement
+field.injector.replacement,Instala el repuesto
+# Drag your spare onto the kit. Slide it
+field.injector.fit.drag,Arrastra la ampolla al kit. Métela
+# from the rack into the barrel, tip first.
+field.injector.fit.tip,desde la gradilla, punta primero.
+# Hold the cap on the felt to reseat it.
+field.injector.fit.cap,Mantén pulsado el tapón para fijarlo.
+# Composition Spectrometer (Chem Scanner)
+field.injector.scanner,Espectrómetro de composición (escáner químico)
+# Green tick at 80% or above.
+field.injector.green,Marca verde desde el 80 %.
+# Dye fools the eye. The scanner reads the fill.
+field.injector.dye,El tinte engaña al ojo. El escáner lee el contenido.
+# Until yesterday.
+field.injector.yesterday,Hasta ayer.
+
+# --- pack field guide. Run scripts/field_guides/print.cjs after changes. ---
+# HEMINGWAY
+field.pack.brand,HEMINGWAY
+# CIGARETTE WORKS   •   PRINT ROOM
+field.pack.room,FÁBRICA DE CIGARROS   •   IMPRENTA
+# FLOOR COPY
+field.pack.stamp,COPIA DE TALLER
+# DO NOT REMOVE
+field.pack.warning,NO RETIRAR
+# Cigarette pack repair
+field.pack.title,Reparación de cigarros
+# FORM
+field.pack.form,FICHA
+# Check the Hemingway Identification Guide first.
+field.pack.intro,Consulta la Guía de identificación de Hemingway.
+# Solvent pad
+field.pack.pad,Almohadilla con disolvente
+# Rub the pad over the faulty print.
+field.pack.pad.rub,Frota la impresión defectuosa.
+# Mind the gold lines. They lift too.
+field.pack.pad.gold,Cuidado, también borra el dorado.
+# Paint set
+field.pack.paints,Juego de pinturas
+# Pick a stripe. Mix as shown on page 2,
+field.pack.paints.stripe,Elige una franja. Mezcla según la pág. 2
+# then fill the pen or spray can.
+field.pack.paints.fill,y llena el rotulador o el espray.
+# Spray can
+field.pack.spray,Espray
+# Use cream for the body of the pack.
+field.pack.spray.cream,Usa crema para la cajetilla.
+# One click on the cream covers it all.
+field.pack.spray.click,Un clic en el fondo lo cubre todo.
+# Emblem stencil
+field.pack.stencil,Plantilla del logotipo
+# Line up the top edge with the lid seam.
+field.pack.stencil.edge,Alinea el borde con la junta de la tapa.
+# Click to place. Use arrow keys before inking.
+field.pack.stencil.nudge,Clic para fijar. Ajusta con las flechas.
+# Ink pen
+field.pack.pen,Rotulador
+# Drag the nib through the cut-outs.
+field.pack.pen.drag,Pasa la punta por los recortes.
+# Keep it moving or the ink will blot.
+field.pack.pen.move,Si te paras, la tinta deja manchas.
+# Lettering stamp
+field.pack.letters,Tampón de tipografía
+# Centre the name. Press and hold.
+field.pack.letters.hold,Centra el nombre y mantén pulsado.
+# Hold Shift to steady it. Release on green.
+field.pack.letters.shift,Mayús lo estabiliza. Suelta en verde.
+# Seal sheet
+field.pack.seals,Hoja de sellos
+# Drag off the old seal with a free hand.
+field.pack.seals.old,Con la mano libre, quita el sello viejo.
+# Centre the new one. Let it settle, then click.
+field.pack.seals.apply,Centra el nuevo. Espera y haz clic.
+# Click its empty pocket to lift it off.
+field.pack.stencil.lift,Clic en su hueco vacío para quitarla.
+# Scroll for a fine tip on the vines.
+field.pack.pen.tip,Usa la rueda para afinar la punta.
+# lid seam
+field.pack.seam,junta
+# let go!
+field.pack.release,¡suelta!
+# Right-click to put a tool down. Use + or − to zoom.
+field.pack.controls,Clic derecho para guardar. + y − para el zoom.
+# RETURN TO FOREMAN
+field.pack.return,DEVOLVER AL ENCARGADO
+# Paint mixing chart
+field.pack.chart,Tabla de mezclas
+# Select a stripe on the colour card.
+field.pack.chart.pick,Elige una franja de color.
+# One click on a jar = one drop.
+field.pack.chart.drop,Un clic en el tarro = una gota.
+# STRIPE
+field.pack.chart.stripe,FRANJA
+# DROPS PER CUP
+field.pack.chart.cup,GOTAS POR VASO
+# WHERE IT GOES
+field.pack.chart.area,USO
+# Cream body
+field.pack.body,Fondo crema
+# Gold lines
+field.pack.lines,Líneas doradas
+# Vines & corners
+field.pack.vine,Ramas y picos
+# Centre cross
+field.pack.cross,Cruz central
+# The stamp has its own ink. Save your maroon.
+field.pack.maroon,El tampón ya lleva tinta. Ahorra el granate.
+# Filling the tools
+field.pack.fill,Carga de herramientas
+# Choose “Fill the pen” for the emblem or “Fill the spray can” for cream.
+field.pack.fill.how,«Llenar rotulador» para el logotipo. «Llenar el espray» para el crema.
+# Pick a stripe
+field.pack.pick,Elige franja
+# Mix the drops
+field.pack.mix,Mezcla
+# “Spot on.”
+field.pack.match,«Clavado.»
+# Each stripe has its own cup. Don’t dump a good mix.
+field.pack.keep,Cada franja tiene su vaso. Guarda las buenas mezclas.
+# He sold it to me.
+field.pack.sold,Me la vendió él.
+
+# --- stamp field guide. Run scripts/field_guides/print.cjs after changes. ---
+# COMMISSARY
+field.stamp.brand,ECONOMATO
+# REPUBLIC SOCIAL PROGRAM
+field.stamp.program,PROGRAMA SOCIAL DE LA REPÚBLICA
+# CANCELLED
+field.stamp.cancelled,ANULADA
+# TRAINING COPY
+field.stamp.training,COPIA DE PRÁCTICAS
+# Food stamp repairs
+field.stamp.title,Tarjetas de alimentos
+# Drag a spare from the lid to its corner marks.
+field.stamp.spare,Arrastra un repuesto de la tapa a las esquinas marcadas.
+# Emblem decal
+field.stamp.decal,Calcomanía del logotipo
+# Dark panel at left
+field.stamp.panel,Zona oscura izquierda
+# Gold seal
+field.stamp.seal,Sello dorado
+# Below the chip on 160 or 200
+field.stamp.seal.where,Bajo el microchip en 160 y 200
+# Chip foil
+field.stamp.foil,Lámina de microchip
+# Top right. Starts empty.
+field.stamp.foil.where,Arriba a la derecha. Viene vacía.
+# Rub off the faulty emblem, lettering
+field.stamp.swab.rub,Borra el logotipo, la tipografía
+# or amount. Spare the good ink.
+field.stamp.swab.care,o el valor erróneos. Cuida el resto.
+# Bone folder
+field.stamp.folder,Plegadera de hueso
+# Lay a decal on the dark panel. Rub
+field.stamp.folder.lay,Fija la calcomanía en la zona oscura.
+# all over it until the backing lifts.
+field.stamp.folder.rub,Frota hasta que se suelte el papel.
+# Letter mask
+field.stamp.mask,Plantilla de letras
+# Wipe the old words off first. Align the
+field.stamp.mask.clean,Borra el texto viejo. Alinea la
+# mask with the four corner marks.
+field.stamp.mask.align,plantilla con las cuatro marcas.
+# Roll once across the mask, edge to edge.
+field.stamp.roller.once,Pásalo de borde a borde una vez.
+# Right-click the mask to lift it.
+field.stamp.roller.remove,Clic derecho para retirar la plantilla.
+# Heat knife
+field.stamp.knife,Cuchilla térmica
+# Trace the entire rim of a seal or chip.
+field.stamp.knife.trace,Rodea el sello o microchip entero.
+# Cracked or grey chip? Cut it out.
+field.stamp.knife.cut,¿Microchip gris o con grietas? Córtalo.
+# Embosser
+field.stamp.press,Prensa
+# Drag down on a new seal or foil until
+field.stamp.press.pull,Aprieta el sello o la lámina nuevos
+# it clicks. Too far can crack the foil.
+field.stamp.press.stop,hasta el clic. Más presión deja grietas.
+# three passes
+field.stamp.passes,tres pasadas
+# stop here
+field.stamp.stop,para aquí
+# Arrows move loose pieces. Right-click puts tools back. + / − zooms.
+field.stamp.controls,Flechas para ajustar. Clic derecho para guardar. Zoom con + y −.
+# SHRED AFTER TRAINING
+field.stamp.shred,DESTRUIR TRAS EL CURSO
+# Setting the value
+field.stamp.value,Ajuste del valor
+# Pick one value. The print, seal and chip must all agree.
+field.stamp.value.match,El valor impreso, el sello y el microchip deben coincidir.
+# No seal
+field.stamp.noseal,Sin sello
+# Number stamp
+field.stamp.number,Tampón de números
+# Scroll each wheel to set the amount.
+field.stamp.number.scroll,Gira cada rueda para fijar el valor.
+# Centre on the teal box. Press and hold.
+field.stamp.number.hold,Centra en el cuadro azul y mantén.
+# Hold Shift to steady it. Let go on green.
+field.stamp.number.steady,Mantén Mayús. Suelta en verde.
+# Chip reprogrammer
+field.stamp.device,Reprogramador de microchips
+# Select the printed value. Press REPROGRAM.
+field.stamp.device.pick,Elige el valor y pulsa REPROGRAMAR.
+# Hold it on the chip until the ring closes.
+field.stamp.device.hold,Pulsa en el microchip hasta cerrar el aro.
+# Sets the limit. Doesn’t put a single credit on it.
+field.stamp.device.limit,Solo fija el límite. No añade saldo.
+# READER LAMP
+field.stamp.lamp,LUZ DEL LECTOR
+# DISPLAY     •     BALANCE / SET VALUE
+field.stamp.display,PANTALLA   •   SALDO / VALOR
+# No reading
+field.stamp.none,Sin lectura
+# Check for a missing chip or print.
+field.stamp.none.check,Comprueba el microchip y la impresión.
+# Blank, broken or wrong value.
+field.stamp.red,Vacío, roto o de valor incorrecto.
+# Amber
+field.stamp.amber,Ámbar
+# Print matches. Load the balance.
+field.stamp.amber.load,Valor correcto. Carga el saldo.
+# Green
+field.stamp.green,Verde
+# Print matches. The chip is full.
+field.stamp.green.full,Valor correcto. Microchip lleno.
+# I got green with the wrong seal once. The clerk noticed.
+field.stamp.clerk,Una vez dio verde con el sello mal. El empleado lo vio.
+# Overnight loading
+field.stamp.night,Carga nocturna
+# Set the chip value first. Put the stamp in a Cryptographic Desequencer.
+field.stamp.night.start,Fija el microchip. Pon la tarjeta en el Desecuenciador criptográfico.
+# Desequencer
+field.stamp.machine,Desecuenciador
+# Power Source
+field.stamp.power,Fuente de energía
+# Chip Slot
+field.stamp.slot,Hueco para microchips
+# Input
+field.stamp.input,Entrada
+# Energy Cell
+field.stamp.cell,Batería
+# Keycard chip
+field.stamp.wrongchip,Chip de tarjeta
+# Food Stamp
+field.stamp.food,Tarjeta de alimentos
+# Use my Skimmer chip.
+field.stamp.use,Usa mi microchip clonador.
+# No power, no credits.
+field.stamp.nopower,Sin energía, sin saldo.
+# NIGHT SHIFT     /     LOAD TEST     /     160 CREDITS
+field.stamp.test,TURNO NOCTURNO   /   PRUEBA DE CARGA   /   160 CRÉDITOS
+# Programmed
+field.stamp.set,Programada
+# After one night
+field.stamp.night.one,Tras una noche
+# Full on night 23
+field.stamp.night.full,Llena en 23 noches
+# The base rate is 7 credits per powered night. Add 1 credit
+field.stamp.rate,Cada noche con energía suma 7 créditos, más 1 por cada
+# per extra speed point. Replace the cell when it runs low.
+field.stamp.rate.more,punto extra de velocidad. Cambia la batería si se agota.
+# POWERED NIGHTS FROM EMPTY
+field.stamp.nights,NOCHES CON ENERGÍA DESDE CERO
+# Stamp value
+field.stamp.amount,Valor
+# No modules
+field.stamp.bare,Sin módulos
+# 1 Performance Module
+field.stamp.module,1 módulo de rendimiento
+# That little red board saves you nine nights on a 160.
+field.stamp.board,La placa roja te ahorra nueve noches para 160 créditos.
+# At the counter
+field.stamp.counter,En el mostrador
+# Remove the full stamp and bring it to the Commissary.
+field.stamp.counter.take,Lleva la tarjeta cargada al economato.
+# Open Trade and double-click the stamp to redeem it.
+field.stamp.counter.trade,Abre Comerciar y haz doble clic en la tarjeta para canjearla.
+# Shredder jammed.
+field.stamp.jam,Se atascó la trituradora.
+# Red
+field.stamp.redlabel,Rojo
+
+# --- F6 test supplies ---
+# {0} was already delivered.
+test.already,Ya se entregó {0}.
+# Ampoule of a copy
+test.ampoule.copy,Ampolla de una copia
+# Copies: three or four in an empty bottle, two 1 ml pulls of lipobond agent, filter, evaporator, finisher.
+test.ampoule.copy.note,Copias. Usa tres o cuatro en una botella vacía, añade dos dosis de 1 ml de coagulante de grasas, filtra, pasa por el vaporizador y usa la estación de acabado.
+# Drop one on the injector kit, or double-click the kit to open its rack.
+test.ampoule.drop,Suéltala en el kit de inyectores o haz doble clic en el kit para abrir la gradilla.
+# Ampoule of an expired injector
+test.ampoule.expired,Ampolla de un inyector caducado
+# Ampoule, sound
+test.ampoule.good,Ampolla en buen estado
+# Old: two in an empty bottle, three 5 ml pulls of alcohol, filter, evaporator overnight, finisher.
+test.ampoule.old.note,Caducadas. Usa dos en una botella vacía, añade tres dosis de 5 ml de alcohol, filtra, deja la mezcla en el vaporizador una noche y usa la estación de acabado.
+# Ampoule of a recalled batch
+test.ampoule.recalled,Ampolla de un lote retirado
+# Recalled: raw serum, 4 ml each, for a brew.
+test.ampoule.recalled.note,Retiradas. Cada una aporta 4 ml de suero base.
+# Ampoules
+test.ampoules,Ampollas
+# The ampoules could not be delivered.
+test.ampoules.error,No se pudieron entregar las ampollas.
+# 1 SOUND, 2 OLD, 4 OF COPIES, 3 RECALLED
+test.ampoules.mix,1 BUENA, 2 VIEJAS, 4 DE COPIAS Y 3 RETIRADAS
+# TWO SOUND
+test.ampoules.sound,DOS EN BUEN ESTADO
+# The brew
+test.brew,Preparación
+# Then filter, evaporator overnight, and the Chem Finisher set to Immunivax ampoule: three ampoules.
+test.brew.end,Filtra y deja en el vaporizador una noche. Elige Ampolla de Inmunivax en la estación de acabado para obtener tres ampollas.
+# The brew's supplies could not be delivered.
+test.brew.error,No se pudieron entregar los materiales de preparación.
+# Mix 20 ml green serum, 21 ml reducing agent and 5 ml lipobond agent. Serum forms at 33-45°C, faster from 38°C. Keep it below 50°C.
+test.brew.note,Mezcla 20 ml de suero verde, 21 ml de agente reductor y 5 ml de coagulante de grasas. El suero se forma a 33-45 °C, más rápido desde 38 °C. Mantén la mezcla por debajo de 50 °C.
+# Low until the display reaches 38°C or more, then Off. Repeat at 33°C. With two modules, set the target to 40°C. Expect about 12 ml of serum.
+test.brew.tip,Usa Baja hasta que marque 38 °C o más y cambia a Nada. Vuelve a Baja a 33 °C. Con dos módulos, fija 40 °C. Obtendrás unos 12 ml de suero.
+# 46 ML HEAT TEST
+test.brew.heat,PRUEBA DE CALOR (46 ML)
+# EVERYTHING FOR A BREW
+test.brew.supplies,TODO PARA UNA PREPARACIÓN
+# Buyers of medicine
+test.buyers,Compradores de medicamentos
+# M. could not be called.
+test.call.m,No se pudo llamar a M.
+# M. could not be called. Check the game console.
+test.call.m.error,No se pudo llamar a M. Consulta la consola.
+# Cash
+test.cash,Dinero
+# 1,000 CREDITS
+test.cash.add,1.000 CRÉDITOS
+# The credits could not be added. Check the game console.
+test.cash.error,No se pudieron añadir créditos. Consulta la consola.
+# Added 1,000 credits. Shop balance {0}.
+test.cash.result,Se añadieron 1.000 créditos. Saldo de la tienda {0}.
+# Checks
+test.checks,Comprobaciones
+# CLOSE
+test.close,CERRAR
+# The commissary
+test.commissary,El economato
+# it takes stamps.
+test.commissary.accepts,admite tarjetas.
+# The commissary takes stamps again.
+test.commissary.active,El economato vuelve a admitir tarjetas.
+# CLEAR THE SECURITY RECORD
+test.commissary.clear,BORRAR EXPEDIENTE DE SEGURIDAD
+# OPEN THE COMMISSARY HERE
+test.commissary.open,ABRIR EL ECONOMATO AQUÍ
+# REOPEN AFTER A CATCH
+test.commissary.reopen,REABRIR TRAS UNA DETECCIÓN
+# it takes no more stamps today.
+test.commissary.shut,hoy ya no admite tarjetas.
+# TOKENS AND THE SECURITY RECORD
+test.commissary.tokens,FICHAS Y EXPEDIENTE DE SEGURIDAD
+# The commissary's window isn't available here.
+test.commissary.unavailable,El economato no está disponible aquí.
+# DOCTOR
+test.doctor,MÉDICO
+# A doctor
+test.doctor.person,Un médico
+# Could not deliver {0}. Check the game console.
+test.failed,No se pudo entregar {0}. Consulta la consola.
+# Could not finish {0}. Check the game console.
+test.failed.make,No se pudo terminar {0}. Consulta la consola.
+# Georgio's first pack (broken seal, wrong emblem)
+test.georgio.a,Primer paquete de Georgio (sello roto y logotipo erróneo)
+# Georgio's second pack (blank, wrong colour)
+test.georgio.b,Segundo paquete de Georgio (en blanco y de color erróneo)
+# detected with the Hemingway Identification Guide
+test.georgio.detect,detectado con la Guía de identificación de Hemingway
+# Could not finish. Check the game console.
+test.give.error,No se pudo terminar. Consulta la consola.
+# THE HANDBOOK
+test.goods.book,EL MANUAL
+# Carmicheal's handbook
+test.goods.book.name,el manual de Farma Carmicheal
+# THE SKIMMER CHIP
+test.goods.chip,EL MICROCHIP CLONADOR
+# his skimmer chip
+test.goods.chip.name,su microchip clonador
+# THE INJECTOR KIT
+test.goods.injector,EL KIT DE INYECTORES
+# his Immunivax injector kit
+test.goods.injector.name,su kit de inyectores de Inmunivax
+# THE INJECTOR KIT AND HANDBOOK
+test.goods.medical,EL KIT DE INYECTORES Y EL MANUAL
+# his Immunivax injector kit and Carmicheal's handbook
+test.goods.medical.name,su kit de inyectores de Inmunivax y el manual de Farma Carmicheal
+# THE CIGARETTE KIT
+test.goods.pack,EL KIT DE CIGARROS
+# his cigarette kit
+test.goods.pack.name,su kit de cigarros
+# THE STAMP KIT AND CHIP
+test.goods.set,EL KIT DE TARJETAS Y EL MICROCHIP
+# his stamp kit and skimmer chip
+test.goods.set.name,su kit de tarjetas y el microchip clonador
+# THE STAMP KIT
+test.goods.stamp,EL KIT DE TARJETAS
+# his stamp kit
+test.goods.stamp.name,su kit de tarjetas
+# HIS WEEKLY PACKS
+test.goods.week,SUS PAQUETES SEMANALES
+# his weekly packs
+test.goods.week.name,sus paquetes semanales
+# CARMICHEAL'S HANDBOOK
+test.handbook,MANUAL DE FARMA CARMICHEAL
+# HOSPITAL SUPPLIER
+test.hospital,PROVEEDOR SANITARIO
+# A hospital supplier
+test.hospital.person,Un proveedor sanitario
+# On the bench, hold the cap to take it off and change the ampoule.
+test.injector.cap,Mantén pulsado el tapón para quitarlo y cambiar la ampolla.
+# WRONG CASING
+test.injector.casing,CARCASA INCORRECTA
+# Immunivax copy, wrong casing
+test.injector.casing.item,Copia de Inmunivax con carcasa incorrecta
+# CRACKED BARREL
+test.injector.cracked,CUERPO CON GRIETAS
+# Unusable Immunivax, cracked
+test.injector.cracked.item,Inmunivax inutilizable, con grietas
+# Its ampoule is sound. The kit can't mend the crack: take the ampoule out for another injector.
+test.injector.cracked.note,La ampolla está bien. El kit no repara grietas en el cuerpo. Saca la ampolla y úsala en otro inyector.
+# The injector kit could not be delivered.
+test.injector.delivery.error,No se pudo entregar el kit de inyectores.
+# Could not open the injector kit. Check the game console.
+test.injector.error,No se pudo abrir el kit de inyectores. Consulta la consola.
+# EXPIRED
+test.injector.expired,CADUCADO
+# Expired Immunivax
+test.injector.expired.item,Inmunivax caducado
+# Injectors as the game makes them
+test.injector.game,Inyectores generados por el juego
+# KIT AND IMMUNIVAX ASSESSMENT GUIDE
+test.injector.kit,KIT Y GUÍA DE EVALUACIÓN DE INMUNIVAX
+# Injectors
+test.injector.list,Inyectores
+# MISSPELT NAME
+test.injector.name,NOMBRE MAL ESCRITO
+# Immunivax copy, misspelt name
+test.injector.name.item,Copia de Inmunivax con nombre mal escrito
+# Collect the injector kit and guide first.
+test.injector.need,Recoge primero el kit de inyectores junto con la guía.
+# No Immunivax of yours that the kit works on is lying anywhere. Choose an injector button.
+test.injector.none,No tienes ningún inyector de Inmunivax compatible. Elige un botón de inyector.
+# A copy with one fault
+test.injector.one,Copia con un defecto
+# USE KIT ON NEWEST INJECTOR
+test.injector.open,USAR KIT EN EL INYECTOR MÁS RECIENTE
+# Injector kit: ready.
+test.injector.ready,Kit de inyectores listo.
+# RECALLED BATCH
+test.injector.recalled,LOTE RETIRADO
+# Unusable Immunivax, recalled
+test.injector.recalled.item,Inmunivax inutilizable, retirado
+# Its serial is a recalled batch's and its ampoule holds that batch, not yet turned.
+test.injector.recalled.note,El número de serie y la ampolla pertenecen a un lote retirado. El contenido aún no se ha degradado.
+# A COPY, GAME ROLLS
+test.injector.rolled,COPIA ALEATORIA DEL JUEGO
+# Immunivax copy as the game rolls it
+test.injector.rolled.item,Copia aleatoria de Inmunivax
+# AS A SELLER BRINGS ONE
+test.injector.seller,TAL COMO LO TRAE EL VENDEDOR
+# Immunivax as a seller brings one
+test.injector.seller.item,Inmunivax de un vendedor
+# It may be sold as genuine and be expired, unusable or a copy: the game rolls it.
+test.injector.seller.note,El juego elige al azar. Aunque figure como auténtico, podría estar caducado, ser inutilizable o ser una copia.
+# WRONG SERIAL
+test.injector.serial,NÚMERO DE SERIE ERRÓNEO
+# Immunivax copy, wrong serial
+test.injector.serial.item,Copia de Inmunivax con número de serie erróneo
+# IMMUNIVAX KIT
+test.injector.tab,KIT DE INMUNIVAX
+# UNUSABLE
+test.injector.unusable,INUTILIZABLE
+# Unusable Immunivax
+test.injector.unusable.item,Inmunivax inutilizable
+# An unusable injector of one kind
+test.injector.unusable.title,Inyectores inutilizables por un motivo
+# Drag the kit onto an injector to work on it. Double-click the kit to open its rack of two ampoules.
+test.injector.use,Arrastra el kit al inyector para trabajar o haz doble clic en el kit para abrir la gradilla de dos ampollas.
+# FIRED, RED DISPLAY
+test.injector.used,USADO, INDICADOR ROJO
+# Unusable Immunivax, fired
+test.injector.used.item,Inmunivax inutilizable, ya usado
+# Its ampoule is empty glass. A sound ampoule in it makes a genuine one.
+test.injector.used.note,Solo queda el vidrio de la ampolla. Coloca una ampolla en buen estado para obtener uno auténtico.
+# The inspector could not be called. Check the game console.
+test.inspector.error,No se pudo llamar al inspector. Consulta la consola.
+# An inspector will visit today. A stamp kit is medium-level contraband and will be confiscated. A cigarette kit gets a warning. A hidden or locked kit stays out of sight.
+test.inspector.visit,Hoy vendrá el inspector. Confisca el kit de tarjetas por contrabando de nivel medio. El kit de cigarros solo implica un aviso. No encuentra kits ocultos o bajo llave.
+# The kit
+test.kit,El kit
+# Kit delivery could not finish.
+test.kit.error,No se pudo completar la entrega del kit.
+# The loading machine
+test.machine,Máquina de carga
+# FORGED 200, SET AND EMPTY
+test.machine.200,200 FALSIFICADA, FIJADA Y VACÍA
+# FORGED 40, SET AND EMPTY
+test.machine.40,40 FALSIFICADA, FIJADA Y VACÍA
+# RUN THE MACHINES' NIGHT NOW
+test.machine.advance,SIMULAR UNA NOCHE DE CARGA
+# Machine {0} is not set up for the Skimmer chip. See the log.
+test.machine.bad,Máquina {0} sin configurar para el microchip clonador. Consulta el registro.
+# blank
+test.machine.blank,en blanco
+# cracked
+test.machine.cracked,con grietas
+# empty
+test.machine.empty,vacía
+# The machines could not be read. Check the game console.
+test.machine.error,No se pudieron leer las máquinas. Consulta la consola.
+# full
+test.machine.full,llena
+# Last night +{0}
+test.machine.gain,Anoche +{0}
+# The machine's supplies could not be delivered.
+test.machine.give.error,No se pudieron entregar los suministros de la máquina.
+# loading
+test.machine.loading,cargando
+# too low
+test.machine.low,insuficiente
+# The machines' night failed. Check the game console.
+test.machine.night.error,Falló el turno nocturno de las máquinas. Consulta la consola.
+# You own no Cryptographic Desequencer.
+test.machine.none,No tienes ningún Desecuenciador criptográfico.
+# none
+test.machine.none.fit,ninguno
+# Put the Energy Cell in Power Source, the Skimmer chip in Chip Slot and a programmed Food Stamp in Input. Run a night on the machines or go to sleep.
+test.machine.note,En la máquina, coloca la batería en Fuente de energía, el microchip en Hueco para microchips y una tarjeta programada en Entrada. Simula una noche de carga o duerme.
+# No power last night
+test.machine.off,Sin energía anoche
+# enough
+test.machine.power,suficiente
+# DESEQUENCER, SKIMMER CHIP, ENERGY CELL, 2 MODULES
+test.machine.set,DESECUENCIADOR, MICROCHIP CLONADOR, BATERÍA Y 2 MÓDULOS
+# SHOW THE MACHINES
+test.machine.show,VER MÁQUINAS
+# Food Stamp {0} holds {1} of {2} ({3})
+test.machine.stamp,Tarjeta de alimentos {0} con {1} de {2} ({3})
+# Machine {0} · Chip {1} · Speed {2} (+{3}/night) · Power draw {4} · Cell {5} · Input {6}
+test.machine.status,Máquina {0} · Microchip {1} · Velocidad {2} (+{3}/noche) · Consumo {4} · Batería {5} · Entrada {6}
+# a stamp the kit never set
+test.machine.unprogrammed,tarjeta sin programar
+# M. comes today with
+test.merchant.m,Hoy M. trae
+# Machines that ran overnight: {0}.
+test.night,Máquinas que funcionaron durante la noche: {0}.
+# CLINIC NURSE
+test.nurse,ENFERMERA DE CLÍNICA
+# A clinic nurse
+test.nurse.person,Una enfermera de clínica
+# ALL FOUR FAULTS
+test.pack.all,LOS CUATRO DEFECTOS
+# All four faults
+test.pack.all.item,Los cuatro defectos
+# CHECK PACK ART (KIT READER)
+test.pack.art,COMPROBAR IMAGEN DEL PAQUETE
+# Delivered unchanged. The pack image is unavailable.
+test.pack.art.unavailable,Sin modificar. La imagen del paquete no está disponible.
+# Lettering stamped and marked genuine. A checking buyer has a {0}% chance of spotting it.
+test.pack.chance,Tipografía estampada y paquete marcado como auténtico. Riesgo de detección del {0} % si lo revisan.
+# COLOUR
+test.pack.colour,COLOR
+# Colour fault
+test.pack.colour.item,Defecto de color
+# EMPTY PACK, REMAKE FROM NOTHING
+test.pack.empty,PAQUETE EN BLANCO PARA REHACER
+# The empty test pack could not be delivered.
+test.pack.empty.error,No se pudo entregar el paquete en blanco.
+# Empty pack
+test.pack.empty.label,Paquete en blanco
+# Could not open the repair. Check the game console.
+test.pack.error,No se pudo iniciar la reparación. Consulta la consola.
+# Could not flag the pack. It still shows as genuine.
+test.pack.expose.error,No se pudo marcar la detección. El paquete sigue figurando como auténtico.
+# All-fault pack
+test.pack.faults,Paquete con todos los defectos
+# FORGED, FLAWLESS
+test.pack.flawless,FALSIFICADO, IMPECABLE
+# The forged pack could not be finished. Check the game console.
+test.pack.forge.error,No se pudo terminar el paquete falsificado. Consulta la consola.
+# Genuine and forged
+test.pack.forged,Auténticos y falsificados
+# GENUINE PACK
+test.pack.genuine,PAQUETE AUTÉNTICO
+# Forged pack, flawless
+test.pack.good.label,Paquete falsificado, impecable
+# KIT AND HEMINGWAY IDENTIFICATION GUIDE
+test.pack.kit,KIT Y GUÍA DE IDENTIFICACIÓN DE HEMINGWAY
+# LOGO
+test.pack.logo,LOGOTIPO
+# Logo fault
+test.pack.logo.item,Defecto en el logotipo
+# Logo-only pack
+test.pack.logo.only,Paquete con defecto de logotipo
+# A pack with more wrong
+test.pack.many,Paquete con varios defectos
+# Collect the cigarette kit before working on a packet.
+test.pack.need,Recoge primero el kit de cigarros.
+# No unrepaired test pack is available. Choose a pack button.
+test.pack.none,No hay ningún paquete de prueba sin reparar. Elige un botón de paquete.
+# A pack with one fault
+test.pack.one,Paquete con un defecto
+# USE KIT ON LAST PACK
+test.pack.open,USAR KIT EN EL ÚLTIMO PAQUETE
+# A FAKE AS THE GAME ROLLS IT
+test.pack.random,FALSIFICACIÓN ALEATORIA DEL JUEGO
+# A fake as the game rolls it
+test.pack.random.item,Falsificación aleatoria del juego
+# Cigarette kit: ready, with all tools inside.
+test.pack.ready,Kit de cigarros listo con todas las herramientas.
+# The genuine test pack could not be delivered.
+test.pack.real.error,No se pudo entregar el paquete auténtico de prueba.
+# Genuine tools-check pack
+test.pack.real.label,Paquete auténtico para probar herramientas
+# The rolled test pack could not be delivered.
+test.pack.roll.error,No se pudo entregar el paquete aleatorio.
+# FORGED, ROUGH
+test.pack.rough,FALSIFICADO, BURDO
+# Forged pack, rough
+test.pack.rough.label,Paquete falsificado, burdo
+# SEAL
+test.pack.seal,SELLO
+# Seal fault
+test.pack.seal.item,Defecto en el sello
+# STARTER SET: LABELER, GUIDE, KIT, 2 PACKS
+test.pack.starter,INICIO CON ETIQUETADOR, GUÍA, KIT Y 2 PAQUETES
+# Georgio's two story packs
+test.pack.story,Los dos paquetes de la historia de Georgio
+# DETECTED WITH THE HEMINGWAY GUIDE
+test.pack.story.caught,DETECTADOS CON LA GUÍA DE HEMINGWAY
+# Georgio's test packs could not be delivered.
+test.pack.story.error,No se pudieron entregar los paquetes de Georgio.
+# AS HE SELLS THEM
+test.pack.story.new,TAL COMO LOS VENDE
+# CIGARETTE KIT
+test.pack.tab,KIT DE CIGARROS
+# LETTERING
+test.pack.type,TIPOGRAFÍA
+# Lettering fault
+test.pack.type.item,Defecto en la tipografía
+# Delivered unchanged. The kit cannot work on this pack.
+test.pack.unsupported,Sin modificar. El kit no sirve para este paquete.
+# Security record · Fraud {0} · All crimes {1} · Evidence {2}/100
+test.record,Expediente de seguridad · Fraude {0} · Delitos {1} · Pruebas {2}/100
+# Record cleared, and the commissary takes stamps again.
+test.record.cleared,Expediente borrado. El economato vuelve a admitir tarjetas.
+# The tokens or the record could not be read. Check the game console.
+test.record.error,No se pudieron consultar las fichas o el expediente. Consulta la consola.
+# The record could not be cleared. Check the game console.
+test.record.failed,No se pudo borrar el expediente. Consulta la consola.
+# This one carries no chem scanner. Call again for another.
+test.scan.no,No lleva escáner químico. Vuelve a llamar para probar con otro cliente.
+# This one carries a chem scanner.
+test.scan.yes,Lleva escáner químico.
+# SHOP
+test.shop.tab,TIENDA
+# Display Case signs
+test.signs,Neones del expositor
+# CIGARETTE AND FOOD STAMP SIGNS
+test.signs.both,NEONES DE CIGARROS Y TARJETAS DE ALIMENTOS
+# The signs could not be delivered.
+test.signs.error,No se pudieron entregar los neones.
+# Put them in the Display Case and open the Clientele Interface. The roll is at the next shutter opening (today, if the shutter is still down).
+test.signs.note,Coloca los neones en el expositor y abre la interfaz del teléfono. Se comprueban al abrir la persiana, incluso hoy si sigue bajada.
+# {0} is unavailable at the next opening. {1}
+test.signs.off,{0} no aparecerá en la próxima apertura. {1}
+# {0} is listed at the next opening (75%). The Display Case tooltip accounts for available slots.
+test.signs.on,{0} aparecerá en la próxima apertura (75 %). El aviso del expositor tiene en cuenta los huecos libres.
+# No room for {0}. Make space and try again.
+test.space,No hay espacio para {0}. Libera espacio y vuelve a intentarlo.
+# ALL FIVE FAULTS
+test.stamp.all,LOS CINCO DEFECTOS
+# AMOUNT 10 TOO HIGH
+test.stamp.amount,VALOR IMPRESO 10 DE MÁS
+# CHECK STAMP ART (KIT READER)
+test.stamp.art,COMPROBAR IMAGEN DE LA TARJETA
+# 80, CHIP STILL BLANK (CERTAIN)
+test.stamp.blank,80, MICROCHIP EN BLANCO (SEGURO)
+# BAD CHIP
+test.stamp.chip,MICROCHIP DEFECTUOSO
+# damaged chip
+test.stamp.chip.bad,microchip dañado
+# cracked chip
+test.stamp.chip.crack,microchip con grietas
+# grey chip
+test.stamp.chip.grey,microchip gris
+# no chip
+test.stamp.chip.none,sin microchip
+# The Commissary rejects stamps marked counterfeit.
+test.stamp.claim.marked,El economato rechaza las marcadas como falsificación.
+# The stamp kit could not be delivered.
+test.stamp.error,No se pudo entregar el kit de tarjetas.
+# Fake 120 with all five faults
+test.stamp.fake.all,Falsificación de 120 con los cinco defectos
+# Fake {0}, {1}
+test.stamp.fake.item,Falsa de {0}, {1}
+# A new fake (game rolls)
+test.stamp.fake.random,Nueva falsificación aleatoria
+# Forged, as the stamp kit leaves them
+test.stamp.forged,Tarjetas retocadas con el kit
+# Forged 200, set and empty
+test.stamp.forged.200,200 falsificada, fijada y vacía
+# Forged 40, set and empty
+test.stamp.forged.40,40 falsificada, fijada y vacía
+# Forged 80, chip still blank
+test.stamp.forged.blank,80 falsificada, microchip sin programar
+# Forged 200, flawless
+test.stamp.forged.good,200 falsificada, impecable
+# Forged 200, marked counterfeit
+test.stamp.forged.marked,200 marcada como falsificación
+# Forged stamp with print 40 and chip 200
+test.stamp.forged.mismatch,Falsificada, impreso 40 y microchip 200
+# Forged 200, rough emblem
+test.stamp.forged.rough,200 falsificada, logotipo burdo
+# Forged 200 without its seal
+test.stamp.forged.seal,200 falsificada sin sello
+# Stamps as the game makes them
+test.stamp.game,Tarjetas generadas por el juego
+# Genuine Food Stamp, {0}
+test.stamp.genuine.item,Tarjeta de alimentos auténtica de {0}
+# 200, FLAWLESS (0%)
+test.stamp.good,200, IMPECABLE (0%)
+# printed 50
+test.stamp.high,valor impreso de 50
+# WRONG LETTERING
+test.stamp.letter,TIPOGRAFÍA ERRÓNEA
+# no lettering
+test.stamp.letter.none,sin tipografía
+# wrong lettering {0}
+test.stamp.letter.variant,tipografía errónea {0}
+# WRONG EMBLEM
+test.stamp.logo,LOGOTIPO ERRÓNEO
+# no emblem
+test.stamp.logo.none,sin logotipo
+# wrong emblem {0}
+test.stamp.logo.variant,logotipo erróneo {0}
+# 200, MARKED COUNTERFEIT
+test.stamp.marked,200, MARCADA COMO FALSIFICACIÓN
+# PRINT 40, CHIP 200 (CERTAIN)
+test.stamp.mismatch,IMPRESO 40, MICROCHIP 200 (SEGURO)
+# Collect the stamp kit first.
+test.stamp.need,Recoge primero el kit de tarjetas.
+# 200 WITHOUT ITS SEAL (CERTAIN)
+test.stamp.no_seal,200 SIN SELLO (SEGURO)
+# No food stamp of yours is lying anywhere. Choose a stamp button above.
+test.stamp.none,No tienes tarjetas de alimentos. Elige un botón de tarjeta.
+# Claims {0}. Chance of detection {1}%.
+test.stamp.odds,Valor declarado {0}. Riesgo de detección {1} %.
+# A fake with one fault
+test.stamp.one,Falsificación con un defecto
+# USE KIT ON LAST STAMP
+test.stamp.open,USAR KIT EN LA ÚLTIMA TARJETA
+# Could not open the stamp kit. Check the game console.
+test.stamp.open.error,No se pudo abrir el kit de tarjetas. Consulta la consola.
+# Stamp kit: ready.
+test.stamp.ready,Kit de tarjetas listo.
+# GENUINE, NEXT VALUE
+test.stamp.real,AUTÉNTICA, SIGUIENTE VALOR
+# A NEW FAKE, GAME ROLLS
+test.stamp.rolled,NUEVA FALSIFICACIÓN ALEATORIA
+# 200, ROUGH EMBLEM (50%)
+test.stamp.rough,200, LOGOTIPO BURDO (50%)
+# NO SEAL ON A 160
+test.stamp.seal,160 SIN SELLO
+# no seal on a 160
+test.stamp.seal.none,160 sin sello
+# STAMP KIT
+test.stamp.tab,KIT DE TARJETAS
+# Delivered {0}.
+test.summary,Se entregó {0}.
+# The supplies could not be delivered.
+test.supplies.error,No se pudieron entregar los suministros.
+# THIEF
+test.thief,PERISTA
+# He may carry a kit of M.'s, stolen, for a shop that turned M. down.
+test.thief.note,Si rechazaste la oferta de M., puede traer un kit robado de M.
+# A thief
+test.thief.person,Un perista
+# FORGER'S KIT TEST SUPPLIES
+test.title,SUMINISTROS DE PRUEBA DE FALSIFICACIÓN
+# Commissary · {0} tokens. {1}
+test.tokens,Economato · {0} fichas. {1}
+# Today's visitors include {0}.
+test.visit,Hoy vendrá {0}.
+# Could not call the visitor ({0}). Check the game console.
+test.visit.error,No se pudo llamar a la visita ({0}). Consulta la consola.
+# M. will visit today with {0}.
+test.visit.m,M. vendrá hoy con {0}.
+# He offers it only if the shop has none. If you can afford it, this is his only offer in this save.
+test.visit.m.once,Solo lo ofrece si la tienda no lo tiene. Si puedes pagarlo, será su única oferta en esta partida.
+# The merchant was added to today's customers. He buys anything but contraband, stamps too.
+test.visitor.arrives,Hoy vendrá el mercader. Compra incluso tarjetas, salvo el contrabando.
+# The merchant could not be called. Check the game console.
+test.visitor.failed,No se pudo llamar al mercader. Consulta la consola.
+# INSPECTOR
+test.visitor.inspector,INSPECTOR DE SEGURIDAD
+# MERCHANT
+test.visitor.merchant,MERCADER
+# Other callers
+test.visitors,Otros visitantes
+# Delivered {0}. Check the console warning.
+test.warning,Se entregó {0}. Revisa la advertencia de la consola.
+# Supplies go to your inventory, or to the back counter when it is full. F6 opens this window again.
+test.welcome,Los suministros van al inventario. Si está lleno, se dejan en el mostrador trasero. Pulsa F6 para volver a abrir este panel.
+
+# --- F6 test supplies ---
+# Box {0} · cream {1}
+test.art.box,Caja {0} · crema {1}
+# Open the shop before checking the pack image.
+test.art.not_ready,Abre la tienda antes de comprobar la imagen del paquete.
+# Genuine pack pixels (reference in parentheses) · Cream {0} (6817) · Vines {1} (790) · Cross {2} (390) · Gold lines {3} (228) · Lettering {4} (341) · Seal {5} (437)
+test.art.pack,Píxeles del paquete auténtico (referencia entre paréntesis) · Crema {0} (6817) · Ramas {1} (790) · Cruz {2} (390) · Líneas doradas {3} (228) · Tipografía {4} (341) · Sello {5} (437)
+# Could not read the pack image. Check the game console.
+test.art.pack.error,No se pudo leer la imagen del paquete. Consulta la consola.
+# Colour space {0}. See the console for layer details.
+test.art.space,Espacio de color {0}. Consulta las capas en la consola.
+# Food Stamp pixels · Emblem {0} · Lettering {1} (320) · Chip {2} (345) · Gold seal {3}
+test.art.stamp,Píxeles de la tarjeta de alimentos · Logotipo {0} · Tipografía {1} (320) · Microchip {2} (345) · Sello dorado {3}
+# Could not read the stamp images. Check the game console.
+test.art.stamp.error,No se pudieron leer las imágenes de las tarjetas. Consulta la consola.
+
+# Print Room
+# M.'s Print Room
+room.title,Imprenta de M.
+# M.'s stamped slip
+room.slip,Nota sellada de M.
+# After closing, find M.'s Print Room on the Afterhours map. Look for the green lamp. Once you know the address, you can leave this slip at home.
+room.address,Tras el cierre, busca la imprenta de M. en el mapa nocturno. Fíjate en la lámpara verde. Ya sabes la dirección, así que puedes dejar esta nota en la tienda.
+# Keep this slip. My address is on the back. Come after closing.
+room.invite,Guarda este papel. Mi dirección está al dorso. Ven después del cierre.
+# M. left the address of his Print Room. Look on the Afterhours map.
+room.found,M. te ha dejado la dirección de su imprenta. Búscala en el mapa después del cierre.
+# Sold out for tonight.
+room.empty,Todo vendido por esta noche.
+# Drag stock onto the counter. Click the sheet on the left to buy. Pair a kit with its chip or handbook to save 100 credits.
+room.help,Arrastra los artículos al mostrador. Haz clic en la hoja de la izquierda para comprar. Ahorra 100 créditos si compras el kit con su microchip o manual.
+# Stock changed. Choose again.
+room.changed,Ha cambiado la oferta. Vuelve a elegir.
+# You need more credits.
+room.funds,Te faltan créditos.
+# Make room in your backpack or empty your pockets. No credits taken.
+room.space,Haz sitio en la mochila o vacía los bolsillos. No se te ha cobrado.
+# M. couldn't complete the sale. No credits taken.
+room.error,M. no pudo completar la venta. No se te ha cobrado.
+# M. and the Print Room (use a disposable save)
+test.room,M. y la imprenta (usa una partida de prueba)
+# M. NEXT + INVITATION
+test.room.next,M. EL SIGUIENTE + INVITACIÓN
+# his stamped slip and weekly packs
+test.room.replay,su nota sellada y sus paquetes semanales
+# VISIT AFTER CLOSING
+test.room.trip,VISITAR TRAS EL CIERRE
+# The test trip skips the invitation. M. stocks missing gear only. The trip uses tonight's outing and purchases cost shop credits.
+test.room.note,La visita de prueba no requiere invitación. M. solo ofrece el equipo que te falta. Consume la salida de esta noche y las compras se pagan con los créditos de la tienda.
+# Close the shutters, wait for the counter to clear and leave tonight's trip unused.
+test.room.closed,Cierra la persiana, espera a que se despeje el mostrador y reserva la salida de esta noche.

@@ -3,14 +3,38 @@
   <ID>Pen_mod_Request_UI</ID>
   <Name>Pen的委托UI优化</Name>
   <Author>Pen</Author>
-  <ModVersion>1.1.2</ModVersion>
-  <Description>在原版市场委托面板上做增量优化：保留原面板与卡片外观风格，左侧按声望来源分类并显示可完成数，两列布局、可滚动，卡片增加物品预览与到期强化显示，奖励前缀改为圆点，并保护失效委托。</Description>
+  <ModVersion>1.2.0</ModVersion>
+  <Description>在原版市场委托面板上做增量优化：保留原面板与卡片外观，左侧按声望来源分类并显示可完成数，两列布局、可滚动，卡片增加物品预览与到期强化显示，奖励前缀改为圆点，并保护失效委托。</Description>
   <GameVersions>
-    <Version>0.46D</Version>
+    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
   </GameVersions>
   <Prerequisites />
   <Assemblies>
     <Assembly>Pen_mod_Request_UI.dll</Assembly>
   </Assemblies>
+  <!-- 版本构建：游戏会取"已达到的 <MinGameVersion> 中最高的那个"构建；
+       比全部构建都旧时才用上面的顶层 <Assemblies>（这里作为兜底）。
+       规则：构建目录只放该版本专用的 DLL 与数据（Textures/Sounds/Localization/LootTables/Books/GunMods），
+             `<Folder>` 不能是资源目录名、不能以 . 开头；每个构建的 DLL 必须在该 <Build> 里列出。
+       目录命名：Version<游戏版本>（例 Version1.0.1、Version1.0.2），必须与 <Folder> 完全一致。
+       新增构建：把 DLL 放进 Version<新版本>/，再加一条 <Build>，并把该版本写进 <GameVersions>。
+       新版本稳定后：把文件移回根目录、在顶层 <Assemblies> 列出、删掉 <VersionBuilds>。 -->
+  <VersionBuilds>
+    <Build>
+      <MinGameVersion>1.0.0</MinGameVersion>
+      <Folder>Version1.0.0</Folder>
+      <Assemblies>
+        <Assembly>Pen_mod_Request_UI.dll</Assembly>
+      </Assemblies>
+    </Build>
+    <Build>
+      <MinGameVersion>1.0.1</MinGameVersion>
+      <Folder>Version1.0.1</Folder>
+      <Assemblies>
+        <Assembly>Pen_mod_Request_UI.dll</Assembly>
+      </Assemblies>
+    </Build>
+  </VersionBuilds>
   <Capabilities />
 </Manifest>

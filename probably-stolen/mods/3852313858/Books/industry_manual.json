@@ -2,6 +2,8 @@
   "id": "industry_manual",
   "title": "Industrial Machinery Manual",
   "background": "notebook_manual",
+  "designWidth": 314,
+  "designHeight": 402,
   "width": 628,
   "height": 804,
   "chrome": [
@@ -9,10 +11,10 @@
       "type": "button",
       "id": "close",
       "action": "close",
-      "sprite": "deep_space:ds_paper_close",
-      "hoverSprite": "deep_space:ds_paper_close_hover",
-      "x": 297,
-      "y": 2.5,
+      "sprite": "paper_buttons_close1",
+      "hoverSprite": "paper_buttons_close2",
+      "x": 290,
+      "y": 10,
       "w": 14,
       "h": 15
     },
@@ -20,10 +22,10 @@
       "type": "button",
       "id": "zoom",
       "action": "zoom",
-      "sprite": "deep_space:ds_paper_zoom",
-      "hoverSprite": "deep_space:ds_paper_zoom_hover",
-      "x": 273.5,
-      "y": 3.5,
+      "sprite": "paper_buttons_screen_0",
+      "hoverSprite": "paper_buttons_screen_1",
+      "x": 266.5,
+      "y": 11,
       "w": 14,
       "h": 15
     },
@@ -31,9 +33,9 @@
       "type": "button",
       "id": "previous",
       "action": "flip_left",
-      "sprite": "deep_space:ds_paper_left",
-      "hoverSprite": "deep_space:ds_paper_left_hover",
-      "x": 124,
+      "sprite": "paper_buttons_l_1",
+      "hoverSprite": "paper_buttons_l_2",
+      "x": 131.5,
       "y": 380,
       "w": 16,
       "h": 16
@@ -42,9 +44,9 @@
       "type": "button",
       "id": "next",
       "action": "flip_right",
-      "sprite": "deep_space:ds_paper_right",
-      "hoverSprite": "deep_space:ds_paper_right_hover",
-      "x": 176,
+      "sprite": "paper_buttons1",
+      "hoverSprite": "paper_buttons2",
+      "x": 183.5,
       "y": 380.5,
       "w": 14,
       "h": 15
@@ -57,7 +59,7 @@
       "align": "center",
       "valign": "middle",
       "wrap": false,
-      "x": 140.5,
+      "x": 148,
       "y": 374,
       "w": 33,
       "h": 25
@@ -74,20 +76,72 @@
           "style": "title",
           "align": "center",
           "x": 28,
-          "y": 36,
+          "y": 34,
           "w": 258,
-          "h": 36
+          "h": 24
+        },
+        {
+          "type": "line",
+          "id": "divider",
+          "x": 33,
+          "y": 60,
+          "x2": 280,
+          "y2": 60,
+          "thickness": 1,
+          "color": "#8C7D6B"
+        },
+        {
+          "type": "flow",
+          "id": "body_flow",
+          "x": 33,
+          "y": 66,
+          "w": 247,
+          "h": 298,
+          "spacing": 5
         },
         {
           "type": "text",
-          "id": "body",
-          "loc": "paper_industry_manual_1_body",
+          "id": "s1",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_1_s1_title",
+          "style": "section",
+          "fontSize": 9.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "b1",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_1_s1_body",
           "style": "body",
-          "fontSize": 14,
-          "x": 33,
-          "y": 81,
-          "w": 247,
-          "h": 285
+          "fontSize": 8.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "s2",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_1_s2_title",
+          "style": "section",
+          "fontSize": 9.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "b2",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_1_s2_body",
+          "style": "body",
+          "fontSize": 8.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
         }
       ]
     },
@@ -101,20 +155,230 @@
           "style": "title",
           "align": "center",
           "x": 28,
-          "y": 36,
+          "y": 34,
           "w": 258,
-          "h": 36
+          "h": 24
+        },
+        {
+          "type": "line",
+          "id": "divider",
+          "x": 33,
+          "y": 60,
+          "x2": 280,
+          "y2": 60,
+          "thickness": 1,
+          "color": "#8C7D6B"
+        },
+        {
+          "type": "flow",
+          "id": "body_flow",
+          "x": 33,
+          "y": 66,
+          "w": 247,
+          "h": 298,
+          "spacing": 5
         },
         {
           "type": "text",
-          "id": "body",
-          "loc": "paper_industry_manual_2_body",
+          "id": "s1",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_2_s1_title",
+          "style": "section",
+          "fontSize": 9.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "b1",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_2_s1_body",
           "style": "body",
-          "fontSize": 14,
+          "fontSize": 8.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "s2",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_2_s2_title",
+          "style": "section",
+          "fontSize": 9.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "b2",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_2_s2_body",
+          "style": "body",
+          "fontSize": 8.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        }
+      ]
+    },
+    {
+      "name": "3",
+      "elements": [
+        {
+          "type": "text",
+          "id": "title",
+          "loc": "paper_industry_manual_3_heading",
+          "style": "title",
+          "align": "center",
+          "x": 28,
+          "y": 34,
+          "w": 258,
+          "h": 24
+        },
+        {
+          "type": "line",
+          "id": "divider",
           "x": 33,
-          "y": 81,
+          "y": 60,
+          "x2": 280,
+          "y2": 60,
+          "thickness": 1,
+          "color": "#8C7D6B"
+        },
+        {
+          "type": "flow",
+          "id": "body_flow",
+          "x": 33,
+          "y": 66,
           "w": 247,
-          "h": 285
+          "h": 298,
+          "spacing": 5
+        },
+        {
+          "type": "text",
+          "id": "s1",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_3_s1_title",
+          "style": "section",
+          "fontSize": 9.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "b1",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_3_s1_body",
+          "style": "body",
+          "fontSize": 8.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "s2",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_3_s2_title",
+          "style": "section",
+          "fontSize": 9.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "b2",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_3_s2_body",
+          "style": "body",
+          "fontSize": 8.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        }
+      ]
+    },
+    {
+      "name": "4",
+      "elements": [
+        {
+          "type": "text",
+          "id": "title",
+          "loc": "paper_industry_manual_4_heading",
+          "style": "title",
+          "align": "center",
+          "x": 28,
+          "y": 34,
+          "w": 258,
+          "h": 24
+        },
+        {
+          "type": "line",
+          "id": "divider",
+          "x": 33,
+          "y": 60,
+          "x2": 280,
+          "y2": 60,
+          "thickness": 1,
+          "color": "#8C7D6B"
+        },
+        {
+          "type": "flow",
+          "id": "body_flow",
+          "x": 33,
+          "y": 66,
+          "w": 247,
+          "h": 298,
+          "spacing": 5
+        },
+        {
+          "type": "text",
+          "id": "s1",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_4_s1_title",
+          "style": "section",
+          "fontSize": 9.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "b1",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_4_s1_body",
+          "style": "body",
+          "fontSize": 8.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "s2",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_4_s2_title",
+          "style": "section",
+          "fontSize": 9.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
+        },
+        {
+          "type": "text",
+          "id": "b2",
+          "flow": "body_flow",
+          "loc": "paper_industry_manual_4_s2_body",
+          "style": "body",
+          "fontSize": 8.5,
+          "autoHeight": true,
+          "w": 0,
+          "h": 0
         }
       ]
     }

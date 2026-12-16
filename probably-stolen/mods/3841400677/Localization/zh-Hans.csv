@@ -1,6 +1,9 @@
 plant.iris.name,金鸢尾兰
 item.iris_seed.name,金鸢尾兰种子
 item.iris_seed.desc,一颗饱含金芒的种子。它的祖辈曾在母星风雪冻土里扎根，如今寄居在下层区的潮湿铺子里。
+item.iris_seed.fine_yield,特级花瓣产量 {0}%
+item.iris_seed.fine_yield_base,特级花瓣产量 {0}%（基础 100%）
+item.iris_seed.genes,带基因的种子，用基因扫描仪查看。
 item.iris_petal.name,金鸢尾兰花瓣
 item.iris_petal.desc,花瓣沾着淡淡的金粉，色彩鲜艳而不落俗。投入有水的瓶子，每片可溶出 5 mL 花青素。
 item.iris_petal_fine.name,特级金鸢尾兰花瓣
@@ -46,6 +49,7 @@ ending.neighborhood.title,下层区的鸢尾
 ending.neighborhood.desc,节日过完，下层区的街坊都记住了这间飘着花香的小店。得知店里的境况后，金鸢尾兰宫廷外务部托一位神秘的「王」姓热心人士，悄无声息把房契与经营手续一并办妥。往后的日子里，炉火长明，金鸢尾兰的清香会在这里安安静静地一直散开。
 machine.iris_hydroponic.name,金鸢尾兰培养箱
 machine.iris_hydroponic.desc,技术部按空间站重力与循环水系改制的培育箱，只要有种子、循环水和足够的能源，它就能在任何一个空间站角落里，为你还原母星的花期。
+machine.iris_hydroponic.health,植株健康 {0}%
 machine.cake_steamer.name,花糕蒸制机
 machine.cake_steamer.desc,用老式灶台改出来的蒸制设备，气压阀从报废舱门上拆来，面板上的旧刻度全被漆笔涂改过。
 machine.cake_steamer.input,原料
@@ -61,7 +65,6 @@ item.cake_steamer_note.flavor,性能：速度会结转，一晚可蒸多批；\n
 item.cake_steamer_tank.desc,花糕机内置的 500 mL 水箱，装水后可通过蒸汽加快产出。
 item.cake_steamer_tank.name,花糕机水箱
 book.manual.title,下层区花店手记
-book.manual.note.small,错买了「幽灵水」，结出的种子好像不一样。\n要是有台基因扫描仪就好了……
 book.order.title,节日急函
 book.charter.title,金鸢尾匠心印信
 book.charter.take,收下印信
@@ -140,6 +143,7 @@ client.nora.repeat.1,我来啦。那只木箱……还在老地方吧？
 client.nora.repeat.2,师傅又多订了原料，让我拎下来问问。今天还有刚蒸好的花糕吗？
 client.nora.accept.cake,还烫手呢……闻着跟母星老家过节前夜一样。谢谢你。
 client.nora.accept.goods,钱收好啦。师傅还怕没人要呢。
+client.nora.accept.snack,这个也给我来一份。师傅说过，甜的不算乱花钱。
 client.greytail.intro.1,收旧货吗？顺路带了几样。
 client.greytail.intro.2,东西能用，来路嘛……不能明说。全收的话，打个折。
 client.greytail.intro.3,要是有什么吃的我也收……最好是甜的。
@@ -147,6 +151,7 @@ client.greytail.repeat.1,又倒腾到几件。有两样我自己都不认识，�
 client.greytail.repeat.2,货都摆台面上了。价钱公道就行，有花糕的话给我留一块。
 client.greytail.accept.cake,唔……好吃。早知道少买两罐汽水了。
 client.greytail.accept.goods,东西归你，别在显眼处摆太久……甜的还有吗？
+client.greytail.accept.snack,这个也要。……甜的，不嫌多。
 client.isabella.intro.1,花糕店，真的是这里？……要不是先闻到这股花香，我还真不太敢进来。
 client.isabella.intro.2,打扰了。能劳烦把展示柜里那块花糕拿近些看看吗？
 client.isabella.intro.3,嗯，真不错。花瓣切得匀，香也没散——下层区居然有人肯在这上面花工夫。
@@ -170,12 +175,17 @@ supply.item.moisture_farm,水分收集器
 book.order.body,致下层区的花店：\n\n　　金鸢尾兰的传统节日将近。往年此时，宫廷都会向公民统一发放花糕，把节日的份量送进每一户人家。今年工业部在暴风雪与几起「厨房食物中毒」里折损了大半鼠手，连宫廷自己要发的那一批都凑不齐。\n\n　　统筹部核算过缺口，特托花店把花糕卖给空间站里的街坊与往来客人。\n\n　　　　　　　　　　　　　　　金鸢尾兰统筹部
 book.order.body.done,节日已经过去了。统筹部那边的账结清了，这封信留着当个凭据。
 client.mallow.greeting.rep,声望 {0}/{1}。这数采购处看得见，我也看得见。攒够了，印信自然会送到店里。
+# 1.9.0 基因：繁花/疏花 管普通花瓣，描金/褪金 管特级花瓣，各成一正一反
 gene.double_bloom.name,繁花
-gene.double_bloom.desc,花瓣层叠得格外稠密，盛开时远看像一团聚拢的金雾。收获时普通花瓣增加，特级花瓣减少。
-gene.double_bloom.effect,普通花瓣 +{0}，特级花瓣 −{1}
+gene.double_bloom.desc,花瓣层叠得格外稠密，盛开时远看像一团聚拢的金雾。
+gene.double_bloom.effect,收获数量 +{0}%
+gene.sparse_bloom.name,疏花
+gene.sparse_bloom.effect,收获数量 −{0}%
 gene.fine_bloom.name,描金
-gene.fine_bloom.desc,花瓣精致如画，边缘浮着一圈若隐若现的金线。收获时特级花瓣增加，普通花瓣减少。
-gene.fine_bloom.effect,特级花瓣 +{0}，普通花瓣 −{1}
+gene.fine_bloom.desc,花瓣精致如画，边缘浮着一圈若隐若现的金线。
+gene.fine_bloom.effect,特级花瓣产量 +{0}%
+gene.dull_bloom.name,褪金
+gene.dull_bloom.effect,特级花瓣产量 −{0}%
 # 1.0.9 花茶与花青素溶液 / Tea and iris solution,
 item.iris_tea.name,金鸢尾兰花茶
 item.iris_tea.desc,用金鸢尾兰花瓣煮成的花茶，闻着有一股清幽的花香，入口带一点花蜜的甜。
@@ -188,7 +198,7 @@ machine.iris_tea_urn.petals,花瓣（取回）
 machine.iris_tea_urn.water,溶液
 machine.iris_tea_urn.heat,温控
 machine.iris_tea_urn.output,成品
-machine.iris_tea_urn.print,打印茶杯
+machine.iris_tea_urn.print,装杯
 machine.iris_tea_urn.mode.0,OFF
 machine.iris_tea_urn.mode.1,50°C
 machine.iris_tea_urn.mode.2,90°C
@@ -205,9 +215,8 @@ machine.iris_tea_urn.status_tea_high,90°C · {0} · {1} 杯\n及时降温
 machine.iris_tea_urn.status_tea_low,降温至 50°C · {0}\n{1} 杯
 machine.iris_tea_urn.status_tea_off,已关 · {0} · {1} 杯
 machine.iris_tea_urn.printed,已装杯 · {0}
-machine.iris_tea_urn.print_too_little,茶液不足 300 mL
 machine.iris_tea_urn.print_no_power,装杯需要 3 点电
-machine.iris_tea_urn.print_failed,装杯失败\n茶液未减少
+machine.iris_tea_urn.print_failed,装杯失败\n基底和水都没少
 machine.iris_tea_urn.not_settled,尚未出茶
 machine.iris_tea_urn.invalid_solution,溶液不适合煮茶
 machine.iris_tea_urn.unavailable,暂无法处理溶液
@@ -215,7 +224,7 @@ machine.iris_tea_urn.inoperable,机器或溶液瓶不可用
 machine.iris_tea_urn.failed,未能出茶 · 溶液保留
 machine.iris_tea_urn.cancelled,煮茶中断 · 溶液保留
 machine.iris_tea_urn.stopped,已关 · 溶液保留
-machine.iris_tea_urn.finished,茶液不足一杯
+machine.iris_tea_urn.finished,基底不够装一杯
 machine.iris_tea_urn.print_hot,仍在加热\n切到 OFF 或 50°C 再装杯
 machine.iris_tea_urn.auto_stopped,自动关火 · {0}
 tea.quality.perfect,正好
@@ -227,8 +236,6 @@ tea.line.content,内容物：金鸢尾兰花茶
 tea.line.grade,茶汤等级：{0}
 tea.line.oversteep,加热过头：{0} 秒
 tea.line.overnight,[隔夜茶] 茶过了一夜：不好喝！
-tea.line.volume,容量：{0} mL
-tea.line.diluted,茶液 {0} / {1} mL · 掺了别的液体，装不了杯
 chem.iris.petal.temp,花瓣只能在 40–60°C 的瓶中加入；温度再高花青素就会分解。
 chem.iris_anthocyanin.name,金鸢尾兰花青素
 chem.iris_tea.name,金鸢尾花茶
@@ -237,8 +244,7 @@ chem.iris_tea_light.name,金鸢尾花茶（略过）
 chem.iris_tea_over.name,金鸢尾花茶（过熟）
 chem.iris_tea_old.name,金鸢尾花茶（老火）
 chem.iris_tea_burnt.name,金鸢尾花茶（焦苦）
-machine.iris_tea_urn.print_not_tea,瓶内没有茶液
-machine.iris_tea_urn.print_diluted,茶液已稀释 · 无法装杯
+machine.iris_tea_urn.print_not_tea,瓶里没有茶
 supply.item.heating_plate,加热板
 supply.item.chem_module,化学模块
 item.iris_extract.name,金鸢尾兰提取液
@@ -288,19 +294,19 @@ client.pansy.intro.1,呼——哈！一字不差，全速念完！没咬到舌�
 client.pansy.intro.2,我是统筹部宣传处外勤，三色堇。传单拿好——干脆整叠都送你吧，帮我分担点发传单的指标嘛！
 client.pansy.intro.3,遇到缺货就拨 1000！24小时有人接——就是我背后那帮天天催报表的前辈！
 client.pansy.intro.4,先说清楚噢：打电话免费，订货可要花钱的！
-client.pansy.intro.5,支援点每天重新挂牌，拨 1000 就能看今天的价！货运有变动，报纸上也会登消息噢。
+client.pansy.intro.5,订货台上支援点汇率每天都会变，但我这里实体票券不变。
 client.pansy.intro.6,说起来这活儿原本锦葵姐她们顺嘴就能带过……不过上面嫌我在办公室太闹腾，正好打发我满街区跑腿透透气！
 client.pansy.intro.7,以后我隔阵子就来溜达一圈，顺便在你这儿闻闻花香歇个脚！这张样品票算我的见面礼——别客气，先拿去试试水！
 client.pansy.intro.manual,对了，店长想开始做花糕的话可以去杰克逊博士那里看看，他那儿什么小册子都进。
 client.pansy.named.1,铛铛铛！好消息好消息！店长，名录批下来啦！
 client.pansy.named.2,你现在也是统筹部账本上的“熟面孔”了！不过好机器不是熟面孔就能订的——得有执照。
-client.pansy.named.4,为了催这张表我可少午休了半小时……待会儿在你门口多赖五分钟吹吹风，不算摸鱼吧？
-client.pansy.repeat1.1,店长店长，三色堇来巡街啦！今天要顺手带张定额票据吗，还是先听我念念今日行情？
-client.pansy.repeat1.2,前辈非让我天天上门推销，说腿勤才开得了张，我嗓子都要报冒烟啦！
+client.pansy.named.4,为了催这张表我可少午休了半小时……待会儿在你门口多赖五分钟摸会儿鱼。
+client.pansy.repeat1.1,店长店长，三色堇来巡街啦！今天要顺手带张定额票据吗？
+client.pansy.repeat1.2,前辈非让我天天上门推销，我嗓子都要报冒烟啦！她自己倒是整天坐在办公室喝茶。
 client.pansy.repeat2.1,外勤巡查中～先在门口深吸一口花香回回血！店长今天要不要趁便买张票？
-client.pansy.repeat2.2,前辈还逼我背台词：金鸢尾兰统筹部随时为您………………——这话我都背秃噜嘴了！
+client.pansy.repeat2.2,前辈还逼我背台词：金鸢尾兰统筹部随时为您………………——店长也听腻了吧。
 client.pansy.repeat3.1,店长好呀！其实主要是腿酸了过来摸会儿鱼～需要票据吗？
-client.pansy.repeat3.2,我就在你门口蹭会儿花香歇歇脚，前辈要是打电话查岗，你帮我说我在巡街噢！
+client.pansy.repeat3.2,我就在你门口歇歇脚，前辈要是打电话查岗，你帮我说我在巡街噢！
 item.coordination_flyer.name,统筹部传单
 item.coordination_flyer.desc,统筹部宣传处印的订货传单，油墨味还没散尽。正面印着货品名目与拨号 1000，背面角落有人拿铅笔写过一行「别念错！」，又被匆匆划掉了。
 supply.locked,这条线还没接通。等统筹部的宣传员把传单送到你手上。
@@ -954,13 +960,15 @@ supply.need_permit,先在管道页办理管道改装许可。
 supply.item.manual_page,手册残页
 supply.manual.granted,手册残页摊开了：全部配方都记下了。
 supply.manual.held,已用过
-client.pansy.license.ask,{0}的名额我给你留了一个，{1} 信用点，现场盖章。要吗？
+client.pansy.license.ask,不过{0}执照要 {1} 信用点，现场盖章，现在需要吗？
 client.pansy.license.pay,[办证：{0} 信用点]
 client.pansy.license.paid,盖好了！{0}。执照收好，别拿去垫桌脚。
 client.pansy.license.broke,……钱不够呀。名额我先替你留着，过阵子再来问。
 client.pansy.license.later,[以后再说]
 client.pansy.license.put_off,行吧，名额留 {0} 天。过时不候——才怪，我还会来的。
-client.pansy.license.open,店长！巡查顺路。你那个{0}的事，上面催我问一声。
+client.pansy.license.open,店长！巡查顺路。你那个{0}的事，考虑的怎么样了。
+client.pansy.license.first.1,店长，好消息！多亏了你的帮忙，这边也逐渐热闹起来了。
+client.pansy.license.first.2,统筹部特别批准了{0}的名额。
 codex.learned,手记添了一页：{0}
 codex.name.syrup,糖浆
 codex.name.sweeten,甜花茶
@@ -969,7 +977,7 @@ codex.hint.syrup,含糖多的好像只有营养果了……记得和风信子聊
 codex.hint.nectar,糖浆+花瓣+蜜罐……再加时间。
 codex.hint.lava,花蜜+精致花糕+手（不要用脚！）
 codex.hint.cube,高浓度糖浆在成品机中压制……或者和风信子聊聊。
-codex.hint.sweeten,圣·沙皇高举着方糖说：“哦，万能的仓鼠之神啊，请祝福这枚方糖，藉此，可以在您的智慧之中，将花茶变得美味。\n仓鼠之神咧嘴笑了，人们享用了莓果、简单食物、精致食物（素食）、炒花糕……\n仓鼠之神如是说：“首先，你应取出神圣的方糖。然后，你应数到一。不多不少。一将是你数的数字，计数的数字也应为一。你不可数三，也不可数二，除非你随后数到一。五则直接出局。一旦数到一，也就是数到的第一个数字，你就把圣·方糖加入到装好的花茶中，它在我眼中是美味的，必将被享用。”
+codex.hint.sweeten,圣·沙皇高举着方糖说：“哦，万能的仓鼠之神啊，请祝福这枚方糖，藉此，可以在您的智慧之中，将花茶变得美味。”\n仓鼠之神咧嘴笑了，人们享用了莓果、简单食物、精致食物（素食）、炒花糕……\n仓鼠之神如是说：“首先，你应取出神圣的方糖。然后，你应数到一。不多不少。一将是你数的数字，计数的数字也应为一。你不可数三，也不可数二，除非你随后数到一。五则直接出局。一旦数到一，也就是数到的第一个数字，你就把圣·方糖加入到装好的花茶中，它在我眼中是美味的，必将得到享用。”
 codex.hint.wine,上层区宴席上少不了这个。把精致花糕摆进展示柜，伊莎贝拉会留意，等她来时再聊。不过直接把花瓣和水放进酒瓶也行吧……
 codex.hint.extract,【内容制作中】
 codex.hint.serum,帝国只会向特许花师发放药物配方。已经是正式花师？帝国声望到 40，找上门的三色堇办特许执照。
@@ -997,8 +1005,6 @@ iris.concentrate.quality.low,低品质
 iris.concentrate.quality.mid,中品质
 iris.concentrate.quality.high,高品质
 iris.concentrate.too_dilute,精制花清素 {0}% → {1}%\n至少 {2}%
-tea.line.sweet,[甜花茶] 加了糖，卖得更好
-tea.line.cloying,[糖放多了] 太腻，不值额外的钱
 client.nora.story.s1.1,啊，店长，你新添的这台机器我认识——面包房也有一台，师傅管它叫「糖罐子」。
 client.nora.story.s1.2,营养果丢进去，配方选「渗出法」……就能出糖汁……不行，口水要流下来了。
 client.nora.story.s1.3,这三颗营养果你先拿去试。真熬出糖浆了，记得给我留一勺——我想蘸着面包吃。
@@ -1006,7 +1012,6 @@ client.nora.story.s2.1,就是这个！楼上的熬法是把糖汁再熬稠，熬
 client.nora.story.s2.2,对了，店长有化学成品机……也可以试试压方糖。
 client.nora.story.s2.3,这个给你……虽然我一直舍不得吃……但店长学会了我以后买糖就方便了。
 client.nora.story.s3.1,真压出来了！方方正正的，比楼上摆橱窗的那些还匀称。
-client.nora.story.s3.2,教你个小窍门：一块方糖丢进花茶，客人更愿意掏钱。别贪多，第二块就只剩甜味了。
 client.greytail.story.s1.1,……店长，你身上有股避光室的味道。开始做花清素了？那我这张纸你大概看得懂。
 client.greytail.story.s1.2,医护部的废纸篓里捡的，别问我是怎么进去的。上面写的是把稳定液和浓缩过的花青素溶液兑在一起——做出来的东西，比花清素猛得多。你自己看着办，别说是我给的。
 client.greytail.story.s2.1,……你真做出来了。行，我什么都没看见。
@@ -1039,6 +1044,11 @@ codex.section.inputs,备料和机器
 codex.section.access,相关人物
 codex.section.steps,流程
 codex.section.note,注记
+codex.name.grow,种子与花瓣
+codex.grow.blurb,一颗饱含金芒的种子。它的祖辈曾在母星风雪冻土里扎根，如今寄居在下层区的潮湿铺子里。
+codex.grow.inputs,金鸢尾兰培养箱、电池、水（每晚用 150 mL）\n1 粒金鸢尾兰种子
+codex.grow.body,给培养箱装上电池和水瓶，把种子放进种子槽。\n两晚开花，收 4 片花瓣，种子退回种子槽。\n水里的矿物质占 0–2% 就够；水越脏，健康掉得越多。\n收获时健康 95 以上多 1 片特级花瓣，85 以上一半机会。
+codex.grow.note,种子带了哪个基因，要用基因扫描仪或基因测序仪才看得出。\n种子带的基因，收获时原样传给退回的种子。
 codex.name.cake,普通花糕
 codex.cake.blurb,稻米混着碎花瓣蒸出的家常花糕，压了一层简陋的真空封膜。
 codex.cake.inputs,花糕蒸制机、电池\n3 片普通金鸢尾兰花瓣、1 份生食（如营养果）
@@ -1064,16 +1074,16 @@ codex.lava.body,拿蜜罐拖到精致花糕上，原处就能收流心花糕，�
 codex.lava.note,花蜜品质也会影响花糕最终品质
 codex.name.cube,方糖
 codex.cube.blurb,压得紧实的一小块方糖，鼠族无法抗拒的美味。
-codex.cube.inputs,化学成品机；普通瓶装至少 25 mL 糖浆\n糖占比 ≥50%，糖和水合计 ≥85%
-codex.cube.body,把糖浆倒进普通容器，放入化学成品机\n打开「配置」，选「压方糖」。\n点「输出」，25 mL 糖浆当场压成一块，也可以批量压糖。
-codex.cube.note,糖够浓还得看糖和水的总量，杂质也会压进糖块。
-codex.sweeten.inputs,1 杯刚打印好的花茶\n1 块方糖。
-codex.sweeten.body,点煮茶机上的「打印茶杯」，取出那杯花茶。\n把方糖拖到茶杯上，别往茶汤瓶里放。
+codex.cube.inputs,化学成品机；普通瓶装的糖浆\n糖占比 ≥50%，糖和水合计 ≥85%\n糖越浓，压一块用的糖浆越少
+codex.cube.body,把糖浆倒进普通容器，放入化学成品机\n打开「配置」，选「压方糖」。\n点「输出」压一块，也可以批量压糖；压出去的水分不留在糖里。
+codex.cube.note,糖浆里带的杂质原样进糖块；机器只添一点灰，果渣可以先用滤芯滤掉。
+codex.sweeten.inputs,1 杯刚装好的花茶\n1 块方糖是少甜，2 块是甜
+codex.sweeten.body,点煮茶机上的「装杯」，取出那杯花茶。\n把方糖拖到茶杯上，别往基底瓶里放。
 codex.sweeten.note,“你应数到一。不多不少。一将是你数的数字，计数的数字也应为一。你不可数三，也不可数二，除非你随后数到一……”——一位正在买茶的鼠族修女\n“你直接说少甜不就行了”——愤怒的店员
 codex.name.tea,花茶
-codex.tea.inputs,煮茶机、电池、普通水瓶\n每杯用 300 mL 水、1 片金鸢尾兰花瓣
-codex.tea.body,煮茶机装上电池，把水瓶放进「溶液」槽。\n旋到 50°C；水温到了，把花瓣拖到瓶上加入。\n再旋到 90°C，到温后等约 3 秒出茶。\n一出茶就旋回 OFF，别把花香煮苦。\n给成品格留位，点「打印茶杯」。\n每杯取 300 mL 茶汤，装杯另用 3 点电。
-codex.tea.note,煮茶需要 1.5% 的花青素浓度，1000 mL 水大概需要放 3 片花瓣。
+codex.tea.inputs,煮茶机、电池、两瓶至少300 mL 水，大约 3 片花瓣
+codex.tea.body,水瓶放进「溶液」槽，旋到 50°C。\n水温到了，把花瓣拖到瓶上加入，保证花青素浓度至少1.5%。\n按钮旋到 90°C，到温后等约 3 秒出茶，及时旋回 OFF，别把花香煮苦。\n根据顾客要求选淡、普通或浓，再往水槽里放一瓶水。\n给成品格留位，点「装杯」：一杯用 3 点电。
+codex.tea.note,不是所有顾客都对茶有要求，淡茶消耗的基底最少。\n花瓣放得多，基底就浓，另外水质也会影响售价。\n未装杯的基底和冷藏的成品茶不会变成隔夜茶，记得收好。
 codex.name.wine,花瓣酒
 codex.wine.blurb,金鸢尾兰花瓣酿成的淡金色花酒，刚入口是清淡花香，落到舌根才泛起一丝蜜味。
 codex.wine.inputs,空鸢尾酒瓶或普通酒瓶、750 mL 水（水占比 ≥90%）\n正好 4 片金鸢尾兰花瓣；酵母可不加，最多 1 份
@@ -1125,6 +1135,7 @@ codex.imprint,下层区 · 金鸢尾兰
 codex.section.related,接着翻
 codex.section.licence,持照记录
 codex.route.cups,水与饮品
+codex.route.grow,种花
 codex.shop.pipes,鼠族都是修管道的好手
 codex.shop.license,“办卡吗，不收年费的”——三色堇
 codex.stage.seed,种子
@@ -1142,7 +1153,167 @@ codex.stage.reducer,还原剂
 codex.stage.lipobond,脂合剂
 codex.stage.thermostat,恒温节点
 codex.stage.filter,过滤节点
+codex.stage.hydroponic,培养箱
 codex.stage.pool.short,蒸发池
 codex.stage.glass,酒瓶
 codex.stage.hatch,检修口
 codex.stage.office,采购处
+# 1.8.5 — tea as a solution: bases, the water slot, the warmer, Mint's order
+machine.iris_tea_urn.water_slot,水
+machine.iris_tea_urn.tier.hint.0,淡茶\n加入足量基底，其余加水。
+machine.iris_tea_urn.tier.hint.1,普通茶\n加入足量基底，其余加水。
+machine.iris_tea_urn.tier.hint.2,浓茶\n加入足量基底，其余加水。
+machine.iris_tea_urn.print_base_weak,基底太淡\n装不了{0}茶
+machine.iris_tea_urn.print_base_short,基底不够\n这一杯要用 {0} mL
+machine.iris_tea_urn.print_no_water,水槽里没有水
+machine.iris_tea_urn.print_water_short,水槽的水不够\n还差 {0} mL
+machine.iris_tea_urn.print_impure,水质不够\n兑出来只有 {0}
+machine.iris_tea_urn.status_base,{0}°C · 基底 {1}
+item.tea_warmer_module.name,茶杯保温模块
+item.tea_warmer_module.desc,装进煮茶机，旋钮边上的那格开关就归你了：想让它温着，或者想让它冰着。白天不跟你要电，夜里留住这份温度得付账。
+machine.iris_tea_urn.warmer.0,OFF
+machine.iris_tea_urn.warmer.1,冰镇
+machine.iris_tea_urn.warmer.2,保温
+machine.iris_tea_urn.warmer.hint.0,关闭成品格保温。
+machine.iris_tea_urn.warmer.hint.1,成品格温度设为 3 °C，适合冰镇或过夜保持茶的风味。
+machine.iris_tea_urn.warmer.hint.2,成品格温度设为 60 °C，保温热茶。
+supply.desk.tip.warmer,花茶装杯要从煮茶机的水槽里取水。装上保温模块，面板上才多一格 OFF / 冰镇 / 保温 的开关。
+tea.base.light,淡
+tea.base.normal,普通
+tea.base.strong,浓
+tea.base.none,兑得太淡
+tea.sweetness.none,无糖
+tea.sweetness.light,少甜
+tea.sweetness.full,甜
+tea.temperature.room,常温
+tea.temperature.hot,热
+tea.temperature.iced,冰
+tea.line.base,茶基底：{0}（{1}）
+tea.line.sweetness,甜度：{0}
+tea.line.temperature,温度：{0}（{1}°C）
+tea.line.strength,茶基底 {0} · 能装 {1} 杯淡茶
+tea.order.row,点单
+tea.order.feature.0,正合顾客的点单
+tea.order.feature.1,跟顾客的点单不一样
+tea.order.feature.2,跟顾客的点单不一样
+tea.order.feature.3,跟顾客的点单不一样
+tea.office.feature,下午茶采购
+tea.spoken.base.light,淡
+tea.spoken.base.normal,不浓不淡
+tea.spoken.base.strong,浓
+tea.spoken.sweetness.none,无糖
+tea.spoken.sweetness.light,甜
+tea.spoken.sweetness.full,多加糖
+tea.spoken.temperature.room,常温
+tea.spoken.temperature.hot,热
+tea.spoken.temperature.iced,冰镇
+client.mint.name,薄荷
+client.mint.intro.1,……哈啊。屋里好暖和，花味也好闻。店长早呀——
+client.mint.intro.2,制服……哦，三色堇已经来过了吧，那孩子总是闲不住。
+client.mint.intro.3,嗯？别看这样，我真是她前辈，叫我薄荷就行。先帮我煮杯茶？
+client.mint.repeat.1,店长，救命……刚过午休，桌上又叠了半人高的表。
+client.mint.repeat.2,趁主管不在，我溜下来买杯茶续口气。
+client.mint.order,唔……今天想喝{2}的，{1}的{0}茶就行。
+client.mint.bought.0,……唔！就是这个味——我觉得下午又能多撑俩钟头了。
+client.mint.bought.1,嗯？好像跟我点的不一样……不过花香挺足的，好喝就行。
+client.mint.bought.2,咦……喝起来有点奇怪？算啦，反正是现煮的，就它吧。
+client.mint.bought.3,……店长，你刚才是不是也跟我一样犯困了？没事没事，总归比茶水间的铁水好喝……
+client.mint.done,谢啦店长～我得赶在主管回来前溜回工位啦，下回困了再来。
+# 1.8.8 — 薄荷的周五代购：替办公室带茶（1.8.9：每杯 +20%，没有杯数）
+client.mint.office.intro.1,店长店长，今天不是我馋——主管让我给下午的例会带茶！
+client.mint.office.intro.2,我哪知道她们喜欢喝什么……有什么来什么吧。
+client.mint.office.repeat.1,店长，又是周末开会……
+client.mint.office.repeat.2,比茶水间的好喝就行……有什么来什么吧。
+client.mint.office.deal,还有的话……我一起带回去
+client.mint.office.done,谢啦店长~我得赶在开会前端回去。
+# 1.9.0 基因测序仪：读种子、存基因库、往种子上装基因（docs/数值总表.md §7）
+machine.gene_sequencer.name,金鸢尾兰基因测序仪
+machine.gene_sequencer.desc,帝国育种档案室淘汰的旧机器，侧板上还贴着封条。在测序中没有种子受到伤害。
+machine.gene_sequencer.modules,模组
+machine.gene_sequencer.seed,种子
+machine.gene_sequencer.disk,空白盘
+machine.gene_sequencer.reagent,脂合剂
+machine.gene_sequencer.digitize,数字化
+machine.gene_sequencer.status,状态
+machine.gene_sequencer.button.sequence,测序
+machine.gene_sequencer.button.sequence.hint,对种子进行测序，每夜可能发现不可遗传的隐性基因。
+machine.gene_sequencer.button.extract,提取
+machine.gene_sequencer.button.extract.hint,提取一个已测序种子的基因进基因库，等级随机，种子销毁。
+machine.gene_sequencer.button.install,安装
+machine.gene_sequencer.button.install.hint,从基因库组装基因安装到种子上，安装失败时不会消耗空白盘。
+machine.gene_sequencer.button.digitize,数字化
+machine.gene_sequencer.button.digitize.hint,把 DNA 盘抄进基因库并销毁。
+machine.gene_sequencer.button.cancel,取消
+machine.gene_sequencer.cancel.confirm,取消正在做的任务？种子和材料都会留下。
+machine.gene_sequencer.state.idle,种子格里放一粒种子。
+machine.gene_sequencer.state.ready,{0} 还没测序。
+machine.gene_sequencer.state.sequenced,测序已完成：{0}。
+machine.gene_sequencer.state.need_power,电池不够：每夜要 {0} 电。
+machine.gene_sequencer.state.sequence,测序中 {0}/{1}，还要 {2} 夜。
+machine.gene_sequencer.state.extract,提取{0}：进度 {1}/{2}，还要 {3} 夜。结束时种子销毁。
+machine.gene_sequencer.state.extract_ok,提取完成：{0} 已存入基因库（最高 {1}，熟悉度 +{2}%）。
+machine.gene_sequencer.state.install,给种子装上{0}：总成功率 {1}%，进度 {2}/{3}，还要 {4} 夜。
+machine.gene_sequencer.state.install_ok,安装成功：种子带上了{0}。
+machine.gene_sequencer.state.install_fail,安装失败，{0} 没有装上；空白盘还在，脂合剂已经用掉。
+machine.gene_sequencer.latent.none,没有发现隐性基因。
+machine.gene_sequencer.latent.chance,每夜有 {0}% 的机会发现隐性基因。
+machine.gene_sequencer.latent.list,隐性基因：{0}
+machine.gene_sequencer.tooltip.read,已测序
+machine.gene_sequencer.library,基因库里有 {0} 个基因。
+machine.gene_sequencer.missing,缺{0}。
+machine.gene_sequencer.missing.both,{0}和{1}
+machine.gene_sequencer.material.reagent,{0} mL 脂合剂
+machine.gene_sequencer.reagent.thin,瓶里的脂合剂只占 {1}%，太稀了：要占到 {0}% 才能安装。
+machine.gene_sequencer.block.nothing,没有可安装的基因。
+machine.gene_sequencer.block.unknown,基因库里的 {0} 已经不存在。
+machine.gene_sequencer.block.set,{0}和{1}不能装在同一粒种子上。
+machine.gene_sequencer.page.extract.title,提取基因
+machine.gene_sequencer.page.install.title,安装基因
+machine.gene_sequencer.page.latent_gene,{0}（隐性）
+machine.gene_sequencer.page.complexity,复杂度
+machine.gene_sequencer.page.chance,成功率
+machine.gene_sequencer.page.percent,{0}%
+machine.gene_sequencer.page.nights,夜数
+machine.gene_sequencer.page.nights_value,{0} 夜
+machine.gene_sequencer.page.install.nights_value,工期 {0} 夜
+machine.gene_sequencer.page.extra_power,开始时耗电
+machine.gene_sequencer.page.power_value,{0} 电（每夜 {1} 电）
+machine.gene_sequencer.page.extract.spent,提取结束时种子销毁，其余的基因和隐性基因一起消失。
+machine.gene_sequencer.page.extract.pick_none,选一个基因。
+machine.gene_sequencer.page.extract.start,开始提取
+machine.gene_sequencer.page.install.start,开始安装
+machine.gene_sequencer.page.busy,机器正在工作。
+machine.gene_sequencer.page.short_battery,电池只剩 {0} 电，开始时要 {1} 电。
+machine.gene_sequencer.page.no_power_source,电量不足。
+machine.gene_sequencer.page.install.empty,基因库是空的。
+machine.gene_sequencer.page.seed_gone,没有种子。
+machine.gene_sequencer.page.install.result,成品基因
+machine.gene_sequencer.page.install.materials,所需材料
+machine.gene_sequencer.page.install.disk_value,{0} ×1
+machine.gene_sequencer.block.lower,{0} 已经是 {1}，只能换成更高的等级。
+machine.gene_sequencer.block.max,{0} 最高只能到 {1}。
+machine.gene_sequencer.block.duplicate,{0} 重复选了。
+machine.gene_sequencer.digitize.already,库里的 {0} 已经不低于这张盘，数字化没有收益。
+machine.gene_sequencer.page.extract.rank_note,提取等级由品质决定，与种子现在的等级无关。
+machine.gene_sequencer.page.quality,品质
+machine.gene_sequencer.page.quality_value,{0}%
+machine.gene_sequencer.page.rank_odds,等级概率
+machine.gene_sequencer.page.library,库中最高
+machine.gene_sequencer.page.familiarity,熟悉度
+machine.gene_sequencer.page.familiarity_value,+{0}%
+machine.gene_sequencer.page.none,—
+machine.gene_sequencer.page.install.pool,待选基因
+machine.gene_sequencer.page.install.pick_none,至少选一个基因。
+machine.gene_sequencer.page.install.factor_positive,{0} {1}
+machine.gene_sequencer.page.install.factor_negative,{0} ×{1}
+machine.gene_sequencer.page.install.result_raise,{0} {1} → {2}
+machine.gene_sequencer.page.install.floor,触发概率保底，耗电与安装时间大幅提高
+machine.gene_sequencer.page.install.floor_value,× {0}
+codex.name.sequencer,金鸢尾兰基因测序仪
+codex.hint.sequencer,“我们老式的基因测序仪已经完全超越了先进的DNA编辑器”——一位金鸢尾兰帝国副官。\n在成为特许花师后可以买到。
+codex.sequencer.blurb,帝国育种档案室淘汰的旧机器，侧板上还贴着封条。在测序中没有种子受到伤害。
+codex.sequencer.inputs,金鸢尾兰基因测序仪、电池\n任何作物的一粒种子\n安装时另需：空白 DNA 盘、30 mL 脂合剂
+codex.sequencer.body,若要提取种子的基因，首先需要「测序」：放入种子点「测序」，最多三个夜晚，除种子自带基因外，每夜可能发现隐性基因。\n然后点「提取」选择基因，完成后种子销毁，基因等级随机，该基因进入数据库，可重复使用。\n若要编辑种子基因，点「安装」，无需测序，选基因并各选目标等级进行组装：不可降级，不可互斥；品质与熟悉度影响成功率。
+codex.sequencer.note,机器属性会产生较大幅度影响。 质量影响各项操作成功率；性能影响进度；效率影响初始和每夜耗电。\n隐性基因不会遗传，数据库只保留最高级基因，低级会转换为熟悉度，提高安装成功率。
+codex.stage.library,基因库
+codex.stage.installed,新种子

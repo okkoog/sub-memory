@@ -12,7 +12,8 @@ Let your vending machine and fountain run themselves: they restock before each n
 
 All settings, item prices, power use and the Dr. Jackson chance included, are under the gear button in the Mods menu.
 
-### What's new in 1.1.3:
+### What's new in 1.1.7:
+- Updated for version 1.0.1.5
 - Refrigerator Vending Module for chilled drinks
 
 ## Mod compatibility
@@ -33,6 +34,7 @@ If you like this mod, a rating is much appreciated.
 + [Grow Rack](https://steamcommunity.com/sharedfiles/filedetails/?id=3834513637)
 + [Fortune Aquarium](https://steamcommunity.com/sharedfiles/filedetails/?id=3834518140)
 + [Unified Transit Hub](https://steamcommunity.com/sharedfiles/filedetails/?id=3836809715)
++ [Thieves Guild](https://steamcommunity.com/sharedfiles/filedetails/?id=3850883173)
 + [After Hours Options](https://steamcommunity.com/sharedfiles/filedetails/?id=3832002697)
 + [Point of No Return](https://steamcommunity.com/sharedfiles/filedetails/?id=3833834455)
 

@@ -26,10 +26,10 @@ text_025,Nie martw się. moje kredyty powinny trwać aż do naszego następnego 
 text_026,"Pozostawię cię do pracy, zatrzymuję się, gdy coś nowego ci pokażę."
 text_027,"Dziękuję za to, że poświęciłeś czas. pozwolę ci wrócić do pracy. zobacz następnym razem!"
 text_028,Zestaw rozbudowy gniazd na układy
-text_029,Jednorazowy zestaw dodający jedno gniazdo chipu do drukarki 3D lub deszyfratora haseł. Maksymalnie 3 gniazda w drukarce i 5 w deszyfratorze.
-text_030,Moduł rezonansowy
-text_031,Synchronizacja rezonansowa
-text_032,"Przejmuje 20% najsilniejszego parametru bazowego każdego sąsiedniego [modułu], niezależnie od znaku. Każdy kolejny moduł rezonansowy w tej samej maszynie zwiększa współczynnik przejmowania o 10 punktów procentowych. Moduły rezonansowe nie przejmują parametrów od siebie nawzajem."
+text_029,"Dodaje jedno gniazdo chipu do drukarki 3D, deszyfratora haseł lub przemysłowego drona zbierającego. Drukarka może mieć do 3 gniazd, deszyfrator do 5, a dron do 6."
+text_030,Moduł rezonansowy α
+text_031,Rezonans skoordynowany
+text_032,"Przejmuje 35% wartości bazowej o największym module z każdego sąsiedniego [modułu], zachowując znak. Nie dotyczy innych modułów rezonansowych."
 text_033,Wybierz
 text_034,Odczyt
 text_035,Układ drukarki 3D (pusta jednorazowa karta dostępu × 2)
@@ -40,7 +40,7 @@ text_039,Niskiego poziomu dostępnego źródła zasilania kompatybilnego z więk
 text_040,"Łatwa akumulatora „nieznanego pochodzenia”, wykonana przez Gabrielle."
 text_041,Wizyta Gabrielle (Test)
 text_042,Wyższa Reputacja 20 (Test)
-text_043,Moduły rezonansowe (trzy formy)
+text_043,Moduły rezonansowe α i β (po trzy kształty)
 text_044,Drukarka 3D (Test)
 text_045,Nowe czipy i materiały na receptę (test)
 text_046,Łatwa bateria do użycia (test)
@@ -128,7 +128,7 @@ compiler_next_overwrite_upgrade,"Następnie: nadpisz, aby podnieść poziom ({0}
 compiler_next_overwrite_downgrade,"Następnie: nadpisz, aby obniżyć poziom ({0} → {1})"
 compiler_working_overwrite_upgrade,Nadpisywanie z podniesieniem poziomu: {0} → {1}
 compiler_working_overwrite_downgrade,Nadpisywanie z obniżeniem poziomu: {0} → {1}
-compiler_full,Napisanie tego efektu przekroczyłoby 100% użytkowania.
+compiler_full,Zapis tego efektu przekroczyłby pojemność modułu.
 compiler_unknown,Ten efekt nie jest wspierany do kompilacji.
 compiler_conflict,Efekty są niezgodne.
 compiler_type,Ten efekt jest niezgodny z tym typem modułu.
@@ -168,27 +168,27 @@ compiler_working_enhance,Wzmacnianie: {0}
 compiler_enhance_risk,Każda próba używa jednego pisma źródłowego; pisma docelowe pozostają niezmienione.
 compiler_enhanced,Wzmocnienie się udało.
 compiler_enhance_failed,Poprawa nie powiodła się; dysk docelowy nie uległ zmianie.
-compiler_learning_desc_level,"Moduł zachowuje początkowe parametry bazowe i zyskuje {0} pkt proc. po każdym użyciu. Dodatnie parametry mogą osiągnąć {1}-krotność wartości początkowej, a ujemne mogą wzrosnąć najwyżej do zera."
-compiler_degrading_desc_level,"Początkowe parametry bazowe są mnożone przez {0}, lecz przy każdym użyciu dodatnie parametry tracą {1} pkt proc."
+compiler_learning_desc_level,"Moduł zachowuje początkowe parametry bazowe i zyskuje {0}% po każdym użyciu. Dodatnie parametry mogą osiągnąć {1}-krotność wartości początkowej, a ujemne mogą wzrosnąć najwyżej do zera."
+compiler_degrading_desc_level,"Początkowe parametry bazowe są mnożone przez {0}, lecz przy każdym użyciu dodatnie parametry tracą {1}%."
 compiler_overvolted_desc_level,"Początkowe parametry bazowe są mnożone przez {0}, ale każde użycie może zniszczyć moduł z prawdopodobieństwem {1}%."
 compiler_premium_desc,Parametry bazowe tego modułu rosną o {0}%.
 compiler_inferior_desc,Parametry bazowe tego modułu spadają o {0}%.
 compiler_receiver_desc,Każdy sąsiedni [węzeł] daje temu modułowi tymczasową premię {0}% do parametrów.
 compiler_top_desc,"Jeśli moduł dotyka górnej krawędzi komory, otrzymuje tymczasową premię {0}% do parametrów."
 compiler_side_desc,"Jeśli moduł dotyka lewej krawędzi komory, otrzymuje tymczasową premię {0}% do parametrów."
-compiler_learning_desc,"Moduł zachowuje początkowe parametry bazowe i zyskuje {0} pkt proc. po każdym użyciu. Dodatnie parametry mogą osiągnąć {1}-krotność wartości początkowej, a ujemne mogą wzrosnąć najwyżej do zera."
+compiler_learning_desc,"Moduł zachowuje początkowe parametry bazowe i zyskuje {0}% po każdym użyciu. Dodatnie parametry mogą osiągnąć {1}-krotność wartości początkowej, a ujemne mogą wzrosnąć najwyżej do zera."
 compiler_feedback_desc,"Początkowe parametry bazowe rosną o 25%, ale moduł tymczasowo przejmuje {0}% ujemnych parametrów bazowych sąsiednich [modułów]."
 compiler_not_compilable,Tego szczególnego efektu nie można skomponować.
-compiler_fixed_effect,Niekomponowane
-compiler_no_compilable_effect,"Żaden efekt specjalny nie może być eksportowany, lub eksportowanie go przekracza 100% użytkowania."
-compiler_extract_capacity,Eksport ten negatywny efekt przekroczyłby 100% użytkowania modułu.
+compiler_fixed_effect,Nie można kompilować
+compiler_no_compilable_effect,Brak efektów specjalnych do wyodrębnienia lub ich wyodrębnienie przekroczyłoby pojemność modułu.
+compiler_extract_capacity,Wyodrębnienie tego negatywnego efektu przekroczyłoby pojemność modułu.
 tuning_matrix_name,Moduł matrycy strojenia
-tuning_matrix_desc,Używa dysków kompilacji do wzmocnienia statystyk bazowych modułu docelowego. Wyższy poziom efektu daje większe wzmocnienie i mniejszą szansę powodzenia. Każde strojenie zastępuje poprzednie.
+tuning_matrix_desc,"Dostraja moduł za pomocą dysku kompilacji. Efekty wyłącznie negatywne zwiększają pojemność o 25% na poziom. Efekty pozytywne i mieszane wzmacniają wszystkie trzy statystyki bazowe. Oba rodzaje strojenia mogą działać jednocześnie i zastępują tylko strojenie tego samego typu. Wyższy poziom daje większą premię, ale zmniejsza szansę powodzenia."
 tuning_matrix_blank,Nie wstrząśnięty.
-tuning_matrix_current,Poziom strojenia: {0}
-compiler_next_tune,"Następnie: dostrój do poziomu {0}, dodając {1} punktów procentowych do wszystkich trzech parametrów bazowych"
+tuning_matrix_current,Poziom strojenia pozytywnego: {0}
+compiler_next_tune,"Następnie: dostrój do poziomu {0}, dodając {1}% do wszystkich trzech parametrów bazowych"
 compiler_working_tune,Strojenie za pomocą: {0}
-compiler_tune_risk,Sukces zastępuje poprzedni ton; porażka pozostawia go niezmienionym.
+compiler_tune_risk,Sukces zastępuje tylko strojenie tego samego typu. Niepowodzenie niczego nie zmienia. Każda próba zużywa jeden zapis na dysku.
 compiler_tuned,Tuning się udał.
 compiler_tune_failed,Tuning zawiódł; istniejący bonus nie uległ zmianie.
 compiler_copy_failed,Kopiowanie nie powiodło się; biały dysk został wyczerpany.
@@ -227,7 +227,7 @@ debug_items_nodes,Szkolenie dla wszystkich trzech węzłów
 debug_items_compiler,Kompilator warsztatowy + 4 białe dyski + matryca tuningu
 debug_items_printer,Pracownik 3D drukarki
 debug_items_materials,"Warsztat | Chipy, moduły i materiały testowe"
-debug_items_resonance,Zestaw do testowania modułu Resonance
+debug_items_resonance,Warsztat | Moduły rezonansowe α i β (po trzy kształty)
 debug_items_battery,Szybkie akumulatory do użytku x3
 debug_story_status,Historia warsztatów Wydatki i status wydarzeń
 debug_story_visit,Wprowadzenie do warsztatu lub regularna wizyta
@@ -632,7 +632,7 @@ drone_upgrade_hint,"Praca: zbiera podczas snu i wraca na zewnętrzną ladę. Czu
 drone_last_result,"Ostatnia wyprawa: {0} przeszukań, {1} przedmiotów zabranych, {2} odrzuconych, zużyto {3} kJ."
 drone_night_result,Dron zakończył misję zbierania i przywiózł {0} przedmiotów. Nie został zaatakowany.
 debug_items_drone,"Dron | Maszyna, bateria i pistolet"
-debug_items_drone_upgrades,Dron | Wszystkie materiały ulepszeń
+debug_items_drone_upgrades,Dron | Materiały i standardowe narzędzie do modernizacji przemysłowej
 drone_defense,Obrona: {0}%
 drone_upgrade_armament,Uzbrojenie ({0}): {1}/{2}
 aui_section_attributes,Atrybuty
@@ -704,7 +704,7 @@ aui_power_draw,Zużycie energii
 aui_nightly_learning,Cykle nauki na noc
 aui_nightly_grades,Poziomy na noc
 machine_storage_kit_name,Standardowe narzędzie do modernizacji przemysłowej
-machine_storage_kit_desc,Powiększa komory wejściową i wyjściową pieca oraz dodaje miejsca na moduły pieca i dodatki. Może też dodać drugą linię produkcyjną do drukarki 3D. Jedna modernizacja na urządzenie.
+machine_storage_kit_desc,"Powiększa piec i dodaje pola na moduły oraz dodatki lub zmienia drona zbierającego w wersję przemysłową. W drukarce 3D pierwsze użycie dodaje drugą linię, a drugie trzecią oraz wspólne pola na moduły druku i materiały."
 furnace_auxiliary_input,Dodatki
 furnace_specialist_modules,Moduły pieca
 furnace_compact_modules_hint,"Opróżnij stare pola i otwórz ponownie piec, aby uaktualnić układ."
@@ -1066,3 +1066,45 @@ vi_partner_bye,"Pa, pa~"
 vi_partner_space,"Zrobisz mi trochę miejsca na te chipy?\nJak któryś spadnie, będziemy go szukać do wieczora."
 sword_ron_hilt_chip_name,Chip drukarki 3D (rękojeść służbowa Ron)
 sword_ron_hilt_chip_desc,Czip z planami do drukarki 3D.
+adult_tourist_name,Międzygwiezdny poszukiwacz uciech
+adult_tourist_intro,Jutro mój statek odlatuje.
+adult_tourist_request,Fajki! Alkohol! Zabawki! Chcę zabrać ze sobą po trochu wszystkiego. Po jednej sztuce wystarczy.
+adult_worker_name,Seksoholik ze środkowego poziomu
+adult_worker_intro,"Masz jakiś tani drobiazg? Ostatnio, jak tylko dopada mnie stres, w głowie mam tylko jedno.\nNajpierw powiedz, ile kosztuje. Muszę jeszcze mieć za co zjeść."
+resonance_beta_name,Moduł rezonansowy β
+resonance_beta_effect,Wspólny rezonans
+resonance_beta_desc,"Bazowa wydajność, efektywność i jakość wynoszą po 15%. Każdy kolejny moduł rezonansowy (α lub β) w tej samej maszynie zwiększa wszystkie trzy wartości bazowe o 15%."
+drone_industrial_name,Przemysłowy dron zbierający
+drone_industrial_desc,"Sekcja inteligentnych modułów przyjmuje moduły uniwersalne. Wbudowanego chipu mapy śmietniska nie można wyjąć. Liczbę gniazd na chipy mapy można zwiększyć z 1 do 6. Szansa na znalezienie przypiętego przedmiotu przy każdym poszukiwaniu wynosi 25%, a w przypadku kradzionych dóbr luksusowych w Porcie Przemytników 7,5%. Każdą szansę dzieli się przez liczbę dostępnych rodzajów. Duplikaty liczą się tylko raz."
+drone_map_bay,Chipy mapy
+drone_smart_bay,Inteligentne moduły
+drone_target_bay,Przypięte znaleziska
+drone_anchor_label,Przypięcie
+drone_anchor_active,Aktywne
+drone_anchor_other_map,Niedostępny na tej mapie
+drone_anchor_unavailable,Nie można przypiąć
+drone_map_smuggler,Chip mapy (Port przemytników)
+drone_map_industrial,Chip mapy (Stara dzielnica przemysłowa)
+drone_worn_engineering_crate,Zniszczona skrzynia zaopatrzeniowa Odlewni Inżynieryjnej
+drone_map_dump,Chip mapy (Śmietnisko)
+drone_map_dump_desc,Chip ze współrzędnymi śmietniska. Piętrzą się tu góry odpadów z całej stacji.\nWbudowany w przemysłowego drona zbierającego.\nZagrożenie  Umiarkowane
+drone_map_dump_flavor,"Tutaj śmieci to po prostu towar, który jeszcze nie znalazł kupca."
+drone_map_industrial_desc,"Chip ze współrzędnymi starej dzielnicy przemysłowej. W opuszczonych halach wciąż leżą materiały przemysłowe, części maszyn i narzędzia do napraw.\nZagrożenie  Niskie"
+drone_map_industrial_flavor,"Gdy wstrzymano produkcję, załodze nakazano natychmiastową ewakuację. Najwyraźniej nie zdążyli wszystkiego zabrać."
+drone_map_smuggler_desc,"Chip ze współrzędnymi portu przemytników. W dokach frachtowców często można znaleźć alkohol i leki, a czasem nawet kontrabandę.\nZagrożenie  Wysokie"
+drone_map_smuggler_flavor,"Za każdym razem, gdy patrol przeprowadza niezapowiedzianą kontrolę frachtowców, tutejsze śmieci nagle zyskują na wartości."
+tuning_matrix_negative_current,Poziom strojenia negatywnego: {0} (pojemność {1}%)
+compiler_next_tune_negative,"Następnie: strojenie negatywne do poziomu {0}, ustawienie pojemności na {1}%"
+compiler_tune_over_capacity,Obecna zajętość przekracza nową pojemność. Strojenie jest niemożliwe.
+printer_specialist_modules,Moduły druku
+production_load_name,Moduł produkcji z przeciążeniem
+production_load_effect,Produkcja z przeciążeniem
+production_load_desc,"Za każde 75 pkt wydajności piec wytwarza co noc dodatkową partię, zużywając tylko materiały.\nDrukarka wykorzystuje pozostałą pracę do druku kolejnej partii. Energia jest pobierana raz na cykl dla wszystkich linii łącznie."
+production_precision_name,Moduł druku precyzyjnego
+production_precision_effect,Druk precyzyjny
+production_precision_desc,Drukowanie zużywa o 50% mniej każdego materiału. Ilość zaokrągla się w górę.
+debug_items_production_modules,Warsztat | Przeciążenie i druk precyzyjny
+drone_gift_hello,"Jak tam interesy? O, twój dron zbierający jest już w wersji przemysłowej?"
+drone_gift_offer,To przyszłam w samą porę. Szkoda by było wysyłać go tylko na śmietnisko.
+drone_gift_handoff,"Proszę, chip mapy starej dzielnicy przemysłowej i zestaw rozbudowy gniazd na układy. Jedno i drugie dla ciebie!"
+drone_gift_bye,"Najpierw zamontuj dodatkowe gniazdo za pomocą zestawu, a potem włóż do niego chip.\nNastępnym razem opowiesz mi, co znalazł!"

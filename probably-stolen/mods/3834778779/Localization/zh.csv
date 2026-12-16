@@ -57,7 +57,7 @@ parmesan_effect,帕玛森：卖给有预算的顾客后，为其补充付款前�
 gouda_effect,高达：每售出一块，额外获得顾客所属阵营的 3 点声望。
 blue_effect,蓝纹：售出后，本次来访的后续交易对你有利 5%。可与香水叠加，蓝纹自身不叠加。
 valencay_effect,瓦朗塞：捕鼠夹每晚必定抓到老鼠，捕获后有 50% 概率返还诱饵。
-pule_effect,普乐：售价翻倍，保留所有已成熟的接种效果。
+pule_effect,普乐额外加价 +100%，保留所有已成熟的接种效果。
 legacy_pule_effect,普乐：价格翻倍，并保留三种接种效果。
 culture_progress,{0}培养中：接种后已陈化 {1}/{2} 天。
 blue_trade_bonus,蓝纹奶酪交易加成
@@ -66,7 +66,7 @@ gouda_starter_name,氯化钙与硝酸钾制剂
 blue_starter_name,青霉菌接种剂
 valencay_starter_name,植物碳化粉末
 parmesan_targets,硬质奶酪
-gouda_targets,硬质或半硬质奶酪
+gouda_targets,软质、半硬质或硬质奶酪
 blue_targets,硬质或半硬质奶酪
 valencay_targets,任意奶酪
 starter_desc,选中后对自己的{0}使用。满瓶可用 10 次。
@@ -92,9 +92,9 @@ guide_cheese_title,浓缩与制酪
 guide_cheese_heating,蒸发化学设备模组
 guide_cheese_heating_body,装进加热板，每块额外增加 100% 蒸发量，加快去水。退休化学家和杰克逊博士各有 50% 概率售卖一块，标价 400。
 guide_cheese_finisher,化学制剂成型机
-guide_cheese_finisher_body,选择「鼠奶制酪」，每份消耗 400 ml 蛋白质溶液。成品由计入机器杂质后的蛋白质比例决定。
-guide_cheese_grades,三种成品
-guide_cheese_grades_body,低于 20% 无法输出。20% 至不足 50% 为合成奶酪，50% 至不足 75% 为半硬质奶酪，75% 及以上为硬质奶酪。
+guide_cheese_finisher_body,选择「鼠奶制酪」，立即消耗 400 ml 溶液。成品按机器引入杂质后的蛋白质比例分级。
+guide_cheese_grades,四种成品
+guide_cheese_grades_body,从 25%、40%、60%、80% 起依次产出合成、软质、半硬质、硬质奶酪。低于 25% 无法成型。
 guide_cheese_blending,搅拌机
 guide_cheese_blending_body,成品保留实际成分。用搅拌机打碎可回收溶液，回收量随机器损耗变化。
 guide_package_sealing,红色标签打印机
@@ -102,9 +102,9 @@ guide_package_sealing_body,把指定的 250 ml 试剂瓶或小瓶酒精装满蛋
 guide_package_sterilizing,消毒
 guide_package_sterilizing_body,对封装罐使用紫外线灯，或拖到加热器图标上做一次巴氏消毒。
 guide_package_opening,开罐
-guide_package_opening_body,需要持续加工时，先把鼠奶倒进普通液体容器。倒出后，罐子恢复为原瓶并保留余液。
+guide_package_opening_body,需要持续加工时，先把鼠奶倒进普通液体容器。倒出或饮用后，罐子恢复为原瓶并保留余液。
 guide_sale_fridge,冰镇
-guide_sale_fridge_body,把封装鼠奶放进通电的冰箱过夜，可获得原版冰镇加成。离开冰箱后，加成按原版规则到期。
+guide_sale_fridge_body,封装鼠奶和软质奶酪在通电的冰箱里过夜可获得冰镇加成。取出后，加成按原版规则到期。
 guide_sale_safety,售卖安全
 guide_sale_safety_body,出售蛋白质低于 20% 或含有微生物的鼠奶，会按成交额计入「危害消费者安全」。
 guide_sale_merchants,食品卖家
@@ -113,14 +113,14 @@ guide_culture_title,接种与成熟
 guide_culture_parmesan,帕玛森奶酪
 guide_culture_parmesan_body,对硬质奶酪使用乳酸菌接种剂，再陈化 5 天。售出时返还顾客付款前剩余预算的 10%，每次来访限一次。
 guide_culture_gouda,高达奶酪
-guide_culture_gouda_body,对半硬质或硬质奶酪使用氯化钙与硝酸钾制剂，再陈化 3 天。每售出一块，额外增加该顾客所属阵营的 3 点声望。
+guide_culture_gouda_body,对软质、半硬质或硬质奶酪使用氯化钙与硝酸钾制剂，再陈化 3 天。每售出一块，增加顾客所属阵营的 3 点声望。
 guide_culture_blue,蓝纹奶酪
 guide_culture_blue_body,对半硬质或硬质奶酪使用青霉菌接种剂，再陈化 4 天。售出后，本次来访的后续交易获得 5% 价格加成，作用范围与香水相同。
 guide_aging_title,陈化、捕鼠与售卖
 guide_aging_agewell,催陈器
 guide_aging_agewell_body,默认每晚陈化 1 天，通电的催陈器可加速。每日增值可设为 +3、+5 或 +7，陈化满 10 天的奶酪成为奢侈品。可排除合成奶酪或关闭增值，接种仍会成熟。
 guide_aging_pule,普乐奶酪
-guide_aging_pule_body,在同一块硬质奶酪上接种五种接种剂。全部成熟后变成普乐，售价翻倍并保留全部效果。已有普乐可以补种。
+guide_aging_pule_body,每种接种成熟后加价 10%。同一块硬质奶酪集齐五种后变成普乐，再加 100%，合计 +150%。已有普乐可以补种。
 guide_trap_bait,选择诱饵
 guide_trap_bait_body,所有奶酪都能作诱饵。空夹每晚有 1% 概率捕获，未接种的合成奶酪为 50%，其他奶酪通常为 80%。
 guide_trap_valencay,瓦朗塞奶酪
@@ -145,3 +145,32 @@ guide_prion_milk,朊病毒蛋白质
 guide_prion_milk_body,感染的母鼠新产的奶含朊病毒蛋白质。它计入总蛋白质，并随倒液和制酪转移。紫外线和巴氏消毒无法清除。
 guide_prion_feed,感染与销售
 guide_prion_feed_body,小鼠吃到含朊病毒蛋白质的食物或分配器饲料会感染。卖出含该成分的制品，按实收金额计入危害消费者安全。
+synthetic_cheese_name,合成奶酪
+soft_cheese_name,软质奶酪
+soft_cheese_desc,柔软的浅色外皮包裹着细腻的奶酪。
+extractor_name,奶酪抽取机
+extractor_desc,夜间按目标纯度抽取液体成分。每攒满 400 ml 制成一块奶酪。
+extractor_purity,目标纯度
+extractor_input,储水容器
+extractor_progress,{0:0.###} / 400 ml
+extractor_target,实际目标 {0:0.##}%
+extractor_batch_target,本批目标 {0:0.##}%
+extractor_idle,待机
+extractor_collecting,本批收集中
+extractor_ready,等待出料
+extractor_note_name,使用说明：奶酪抽取机
+extractor_note,装上电池，放入装有原液的容器。封装鼠奶需先倒出。\n选择目标纯度（蛋白质占比）。超出机器上限时，按上限制酪。\n每晚先抽蛋白质，再按比例抽取其余成分。缺料时可换瓶续抽。\n每抽满 400 ml 制成一块奶酪。合成、软质、半硬质和硬质奶酪的纯度门槛依次为 25%、40%、60% 和 80%。\n拆下模组会清空进度。原料退回槽内容器，装不下的部分报废。
+extractor_note_modules,模组影响：\n效率：降低功耗，基础耗电为每晚 4 点。\n性能：每晚可抽 200 ml，每提高 100% 多抽 200 ml。\n质量：加成 0%、100%、200% 时，纯度上限分别为 40%、70%、100%。\n加装模组后，效率和性能立即生效。质量加成和切档从下一批生效。
+auto_milker_name,自动挤奶器
+auto_milker_desc,放入鼠笼并装上液体容器。每晚产奶后自动挤奶，也可主动触发。
+auto_milker_collect,立即挤奶
+culture_price_bonus,成熟加价 +{0}%
+guide_equipment_title,自动挤奶与抽取
+guide_equipment_milker_body,向退休养鼠人购买。放入鼠笼和有余量的液体容器后，每晚产奶后收集整笼，也可主动挤奶。简易模式停用。
+guide_equipment_extractor_body,向博士购买。装入电池和原液，选 25%、40%、60%、80% 或 100%。先抽蛋白质，再按比例抽其他成分。
+guide_equipment_throughput,按批抽取
+guide_equipment_throughput_body,性能 0%、100%、200% 时，每晚可抽 200、400、600 ml。进度攒满 400 ml 出一块奶酪，缺料可换瓶续抽。
+guide_equipment_quality,品质与切档
+guide_equipment_quality_body,品质 0%、100%、200% 时，纯度最高为 40%、70%、100%。超限自动降低目标。切档和新模组的品质从下一批生效。
+guide_equipment_reset,拆卸模组
+guide_equipment_reset_body,装入模组立即应用效率。拆下模组清空当前批次，按原比例把原料退回槽内容器，装不下的部分报废。

@@ -1,0 +1,25 @@
+{
+  "nebulaCenter": [
+    1250,
+    1240
+  ],
+  "nebulaRadius": 340,
+  "coreMaxRadius": 145,
+  "refreshDays": 3,
+  "surveyMinutes": 60,
+  "extractMinutes": 45,
+  "extractMbarL": 20000,
+  "minimumSiteSpacing": 36,
+  "radarCompression": {"factor":0.3,"minimum":240,"starMapMk2Bonus":180,"sensorArrayBonus":120,"relayBonus":220},
+  "rings": [
+    {"tier":"outer","distance":[165,315],"count":[3,4],"capacityMbarL":[45000,105000],"profiles":[
+      {"id":"hydrogen","gases":{"hydrogen":62,"helium":24,"methane":9,"argon":5},"aerosols":{"silica_aerosol":3000}},
+      {"id":"helium","gases":{"helium":56,"hydrogen":28,"nitrogen":12,"carbon_dioxide":4},"aerosols":{"silica_aerosol":10000}},
+      {"id":"nitrogen","gases":{"nitrogen":42,"hydrogen":24,"helium":14,"oxygen":12,"argon":8},"aerosols":{"silica_aerosol":4000}}
+    ]},
+    {"tier":"core","distance":[35,145],"count":[2,3],"capacityMbarL":[60000,140000],"profiles":[
+      {"id":"glaze","gases":{"glaze_vapor":42,"argon":26,"hydrogen":10,"opal_vapor":9,"nitrogen":9,"helium":4},"aerosols":{"silica_aerosol":18000}},
+      {"id":"opal","gases":{"opal_vapor":35,"argon":25,"glaze_vapor":10,"hydrogen":12,"helium":8,"nitrogen":10},"aerosols":{"silica_aerosol":8000}}
+    ]}
+  ]
+}

@@ -57,7 +57,7 @@ parmesan_effect,Parmesan: restores 10% of the customer's remaining budget before
 gouda_effect,Gouda: each piece sold grants 3 extra reputation with the customer's faction.
 blue_effect,Blue cheese: after the sale you get 5% better prices for the rest of this visit. Stacks with perfume but not with another blue cheese.
 valencay_effect,Valençay guarantees a catch overnight in a rat trap and has a 50% chance of returning to inventory after the catch.
-pule_effect,Pule doubles the price and retains the effects of its mature starters.
+pule_effect,Pule adds another 100% to the price and keeps its mature starter effects.
 legacy_pule_effect,Pule doubles the price and retains its three original starter effects.
 culture_progress,Ripening {0}: {1}/{2} aging days since inoculation.
 blue_trade_bonus,Blue Cheese Trade Bonus
@@ -66,7 +66,7 @@ gouda_starter_name,Calcium Chloride and Potassium Nitrate Blend
 blue_starter_name,Blue Mold Culture
 valencay_starter_name,Carbonized Plant Powder
 parmesan_targets,hard cheese
-gouda_targets,hard or semi-hard cheese
+gouda_targets,soft, semi-hard or hard cheese
 blue_targets,hard or semi-hard cheese
 valencay_targets,cheese of any variety
 starter_desc,Select and apply to your own {0}. A full vial holds 10 doses.
@@ -92,9 +92,9 @@ guide_cheese_title,Concentrating Milk and Making Cheese
 guide_cheese_heating,Evaporation Chemistry Module
 guide_cheese_heating_body,Each evaporation module adds 100% to heating plate evaporation, speeding up water removal. The retired chemist and Dr. Jackson each have a 50% chance to offer one. List price: 400.
 guide_cheese_finisher,Chemical Finisher
-guide_cheese_finisher_body,Select Make cheese from rat milk. Each batch uses 400 ml of protein solution. The result depends on protein content after machine contamination.
-guide_cheese_grades,Cheese Varieties
-guide_cheese_grades_body,Below 20% produces no cheese. At 20% or more you get synthetic cheese, at 50% semi-hard cheese, and at 75% hard cheese.
+guide_cheese_finisher_body,Select Make cheese from rat milk to process 400 ml immediately. The grade depends on protein after machine contamination.
+guide_cheese_grades,Four Cheese Grades
+guide_cheese_grades_body,Synthetic starts at 25% protein, soft at 40%, semi-hard at 60%, and hard at 80%. Below 25%, nothing is produced.
 guide_cheese_blending,Blender
 guide_cheese_blending_body,Finished cheese retains its composition. Blend it to recover the solution. The blender's loss rate determines how much you recover.
 guide_package_sealing,Red Label Printer
@@ -102,9 +102,9 @@ guide_package_sealing_body,Fill an eligible 250 ml reagent bottle or Mini Alcoho
 guide_package_sterilizing,Sterilizing
 guide_package_sterilizing_body,Use a UV lamp on a sealed can or drag it onto a heating plate icon to pasteurize it once.
 guide_package_opening,Opening a Can
-guide_package_opening_body,For further processing, pour the milk into a regular container. The can returns to its original bottle and retains any remaining liquid.
+guide_package_opening_body,Pour the milk into a regular container for processing. Pouring or drinking from the can restores its original bottle with any milk left inside.
 guide_sale_fridge,Chilling
-guide_sale_fridge_body,Leave sealed milk in a powered refrigerator overnight for the chilled price bonus. It expires normally once the milk leaves the fridge.
+guide_sale_fridge_body,Keep sealed milk or soft cheese in a powered fridge overnight for the chilled price bonus. It expires normally after removal.
 guide_sale_safety,Sale Safety
 guide_sale_safety_body,Selling milk below 20% protein or with any microbes adds its sale value to Consumer Endangerment.
 guide_sale_merchants,Food Sellers
@@ -113,14 +113,14 @@ guide_culture_title,Starters and Maturation
 guide_culture_parmesan,Parmesan
 guide_culture_parmesan_body,Apply Lactic Culture to hard cheese and age it for 5 days. Selling it restores 10% of the customer's remaining budget before payment, once per visit.
 guide_culture_gouda,Gouda
-guide_culture_gouda_body,Apply Calcium Chloride and Potassium Nitrate Blend to semi-hard or hard cheese and age it for 3 days. Each sale adds 3 extra reputation with the customer's faction.
+guide_culture_gouda_body,Use Calcium Chloride and Potassium Nitrate Blend on soft, semi-hard or hard cheese. Age 3 days. Each sale adds 3 faction reputation.
 guide_culture_blue,Blue Cheese
 guide_culture_blue_body,Apply Blue Mold Culture to semi-hard or hard cheese and age it for 4 days. After the sale, later trades get 5% better prices for the rest of the visit, like perfume.
 guide_aging_title,Aging, Rat Traps and Sales
 guide_aging_agewell,AgeWell
 guide_aging_agewell_body,By default cheese and sealed milk age 1 day a night. A powered AgeWell speeds that up. Choose +3, +5 or +7 per day. Cheese becomes a luxury item at 10 days. You can exclude synthetic cheese or disable value gain. Starters still mature.
 guide_aging_pule,Pule Cheese
-guide_aging_pule_body,Apply all five starters to the same hard cheese. It becomes Pule once they mature, doubling its price and keeping their effects. Existing Pule can take the new starter.
+guide_aging_pule_body,Each mature starter adds 10% to the price. All five turn hard cheese into Pule, adding another 100% for +150% total. Existing Pule can take starters.
 guide_trap_bait,Choosing Bait
 guide_trap_bait_body,All cheeses work as bait. The overnight catch chance is 1% for an empty trap, 50% with plain synthetic cheese and normally 80% with other cheeses.
 guide_trap_valencay,Valençay Cheese
@@ -145,3 +145,32 @@ guide_prion_milk,Prion Protein
 guide_prion_milk_body,Infected rats produce milk with prion protein. It counts as protein and transfers with pouring and cheesemaking. UV and pasteurization leave it in the milk.
 guide_prion_feed,Infection and Sales
 guide_prion_feed_body,Rats become infected when they eat contaminated food or dispenser feed. Selling goods with prion protein adds the sale proceeds to consumer endangerment.
+synthetic_cheese_name,Synthetic cheese
+soft_cheese_name,Soft cheese
+soft_cheese_desc,A pale rind wraps a soft, creamy center.
+extractor_name,Cheese Extractor
+extractor_desc,Collects liquid components overnight at the target purity. Every 400 ml makes one cheese.
+extractor_purity,Target Purity
+extractor_input,Liquid Container
+extractor_progress,{0:0.###} / 400 ml
+extractor_target,Actual target {0:0.##}%
+extractor_batch_target,Batch target {0:0.##}%
+extractor_idle,Idle
+extractor_collecting,Batch in progress
+extractor_ready,Waiting for output
+extractor_note_name,Instructions: Cheese Extractor
+extractor_note,Insert a battery and a container of protein-rich liquid. Pour sealed milk into an open container first.\nSelect the target protein percentage. The machine caps it at the start of each batch.\nEach night it draws protein first, then other components in proportion. Swap containers if needed.\nEvery 400 ml makes one cheese. Synthetic, soft, semi-hard and hard cheese require at least 25%, 40%, 60% and 80% protein respectively.\nRemoving a module resets progress and returns the liquid to the container. Any excess is lost.
+extractor_note_modules,Module effects:\nEfficiency: Reduces power use from a base of 4 per night.\nPerformance: Starts at 200 ml per night. Each +100% adds 200 ml per night.\nQuality: At 0%, 100% and 200%, purity caps are 40%, 70% and 100%.\nNew modules affect efficiency and performance immediately.\nQuality bonuses and target changes take effect with the next batch.
+auto_milker_name,Automatic Milker
+auto_milker_desc,Place it in a rat cage with a liquid container. Collects after nightly production and can be activated manually.
+auto_milker_collect,Collect milk
+culture_price_bonus,Mature starter bonus +{0}%
+guide_equipment_title,Automated Dairy Equipment
+guide_equipment_milker_body,Buy from the retired rancher. Place it in a rat cage with a container. It collects after nightly production or on command in Standard Mode.
+guide_equipment_extractor_body,Buy from Dr. Jackson. Insert a battery and a liquid container. Select 25%, 40%, 60%, 80% or 100%. It draws protein first.
+guide_equipment_throughput,Batch Progress
+guide_equipment_throughput_body,At 0%, 100% and 200% performance, it draws 200, 400 and 600 ml a night. Each 400 ml makes one cheese. Swap containers to finish a partial batch.
+guide_equipment_quality,Quality and Purity
+guide_equipment_quality_body,At 0%, 100% and 200% quality, purity caps are 40%, 70% and 100%. The cap lowers the target. New settings or quality apply from the next batch.
+guide_equipment_reset,Module Removal
+guide_equipment_reset_body,New modules improve efficiency immediately. Removing one resets the batch, returning as much liquid as the container can hold.

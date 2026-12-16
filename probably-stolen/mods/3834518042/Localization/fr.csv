@@ -1,12 +1,13 @@
 # better_merchants - French strings
 shop_name_farm,Serre
-shop_name_chem,Chimiste clandestin
+shop_name_chem,Mix & Matter
 shop_name_guns,Armurerie
 shop_name_redimp,Brasserie Red Imp
 shop_name_pharma,Clinique Ashvin
 shop_name_mining,GP Mining
-shop_name_water,Boutique d'eau
+shop_name_water,Eau de référence
 shop_name_market,Marché du caniveau
+shop_name_junker,Vente de récup
 shop_name_stash,Étal sans enseigne
 shop_name_hypertech,Repaire Hypertech
 config_first_batch_discount,Remise sur le premier lot
@@ -67,6 +68,19 @@ config_shop_closure,Fermeture hebdomadaire
 config_shop_closure_tip,Chaque boutique est fermée un jour par semaine et ce jour varie selon la boutique : le lundi pour le Dr Jackson. Désactivé : plus de nouvelles fermetures ; une fermeture en cours se termine avec sa journée.
 config_night_shops_via_intro,Boutiques de nuit dès la première amélioration
 config_night_shops_via_intro_tip,"Activé : acheter la première amélioration d'un fournisseur ouvre sa boutique de nuit, et l'amélioration Boutique de nuit n'est pas proposée. Désactivé : la Boutique de nuit est une amélioration Wild à part, avant Actions, et une boutique ouverte par la première amélioration reste fermée jusqu'à ce que vous l'achetiez."
+config_orders_den,Commandes spéciales au Repaire Hypertech
+config_orders_den_tip,Activé : le Repaire Hypertech prend les commandes spéciales quand il est ouvert. Désactivé : il n'en prend aucune.
+config_orders_stall,Commandes spéciales à l'Étal sans enseigne
+config_orders_stall_tip,Activé : l'Étal sans enseigne prend les commandes spéciales quand il est ouvert. Désactivé : il n'en prend aucune.
+night_market_unlock_shop,Achetez l'amélioration Boutique de nuit de cette boutique.
+night_market_unlock_den,Achetez l'amélioration Wild du Contrebandier Hypertech.
+night_market_unlock_stall,Achetez l'amélioration Wild de l'Étal sans enseigne.
+config_free_trip_shops,Les boutiques de nuit ne coûtent aucune sortie
+config_free_trip_shops_tip,"Activé : une sortie qui ne passe que par des boutiques de nuit (l'Étal sans enseigne et le Repaire Hypertech compris) laisse vos sorties de la nuit telles qu'elles étaient. Une sortie qui s'arrête aussi ailleurs en coûte une, comme d'habitude. Désactivé : chaque sortie en coûte une, comme dans le jeu. After Hours Options garde son propre nombre de sorties et ses règles de retour."
+config_free_trip_jackson,Le Dr Jackson ne coûte aucune sortie
+config_free_trip_jackson_tip,"Activé : une sortie qui ne passe que chez le Dr Jackson laisse vos sorties de la nuit telles qu'elles étaient. Une sortie qui s'arrête aussi ailleurs en coûte une, comme d'habitude. Désactivé : chaque sortie en coûte une, comme dans le jeu. After Hours Options garde son propre nombre de sorties et ses règles de retour."
+config_chem_black_market,Mix & Matter vend au marché noir
+config_chem_black_market_tip,"Désactivé : Mix & Matter relève des bas-fonds et ses ventes comptent pour la réputation des bas-fonds, pas celle du marché noir (et quittent le miroir de la Guilde des voleurs). Activé : c'est une boutique du marché noir, comme avant. Visible dès la prochaine arrivée."
 config_difficulty_markup,Majoration selon la difficulté
 config_difficulty_markup_tip,"Les boutiques de nuit appliquent la majoration que fixe votre difficulté là où le jeu vend les mêmes marchandises : les marchandises d'un marchand à la retraite portent sa majoration, celles qui ont quitté le comptoir du Dr Jackson portent la sienne. Les marchandises des fournisseurs n'en portent aucune, comme au téléphone. Désactivé : prix de base."
 config_jackson_goods_move,Les boutiques reprennent les marchandises du Dr Jackson
@@ -152,6 +166,13 @@ event_cave_in_title,Éboulement
 event_cave_in_desc,Le puits est fermé ; peu de minerai est remonté.
 event_cave_in_effect,{0} % de minerai en moins
 event_cave_in_effect2,Minerai {0} % plus cher
+event_big_haul_title,Gros butin
+event_big_haul_desc,Une équipe de récupérateurs a vidé toute sa cargaison par terre.
+event_big_haul_effect,"{0} % de filament, de vis et de calcin en plus"
+event_picked_over_title,Déjà pillé
+event_picked_over_desc,Les autres récupérateurs sont passés avant vous.
+event_picked_over_effect,"{0} % de filament, de vis et de calcin en moins"
+event_picked_over_effect2,"Filament, vis et calcin {0} % plus chers"
 event_heats_on_title,La pression monte
 event_heats_on_desc,Le receleur a laissé les pièces compromettantes chez lui.
 event_heats_on_effect,Pas de carte d'accès ni de module ce soir
@@ -167,7 +188,7 @@ config_section_auto_stock_mods,Approvisionnement auto : mods
 config_auto_stock,Vendre les objets des autres mods
 config_auto_stock_tip,Les boutiques vendent aussi un exemplaire de chaque objet compatible ajouté par d'autres mods (armes à l'armurerie et graines à la serre par exemple) dans la place laissée par leur propre stock et avec un choix différent à chaque visite. Un mod qui a ses propres tables de stock garde ses objets chez lui. Désactivé : stock d'origine uniquement.
 config_jackson_redirect,Envoyer les marchandises des autres mods du Dr Jackson vers les boutiques
-config_jackson_redirect_tip,"Ce que d'autres mods ajoutent au comptoir du Dr Jackson se vend plutôt dans la boutique qui lui convient (armes à l'armurerie, machines de chimie chez le chimiste clandestin et ainsi de suite), une fois cette boutique ouverte ; un jour de fermeture, ces marchandises restent hors de son comptoir et attendent la prochaine nuit d'ouverture. Les marchandises qu'aucune boutique ne convient à accueillir, et celles d'un mod qui a ses propres tables de stock, restent chez lui. Désactivé : rien des autres mods ne quitte son comptoir ni sa visite en boutique."
+config_jackson_redirect_tip,"Ce que d'autres mods ajoutent au comptoir du Dr Jackson se vend plutôt dans la boutique qui lui convient (armes à l'armurerie, machines de chimie chez le Mix & Matter et ainsi de suite), une fois cette boutique ouverte ; un jour de fermeture, ces marchandises restent hors de son comptoir et attendent la prochaine nuit d'ouverture. Les marchandises qu'aucune boutique ne convient à accueillir, et celles d'un mod qui a ses propres tables de stock, restent chez lui. Les marchandises de Black Market Arsenal se vendent dans leur boutique une fois ouverte et, d'ici là, sur son comptoir ; ses propres ajouts à son comptoir en restent écartés. Désactivé : rien des autres mods ne quitte son comptoir ni sa visite en boutique."
 config_auto_stock_budget,Objets des autres mods : place au comptoir (%)
 config_auto_stock_budget_tip,Part maximale du comptoir qu'un mod peut occuper après les marchandises de la boutique. Un vol la réduit comme le reste du stock.
 config_auto_stock_price_cap,Objets des autres mods : limite de prix (%)
@@ -208,3 +229,121 @@ item_type_module,modules
 config_section_visits,Visites des marchands
 config_visit_tip,Activé : ce marchand garde ses visites hebdomadaires en boutique comme dans le jeu. Désactivé : il cesse de passer dans votre boutique et ne vend que dans sa boutique de nuit. La visite de remerciement après l'amélioration a toujours lieu.
 config_visit_smuggler_tip,"Activé : le Contrebandier Hypertech passe dans votre boutique comme dans le jeu, avec son service payant. Désactivé : ses visites cessent, son service est inutilisable, et il ne vend qu'au Repaire Hypertech."
+special_order_title,Commande spéciale
+special_order_line,{0}x {1}
+special_order_ready,prête
+special_order_ready_day,dans {0} jours
+special_order_ready_tomorrow,demain
+special_order_ready_two,dans deux jours
+special_order_pickup_line,Objets à récupérer : {0}
+special_order_delivery_day,livraison dans {0} jours
+special_order_delivery_tomorrow,livraison demain
+special_order_delivery_two,livraison dans deux jours
+special_order_on_its_way,en route
+special_order_delivered_title,Marchandises livrées
+special_order_courier_name,Coursier des boutiques de nuit
+special_order_courier_line,Livraison des boutiques de nuit ! Je pose votre commande sur le comptoir.
+special_order_courier_done,C'est tout. Bonne journée.
+special_order_pickup_button,Retrait des commandes ({0})
+night_market_tablet_name,Marché de nuit
+night_market_tablet_desc,Une tablette de revendeur pour commander aux boutiques de nuit. Double-cliquez pour l'ouvrir.
+night_market_tablet_jackson_line,"Je tiens ça du revendeur Hypertech, il y a des années. Elle vous servira plus qu'à moi, alors moitié prix."
+night_market_home,Accueil
+night_market_search,Rechercher
+night_market_orders,Commandes
+night_market_today,Jour {0} ({1})
+night_market_weekday_0,dim.
+night_market_weekday_1,lun.
+night_market_weekday_2,mar.
+night_market_weekday_3,mer.
+night_market_weekday_4,jeu.
+night_market_weekday_5,ven.
+night_market_weekday_6,sam.
+night_market_closed_today,Fermé aujourd'hui
+night_market_storefronts,Boutiques
+night_market_order_again,Commander à nouveau
+night_market_nothing_yet,Rien pour l'instant.
+night_market_your_orders,Vos commandes
+night_market_none_open,Aucune en cours.
+night_market_item_one,{0} objet
+night_market_item_many,{0} objets
+night_market_pickup,Retrait
+night_market_delivery,Livraison
+night_market_ready,Prête
+night_market_ready_tomorrow,Prête demain
+night_market_ready_two,Prête dans deux jours
+night_market_ready_in,Prête dans {0} jours
+night_market_arrives_today,Livraison aujourd'hui
+night_market_arrives_tomorrow,Livraison demain
+night_market_arrives_two,Livraison dans deux jours
+night_market_arrives_in,Livraison dans {0} jours
+night_market_history,Historique des commandes
+night_market_col_day,Jour
+night_market_col_item,Objet
+night_market_col_shop,Boutique
+night_market_col_method,Mode
+night_market_col_paid,Payé
+night_market_col_status,Statut
+night_market_day_n,Jour {0}
+night_market_waiting,En attente de retrait
+night_market_ready_day,Prête jour {0}
+night_market_arrives_day,Livraison jour {0}
+night_market_cancelled,Annulée
+night_market_refunded,Remboursée
+night_market_collected_day,Retirée jour {0}
+night_market_delivered_day,Livrée jour {0}
+night_market_tagline_farm,Cultivé sous le pont
+night_market_tagline_chem,Pas de questions
+night_market_tagline_guns,"Imprimez, chargez"
+night_market_tagline_redimp,"Bière fraîche, prix doux"
+night_market_tagline_pharma,"Sans rendez-vous, la nuit"
+night_market_tagline_mining,Du minerai à la caisse
+night_market_tagline_water,"Propre, en gros"
+night_market_tagline_market,Tout frais du caniveau
+night_market_tagline_junker,Démonté pour pièces
+night_market_tagline_stash,"Ici ce soir, parti demain"
+night_market_tagline_hypertech,"Pièces d'ailleurs, sans reçu"
+night_market_all,Tout
+night_market_other,Autres
+night_market_matches,{0} pour « {1} »
+night_market_no_matches,Aucun résultat.
+night_market_locked,Verrouillé
+night_market_opens_with,Débloqué par {0}
+night_market_on_order,{0} en commande
+night_market_closed_weekday,Fermé le {0}
+night_market_orders_count,Commandes {0}/{1}
+night_market_sold_by,Vendu par
+night_market_copies,Quantité
+night_market_max,Max {0}
+night_market_total,Total
+night_market_order,Commander
+night_market_percent,(+{0} %)
+night_market_closed_tomorrow_note,(Fermé demain)
+night_market_closed_day_note,(Fermé le {0})
+night_market_shop_full,{0}/{1} commandes en cours ici
+night_market_max_on_order,Max {0} en commande
+night_market_no_item,Aucun objet choisi
+night_market_this_shop,Cette boutique
+night_market_all_shops,Toutes les boutiques
+night_market_pay_title,Payer {0} ?
+night_market_back,Retour
+night_market_pay,Payer
+night_market_cash_after,Argent après
+night_market_not_enough,Pas assez d'argent
+night_market_copies_of,{0}x {1}
+night_market_method_line,{0} : {1}
+night_market_cant_order,Commande impossible pour l'instant
+night_market_not_sold,Plus vendu ici
+night_market_not_taking_orders,Ne prend pas de commandes
+night_market_toast_ordered,{0}x {1} commandé. {2}.
+night_market_toast_cancelled,Annulée. {0} remboursés.
+night_market_step_paid,Payée
+night_market_on_the_way,En route
+night_market_step_collected,Retirée
+night_market_step_delivered,Livrée
+night_market_now,Maintenant
+night_market_day_today,Aujourd'hui
+night_market_day_tomorrow,Demain
+night_market_day_two,Dans deux jours
+night_market_day_in,Dans {0} jours
+night_market_cancel,Annuler

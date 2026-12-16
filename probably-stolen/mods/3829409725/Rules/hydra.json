@@ -1,4 +1,4 @@
-{
+﻿{
   "modes": [
     {
       "id": "acid",
@@ -127,6 +127,25 @@
             "target.base": 1,
             "pipette.acid": 1
           }
+        },
+        {
+          "id": "sugar_precipitation",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "sugar",
+            "locations": [
+              "target"
+            ]
+          },
+          "conversion": true,
+          "consume": {
+            "target.sugar": 1,
+            "pipette.acid": 1
+          },
+          "produce": {
+            "debris": 1
+          },
+          "labelKey": "hydra_stage_sugar_precipitation"
         }
       ]
     },
@@ -257,6 +276,25 @@
             "target.acid": 1,
             "pipette.base": 1
           }
+        },
+        {
+          "id": "sugar_precipitation",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "sugar",
+            "locations": [
+              "target"
+            ]
+          },
+          "conversion": true,
+          "consume": {
+            "target.sugar": 1,
+            "pipette.base": 1
+          },
+          "produce": {
+            "debris": 1
+          },
+          "labelKey": "hydra_stage_sugar_precipitation"
         }
       ]
     },
@@ -580,6 +618,7 @@
         "alcohol"
       ],
       "labelKey": "hydra_mode_coffee",
+      "displayLiquidKey": "liquid_coffee_bean_mush",
       "mainLiquid": "coffee_mush",
       "priority": 90,
       "minShare": 0.01,
@@ -633,6 +672,7 @@
         "alcohol"
       ],
       "labelKey": "hydra_mode_fanta",
+      "displayLiquidKey": "liquid_fanta",
       "mainLiquid": "methylol",
       "priority": 110,
       "minShare": 0.01,
@@ -684,7 +724,7 @@
       "minShare": 0.5,
       "stages": [
         {
-          "id": "topup",
+          "id": "topup_dream",
           "kind": "topup",
           "conversion": false,
           "substrate": {
@@ -693,21 +733,6 @@
               "target"
             ]
           },
-          "additionalSubstrates": [
-            {
-              "liquid": "nightmare_cap_mush",
-              "locations": [
-                "target"
-              ]
-            },
-            {
-              "liquid": "coffee_mush",
-              "locations": [
-                "target"
-              ],
-              "ratio": 0.75
-            }
-          ],
           "catalytic": {
             "liquid": "alcohol",
             "locations": [
@@ -716,7 +741,48 @@
           },
           "catalyticFullAt": 5,
           "catalyticMin": 0,
-          "labelKey": "hydra_stage_alcohol_mixed"
+          "labelKey": "hydra_stage_alcohol_dream"
+        },
+        {
+          "id": "topup_nightmare",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "nightmare_cap_mush",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "alcohol",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 5,
+          "catalyticMin": 0,
+          "labelKey": "hydra_stage_alcohol_nightmare"
+        },
+        {
+          "id": "topup_coffee",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "coffee_mush",
+            "locations": [
+              "target"
+            ],
+            "ratio": 0.75
+          },
+          "catalytic": {
+            "liquid": "alcohol",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 5,
+          "catalyticMin": 0,
+          "labelKey": "hydra_stage_alcohol_coffee"
         }
       ]
     },
@@ -729,6 +795,36 @@
       "priority": 70,
       "minShare": 0.5,
       "stages": [
+        {
+          "id": "saltpeter_mineral",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "organic_waste",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "catalytic_culture",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalyticFullAt": 2.0,
+          "catalyticMin": 1,
+          "conversion": true,
+          "temperatureMin": 20,
+          "temperatureMax": 40,
+          "consume": {
+            "target.organic_waste": 40,
+            "pipette.mineral": 1
+          },
+          "produce": {
+            "saltpeter": 10,
+            "debris": 30
+          },
+          "labelKey": "hydra_stage_saltpeter_mineral"
+        },
         {
           "id": "balance",
           "kind": "balance",
@@ -743,14 +839,40 @@
           },
           "catalyticMin": 1,
           "labelKey": "hydra_stage_mineral",
-          "balanceUsePlantMin": true
+          "balanceUsePlantMin": true,
+          "substrate": {
+            "liquid": "water",
+            "locations": [
+              "target"
+            ]
+          }
         }
       ]
+    },
+    {
+      "id": "water",
+      "implementation": "builtin",
+      "detect": "exclusive",
+      "labelKey": "hydra_mode_water",
+      "mainLiquid": "water",
+      "priority": 1000,
+      "minShare": 0.0
+    },
+    {
+      "id": "concentration",
+      "implementation": "builtin",
+      "detect": "never",
+      "labelKey": "hydra_mode_concentration",
+      "mainLiquid": "water",
+      "targetWetness": "dry",
+      "priority": 0,
+      "minShare": 0.0
     },
     {
       "id": "blend_fanta",
       "implementation": "custom",
       "detect": "share",
+      "targetWetness": "any",
       "labelKey": "hydra_mode_blend_fanta",
       "mainLiquid": "fanta",
       "priority": 70,
@@ -760,7 +882,8 @@
         {
           "id": "blend",
           "kind": "euphoria",
-          "labelKey": "hydra_stage_blend"
+          "labelKey": "hydra_stage_blend",
+          "targetWetness": "any"
         }
       ]
     },
@@ -768,6 +891,7 @@
       "id": "blend_dream_cap_extract",
       "implementation": "custom",
       "detect": "share",
+      "targetWetness": "any",
       "labelKey": "hydra_mode_blend_dream_cap_extract",
       "mainLiquid": "dream_cap_extract",
       "priority": 70,
@@ -777,7 +901,8 @@
         {
           "id": "blend",
           "kind": "euphoria",
-          "labelKey": "hydra_stage_blend"
+          "labelKey": "hydra_stage_blend",
+          "targetWetness": "any"
         }
       ]
     },
@@ -785,6 +910,7 @@
       "id": "blend_nightmare_extract",
       "implementation": "custom",
       "detect": "share",
+      "targetWetness": "any",
       "labelKey": "hydra_mode_blend_nightmare_extract",
       "mainLiquid": "nightmare_extract",
       "priority": 70,
@@ -794,7 +920,456 @@
         {
           "id": "blend",
           "kind": "euphoria",
-          "labelKey": "hydra_stage_blend"
+          "labelKey": "hydra_stage_blend",
+          "targetWetness": "any"
+        }
+      ]
+    },
+    {
+      "id": "plant_matter",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_plant_matter",
+      "mainLiquid": "plant_matter",
+      "priority": 60,
+      "minShare": 0.5,
+      "stages": [
+        {
+          "id": "charring_plant_matter",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "plant_matter",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "conversion": true,
+          "temperatureMin": 130,
+          "consume": {
+            "pipette.plant_matter": 1
+          },
+          "produce": {
+            "char": 0.5
+          },
+          "labelKey": "hydra_stage_charring",
+          "allowEmptyTarget": true
+        }
+      ]
+    },
+    {
+      "id": "starch",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_starch",
+      "mainLiquid": "starch",
+      "priority": 60,
+      "minShare": 0.5,
+      "stages": [
+        {
+          "id": "charring_starch",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "starch",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "conversion": true,
+          "temperatureMin": 130,
+          "consume": {
+            "pipette.starch": 1
+          },
+          "produce": {
+            "char": 0.5
+          },
+          "labelKey": "hydra_stage_charring",
+          "allowEmptyTarget": true
+        }
+      ]
+    },
+    {
+      "id": "sugar",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_sugar",
+      "mainLiquid": "sugar",
+      "priority": 60,
+      "minShare": 0.5,
+      "stages": [
+        {
+          "id": "charring_sugar",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "sugar",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "conversion": true,
+          "temperatureMin": 130,
+          "consume": {
+            "pipette.sugar": 1
+          },
+          "produce": {
+            "char": 0.5
+          },
+          "labelKey": "hydra_stage_charring",
+          "allowEmptyTarget": true
+        }
+      ]
+    },
+    {
+      "id": "char",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_char",
+      "mainLiquid": "char",
+      "priority": 60,
+      "minShare": 0.5,
+      "stages": [
+        {
+          "id": "black_powder_char",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "saltpeter",
+            "locations": [
+              "target"
+            ]
+          },
+          "additionalSubstrates": [
+            {
+              "liquid": "sulfur",
+              "locations": [
+                "target"
+              ]
+            }
+          ],
+          "targetWetness": "dry",
+          "consume": {
+            "pipette.char": 3,
+            "target.saltpeter": 15,
+            "target.sulfur": 2
+          },
+          "produce": {
+            "black_powder": 20
+          },
+          "labelKey": "hydra_stage_black_powder_char"
+        },
+        {
+          "id": "topup_char_from_saltpeter",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "saltpeter",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "char",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 0.2,
+          "catalyticMin": 0,
+          "targetWetness": "dry",
+          "labelKey": "hydra_stage_topup_char_from_saltpeter"
+        },
+        {
+          "id": "topup_char_from_sulfur",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "sulfur",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "char",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 1.5,
+          "catalyticMin": 0,
+          "targetWetness": "dry",
+          "labelKey": "hydra_stage_topup_char_from_sulfur"
+        },
+        {
+          "id": "char_ashing",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "char",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "conversion": true,
+          "temperatureMin": 151,
+          "consume": {
+            "pipette.char": 1
+          },
+          "produce": {
+            "mineral": 0.25
+          },
+          "labelKey": "hydra_stage_char_ashing",
+          "allowEmptyTarget": true
+        }
+      ]
+    },
+    {
+      "id": "sulfur",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_sulfur",
+      "mainLiquid": "sulfur",
+      "priority": 60,
+      "minShare": 0.5,
+      "stages": [
+        {
+          "id": "black_powder_sulfur",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "saltpeter",
+            "locations": [
+              "target"
+            ]
+          },
+          "additionalSubstrates": [
+            {
+              "liquid": "char",
+              "locations": [
+                "target"
+              ]
+            }
+          ],
+          "targetWetness": "dry",
+          "consume": {
+            "pipette.sulfur": 2,
+            "target.saltpeter": 15,
+            "target.char": 3
+          },
+          "produce": {
+            "black_powder": 20
+          },
+          "labelKey": "hydra_stage_black_powder_sulfur"
+        },
+        {
+          "id": "topup_sulfur_from_saltpeter",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "saltpeter",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "sulfur",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 0.13333333333333333,
+          "catalyticMin": 0,
+          "targetWetness": "dry",
+          "labelKey": "hydra_stage_topup_sulfur_from_saltpeter"
+        },
+        {
+          "id": "topup_sulfur_from_char",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "char",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "sulfur",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 0.6666666666666666,
+          "catalyticMin": 0,
+          "targetWetness": "dry",
+          "labelKey": "hydra_stage_topup_sulfur_from_char"
+        }
+      ]
+    },
+    {
+      "id": "organic_waste",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_organic_waste",
+      "mainLiquid": "organic_waste",
+      "priority": 60,
+      "minShare": 0.5,
+      "stages": [
+        {
+          "id": "saltpeter_organic",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "mineral",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "catalytic_culture",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalyticFullAt": 0.05,
+          "catalyticMin": 1,
+          "conversion": true,
+          "temperatureMin": 20,
+          "temperatureMax": 40,
+          "consume": {
+            "target.mineral": 0.025,
+            "pipette.organic_waste": 1
+          },
+          "produce": {
+            "saltpeter": 0.25,
+            "debris": 0.75
+          },
+          "labelKey": "hydra_stage_saltpeter_organic"
+        }
+      ]
+    },
+    {
+      "id": "catalytic_culture",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_catalytic_culture",
+      "mainLiquid": "catalytic_culture",
+      "priority": 60,
+      "minShare": 0.5,
+      "stages": [
+        {
+          "id": "topup_culture_organic",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "organic_waste",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "catalytic_culture",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 0.05,
+          "catalyticMin": 0,
+          "labelKey": "hydra_stage_topup_culture_organic"
+        },
+        {
+          "id": "topup_culture_mineral",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "mineral",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "catalytic_culture",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 2.0,
+          "catalyticMin": 0,
+          "labelKey": "hydra_stage_topup_culture_mineral"
+        }
+      ]
+    },
+    {
+      "id": "saltpeter",
+      "implementation": "custom",
+      "detect": "share",
+      "labelKey": "hydra_mode_saltpeter",
+      "mainLiquid": "saltpeter",
+      "priority": 60,
+      "minShare": 0.5,
+      "stages": [
+        {
+          "id": "black_powder_saltpeter",
+          "kind": "reaction",
+          "substrate": {
+            "liquid": "char",
+            "locations": [
+              "target"
+            ]
+          },
+          "additionalSubstrates": [
+            {
+              "liquid": "sulfur",
+              "locations": [
+                "target"
+              ]
+            }
+          ],
+          "targetWetness": "dry",
+          "consume": {
+            "pipette.saltpeter": 15,
+            "target.char": 3,
+            "target.sulfur": 2
+          },
+          "produce": {
+            "black_powder": 20
+          },
+          "labelKey": "hydra_stage_black_powder_saltpeter"
+        },
+        {
+          "id": "topup_saltpeter_from_char",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "char",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "saltpeter",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 5,
+          "catalyticMin": 0,
+          "targetWetness": "dry",
+          "labelKey": "hydra_stage_topup_saltpeter_from_char"
+        },
+        {
+          "id": "topup_saltpeter_from_sulfur",
+          "kind": "topup",
+          "conversion": false,
+          "substrate": {
+            "liquid": "sulfur",
+            "locations": [
+              "target"
+            ]
+          },
+          "catalytic": {
+            "liquid": "saltpeter",
+            "locations": [
+              "pipette"
+            ]
+          },
+          "catalyticFullAt": 7.5,
+          "catalyticMin": 0,
+          "targetWetness": "dry",
+          "labelKey": "hydra_stage_topup_saltpeter_from_sulfur"
         }
       ]
     }

@@ -54,7 +54,7 @@ CompanionProfiles/
 - An `id` can contain letters, numbers, hyphens, and underscores, up to 64 characters. Give every profile from the same source a unique ID.
 - A profile needs `stand` to be available when opening a box. The other standard pose keys are `carry`, `fall`, `cry`, `sleep`, `confused`, `operate`, `frightened`, `point`, `head_touch`, `look_front`, `prone`, and `lift`. If a standard pose is missing, the profile uses its standing sprite, with the specific fallbacks below.
 - `tired_stand` and `tired_carry` are optional when energy falls below 15%. Match the regular pose's canvas, feet, and carrying anchor. A missing tired pose falls back to the profile's regular pose.
-- `walk` and `walk_full_control` are optional empty-handed walk cycles for regular and fully controlled assistants. Draw the frames facing right with the same canvas and foot baseline as the standing pose. The game mirrors them for leftward movement. Supply the cycle in the character's own profile. Missing cycles fall back to that character's standing pose. Carrying uses its own pose.
+- The optional walking cycles are `walk` (regular), `walk_full_control` (fully controlled), `walk_carry` (carrying), `walk_tired` (tired), and `walk_tired_carry` (tired and carrying). Draw them facing right with the standing pose's canvas and foot baseline. The game mirrors them for leftward movement. Carrying cycles should keep the existing grip clear for the item drawn by the game. If a tired cycle is missing, the game uses that character's corresponding ordinary cycle. A missing carrying cycle uses the carrying pose. Stopping returns the character to the matching stationary pose.
 - `operate_machine` is an optional right-facing clip played after the assistant reaches a machine. Profiles without their own clip use `operate`.
 - Draw the head on the right in the lying frames of `sleep` and `wake_up`. The opened case uses a single sprite at `TexturesOverride/Textures/Items/dm_box_bed.png`. Keep the pillow on the right so the bed and its occupant can rotate and mirror together. To replace the opening animation, use `TexturesOverride/Home/box_opening.png`, with 20 frames of 64 × 48 pixels arranged from left to right. Match the first and last frames to the closed case and opened bed sprites.
 - Draw every frame of `lift` (collar pinch), `lift_dangle` (dangle from a finger), `lift_hold` (finger hold), and `lift_seated` (sit on a finger) facing left. The game uses the sprite's original orientation while the assistant is held. To update an older custom pack with right-facing sprites, flip the affected PNGs horizontally within their original canvases and keep the frame order.
@@ -118,3 +118,25 @@ A separate mod can add a `loc` attribute to `Name`, `DefaultName`, `Description`
 Add an optional `Naming` element to define automatic Chinese nicknames, for example `<Naming minLength="2" maxLength="3" suffix="狐"><AIGuidance>Name her after a visual or personality trait.</AIGuidance><Preset>晚霞狐</Preset></Naming>`. The length includes the suffix. Omit `suffix` to allow any ending and add one `Preset` element per name. When AI is enabled and configured, it can suggest a name following `AIGuidance`. An invalid or failed response leaves the preset in place. Existing and player-entered names are kept.
 
 The `TexturesOverride/Actors/` folder introduced in 0.1.12 still supports individual replacements for the bundled Xiaoye profile. Its source images are now under `CompanionProfiles/xiaoye/Texture`. Frames `flounder/01.png` through `flounder/05.png` correspond to the old `Actors/lift_0.png` through `Actors/lift_4.png`.
+
+## Standalone translation mods
+
+Pawnshop Assistant 0.29.0 and later support translations of bundled profiles, third-party profiles, and skill books. Give your mod its own ID and put `<Mod>desktopmaid</Mod>` under `<Prerequisites>` in `manifest.xml`. The template supplies the `IMod` assembly required by the game, so you can start by editing the data files. [Official modding guide](https://github.com/dragonpan2/probably-stolen-modding/blob/main/ModdingGuide.md#depending-on-another-mod)
+
+Fill the second column of `Localization/ko.csv`. Use UTF-8 with no header. Leave entries blank to use the usual fallbacks. `source-text.csv` contains the source text for 10 bundled profiles and 100 skill books. To generate a template for another ID or language, run the command from the repository root with PowerShell 7 and the .NET SDK.
+
+```powershell
+./tools/New-DesktopMaidTranslationMod.ps1 -Id my_desktopmaid_ko -Locale ko -OutputDirectory ./dist -GameDir 'Path to Probably Stolen'
+```
+
+In `CompanionTranslations/index.xml`, add `<SkillBooks />` to translate skill books and `<Profile id="desktopmaid:winefox" />` for each profile. A profile ID joins the owner mod's ID and the `profile.xml` ID with a colon. To supply random names, add `<Naming locale="ko" minLength="2" maxLength="8"><Preset>Candidate name</Preset></Naming>` inside its `Profile` element. Use one `Preset` per name and an optional `AIGuidance` element. Profile authors can also use `Naming locale="ko"`, `Line ko="…"`, and `Pose line-ko="…"` in their own `profile.xml`.
+
+| Example CSV key | Value |
+| --- | --- |
+| `desktopmaid.profile.desktopmaid:winefox.name` | Profile name. Also available as `default_name`, `description`, and `persona` |
+| `desktopmaid.profile.desktopmaid:winefox.dialogue.pose/stand.full_control.1` | First standing line for the full-control state. Valid states are `initial`, `liberated`, and `full_control` |
+| `desktopmaid.profile.desktopmaid:winefox.caption.stand` | Legacy `Pose` caption |
+| `desktopmaid.skillbook.negotiation_01.title` | Title used by new and existing copies of the same edition |
+| `desktopmaid.skillbook.negotiation_01.content` | Body of the same book. Use `\n\n` for a paragraph break |
+
+The last segment of a dialogue key is the optional `Line` ID. If absent, use the line's position in its pool starting at 1. Keep published IDs stable. Quote values containing commas and double any quotes within them. Enable the pack and choose its language in game. Saved names and book edition IDs are preserved.

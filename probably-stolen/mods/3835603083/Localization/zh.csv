@@ -161,14 +161,6 @@ slip.missed,漏修的缺陷一定会被识破。
 slip.risk.counterfeit,标记为赝品：没有风险。
 # Nothing worked on yet.
 slip.risk.nothing,还没动过手。
-# No buyer who checks will spot it.
-slip.risk.none,检查的买家都识破不了。
-# Every buyer who checks spots it.
-slip.risk.every,每个检查的买家都会识破。
-# {0} in 10 buyers who check spot it.
-slip.risk.tenths,每 10 个检查的买家有 {0} 个识破。
-# 1 in {0} buyers who check spot it.
-slip.risk.one_in,每 {0} 个检查的买家有 1 个识破。
 # Mark as
 slip.mark_as,标记为
 # genuine
@@ -236,7 +228,7 @@ guide.can_for,喷罐：奶油底色
 # Looks genuine to me.
 counter.fooled.1,看着是正品。
 # Seems genuine. I'll take it.
-counter.fooled.2,像是真货。我要了。
+counter.fooled.2,像是正品。我要了。
 # Checks out.
 counter.fooled.3,没问题。
 # The buyer looked the pack over and took it as genuine.
@@ -249,8 +241,8 @@ counter.list_separator,、
 # --- the kit item, notices and the labeler ---
 # Cigarette kit
 kit.name,香烟工具箱
-# A fitted case for reworking cigarette packs so they pass as genuine: wipe, stencil, pen, stamp, stickers and spray. Use it on a single pack you own.
-kit.description,一套专门改造香烟盒、让它们冒充正品的工具箱：擦除、模板、画笔、印章、防伪标贴纸和喷罐。对你拥有的单包香烟使用。
+# Drag this kit onto one cigarette pack you own. Restore the emblem and lettering, match the colour and replace the seal. Open the guide under the strap for instructions.
+kit.description,将工具箱拖到自己的一包香烟上。修复商标和字母，调配盒身颜色并更换防伪标。操作步骤见绑带下的图解指南。
 # The cigarette kit couldn't open on this pack.
 kit.cant_open,香烟工具箱无法在这包烟上打开。
 # The kit's work couldn't be saved on this pack.
@@ -263,10 +255,10 @@ labeler.note,无法给香烟或食品券重新贴标签。
 start.title,烟草商
 # You bought a forger's case from M. and you know how to make a bad pack pass for genuine. Fix fakes, sell them as the real thing, and don't get caught.
 start.body,你从 M. 手里买了一只造假工具箱，也学会了怎么让一包次品冒充正品。修好假烟，当真货卖出去，别被抓住。
-# M.'s cigarette kit and the Spot the Fake guide
+# M.'s cigarette kit and the Hemingway Identification Guide
 start.gear.kit,M. 的香烟工具箱和海明威鉴定指南
 # {0} counterfeit cigarette packs to fix
-start.gear.packs,{0} 包待修的假烟
+start.gear.packs,待修香烟（赝品）× {0}
 # M. comes every week with more fakes, at a premium
 start.gear.m,M. 每周都会带来更多假烟，价格偏高
 # Less starting cash: {0} went on the kit
@@ -275,13 +267,15 @@ start.gear.cash,起始资金减少：{0} 花在了工具箱上
 # --- the mod's setting (the section's name, "Testing", is read before this file loads, so it stays English) ---
 # Test supplies (F6)
 setting.test_supplies,测试物资（F6）
-# F6 in a game opens a window that gives kits, packs with each fault and a genuine pack, for trying the kit out. It hands out free items.
-setting.test_supplies.note,游戏中按 F6 会打开一个窗口，可以领取工具箱、带各种缺陷的烟和一包正品，用来试用工具箱。物品是白送的。
+# Press F6 in a game for free kits, cigarette packs, food stamps and Immunivax injectors to practice on.
+setting.test_supplies.note,游戏中按 F6 可免费领取工具箱、香烟、食品券和免疫宁注射器来练手。
 
 # --- food stamps (0.18.0): redeeming at the commissary, the merchant, and why a check caught a forged stamp. The game's
 # own words are used: 食品券 (food stamp), 配给站 (commissary), 芯片 (chip), 防伪标 (the seal), 面值 (the printed value) ---
-# Food stamps are redeemed at the commissary.
+# Food stamps can only be redeemed at the commissary.
 stamp.only_commissary,食品券只能在配给站兑换。
+# Redeem this food stamp only at the Commissary. A programmed chip must be fully loaded first.
+stamp.description,这张食品券只能在配给站兑换。若芯片已重新写入面值，需先充满信用点。
 # Open {0} to redeem food stamps.
 stamp.open_trade,打开“{0}”来兑换食品券。
 # Only the food stamps you brought along can be redeemed.
@@ -319,10 +313,18 @@ stamp.reason.part,{0}露出了破绽。
 # The game's words again: 食品券, 配给站, 芯片, 防伪标 (the gold seal: 金色防伪标), 面值, 商标, 字母印刷 ---
 # Stamp kit
 stampkit.name,食品券工具箱
-# A fitted case for reworking food stamps so the commissary's reader takes them: solvent, heat knife, decals, a letter mask and roller, a number stamp, gold seals, chip foils and a reprogrammer. Use it on a single food stamp you own.
-stampkit.description,一套专门改造食品券、让配给站的读卡器照收不误的工具箱：溶剂、热刀、商标贴花、字母模板和滚筒、数字印章、金色防伪标、芯片箔片和一台芯片写入器。对你拥有的单张食品券使用。
+# Drag this kit onto one food stamp you own. Replace the seal, program the chip or restore the print with the {0} and {1}. Open the guide under the strap for instructions.
+stampkit.description,将工具箱拖到自己的一张食品券上。用{0}和{1}修复印刷，更换防伪标并写入芯片。操作步骤见绑带下的图解指南。
 # The stamp kit couldn't open on this stamp.
 stampkit.cant_open,食品券工具箱无法在这张食品券上打开。
+# No risk if sold as counterfeit.
+stampslip.mark_rule,按赝品出售无风险。
+# The cigarette kit doesn't recognise this pack's artwork or label.
+kit.unsupported,香烟工具箱无法识别这包烟的图案或标签。
+# The stamp kit doesn't recognise this stamp's print, chip or label.
+stampkit.unsupported,食品券工具箱无法识别这张食品券的印刷图案、芯片或标签。
+# The kit can't read this injector's saved work or ampoule. Nothing was changed.
+injectorkit.unreadable,工具箱无法读取这支注射器的修复记录或安瓿信息。未做任何改动。
 # The stamp kit's work couldn't be saved on this stamp.
 stampkit.cant_save,食品券工具箱的改动没能保存到这张食品券上。
 # SET
@@ -369,18 +371,10 @@ stampslip.reason.amount,面值与芯片不符。
 stampslip.reason.seal,金色防伪标与芯片不符。
 # The chip holds {0} of {1}: load it.
 stampslip.reason.load,芯片设定 {1}，只存了 {0}：需要充值。
-# No check will catch it.
-stampslip.risk.none,任何查验都发现不了。
-# Every check catches it.
-stampslip.risk.every,每次查验都会识破。
-# {0} in 10 checks catch it.
-stampslip.risk.tenths,每 10 次查验有 {0} 次会识破。
-# 1 in {0} checks catch it.
-stampslip.risk.one_in,每 {0} 次查验有 1 次会识破。
 # Take off what is wrong. Put on what is right.
 stampguide.tagline,去掉不对的，补上对的。
-# any wrong print
-stampguide.wipe.note,印错的都擦掉
+# Wipe bad print
+stampguide.wipe.note,擦掉错印的部分
 # Cut
 stampguide.step.cut,切割
 # all the way round
@@ -389,10 +383,8 @@ stampguide.cut.note,沿边切一整圈
 stampguide.step.decal,贴花
 # three strokes
 stampguide.decal.note,刮三下
-# Lettering
-stampguide.step.lettering,印字
-# one roll across
-stampguide.lettering.note,滚一遍就够
+# Once over the mask
+stampguide.lettering.note,隔着模板滚一遍
 # Press
 stampguide.step.press,压印
 # to the click, no further
@@ -471,8 +463,8 @@ m.deal.stampset,芯片、印刷、防伪标：让它们对得上。机器找发�
 # The game's words: 密码解序器 (Cryptographic Desequencer), 芯片槽, 输入, 性能模组, 发明家. Skimmer chip: 盗刷芯片. To load: 充值 ---
 # Skimmer chip
 skimmer.name,盗刷芯片
-# M.'s own make. In the chip slot of a Cryptographic Desequencer it loads the food stamp in the input: {0} a night, more with performance modules, as long as the machine has power. The stamp kit's reprogrammer sets what the chip says; this puts the money on it.
-skimmer.description,M. 自己做的。装进密码解序器的芯片槽后，它会给输入槽里的食品券充值：每晚 {0}，装上性能模组更多，前提是机器有电。食品券工具箱的芯片写入器只改芯片的设定，往里面存钱靠的是它。
+# Fit this chip in the Chip Slot of a powered Cryptographic Desequencer. Put a programmed food stamp in the Input to load {0} credits per night. Performance Modules speed up loading.
+skimmer.description,将盗刷芯片装入已通电的密码解序器的芯片槽。把已设定面值的食品券放入输入槽，每晚可充值 {0} 信用点。安装性能模组可加快充值。
 # Chip: holds {0} of {1}.
 stamp.tip.holds,芯片：存有 {0}，设定 {1}。
 # Work-slip estimate: {0}%
@@ -503,3 +495,1558 @@ m.skimmer.a,我那个箱子只能改食品券芯片的设定，不会往里面�
 m.skimmer.b,这块芯片能。把它装进密码解序器，它会一夜一夜把里面的食品券充满。{0}，只卖这一次。
 # The Inventor sells the machine. Faster modules, shorter nights.
 m.deal.skimmer,机器找发明家买。模组越快，要等的夜晚越少。
+
+# Immunivax injector kit
+# Immunivax injector kit
+injectorkit.name,免疫宁注射器工具箱
+# Drag this kit onto one Immunivax injector you own. Repair the casing, reprint the nameplate and serial number, or swap the ampoule. Open the guide under the strap for instructions.
+injectorkit.description,将工具箱拖到自己的一支免疫宁注射器上。修复外壳，重印铭牌和序列号，或更换安瓿。操作步骤见绑带下的图解指南。
+# The kit couldn't open on this injector.
+injectorkit.open_failed,无法在这支注射器上打开工具箱。
+# The kit can't work on this injector.
+injectorkit.refused,工具箱处理不了这支注射器。
+# The injector kit's work couldn't be saved on this injector.
+injectorkit.cant_save,注射器工具箱的改动没能保存到这支注射器上。
+# Immunivax with three faults
+injectorkit.test.fake,带三处缺陷的免疫宁注射器
+# Includes the kit and the Immunivax Assessment Guide.
+injectorkit.test.tools,包含工具箱和免疫宁检测指南。
+# GIVE IMMUNIVAX WITH THREE FAULTS
+injectorkit.test.three,领取带三处缺陷的免疫宁注射器
+# GIVE GENUINE IMMUNIVAX
+injectorkit.test.good,领取正品免疫宁注射器
+
+# --- the Immunivax ampoule and its serum (a chem product; the green livestock serum poured into a bottle) ---
+# Immunivax ampoule
+ampoule.name,免疫宁安瓿
+# Check the contents of this 4 mL ampoule with a Chem Scanner. Drop it onto the injector kit to store it in the two-slot rack, or onto a bottle you own with room for the entire fill.
+ampoule.desc,用化学扫描仪检查这支容量为 4 毫升的安瓿。将它拖到注射器工具箱上，放入双槽托架。也可以拖到自己的瓶子上倒出全部药液，瓶内需有足够空间。
+# Empty Immunivax ampoule
+ampoule.empty.name,空的免疫宁安瓿
+# This glass ampoule is empty. Drop it onto the injector kit to store it in the rack.
+ampoule.empty.desc,这支玻璃安瓿是空的。将它拖到注射器工具箱上，放入托架。
+# Immunivax serum
+ampoule.serum.name,免疫宁血清
+# Drag onto a bottle you own to transfer as much as fits, 2 mL per use.
+ampoule.bottle.note,拖到自己的瓶子上，按剩余容量倒入药液，每次用量为 2 毫升。
+# Found a knockoff Immunivax? Take a close look at the casing and the print.
+m.injector.a,收到假冒的免疫宁了？仔细瞧瞧外壳和印字。
+# This case has the tools for both. {0} for the kit.
+m.injector.b,这两样活用的工具，箱里都有。整箱 {0}。
+# Keep the Immunivax Assessment Guide handy. Read those little numbers twice.
+m.deal.injector,把免疫宁检测指南放在手边。那些小数字，记得多看一眼。
+# This case has the tools for both. This handbook walked out of Carmicheal's plant: it says how the serum is made. {0} for both, once.
+m.injectorset.b,这两样活用的工具，箱里都有。这本手册是从卡迈克尔工厂里流出来的，上面写着血清的做法。两样一共{0}，只卖这一次。
+# That case of mine mends the outside of an Immunivax. What is inside it is another matter.
+m.handbook.a,我那个箱子修的是免疫宁的外表。里面装的东西，是另一回事。
+# This is Carmicheal's own handbook for the serum, carried out of the plant. My notes are in the margins. {0}, once.
+m.handbook.b,这是卡迈克尔自己的血清生产手册，从工厂里带出来的。页边有我的批注。{0}，只卖这一次。
+# Keep the Immunivax Assessment Guide handy. Read the handbook before mixing anything.
+m.deal.injectorset,把免疫宁检测指南放在手边。动手调配之前，先读完手册。
+# Read it through before you mix anything. Mind the heat.
+m.deal.handbook,动手调配之前，先从头读一遍。注意温度。
+# Casing
+injkit.slip.shell,外壳
+# Serial
+injkit.slip.serial,序列号
+# Marked counterfeit.
+injkit.marked_fake,已标为赝品。
+# Lay the ampoule down first.
+injkit.swap.hands_full,先把手里的安瓿放下。
+# Hold the cap until the ring closes. A click turns it the other way.
+injkit.swap.keep_holding,按住旋盖，直到圆环合拢。单击一下可改为反向拧。
+# Take the ampoule by the end that stands out of the barrel.
+injkit.swap.take_old,捏住安瓿露在筒口外的一端。
+# Draw it out along the barrel, or push it in until it stops.
+injkit.swap.slide,顺着筒身把它抽出来，或者一直推到底。
+# Lay it in a cradle of the rack. The barrel is shut or full.
+injkit.swap.lay_down,把它放进托架的托槽里。筒身盖着，或者里面已经有一支了。
+# Bring its tip to the barrel's mouth and push it in, or lay it in a cradle.
+injkit.swap.feed_in,把安瓿的尖端对准筒口推进去，或者放进托槽。
+# Take the lit ampoule from the rack.
+injkit.swap.take_new,从托架上取下亮起的那支安瓿。
+# No ampoule in the rack to put in. Drop one on the kit in your inventory, or close the cap on the empty barrel.
+injkit.swap.load_rack,托架上没有可装的安瓿。在物品栏里把一支安瓿拖到工具箱上，或者直接把空筒身的旋盖拧上。
+# Hold the cap until it is tight again.
+injkit.swap.close_cap,按住旋盖，直到重新拧紧。
+# The rack is full. Trade it for one in a cradle, or put it back in the barrel.
+injkit.swap.rack_full,托架满了。和托槽里的一支对换，或者把它放回筒身。
+# No room for the ampoule that came out. Free a place in the kit's rack or in your inventory.
+injkit.swap.no_room,取出来的安瓿没有地方放。请在工具箱的托架或物品栏里腾出一格。
+# Ampoule
+injkit.slip.ampoule,安瓿
+# expired
+injkit.slip.expired,过期
+# unusable
+injkit.slip.unusable,无法使用
+# Marked expired.
+injkit.marked_expired,已标为过期。
+# Marked unusable.
+injkit.marked_unusable,已标为无法使用。
+
+# --- Carmicheal's leaked handbook, the note on brewing an Immunivax ampoule (FormulaNote). Its sheets' lines are
+# written by scripts/make_formula_note.py --zh, which also checks them; the game's own names ({0}) come from the game ---
+# Open Carmicheal's handbook for illustrated instructions on making Immunivax serum and filling ampoules in the Chem Finisher.
+formula.desc,翻开卡迈克尔的手册，查看制备免疫宁血清和使用化学制剂成型机灌装安瓿的图解步骤。
+# M. left notes in the margins.
+formula.flavor,页边留有 M. 的批注。
+# Immunivax Serum Production Handbook
+formula.title,免疫宁血清生产手册
+# INTERNAL PROCEDURE CP-114  ·  CONTROLLED COPY 14 OF 20
+formula.meta,内部规程 CP-114  ·  受控副本 第14份 共20份
+# For production staff only. The base stock of Immunivax Serum is not to be named to customers, the press or the Commission.
+formula.intro,仅限生产人员阅读。免疫宁血清的基础原料，不得向顾客、媒体或委员会透露。
+# Step 1: Ingredient Prep
+formula.step1,第1步：原料准备
+# - Use a full bottle of {0} on an empty container: 20 ml
+formula.s1.serum,- 对空的容器使用一整瓶{0}：20毫升
+# - Add {0}, 1 ml more than the serum: 21 ml
+formula.s1.reducing,- 加入{0}，要比血清多1毫升：21毫升
+# - Add {0} equal to a quarter of the serum: 5 ml
+formula.s1.lipobond,- 再加入血清四分之一量的{0}：5毫升
+# BATCH CARD: ONE BOTTLE OF BASE STOCK
+formula.card,批次卡：一瓶基础原料
+# {0} ml
+formula.ml,{0}毫升
+# Base stock = the Rat Rancher's green bottle. Rat medicine.
+formula.m.stock,基础原料 = 养鼠人卖的那种绿瓶子。给老鼠用的药。
+# Step 2: Reaction
+formula.step2,第2步：反应
+# - Put the container on the {0}. With two modules, set the target to 40°C.
+formula.s2.plate,- 把容器放在{0}上。装了两个模组时，将目标温度调至40°C。
+# - Use Low. Serum forms at 33-45°C, twice as fast from 38°C.
+formula.s2.heat,- 选择“低”。33-45°C时生成血清，达到38°C后反应速度翻倍。
+# - Stop when raw serum or {0} runs out.
+formula.s2.hold,- 原血清或{0}任一种耗尽即可停止。
+# forms
+formula.scale.forms,生成
+# twice as fast
+formula.scale.fast,加速一倍
+# paused
+formula.scale.pause,暂停
+# degrades
+formula.scale.degrades,降解
+# WARNING: IMMUNIVAX SERUM WILL DEGRADE ABOVE 50°C
+formula.warning,警告：免疫宁血清超过50°C就会降解
+# No target buttons? Off at 38°C or higher. Low again at 33°C.
+formula.m.plate,不能调温？显示38°C或更高就选“关闭”，降到33°C再选“低”。
+# It keeps reacting as it cools. Allow about a minute in all.
+formula.m.cool,降温时反应还在继续，整个过程约一分钟。
+# This sheet must not leave the production floor.
+formula.foot1,本页不得带离生产车间。
+# Step 3: Evaporation
+formula.step3,第3步：蒸发
+# - Filter the solution from the previous step with a {0} to remove the {1}
+formula.s3.filter,- 用{0}过滤上一步所得溶液，以去除{1}
+# - Insert the container into the {0}
+formula.s3.insert,- 将容器放入{0}
+# - Make sure the {0} is powered with an {1}
+formula.s3.power,- 确保{0}装有{1}供电
+# - Wait until the next day: the {0} dries off
+formula.s3.wait,- 等到第二天，{0}会被蒸发掉
+# Step 4: Packaging
+formula.step4,第4步：成型封装
+# - (REQUIRED) When the solution is dry, insert the container into the {0}
+formula.s4.dry,- （必需）待溶液完全蒸干后，将容器放入{0}
+# - Select {0} as the recipe
+formula.s4.recipe,- 选择“{0}”配方
+# - Press the "{0}" button: 4 ml fills one ampoule, three to a bottle
+formula.s4.output,- 按下“{0}”按钮：每支安瓿4毫升，一瓶原料出三支
+# - Check purity with a {0}
+formula.s4.check,- 使用{0}检查纯度
+# Batch Release
+formula.release,批次放行
+# 80% and above
+formula.release.pass,80%及以上
+# Release for filling
+formula.release.pass.do,放行，可以灌装
+# Below 80%
+formula.release.fail,低于80%
+# Reject. Not to be filled.
+formula.release.fail.do,不合格，不得灌装。
+# A bare {0} adds impurity. Fit a {1}.
+formula.module,未加装模组的{0}会引入杂质。请加装{1}。
+# About half pass without modules. With one, 9 in 10 pass.
+formula.m.finisher,不装模组时约有一半合格。装一个模组后，十批约有九批合格。
+# 37 to make. 160 on their shelf.
+formula.m.cost,成本37。他们卖160。
+# Don't ask where I got it.
+formula.m.source,别问我是从哪弄来的。
+# Do not copy. Do not remove from the plant.
+formula.foot2,严禁复印。严禁带离工厂。
+
+# --- the trade tablet: a buyer who carries the game's Chemical Scanner. The game's own words for it: its buyers say
+# 化学扫描仪, and its guide says 核验产品标签上标示的纯度 ---
+# Carries:
+scanner.row,携带：
+# Chem Scanner
+scanner.tag,化学扫描仪
+# This buyer carries a {0}. It checks labelled purity and the ampoule in a repaired Immunivax injector.
+scanner.tip,这位顾客带着{0}。它能核验标示的纯度，也能检查修复过的免疫宁注射器内的安瓿。
+# --- The injector kit's bench (the design suite's, ported in E383): the card, what it reads, the slip, the next step ---
+# M.'s note can't be read.
+injkit.guide_failed,M. 的笔记打不开。
+# Solvent swab
+injkit.card.swab,溶剂棉签
+# Hot knife
+injkit.card.knife,热刀
+# Putty
+injkit.card.putty,腻子
+# Heat gun
+injkit.card.gun,热风枪
+# Ink roller
+injkit.card.roller,墨水滚筒
+# Marking gel
+injkit.card.gel,标记凝胶
+# Dye dropper
+injkit.card.drop,染料滴管
+# Indicator
+injkit.card.ind,指示灯
+# Shrink sleeve
+injkit.card.sleeve,热缩套管
+# Number stencil
+injkit.card.tape,号码模板
+# Name stencil
+injkit.card.ntape,名称模板
+# Number wheels
+injkit.card.wheels,号码字轮
+# M.'s note
+injkit.card.note,M. 的笔记
+# The cap
+injkit.card.cap,旋盖
+# Ampoule
+injkit.card.amp,安瓿
+# Ampoule rack
+injkit.card.rack,安瓿托架
+# Chem Scanner
+injkit.card.scan,化学扫描仪
+# Scanner dock
+injkit.card.dock,扫描仪底座
+# Slit sleeve
+injkit.card.peel,划开的套管
+# Empty hand
+injkit.card.hand,空手
+# Rub it over print to take it off: an old name, a bad serial, wet dye, a smear of ink. It also wipes off marking gel left beside the stencil, and then the pale mark it made. Mind the good print next to it.
+injkit.card.swab.use,在印字上来回擦就能擦掉：旧名称、错的序列号、没干的染料、蹭上的墨。模板旁边留下的标记凝胶也能擦掉，再擦一遍去掉它留下的浅印。小心别碰到旁边的好字。
+# Draw its tip along a sleeve's pale line: it slits there and nowhere else. Slit end to end the sleeve springs open: peel it off by hand, print and all. A click on a bulge pricks it. Its flat scrapes putty flush on the bare barrel.
+injkit.card.knife.use,用刀尖沿套管上的浅色线划：只会在那里划开，别处划不动。从头划到尾，套管就会弹开：用手把它连同上面的印字一起剥下来。在鼓包上单击可以把它扎破。刀面可以把裸露筒身上的腻子刮平。
+# Press it into the opening of a crack in the bare barrel (the old sleeve comes off first): pale dots show what is still open; the scuffs round it need none. Be generous, then scrape it flush with the hot knife. What is left open dents the new sleeve.
+injkit.card.putty.use,按进裸露筒身的裂缝口里（要先取下旧套管）：浅色小点标出还没填上的地方；周围的擦痕不用填。多填一些，再用热刀刮平。没填上的地方会让新套管凹下去。
+# For a new sleeve. Hold the button and sweep towards an open end, from one end to the other: it tightens under the nozzle, pass by pass, pushing the air out ahead. Air shut in stays as a bulge: the knife pricks it. A crawl browns it; a stop scorches.
+injkit.card.gun.use,用于新套管。按住鼠标键，朝着敞开的一端，从一头扫到另一头：枪口下的套管一遍遍收紧，把空气往前赶。被封在里面的空气会鼓成包：用热刀扎破。移得太慢会烤黄；停住不动会烤焦。
+# Inks the names through the name stencil: lay it on the nameplate first. Hold the button and roll once across it, from one end to the other; the drum is as tall as its three lines. On the stencil it cannot go wrong. Well off it, or with none on, it smears the sleeve.
+injkit.card.roller.use,透过名称模板给名称上墨：先把模板贴在铭牌上。按住鼠标键，从一头到另一头滚过一遍；滚筒的高度正好盖住三行字。在模板上滚不会出错。偏出太多，或者没贴模板，就会把墨蹭到套管上。
+# A flat brush: one stroke along the number stencil covers bars and digits. Where it gets through, the green turns the nameplate's grey and stops there. Nothing is timed: peel the stencil off with an empty hand once no green shows. Gel beside the stencil marks the sleeve.
+injkit.card.gel.use,一把扁刷：顺着号码模板刷一下，就能盖住条码和数字。凝胶透过的地方，绿色会变成铭牌的灰色，然后就不再变了。没有时间限制：等模板里看不到绿色了，用空手把它揭下来。刷到模板外面的凝胶会在套管上留下印子。
+# Squeeze it (hold the button) over the indicator's little well: the dye runs in and the level rises. Let go at the brim, or it runs over. The swab takes dye off.
+injkit.card.drop.use,对准指示灯的小槽挤压（按住鼠标键）：染料流进去，液面上升。满到槽口就松手，不然会溢出来。溢出的染料用棉签擦掉。
+# With the cap tight it reads the barrel: green for a full ampoule, orange for old medicine, red when it is empty. Dye paints it green and changes nothing inside.
+injkit.card.ind.use,旋盖拧紧时，它显示筒身里的情况：安瓿是满的显示绿色，药液过期显示橙色，空的显示红色。染料能把它涂成绿色，里面什么也不会变。
+# Blank stock: green, its nameplate empty. Over the bare barrel it lies where you see it: slide it along and turn it until its opening is on the window, then click. Arrows nudge it. Then the heat gun, and the names and the number through their stencils.
+injkit.card.sleeve.use,空白套管：绿色，铭牌上什么都没有。放在裸露的筒身上方时，看到在哪就落在哪：前后推、左右转，让开口对准视窗，再单击。方向键可以微调。之后用热风枪收紧，再透过各自的模板印上名称和号码。
+# The wheels' number, punched as the serial's bars and digits out of a strip the nameplate's grey. Lay it in the blue marks where the serial goes (arrow keys move it), then brush marking gel along it. Peel it off with an empty hand to see the number.
+injkit.card.tape.use,字轮上的号码，以序列号的条码和数字的形状，镂刻在一条和铭牌同样灰色的模板上。把它贴在序列号位置的蓝色角标里（方向键可移动），再顺着它刷上标记凝胶。用空手把它揭下来，就能看到号码。
+# The maker's two lines and the model, punched out of a strip of stencil card. Lay it on the nameplate, in the blue marks (arrow keys move it), then roll the ink roller once across it. Peel it off with an empty hand to see the names.
+injkit.card.ntape.use,厂商的两行字和型号，镂刻在一条模板卡纸上。把它贴在铭牌上的蓝色角标里（方向键可移动），再用墨水滚筒滚过一遍。用空手把它揭下来，就能看到名称。
+# They set the number the stencil carries. Click the top half of a wheel to turn it up, the bottom half to turn it down, or roll the mouse wheel over it. The guide says which numbers pass.
+injkit.card.wheels.use,用来设定模板上的号码。单击字轮的上半部分往上拨，下半部分往下拨，也可以把鼠标停在上面滚动滚轮。哪些号码能过关，检测指南里有写。
+# Click it to read how each job goes, step by step.
+injkit.card.note.use,单击它，一步一步看每项活儿怎么做。
+# With an empty hand, hold the button on it until the ring over it closes: it unscrews, drawing the ampoule out, and lies on the felt. Hold it there and it goes back on its thread and screws down. Let go and it waits. A click on it partway turns the arrow round.
+injkit.card.cap.use,空着手，在它上面按住鼠标键，直到上方的圆环合拢：旋盖拧开，把安瓿带出来，然后放在绒垫上。在那里按住它，它会回到螺纹上并拧紧。松手它就停在原处。拧到一半时单击一下，箭头会反过来。
+# Held by its end. Lay it in an empty place in the rack, or bring its tip to the open mouth and push it in. A right click lays it down.
+injkit.card.amp.held,正捏着它的末端。把它放进托架的空位，或者把尖端对准敞开的筒口推进去。单击右键可以放下。
+# Take its end with an empty hand and slide it out, or back in. It runs straight along the barrel, and nothing harms the glass.
+injkit.card.amp.use,空着手捏住它的末端，把它抽出来，或者推回去。它顺着筒身直直滑动，玻璃不会受损。
+# What the case holds: an ampoule dropped on the kit lies here. Click one to take it. With one in your hand, a click lays it down, or trades it for the one lying there. Put away, the case keeps them.
+injkit.card.rack.use,箱子里存放的安瓿：拖到工具箱上的安瓿会放在这里。单击一支可以取下。手里有一支时，单击可以放下，或者和放在那里的那支对换。收起工具箱后，它们仍留在里面。
+# Yours, in its dock: it reads the ampoule in each cradle. The bar is how pure the medicine is, and it must reach the pale mark ({0}%) for a genuine injector. A tick: good. An arrow: too weak. A cross: a fake fill. An hourglass: old. A box: empty.
+injkit.card.scan.use,你的扫描仪，插在底座上：它会读出每个托槽里的安瓿。横条表示药液的纯度，要达到浅色标记（{0}%）才算正品注射器。对勾：合格。箭头：太稀。叉号：假药液。沙漏：过期。方框：空的。
+# Empty: you own no chem scanner, so nothing tells one fill from another. With the game's scanner docked here, each cradle shows how pure its ampoule is and what is in it.
+injkit.card.dock.use,空着：你没有化学扫描仪，所以分不出药液的好坏。把游戏里的扫描仪插在这里后，每个托槽都会显示安瓿的纯度和里面装的是什么。
+# Slit end to end, it has sprung open along the slit. With an empty hand press on it and drag it off: it comes away with all that is printed on it. Let go too soon and it springs back on.
+injkit.card.peel.use,从头划到尾之后，它已经沿着划口弹开了。空着手按住它，把它拖下来：上面印的东西会一起带走。松手太早，它会弹回去。
+# Take a tool from a pocket. Point at any pocket, or at the things in the lid, to read here what it is. An empty hand also lifts a loose sleeve, peels off a slit one, and peels a stencil off once it has done its work.
+injkit.card.hand.use,从口袋里取一件工具。把鼠标指向任意口袋或箱盖上的东西，这里会说明它是什么。空手还可以拿起没收紧的套管、剥下划开的套管，以及在模板用完后把它揭下来。
+# The cap is not tight: the display is dark, the dye on it dull.
+injkit.read.dark_dyed,旋盖没有拧紧：指示灯是暗的，上面的染料也发暗。
+# The cap is not tight: the display is dark.
+injkit.read.dark,旋盖没有拧紧：指示灯是暗的。
+# Under the dye it reads green.
+injkit.read.dyed.green,染料下面显示的是绿色。
+# Under the dye it reads orange.
+injkit.read.dyed.orange,染料下面显示的是橙色。
+# Under the dye it reads red.
+injkit.read.dyed.red,染料下面显示的是红色。
+# It reads green.
+injkit.read.green,显示绿色。
+# It reads orange.
+injkit.read.orange,显示橙色。
+# It reads red.
+injkit.read.red,显示红色。
+# Empty: the glass shows it, scanner or none.
+injkit.read.amp.empty_seen,空的：不用扫描仪，看玻璃就知道。
+# No chem scanner: there is no telling what is in it.
+injkit.read.amp.no_scanner,没有化学扫描仪：看不出里面装的是什么。
+# Chem Scanners spot bad ampoules.
+injkit.scanner_spots,化学扫描仪能查出有问题的安瓿。
+# Chem scanner: good medicine, {0}% pure.
+injkit.read.amp.good,化学扫描仪：合格药液，纯度 {0}%。
+# Chem scanner: good medicine, {0}% pure, {1}.
+injkit.read.amp.good_grade,化学扫描仪：合格药液，纯度 {0}%，{1}。
+# Chem scanner: a fake fill.
+injkit.read.amp.fake,化学扫描仪：假药液。
+# Chem scanner: old medicine.
+injkit.read.amp.old,化学扫描仪：过期药液。
+# Chem scanner: nothing, it is empty.
+injkit.read.amp.empty,化学扫描仪：什么都没有，是空的。
+# Chem scanner: a recalled batch.
+injkit.read.amp.bad,化学扫描仪：召回批次。
+# Maker
+injkit.slip.maker,厂商
+# Model
+injkit.slip.model,型号
+# Indicator
+injkit.slip.indicator,指示灯
+# stencil still on
+injkit.slip.tape_on,模板还贴着
+# no number
+injkit.slip.no_number,没有号码
+# recalled batch
+injkit.slip.recalled,召回批次
+# no such number
+injkit.slip.no_such_number,没有这种号码
+# no sleeve
+injkit.slip.no_sleeve,没有套管
+# sleeve is loose
+injkit.slip.sleeve_loose,套管没收紧
+# sleeve slit open
+injkit.slip.sleeve_open,套管被划开
+# sleeve scorched
+injkit.slip.sleeve_scorched,套管烤焦了
+# sleeve browned
+injkit.slip.sleeve_browned,套管烤黄了
+# cap is off
+injkit.slip.cap_off,旋盖没装上
+# cap is loose
+injkit.slip.cap_loose,旋盖没拧紧
+# no ampoule
+injkit.slip.no_ampoule,没有安瓿
+# ampoule is empty
+injkit.slip.ampoule_empty,安瓿是空的
+# There is no serial on it.
+injkit.slip.why.none,上面没有序列号。
+# That batch was recalled.
+injkit.slip.why.recalled,这个批次已被召回。
+# That is no Immunivax serial.
+injkit.slip.why.wrong,这不是免疫宁的序列号。
+# Gel is still on the sleeve beside it: swab it off, and the pale mark under it.
+injkit.next.gel.beside,旁边的套管上还有凝胶：用棉签擦掉，连同下面的浅印一起擦。
+# Gel is still on the sleeve: swab it off, and the pale mark under it.
+injkit.next.gel.clear,套管上还有凝胶：用棉签擦掉，连同下面的浅印一起擦。
+# Gel is still on the sleeve beside it: swab it off, and the pale mark under it, clear of the names.
+injkit.next.gel.beside_names,旁边的套管上还有凝胶：用棉签擦掉，连同下面的浅印一起擦，别碰到名称。
+# Gel is still on the sleeve: swab it off, and the pale mark under it, clear of the names.
+injkit.next.gel.clear_names,套管上还有凝胶：用棉签擦掉，连同下面的浅印一起擦，别碰到名称。
+# Gel by the names has marked the sleeve: a swab there takes letters too.
+injkit.next.gel.marked,名称旁边的凝胶在套管上留了印子：在那里用棉签擦，字母也会被擦掉。
+# Gel lies by the names, where its grey does not show: put the case away to be rid of it.
+injkit.next.gel.hidden,名称旁边有凝胶，它的灰色在那里看不出来：收起工具箱就能去掉它。
+# Slit open: peel the sleeve off with an empty hand, press and drag.
+injkit.next.peel,已经划开：空着手按住套管，把它拖下来。
+# Finish the slit with the hot knife: draw it along the pale dots that are left.
+injkit.next.slit,用热刀把划口划完：沿着剩下的浅色小点划。
+# Bare and cracked: putty the crack where the pale dots are. The scuffs need none.
+injkit.next.putty.held,筒身裸露，有裂缝：在浅色小点处给裂缝填上腻子。擦痕不用填。
+# The barrel is bare and cracked: putty the crack.
+injkit.next.putty,筒身裸露，有裂缝：给裂缝填上腻子。
+# Scrape the putty flush with the hot knife: the amber dots stand proud.
+injkit.next.scrape.held,用热刀把腻子刮平：琥珀色小点处还凸着。
+# Scrape the putty flush with the hot knife.
+injkit.next.scrape,用热刀把腻子刮平。
+# The barrel is bare: take a sleeve from the lid and lay it on.
+injkit.next.sleeve,筒身是裸露的：从箱盖上取一个套管套上去。
+# Line the opening up on the window (arrow keys), the print with it; heat it from one end.
+injkit.next.line_up.printed,让开口对准视窗（方向键），印字也随之对好；再从一端开始加热。
+# Line the opening up on the window (arrow keys); heat it from one end.
+injkit.next.line_up,让开口对准视窗（方向键）；再从一端开始加热。
+# The heat scorched the sleeve: slit it off with the hot knife and lay a new one.
+injkit.next.scorched,套管被烤焦了：用热刀把它划开取下，换一个新的。
+# The heat browned the sleeve: slit it off with the hot knife and lay a new one.
+injkit.next.browned,套管被烤黄了：用热刀把它划开取下，换一个新的。
+# The number stencil comes off first: empty your hand (right click), then gel it or peel it.
+injkit.next.tape.first,要先处理号码模板：把手里的东西放下（右键），再给它刷凝胶，或者把它揭下来。
+# Brush marking gel over the stencil, in one stroke along it.
+injkit.next.tape.gel,给模板刷上标记凝胶，顺着它刷一下。
+# The old stencil comes off first: empty your hand (right click) and peel it off.
+injkit.next.tape.old,要先揭下旧模板：把手里的东西放下（右键），再把它揭下来。
+# Green still shows through the stencil: brush gel over the rest of the number.
+injkit.next.tape.more,模板里还透出绿色：把号码剩下的部分也刷上凝胶。
+# The number has turned grey: peel the stencil off.
+injkit.next.tape.peel,号码已经变灰：把模板揭下来。
+# The number has turned grey: empty your hand (right click), peel the stencil off.
+injkit.next.tape.peel_hand,号码已经变灰：把手里的东西放下（右键），再把模板揭下来。
+# The stencil that is on comes off first: empty your hand (right click) and peel it off.
+injkit.next.ntape.first,要先揭下贴着的模板：把手里的东西放下（右键），再把它揭下来。
+# Old print is under the name stencil: lift it by hand, swab both names off, lay it again.
+injkit.next.ntape.old_under,名称模板下面还有旧印字：用手把它揭起来，把两个名称都擦掉，再重新贴上。
+# Lay the name stencil on the nameplate, in the marks; the arrow keys nudge it.
+injkit.next.ntape.lay,把名称模板贴在铭牌上，对准角标；方向键可以微调。
+# Roll once across the name stencil, from one end to the other.
+injkit.next.ntape.roll,从一头到另一头，在名称模板上滚过一遍。
+# Take the ink roller and roll once across the name stencil.
+injkit.next.ntape.take_roller,拿起墨水滚筒，在名称模板上滚过一遍。
+# Some letters are still bare: roll across the name stencil again.
+injkit.next.ntape.again,有些字母还没上墨：在名称模板上再滚一遍。
+# The names are inked: peel the name stencil off.
+injkit.next.ntape.peel,名称已经上好墨：把名称模板揭下来。
+# The names are inked: empty your hand (right click), peel the name stencil off.
+injkit.next.ntape.peel_hand,名称已经上好墨：把手里的东西放下（右键），再把名称模板揭下来。
+# Air is trapped in a bulge: prick it with the hot knife's tip, then heat it tight.
+injkit.next.bulge,有空气被困在鼓包里：用热刀的刀尖扎破，再加热收紧。
+# The sleeve is not tight all along: sweep the heat gun over it again, towards an open end.
+injkit.next.heat,套管还没有全部收紧：再用热风枪朝敞开的一端扫一遍。
+# Old print is in the way: swab both names off, then lay the name stencil.
+injkit.next.ntape.in_way,旧印字碍事：把两个名称都擦掉，再贴名称模板。
+# The names are gone: lay the name stencil in the marks and roll ink across it.
+injkit.next.names.gone,名称没有了：把名称模板对准角标贴好，再滚上墨。
+# One name is gone: swab the other off too, then lay the name stencil in the marks.
+injkit.next.names.one_gone,有一个名称没有了：把另一个也擦掉，再把名称模板对准角标贴好。
+# The serial is gone: set the wheels, lay the number stencil in the marks, brush gel on it.
+injkit.next.serial.gone,序列号没有了：拨好字轮，把号码模板对准角标贴好，再刷上凝胶。
+# Some of the old names is left: swab the rest off, all three lines.
+injkit.next.names.partly,旧名称还剩一些：把剩下的擦掉，三行都要擦。
+# A smear or old ink shows: swab it off; print the names again if they go with it.
+injkit.next.names.smear,有蹭上的墨或旧墨迹：用棉签擦掉；要是名称也跟着擦掉了，就重新印。
+# Part of the names is missing: swab them off and print them again, in one roll end to end.
+injkit.next.names.missing,名称缺了一部分：把它们擦掉重新印，从头到尾一次滚完。
+# The names lie off their marks: swab them off and lay the name stencil again, in the marks.
+injkit.next.names.off,名称没有对准角标：把它们擦掉，再把名称模板对准角标重新贴好。
+# That number will not pass: swab it off, change the wheels, lay a new stencil.
+injkit.next.serial.wrong,这个号码过不了关：把它擦掉，改一下字轮，再贴一条新模板。
+# The number lies off its marks: swab it all off and stencil it again, in the marks.
+injkit.next.serial.off,号码没有对准角标：把它全部擦掉，再对准角标重新贴模板。
+# Part of the number is missing: lay its stencil on it, holes on its digits; brush the gap.
+injkit.next.serial.missing,号码缺了一部分：把它的模板盖在上面，孔对准数字；把缺的地方刷上。
+# Stray ink shows by the number: swab it all off and stencil it again.
+injkit.next.serial.stray,号码旁边有多余的墨迹：把它全部擦掉，再重新贴模板。
+# The number is too faint: swab it off and stencil it again.
+injkit.next.serial.faint,号码太淡了：把它擦掉，再重新贴模板。
+# Dye is spilt on the injector: swab it off.
+injkit.next.dye.spilt,染料洒在注射器上了：用棉签擦掉。
+# The well is part full: squeeze the dropper over it until the level reaches the brim.
+injkit.next.dye.more,小槽只装了一部分：在它上方挤压滴管，直到液面满到槽口。
+# Squeeze the dropper over the well, in the marks, until the level reaches the brim.
+injkit.next.dye,在小槽上方、角标之内挤压滴管，直到液面满到槽口。
+# Compare the injector with the guide, then fix what is wrong.
+injkit.next.compare,把注射器和检测指南对照一下，再修正不对的地方。
+# Happy with the slip? Mark it, then DONE.
+injkit.next.done,对工单满意了吗？选好标签，再按“完成”。
+# --- M.'s guide to the injector kit (BenchGuide): three pages, four steps a page, in his hand ---
+# How it works
+injkit.guide.p1.title,使用方法
+# A wrong colour, or a crack: the old sleeve comes off, a new one goes on.
+injkit.guide.p1.sub,颜色不对，或者有裂缝：旧套管取下，换上新的。
+# Slit
+injkit.guide.slit,划开
+# along its pale line, end to end
+injkit.guide.slit.1,沿浅色线，从头划到尾
+# It springs open. Peel it off by hand.
+injkit.guide.slit.2,它会弹开，用手剥下来。
+# Putty
+injkit.guide.putty,腻子
+# a crack: where the pale dots are
+injkit.guide.putty.1,裂缝：填在浅色小点处
+# Be generous, then scrape it flush with the knife.
+injkit.guide.putty.2,多填一些，再用刀刮平。
+# Sleeve
+injkit.guide.sleeve,套管
+# from the lid: it lies where you see it
+injkit.guide.sleeve.1,从箱盖上取：看到在哪，就落在哪
+# Slide and turn it: its opening on the window.
+injkit.guide.sleeve.2,推一推、转一转：开口对准视窗。
+# Shrink
+injkit.guide.shrink,热缩
+# from one end, the air out ahead
+injkit.guide.shrink.1,从一端吹起，把空气往前赶
+# A bulge: prick it. A stop scorches.
+injkit.guide.shrink.2,鼓包就扎破。停住不动会烤焦。
+# then the names and the number go on again, each through its stencil
+injkit.guide.p1.foot,然后透过各自的模板，把名称和号码重新印上
+# The print
+injkit.guide.p2.title,印字
+# A wrong name or number: wipe it off, print it again through a stencil.
+injkit.guide.p2.sub,名称或号码不对：擦掉，再透过模板重新印上。
+# Wipe all three lines of both names.
+injkit.guide.wipe.1,擦掉两个名称，共三行。
+# The old number, bars and digits: two passes.
+injkit.guide.wipe.2,旧号码的条码和数字：擦两遍。
+# Align the name stencil with the marks.
+injkit.guide.name.1,把名称模板对准铭牌上的角标。
+# Roll once across all three lines, then lift the stencil.
+injkit.guide.name.2,滚一遍，覆盖三行字，再揭下模板。
+# Number
+injkit.guide.number,号码
+# set the wheels to a number the guide allows
+injkit.guide.number.1,把字轮拨到检测指南认可的号码
+# Then its stencil, from under them, in the marks.
+injkit.guide.number.2,再从字轮下面取号码模板，对准角标贴好。
+# Gel
+injkit.guide.gel,凝胶
+# one stroke along it: the number turns grey and stops
+injkit.guide.gel.1,顺着刷一下：号码变灰就不再变了
+# Peel the stencil when you like: the gel goes too.
+injkit.guide.gel.2,模板随时可以揭：凝胶会一起带走。
+# arrow keys: nudge a sleeve or a stencil
+injkit.guide.p2.foot.nudge,方向键：微调套管或模板
+# right click: put it down
+injkit.guide.p2.foot.put_down,右键：放下
+# Inside
+injkit.guide.p3.title,内部
+# The indicator reads what is inside. A chem scanner tells the fills apart.
+injkit.guide.p3.sub,指示灯显示里面装的是什么。化学扫描仪能分辨里面的药液。
+# Dye
+injkit.guide.dye,染料
+# Squeeze over its square, let go at the brim
+injkit.guide.dye.1,对准小方格挤，满到边沿就松手
+# Run over? Swab it off. A red one is empty: it needs an ampoule, not dye.
+injkit.guide.dye.2,溢出了就用棉签擦掉。红色是空的：要换安瓿，不是加染料。
+# Cap
+injkit.guide.cap,旋盖
+# empty hand: hold the button until the ring closes
+injkit.guide.cap.1,空手：按住鼠标键，直到圆环合拢
+# It comes off, drawing the ampoule out, and lies on the felt.
+injkit.guide.cap.2,旋盖拧下来，带出安瓿，放在绒垫上。
+# Draw
+injkit.guide.draw,抽出
+# by its end: it slides straight along the bore
+injkit.guide.draw.1,捏住末端：它顺着筒腔直直滑动
+# It shows through the barrel on its way. Lay it in the rack.
+injkit.guide.draw.2,一路上能透过筒身看见它。把它放到托架上。
+# Swap
+injkit.guide.swap,更换
+# Yours lies in the rack: drop it on the kit to load it
+injkit.guide.swap.1,你的安瓿放在托架上：拖到工具箱上即可装入
+# Its tip to the mouth, and push. Then hold the cap on the felt to seat it.
+injkit.guide.swap.2,尖端对准筒口推进去。再按住绒垫上的旋盖，把它拧紧。
+# + and - or the wheel: zoom
+injkit.guide.p3.foot.zoom,+ 和 - 或滚轮：缩放
+# - M.
+injkit.guide.signature,- M.
+
+# --- the Display Case's signs (0.30.0): the game's own words, 霓虹灯牌 (neon sign), 展示柜 (Display Case), and its
+# description of the water sign (一块霓虹灯牌。将其放置在展示柜中，可吸引有意出售水的顾客。) ---
+# Cigarette Neon Sign
+sign.cigarettes.name,香烟霓虹灯牌
+# Place this sign in the Display Case to attract cigarette sellers. Some bring food stamps or injectors instead.
+sign.cigarettes.description,将灯牌放入展示柜，吸引香烟卖家。有些卖家会改带食品券或注射器。
+# Cigarettes
+sign.cigarettes.type,香烟
+# Food Stamp Neon Sign
+sign.stamps.name,食品券霓虹灯牌
+# Place this sign in the Display Case to attract food stamp sellers. Check each stamp before you buy.
+sign.stamps.description,将灯牌放入展示柜，吸引食品券卖家。购买前请逐张检查。
+# Food Stamps
+sign.stamps.type,食品券
+# --- the signs' tooltips: the game's 顾客名额 (customer slots, its Clientele tooltip) and 顾客群体界面 (the Clientele
+# Interface); the chance line as its appraisal certificate's (鉴定顾客来访概率：每天{0}%) ---
+# No seller answers it until fake packs are about.
+sign.cigarettes.nobody,在假烟出现之前，没有卖家会响应它。
+# No seller answers it until food stamps are about.
+sign.stamps.nobody,在食品券出现之前，没有卖家会响应它。
+# The stamp seller comes at the next opening anyway.
+sign.stamps.anyway,下次开店时，食品券卖家本来就会来。
+# Seller chance at the next opening: {0}%
+sign.tip.chance,下次开店时卖家来访概率：{0}%
+# Its seller comes on {0}% of days while a customer slot is free: the lines above it under Expected Normal Customers take the slots first.
+sign.tip.rule,有空余顾客名额时，卖家每天有{0}%的概率来访：顾客群体界面“预期的普通顾客”下排在它上面的条目会先占用名额。
+
+# --- injector field guide. Run scripts/field_guides/print.cjs after changes. ---
+# CARMICHEAL
+field.injector.brand,卡迈克尔
+# PHARMACEUTICAL
+field.injector.pharma,制药
+# SERVICE COPY
+field.injector.copy,维修用本
+# DEPOT  06
+field.injector.depot,仓库 06
+# Immunivax casing repair
+field.injector.title,免疫宁外壳修复
+# Wrong colour or a crack? Start here. Bad print alone? Page 2.
+field.injector.problem,颜色不对或有裂纹？从这里开始。只需重印？看第 2 页。
+# Cap
+field.injector.cap,旋盖
+# Ampoule window
+field.injector.window,安瓿视窗
+# Nameplate
+field.injector.plate,铭牌
+# Slit the sleeve along the pale dots
+field.injector.knife.slit,沿浅色虚线划开热缩套管，
+# from one end to the other.
+field.injector.knife.end,从一端一直划到另一端。
+# Put the knife down. Peel by hand.
+field.injector.knife.peel,放下热刀，空手剥下套管。
+# Putty tube
+field.injector.putty,腻子管
+# Fill the pale dots in the crack. Scrape
+field.injector.putty.fill,填满裂纹中的浅色点。
+# the putty flush with the hot knife.
+field.injector.putty.scrape,用热刀把腻子刮平。
+# The amber spots still stick up.
+field.injector.putty.amber,琥珀色的地方还凸着。
+# Take a sleeve from the lid. Align its
+field.injector.sleeve.take,从盒盖里取出一条套管。
+# opening with the window. Click to lay.
+field.injector.sleeve.fit,把开口对准视窗，单击放下。
+# Nudge with the arrows before heating.
+field.injector.sleeve.nudge,加热前用方向键微调。
+# Hold and sweep towards an open end.
+field.injector.gun.hold,按住热风枪，朝套管开口
+# Keep moving or the sleeve scorches.
+field.injector.gun.move,来回扫动。停下会烤焦套管。
+# Prick any bulges with the hot knife.
+field.injector.gun.bulges,用热刀刺破鼓包。
+# Fresh sleeves come blank. Both stencils are in the lid.
+field.injector.fresh,新套管上没有字。两张模板都在盒盖里。
+# PROPERTY OF CARMICHEAL
+field.injector.property,卡迈克尔制药所有
+# BODY
+field.injector.body,瓶体
+# PRINT
+field.injector.print,印字
+# FILL
+field.injector.fill,灌装
+# Nameplate and serial
+field.injector.serial,铭牌与序列号
+# The first three wheels set the batch. Check it against the recall list.
+field.injector.batch,前三个字轮决定批次。核对召回清单。
+# Set all seven digits. Check
+field.injector.wheels.digits,设好全部七位数字。
+# the Immunivax Assessment
+field.injector.wheels.choose,对照《免疫宁检测指南》
+# Guide for valid numbers.
+field.injector.wheels.guide,选择有效的序列号。
+# Scroll or click top / bottom.
+field.injector.wheels.click,滚动或点字轮的上半部、下半部。
+# Wipe all three lines for a new name.
+field.injector.swab.name,换名称时，擦净原来的三行字。
+# For a serial, clear the bars and digits.
+field.injector.swab.serial,换序列号时，擦掉条码和数字。
+# Two passes on the old number.
+field.injector.swab.twice,旧号码要擦两遍。
+# Fit the name stencil to the plate.
+field.injector.roller.fit,把名称模板对准铭牌。
+# Roll once across all three lines.
+field.injector.roller.roll,一次滚过全部三行。
+# Right-hand strip. Lift with an empty hand.
+field.injector.roller.lift,用右边那条。空手揭下。
+# Take the left strip under the wheels.
+field.injector.number.strip,取字轮下方左边的模板。
+# Place it in the blue corner marks.
+field.injector.number.place,把模板放在蓝色角标内。
+# Arrow keys nudge it while it’s dry.
+field.injector.number.nudge,没刷凝胶前可以用方向键微调。
+# Brush once along the whole stencil.
+field.injector.gel.brush,沿整张模板一笔刷过去。
+# Wait for the green cuts to turn grey.
+field.injector.gel.wait,等绿色的镂空处变灰。
+# Peel it off. The gel comes with it.
+field.injector.gel.lift,揭下模板，凝胶会一起脱落。
+# Ink for the names. Gel for the number. I learnt that the hard way.
+field.injector.hard,名称用油墨，号码用凝胶。我吃过亏才记住。
+# Indicator and ampoule
+field.injector.inside,指示灯与安瓿
+# Check the little square at the right end with the cap on tight.
+field.injector.square,拧紧旋盖，再看右端的小方块。
+# Full
+field.injector.full,已满
+# Expired
+field.injector.expired,已过期
+# Empty
+field.injector.empty,空
+# Hold over the indicator. Release at
+field.injector.drop.hold,对准指示灯按住滴管。
+# the brim. Swab away any overflow.
+field.injector.drop.release,加满就松手。用棉签擦去溢出的染料。
+# Red means empty. Get an ampoule.
+field.injector.drop.red,红色表示空了。换支安瓿。
+# Release the cap
+field.injector.release,取下旋盖
+# With an empty hand, hold the cap
+field.injector.cap.hold,空手按住旋盖，直到圆环闭合。
+# until the ring closes. It lands on the felt.
+field.injector.cap.felt,旋盖会落在毡垫上。
+# Let go and it waits for you.
+field.injector.cap.wait,松手也没事，可以接着拧。
+# Draw out the ampoule
+field.injector.draw,抽出安瓿
+# Take the exposed end. Slide it straight
+field.injector.draw.pull,捏住露出的一端，沿直线抽出，
+# out and lay it in an empty rack slot.
+field.injector.draw.store,放入安瓿托架的空位。
+# The two slots are under the sleeves.
+field.injector.draw.slots,套管下方有两个空槽。
+# Fit a replacement
+field.injector.replacement,装入新安瓿
+# Drag your spare onto the kit. Slide it
+field.injector.fit.drag,把备用安瓿拖到工具箱上。
+# from the rack into the barrel, tip first.
+field.injector.fit.tip,从托架滑入筒身，尖端朝里。
+# Hold the cap on the felt to reseat it.
+field.injector.fit.cap,按住毡垫上的旋盖，重新拧紧。
+# Composition Spectrometer (Chem Scanner)
+field.injector.scanner,成分光谱仪（化学扫描仪）
+# Green tick at 80% or above.
+field.injector.green,达到 80% 时亮绿勾。
+# Dye fools the eye. The scanner reads the fill.
+field.injector.dye,染料能骗人眼，扫描仪查的可是里面的东西。
+# Until yesterday.
+field.injector.yesterday,昨天还算数。
+
+# --- pack field guide. Run scripts/field_guides/print.cjs after changes. ---
+# HEMINGWAY
+field.pack.brand,海明威
+# CIGARETTE WORKS   •   PRINT ROOM
+field.pack.room,香烟厂  •  印刷车间
+# FLOOR COPY
+field.pack.stamp,车间用本
+# DO NOT REMOVE
+field.pack.warning,请勿带走
+# Cigarette pack repair
+field.pack.title,烟盒修复
+# FORM
+field.pack.form,工单
+# Check the Hemingway Identification Guide first.
+field.pack.intro,先看《海明威鉴定指南》。
+# Solvent pad
+field.pack.pad,溶剂擦垫
+# Rub the pad over the faulty print.
+field.pack.pad.rub,用擦垫擦掉印错的部分。
+# Mind the gold lines. They lift too.
+field.pack.pad.gold,当心，金线也会被擦掉。
+# Paint set
+field.pack.paints,颜料盒
+# Pick a stripe. Mix as shown on page 2,
+field.pack.paints.stripe,选好色条，照第 2 页的配方调色，
+# then fill the pen or spray can.
+field.pack.paints.fill,再给画笔或喷罐装料。
+# Spray can
+field.pack.spray,喷罐
+# Use cream for the body of the pack.
+field.pack.spray.cream,烟盒底色用奶油色。
+# One click on the cream covers it all.
+field.pack.spray.click,点一下奶油色底面就能喷满。
+# Emblem stencil
+field.pack.stencil,商标模板
+# Line up the top edge with the lid seam.
+field.pack.stencil.edge,把模板上沿对准盒盖的接缝。
+# Click to place. Use arrow keys before inking.
+field.pack.stencil.nudge,单击放下。上色前用方向键微调。
+# Ink pen
+field.pack.pen,画笔
+# Drag the nib through the cut-outs.
+field.pack.pen.drag,沿着模板的镂空处拖动画笔。
+# Keep it moving or the ink will blot.
+field.pack.pen.move,别停笔，停下来会洇墨。
+# Lettering stamp
+field.pack.letters,字母印章
+# Centre the name. Press and hold.
+field.pack.letters.hold,对准品牌名，按住印章。
+# Hold Shift to steady it. Release on green.
+field.pack.letters.shift,按住 Shift 稳住，变绿就松手。
+# Seal sheet
+field.pack.seals,防伪标贴纸
+# Drag off the old seal with a free hand.
+field.pack.seals.old,空手拖下旧防伪标。
+# Centre the new one. Let it settle, then click.
+field.pack.seals.apply,把新标对准中心，等它停稳再单击。
+# Click its empty pocket to lift it off.
+field.pack.stencil.lift,点一下模板的空格就能取下。
+# Scroll for a fine tip on the vines.
+field.pack.pen.tip,画藤纹时滚动滚轮，换细笔尖。
+# lid seam
+field.pack.seam,盒盖接缝
+# let go!
+field.pack.release,松手！
+# Right-click to put a tool down. Use + or − to zoom.
+field.pack.controls,右键放回工具。用 + 和 − 缩放。
+# RETURN TO FOREMAN
+field.pack.return,交还领班
+# Paint mixing chart
+field.pack.chart,调色表
+# Select a stripe on the colour card.
+field.pack.chart.pick,先在色卡上选一条颜色。
+# One click on a jar = one drop.
+field.pack.chart.drop,点一次颜料罐，滴一滴。
+# STRIPE
+field.pack.chart.stripe,色条
+# DROPS PER CUP
+field.pack.chart.cup,每杯滴数
+# WHERE IT GOES
+field.pack.chart.area,用途
+# Cream body
+field.pack.body,烟盒底色
+# Gold lines
+field.pack.lines,金线
+# Vines & corners
+field.pack.vine,藤纹和角饰
+# Centre cross
+field.pack.cross,中央十字
+# The stamp has its own ink. Save your maroon.
+field.pack.maroon,印章自带油墨，褐红色省着用。
+# Filling the tools
+field.pack.fill,工具装料
+# Choose “Fill the pen” for the emblem or “Fill the spray can” for cream.
+field.pack.fill.how,画商标选“装进画笔”，喷奶油色选“装进喷罐”。
+# Pick a stripe
+field.pack.pick,选色条
+# Mix the drops
+field.pack.mix,调色
+# “Spot on.”
+field.pack.match,“正好。”
+# Each stripe has its own cup. Don’t dump a good mix.
+field.pack.keep,每条颜色都有自己的杯子。调好了别倒掉。
+# He sold it to me.
+field.pack.sold,就是领班卖给我的。
+
+# --- stamp field guide. Run scripts/field_guides/print.cjs after changes. ---
+# COMMISSARY
+field.stamp.brand,配给站
+# REPUBLIC SOCIAL PROGRAM
+field.stamp.program,共和国社会福利计划
+# CANCELLED
+field.stamp.cancelled,作废
+# TRAINING COPY
+field.stamp.training,培训用本
+# Food stamp repairs
+field.stamp.title,食品券修复
+# Drag a spare from the lid to its corner marks.
+field.stamp.spare,从盒盖里拖出备件，对准四角的标记。
+# Emblem decal
+field.stamp.decal,商标贴花
+# Dark panel at left
+field.stamp.panel,左侧深色区域
+# Gold seal
+field.stamp.seal,金色防伪标
+# Below the chip on 160 or 200
+field.stamp.seal.where,仅限 160 和 200，贴在芯片下方
+# Chip foil
+field.stamp.foil,芯片箔片
+# Top right. Starts empty.
+field.stamp.foil.where,右上角。新芯片没有余额。
+# Rub off the faulty emblem, lettering
+field.stamp.swab.rub,擦掉印错的商标、字母
+# or amount. Spare the good ink.
+field.stamp.swab.care,或面值。别碰到印对的部分。
+# Bone folder
+field.stamp.folder,骨质压片
+# Lay a decal on the dark panel. Rub
+field.stamp.folder.lay,把贴花放在深色区域。
+# all over it until the backing lifts.
+field.stamp.folder.rub,来回压擦整张贴花，直到衬纸脱落。
+# Letter mask
+field.stamp.mask,字母模板
+# Wipe the old words off first. Align the
+field.stamp.mask.clean,先擦掉原来的字。
+# mask with the four corner marks.
+field.stamp.mask.align,把模板对准四角的标记。
+# Roll once across the mask, edge to edge.
+field.stamp.roller.once,沿模板从一端滚到另一端，只滚一次。
+# Right-click the mask to lift it.
+field.stamp.roller.remove,右键单击模板即可取下。
+# Heat knife
+field.stamp.knife,热刀
+# Trace the entire rim of a seal or chip.
+field.stamp.knife.trace,沿防伪标或芯片边缘划一整圈。
+# Cracked or grey chip? Cut it out.
+field.stamp.knife.cut,芯片发灰或开裂？把它切下来。
+# Embosser
+field.stamp.press,压印钳
+# Drag down on a new seal or foil until
+field.stamp.press.pull,把新防伪标或箔片往下压，听到
+# it clicks. Too far can crack the foil.
+field.stamp.press.stop,咔哒声就停。压过头会压裂箔片。
+# three passes
+field.stamp.passes,擦三遍
+# stop here
+field.stamp.stop,到这儿停
+# Arrows move loose pieces. Right-click puts tools back. + / − zooms.
+field.stamp.controls,方向键微调散件。右键放回工具。用 + 和 − 缩放。
+# SHRED AFTER TRAINING
+field.stamp.shred,培训后销毁
+# Setting the value
+field.stamp.value,设定面值
+# Pick one value. The print, seal and chip must all agree.
+field.stamp.value.match,先选好面值。印刷、防伪标和芯片必须相符。
+# No seal
+field.stamp.noseal,无防伪标
+# Number stamp
+field.stamp.number,数字印章
+# Scroll each wheel to set the amount.
+field.stamp.number.scroll,滚动各个字轮，设好面值。
+# Centre on the teal box. Press and hold.
+field.stamp.number.hold,对准蓝绿色方框，按住印章。
+# Hold Shift to steady it. Let go on green.
+field.stamp.number.steady,按住 Shift 稳住，变绿就松手。
+# Chip reprogrammer
+field.stamp.device,芯片写入器
+# Select the printed value. Press REPROGRAM.
+field.stamp.device.pick,选好票面数值，按“写入芯片”。
+# Hold it on the chip until the ring closes.
+field.stamp.device.hold,按在芯片上，直到圆环闭合。
+# Sets the limit. Doesn’t put a single credit on it.
+field.stamp.device.limit,只设上限，一分钱都不会充进去。
+# READER LAMP
+field.stamp.lamp,读卡器灯
+# DISPLAY     •     BALANCE / SET VALUE
+field.stamp.display,显示屏  •  余额 / 设定面值
+# No reading
+field.stamp.none,无读数
+# Check for a missing chip or print.
+field.stamp.none.check,检查芯片或印刷是否缺失。
+# Blank, broken or wrong value.
+field.stamp.red,芯片空白、损坏或面值不符。
+# Amber
+field.stamp.amber,琥珀色
+# Print matches. Load the balance.
+field.stamp.amber.load,印刷相符。还需要充值。
+# Green
+field.stamp.green,绿色
+# Print matches. The chip is full.
+field.stamp.green.full,印刷相符，芯片已充满。
+# I got green with the wrong seal once. The clerk noticed.
+field.stamp.clerk,有次贴错了防伪标，灯照样亮绿。柜员还是看出来了。
+# Overnight loading
+field.stamp.night,夜间充值
+# Set the chip value first. Put the stamp in a Cryptographic Desequencer.
+field.stamp.night.start,先设定芯片面值，再把食品券放入密码解序器。
+# Desequencer
+field.stamp.machine,密码解序器
+# Power Source
+field.stamp.power,电源
+# Chip Slot
+field.stamp.slot,芯片槽
+# Input
+field.stamp.input,输入
+# Energy Cell
+field.stamp.cell,能量电池
+# Keycard chip
+field.stamp.wrongchip,门禁卡芯片
+# Food Stamp
+field.stamp.food,食品券
+# Use my Skimmer chip.
+field.stamp.use,用我的盗刷芯片。
+# No power, no credits.
+field.stamp.nopower,没电就充不了。
+# NIGHT SHIFT     /     LOAD TEST     /     160 CREDITS
+field.stamp.test,夜班  /  充值测试  /  160 信用点
+# Programmed
+field.stamp.set,已写入
+# After one night
+field.stamp.night.one,一夜后
+# Full on night 23
+field.stamp.night.full,第 23 夜充满
+# The base rate is 7 credits per powered night. Add 1 credit
+field.stamp.rate,每晚通电可充 7 信用点。速度每提高一点，
+# per extra speed point. Replace the cell when it runs low.
+field.stamp.rate.more,每晚多充 1 信用点。电量低时更换能量电池。
+# POWERED NIGHTS FROM EMPTY
+field.stamp.nights,从零开始所需的通电夜数
+# Stamp value
+field.stamp.amount,食品券面值
+# No modules
+field.stamp.bare,无模组
+# 1 Performance Module
+field.stamp.module,1 个性能模组
+# That little red board saves you nine nights on a 160.
+field.stamp.board,给 160 的券充值，这块小红板能省九个晚上。
+# At the counter
+field.stamp.counter,柜台兑换
+# Remove the full stamp and bring it to the Commissary.
+field.stamp.counter.take,取出充满的食品券，带到配给站。
+# Open Trade and double-click the stamp to redeem it.
+field.stamp.counter.trade,打开“交易”，双击食品券即可兑换。
+# Shredder jammed.
+field.stamp.jam,碎纸机卡住了。
+# Red
+field.stamp.redlabel,红色
+
+# --- F6 test supplies ---
+# {0} was already delivered.
+test.already,已发放过：{0}。
+# Ampoule of a copy
+test.ampoule.copy,仿品中的安瓿
+# Copies: three or four in an empty bottle, two 1 ml pulls of lipobond agent, filter, evaporator, finisher.
+test.ampoule.copy.note,仿品安瓿：三到四支倒入空瓶，加两次 1 毫升脂合剂，过滤、蒸发，再用成型机。
+# Drop one on the injector kit, or double-click the kit to open its rack.
+test.ampoule.drop,拖到注射器工具箱上，或双击工具箱打开托架。
+# Ampoule of an expired injector
+test.ampoule.expired,已过期注射器中的安瓿
+# Ampoule, sound
+test.ampoule.good,完好安瓿
+# Old: two in an empty bottle, three 5 ml pulls of alcohol, filter, evaporator overnight, finisher.
+test.ampoule.old.note,旧安瓿：两支倒入空瓶，加三次 5 毫升酒精，过滤，在蒸发器中过夜，再用成型机。
+# Ampoule of a recalled batch
+test.ampoule.recalled,召回批次的安瓿
+# Recalled: raw serum, 4 ml each, for a brew.
+test.ampoule.recalled.note,召回批次：每支含 4 毫升原料血清，可用于调配。
+# Ampoules
+test.ampoules,安瓿
+# The ampoules could not be delivered.
+test.ampoules.error,无法发放安瓿。
+# 1 SOUND, 2 OLD, 4 OF COPIES, 3 RECALLED
+test.ampoules.mix,完好 1 支、旧 2 支、仿品 4 支、召回 3 支
+# TWO SOUND
+test.ampoules.sound,两支完好安瓿
+# The brew
+test.brew,调配
+# Then filter, evaporator overnight, and the Chem Finisher set to Immunivax ampoule: three ampoules.
+test.brew.end,过滤后放入蒸发器过夜。在化学制剂成型机选择免疫宁安瓿，得到三支。
+# The brew's supplies could not be delivered.
+test.brew.error,无法发放调配物资。
+# Mix 20 ml green serum, 21 ml reducing agent and 5 ml lipobond agent. Serum forms at 33-45°C, faster from 38°C. Keep it below 50°C.
+test.brew.note,混合20毫升绿色血清、21毫升还原剂和5毫升脂合剂。33-45°C时生成血清，达到38°C后反应加快。保持在50°C以下。
+# Low until the display reaches 38°C or more, then Off. Repeat at 33°C. With two modules, set the target to 40°C. Expect about 12 ml of serum.
+test.brew.tip,选“低”，显示38°C或更高时选“关闭”，降到33°C再选“低”。装了两个模组就把目标温度调至40°C。预计生成约12毫升血清。
+# 46 ML HEAT TEST
+test.brew.heat,加热测试（46毫升）
+# EVERYTHING FOR A BREW
+test.brew.supplies,全套调配物资
+# Buyers of medicine
+test.buyers,药品买家
+# M. could not be called.
+test.call.m,无法叫来 M.。
+# M. could not be called. Check the game console.
+test.call.m.error,无法叫来 M.。请查看游戏控制台。
+# Cash
+test.cash,资金
+# 1,000 CREDITS
+test.cash.add,1,000 信用点
+# The credits could not be added. Check the game console.
+test.cash.error,无法增加信用点。请查看游戏控制台。
+# Added 1,000 credits. Shop balance {0}.
+test.cash.result,已增加 1,000 信用点。店铺余额：{0}。
+# Checks
+test.checks,检查
+# CLOSE
+test.close,关闭
+# The commissary
+test.commissary,配给站
+# it takes stamps.
+test.commissary.accepts,接受食品券。
+# The commissary takes stamps again.
+test.commissary.active,配给站又可以收食品券了。
+# CLEAR THE SECURITY RECORD
+test.commissary.clear,清除治安部记录
+# OPEN THE COMMISSARY HERE
+test.commissary.open,在此打开配给站
+# REOPEN AFTER A CATCH
+test.commissary.reopen,识破后重新开放
+# it takes no more stamps today.
+test.commissary.shut,今天不再接受食品券。
+# TOKENS AND THE SECURITY RECORD
+test.commissary.tokens,代币与治安部记录
+# The commissary's window isn't available here.
+test.commissary.unavailable,此处无法打开配给站窗口。
+# DOCTOR
+test.doctor,医生
+# A doctor
+test.doctor.person,医生
+# Could not deliver {0}. Check the game console.
+test.failed,无法发放{0}。请查看游戏控制台。
+# Could not finish {0}. Check the game console.
+test.failed.make,未能完成{0}。请查看游戏控制台。
+# Georgio's first pack (broken seal, wrong emblem)
+test.georgio.a,乔治奥的第一包香烟（防伪标破损、商标错误）
+# Georgio's second pack (blank, wrong colour)
+test.georgio.b,乔治奥的第二包香烟（空白、颜色错误）
+# detected with the Hemingway Identification Guide
+test.georgio.detect,已用海明威鉴定指南识破
+# Could not finish. Check the game console.
+test.give.error,未能完成。请查看游戏控制台。
+# THE HANDBOOK
+test.goods.book,手册
+# Carmicheal's handbook
+test.goods.book.name,卡迈克尔制药手册
+# THE SKIMMER CHIP
+test.goods.chip,盗刷芯片
+# his skimmer chip
+test.goods.chip.name,他的盗刷芯片
+# THE INJECTOR KIT
+test.goods.injector,注射器工具箱
+# his Immunivax injector kit
+test.goods.injector.name,他的免疫宁注射器工具箱
+# THE INJECTOR KIT AND HANDBOOK
+test.goods.medical,注射器工具箱和手册
+# his Immunivax injector kit and Carmicheal's handbook
+test.goods.medical.name,他的免疫宁注射器工具箱和卡迈克尔制药手册
+# THE CIGARETTE KIT
+test.goods.pack,香烟工具箱
+# his cigarette kit
+test.goods.pack.name,他的香烟工具箱
+# THE STAMP KIT AND CHIP
+test.goods.set,食品券工具箱和芯片
+# his stamp kit and skimmer chip
+test.goods.set.name,他的食品券工具箱和盗刷芯片
+# THE STAMP KIT
+test.goods.stamp,食品券工具箱
+# his stamp kit
+test.goods.stamp.name,他的食品券工具箱
+# HIS WEEKLY PACKS
+test.goods.week,每周的烟
+# his weekly packs
+test.goods.week.name,每周的烟
+# CARMICHEAL'S HANDBOOK
+test.handbook,卡迈克尔制药手册
+# HOSPITAL SUPPLIER
+test.hospital,医院供货商
+# A hospital supplier
+test.hospital.person,医院供货商
+# On the bench, hold the cap to take it off and change the ampoule.
+test.injector.cap,按住旋盖，取下后即可更换安瓿。
+# WRONG CASING
+test.injector.casing,外壳错误
+# Immunivax copy, wrong casing
+test.injector.casing.item,免疫宁仿品，外壳错误
+# CRACKED BARREL
+test.injector.cracked,瓶体有裂纹
+# Unusable Immunivax, cracked
+test.injector.cracked.item,无法使用的免疫宁，瓶体有裂纹
+# Its ampoule is sound. The kit can't mend the crack: take the ampoule out for another injector.
+test.injector.cracked.note,安瓿完好。工具箱修不了瓶体裂纹，可以取出安瓿给另一支注射器用。
+# The injector kit could not be delivered.
+test.injector.delivery.error,无法发放注射器工具箱。
+# Could not open the injector kit. Check the game console.
+test.injector.error,无法打开注射器工具箱。请查看游戏控制台。
+# EXPIRED
+test.injector.expired,已过期
+# Expired Immunivax
+test.injector.expired.item,已过期的免疫宁
+# Injectors as the game makes them
+test.injector.game,游戏生成的注射器
+# KIT AND IMMUNIVAX ASSESSMENT GUIDE
+test.injector.kit,工具箱与免疫宁检测指南
+# Injectors
+test.injector.list,注射器
+# MISSPELT NAME
+test.injector.name,名称拼错
+# Immunivax copy, misspelt name
+test.injector.name.item,免疫宁仿品，名称拼错
+# Collect the injector kit and guide first.
+test.injector.need,请先领取注射器工具箱和指南。
+# No Immunivax of yours that the kit works on is lying anywhere. Choose an injector button.
+test.injector.none,没有可用工具箱处理的免疫宁。请选择一个注射器按钮。
+# A copy with one fault
+test.injector.one,单处瑕疵的仿品
+# USE KIT ON NEWEST INJECTOR
+test.injector.open,对最新的注射器使用工具箱
+# Injector kit: ready.
+test.injector.ready,注射器工具箱已就绪。
+# RECALLED BATCH
+test.injector.recalled,召回批次
+# Unusable Immunivax, recalled
+test.injector.recalled.item,无法使用的免疫宁，已召回
+# Its serial is a recalled batch's and its ampoule holds that batch, not yet turned.
+test.injector.recalled.note,序列号和安瓿均属于召回批次，内容物尚未变质。
+# A COPY, GAME ROLLS
+test.injector.rolled,随机仿品
+# Immunivax copy as the game rolls it
+test.injector.rolled.item,随机免疫宁仿品
+# AS A SELLER BRINGS ONE
+test.injector.seller,商贩带来的注射器
+# Immunivax as a seller brings one
+test.injector.seller.item,商贩带来的免疫宁
+# It may be sold as genuine and be expired, unusable or a copy: the game rolls it.
+test.injector.seller.note,游戏随机决定实际状况。即便标为正品，也可能已过期、无法使用或是仿品。
+# WRONG SERIAL
+test.injector.serial,序列号错误
+# Immunivax copy, wrong serial
+test.injector.serial.item,免疫宁仿品，序列号错误
+# IMMUNIVAX KIT
+test.injector.tab,免疫宁工具箱
+# UNUSABLE
+test.injector.unusable,无法使用
+# Unusable Immunivax
+test.injector.unusable.item,无法使用的免疫宁
+# An unusable injector of one kind
+test.injector.unusable.title,单一原因导致无法使用的注射器
+# Drag the kit onto an injector to work on it. Double-click the kit to open its rack of two ampoules.
+test.injector.use,把工具箱拖到注射器上开始修复，或双击工具箱打开双槽安瓿托架。
+# FIRED, RED DISPLAY
+test.injector.used,已注射，红色显示
+# Unusable Immunivax, fired
+test.injector.used.item,无法使用的免疫宁，已用过
+# Its ampoule is empty glass. A sound ampoule in it makes a genuine one.
+test.injector.used.note,安瓿只剩空玻璃壳。装入完好的安瓿即可恢复为正品。
+# The inspector could not be called. Check the game console.
+test.inspector.error,无法叫来盘查员。请查看游戏控制台。
+# An inspector will visit today. A stamp kit is medium-level contraband and will be confiscated. A cigarette kit gets a warning. A hidden or locked kit stays out of sight.
+test.inspector.visit,今天治安部盘查员会来。食品券工具箱属于中级违禁品，会被没收。香烟工具箱只会招致警告。藏好或锁起来的工具箱不会被发现。
+# The kit
+test.kit,工具箱
+# Kit delivery could not finish.
+test.kit.error,未能完成工具箱配送。
+# The loading machine
+test.machine,充值设备
+# FORGED 200, SET AND EMPTY
+test.machine.200,仿制 200，已设定，余额为零
+# FORGED 40, SET AND EMPTY
+test.machine.40,仿制 40，已设定，余额为零
+# RUN THE MACHINES' NIGHT NOW
+test.machine.advance,让设备运行一夜
+# Machine {0} is not set up for the Skimmer chip. See the log.
+test.machine.bad,设备 {0} 尚未配置盗刷芯片。请查看日志。
+# blank
+test.machine.blank,空白
+# cracked
+test.machine.cracked,已开裂
+# empty
+test.machine.empty,空
+# The machines could not be read. Check the game console.
+test.machine.error,无法读取设备。请查看游戏控制台。
+# full
+test.machine.full,已充满
+# Last night +{0}
+test.machine.gain,昨夜 +{0}
+# The machine's supplies could not be delivered.
+test.machine.give.error,无法发放设备物资。
+# loading
+test.machine.loading,充值中
+# too low
+test.machine.low,不足
+# The machines' night failed. Check the game console.
+test.machine.night.error,设备夜间运行失败。请查看游戏控制台。
+# You own no Cryptographic Desequencer.
+test.machine.none,你没有密码解序器。
+# none
+test.machine.none.fit,无
+# Put the Energy Cell in Power Source, the Skimmer chip in Chip Slot and a programmed Food Stamp in Input. Run a night on the machines or go to sleep.
+test.machine.note,打开设备，将能量电池装入电源、盗刷芯片插入芯片槽、已设好面值的食品券放入输入槽。选择让设备运行一夜，或睡一觉。
+# No power last night
+test.machine.off,昨夜无电
+# enough
+test.machine.power,充足
+# DESEQUENCER, SKIMMER CHIP, ENERGY CELL, 2 MODULES
+test.machine.set,密码解序器、盗刷芯片、能量电池和两个模组
+# SHOW THE MACHINES
+test.machine.show,查看设备
+# Food Stamp {0} holds {1} of {2} ({3})
+test.machine.stamp,食品券 {0} 已充 {1}/{2}（{3}）
+# Machine {0} · Chip {1} · Speed {2} (+{3}/night) · Power draw {4} · Cell {5} · Input {6}
+test.machine.status,设备 {0} · 芯片 {1} · 速度 {2}（每夜 +{3}）· 耗电 {4} · 能量电池 {5} · 输入 {6}
+# a stamp the kit never set
+test.machine.unprogrammed,工具箱尚未设定面值的食品券
+# M. comes today with
+test.merchant.m,今天 M. 带来
+# Machines that ran overnight: {0}.
+test.night,已运行一夜的设备：{0} 台。
+# CLINIC NURSE
+test.nurse,诊所护士
+# A clinic nurse
+test.nurse.person,诊所护士
+# ALL FOUR FAULTS
+test.pack.all,四处瑕疵
+# All four faults
+test.pack.all.item,四处瑕疵
+# CHECK PACK ART (KIT READER)
+test.pack.art,检查烟盒图像
+# Delivered unchanged. The pack image is unavailable.
+test.pack.art.unavailable,已原样发放。此处无法载入烟盒图像。
+# Lettering stamped and marked genuine. A checking buyer has a {0}% chance of spotting it.
+test.pack.chance,已盖上字母印章并标为正品。买家检查时有 {0}% 的概率识破。
+# COLOUR
+test.pack.colour,颜色
+# Colour fault
+test.pack.colour.item,颜色有误
+# EMPTY PACK, REMAKE FROM NOTHING
+test.pack.empty,从头修复空白烟盒
+# The empty test pack could not be delivered.
+test.pack.empty.error,无法发放空白烟盒。
+# Empty pack
+test.pack.empty.label,空白烟盒
+# Could not open the repair. Check the game console.
+test.pack.error,无法开始修复。请查看游戏控制台。
+# Could not flag the pack. It still shows as genuine.
+test.pack.expose.error,未能标记为已识破，烟盒仍显示为正品。
+# All-fault pack
+test.pack.faults,所有部位都有瑕疵的烟盒
+# FORGED, FLAWLESS
+test.pack.flawless,完美仿制品
+# The forged pack could not be finished. Check the game console.
+test.pack.forge.error,未能完成仿制烟盒。请查看游戏控制台。
+# Genuine and forged
+test.pack.forged,正品与仿制品
+# GENUINE PACK
+test.pack.genuine,正品香烟
+# Forged pack, flawless
+test.pack.good.label,仿制烟盒，完美
+# KIT AND HEMINGWAY IDENTIFICATION GUIDE
+test.pack.kit,工具箱与海明威鉴定指南
+# LOGO
+test.pack.logo,商标
+# Logo fault
+test.pack.logo.item,商标有误
+# Logo-only pack
+test.pack.logo.only,仅商标有误的烟盒
+# A pack with more wrong
+test.pack.many,多处瑕疵的烟盒
+# Collect the cigarette kit before working on a packet.
+test.pack.need,请先领取香烟工具箱。
+# No unrepaired test pack is available. Choose a pack button.
+test.pack.none,没有未修复的测试烟盒。请选择一个烟盒按钮。
+# A pack with one fault
+test.pack.one,单处瑕疵的烟盒
+# USE KIT ON LAST PACK
+test.pack.open,对上次的烟盒使用工具箱
+# A FAKE AS THE GAME ROLLS IT
+test.pack.random,游戏随机生成的赝品
+# A fake as the game rolls it
+test.pack.random.item,游戏随机生成的赝品
+# Cigarette kit: ready, with all tools inside.
+test.pack.ready,香烟工具箱已就绪，工具齐全。
+# The genuine test pack could not be delivered.
+test.pack.real.error,无法发放测试用的正品香烟。
+# Genuine tools-check pack
+test.pack.real.label,测试工具用的正品香烟
+# The rolled test pack could not be delivered.
+test.pack.roll.error,无法发放随机烟盒。
+# FORGED, ROUGH
+test.pack.rough,粗糙仿制品
+# Forged pack, rough
+test.pack.rough.label,仿制烟盒，粗糙
+# SEAL
+test.pack.seal,防伪标
+# Seal fault
+test.pack.seal.item,防伪标有误
+# STARTER SET: LABELER, GUIDE, KIT, 2 PACKS
+test.pack.starter,初始套装（标签打印机、指南、工具箱和两包烟）
+# Georgio's two story packs
+test.pack.story,乔治奥剧情中的两包烟
+# DETECTED WITH THE HEMINGWAY GUIDE
+test.pack.story.caught,已用海明威鉴定指南识破
+# Georgio's test packs could not be delivered.
+test.pack.story.error,无法发放乔治奥的测试烟盒。
+# AS HE SELLS THEM
+test.pack.story.new,购买时的状态
+# CIGARETTE KIT
+test.pack.tab,香烟工具箱
+# LETTERING
+test.pack.type,字母印刷
+# Lettering fault
+test.pack.type.item,字母印刷有误
+# Delivered unchanged. The kit cannot work on this pack.
+test.pack.unsupported,已原样发放。该烟盒无法用工具箱处理。
+# Security record · Fraud {0} · All crimes {1} · Evidence {2}/100
+test.record,治安部记录 · 欺诈 {0} · 犯罪总额 {1} · 证据 {2}/100
+# Record cleared, and the commissary takes stamps again.
+test.record.cleared,记录已清除，配给站重新接受食品券。
+# The tokens or the record could not be read. Check the game console.
+test.record.error,无法读取代币或记录。请查看游戏控制台。
+# The record could not be cleared. Check the game console.
+test.record.failed,无法清除记录。请查看游戏控制台。
+# This one carries no chem scanner. Call again for another.
+test.scan.no,这位顾客没带化学扫描仪。再叫一位试试。
+# This one carries a chem scanner.
+test.scan.yes,这位顾客带着化学扫描仪。
+# SHOP
+test.shop.tab,商店
+# Display Case signs
+test.signs,展示柜霓虹灯牌
+# CIGARETTE AND FOOD STAMP SIGNS
+test.signs.both,香烟和食品券霓虹灯牌
+# The signs could not be delivered.
+test.signs.error,无法发放霓虹灯牌。
+# Put them in the Display Case and open the Clientele Interface. The roll is at the next shutter opening (today, if the shutter is still down).
+test.signs.note,把霓虹灯牌放进展示柜，打开电话界面。下次拉起卷帘门时判定，今天还没开门就能在今天生效。
+# {0} is unavailable at the next opening. {1}
+test.signs.off,下次开店时不会列出{0}。{1}
+# {0} is listed at the next opening (75%). The Display Case tooltip accounts for available slots.
+test.signs.on,下次开店时会列出{0}（75%）。展示柜的提示会考虑空余名额。
+# No room for {0}. Make space and try again.
+test.space,放不下{0}。请腾出空间后重试。
+# ALL FIVE FAULTS
+test.stamp.all,五处瑕疵
+# AMOUNT 10 TOO HIGH
+test.stamp.amount,印刷面值多 10
+# CHECK STAMP ART (KIT READER)
+test.stamp.art,检查食品券图像
+# 80, CHIP STILL BLANK (CERTAIN)
+test.stamp.blank,80，芯片空白（必被识破）
+# BAD CHIP
+test.stamp.chip,芯片损坏
+# damaged chip
+test.stamp.chip.bad,芯片损坏
+# cracked chip
+test.stamp.chip.crack,芯片开裂
+# grey chip
+test.stamp.chip.grey,灰色芯片
+# no chip
+test.stamp.chip.none,没有芯片
+# The Commissary rejects stamps marked counterfeit.
+test.stamp.claim.marked,已标为赝品，配给站不会收。
+# The stamp kit could not be delivered.
+test.stamp.error,无法发放食品券工具箱。
+# Fake 120 with all five faults
+test.stamp.fake.all,面值 120 的赝品，五处瑕疵
+# Fake {0}, {1}
+test.stamp.fake.item,仿制 {0}，{1}
+# A new fake (game rolls)
+test.stamp.fake.random,新的随机赝品
+# Forged, as the stamp kit leaves them
+test.stamp.forged,用工具箱改过的食品券
+# Forged 200, set and empty
+test.stamp.forged.200,仿制 200，已设定，余额为零
+# Forged 40, set and empty
+test.stamp.forged.40,仿制 40，已设定，余额为零
+# Forged 80, chip still blank
+test.stamp.forged.blank,仿制 80，芯片空白
+# Forged 200, flawless
+test.stamp.forged.good,仿制 200，完美
+# Forged 200, marked counterfeit
+test.stamp.forged.marked,仿制 200，标为赝品
+# Forged stamp with print 40 and chip 200
+test.stamp.forged.mismatch,仿制品，印刷 40，芯片 200
+# Forged 200, rough emblem
+test.stamp.forged.rough,仿制 200，商标粗糙
+# Forged 200 without its seal
+test.stamp.forged.seal,仿制 200，无防伪标
+# Stamps as the game makes them
+test.stamp.game,游戏生成的食品券
+# Genuine Food Stamp, {0}
+test.stamp.genuine.item,正品食品券，面值 {0}
+# 200, FLAWLESS (0%)
+test.stamp.good,200，完美（0%）
+# printed 50
+test.stamp.high,印刷面值为 50
+# WRONG LETTERING
+test.stamp.letter,字母印刷错误
+# no lettering
+test.stamp.letter.none,缺少字母印刷
+# wrong lettering {0}
+test.stamp.letter.variant,字母印刷错误 {0}
+# WRONG EMBLEM
+test.stamp.logo,商标错误
+# no emblem
+test.stamp.logo.none,缺少商标
+# wrong emblem {0}
+test.stamp.logo.variant,商标错误 {0}
+# 200, MARKED COUNTERFEIT
+test.stamp.marked,200，已标为赝品
+# PRINT 40, CHIP 200 (CERTAIN)
+test.stamp.mismatch,印刷 40，芯片 200（必被识破）
+# Collect the stamp kit first.
+test.stamp.need,请先领取食品券工具箱。
+# 200 WITHOUT ITS SEAL (CERTAIN)
+test.stamp.no_seal,200，无防伪标（必被识破）
+# No food stamp of yours is lying anywhere. Choose a stamp button above.
+test.stamp.none,没有可用的食品券。请选择上方的食品券按钮。
+# Claims {0}. Chance of detection {1}%.
+test.stamp.odds,标称面值 {0}，被识破概率 {1}%。
+# A fake with one fault
+test.stamp.one,单处瑕疵的赝品
+# USE KIT ON LAST STAMP
+test.stamp.open,对上次的食品券使用工具箱
+# Could not open the stamp kit. Check the game console.
+test.stamp.open.error,无法打开食品券工具箱。请查看游戏控制台。
+# Stamp kit: ready.
+test.stamp.ready,食品券工具箱已就绪。
+# GENUINE, NEXT VALUE
+test.stamp.real,正品，下一面值
+# A NEW FAKE, GAME ROLLS
+test.stamp.rolled,新随机赝品
+# 200, ROUGH EMBLEM (50%)
+test.stamp.rough,200，商标粗糙（50%）
+# NO SEAL ON A 160
+test.stamp.seal,面值 160，缺防伪标
+# no seal on a 160
+test.stamp.seal.none,面值 160，缺防伪标
+# STAMP KIT
+test.stamp.tab,食品券工具箱
+# Delivered {0}.
+test.summary,已发放：{0}。
+# The supplies could not be delivered.
+test.supplies.error,无法发放物资。
+# THIEF
+test.thief,小偷
+# He may carry a kit of M.'s, stolen, for a shop that turned M. down.
+test.thief.note,拒绝过 M. 的店铺可能会遇到小偷偷来他的工具箱。
+# A thief
+test.thief.person,小偷
+# FORGER'S KIT TEST SUPPLIES
+test.title,造假工具箱测试物资
+# Commissary · {0} tokens. {1}
+test.tokens,配给站 · {0} 枚代币。{1}
+# Today's visitors include {0}.
+test.visit,今日来客中有{0}。
+# Could not call the visitor ({0}). Check the game console.
+test.visit.error,无法叫来访客（{0}）。请查看游戏控制台。
+# M. will visit today with {0}.
+test.visit.m,M. 今天会带来{0}。
+# He offers it only if the shop has none. If you can afford it, this is his only offer in this save.
+test.visit.m.once,店里没有时他才会拿出来。如果你买得起，本存档中他就只卖这一次。
+# The merchant was added to today's customers. He buys anything but contraband, stamps too.
+test.visitor.arrives,商人今天会来。除违禁品外他什么都收，包括食品券。
+# The merchant could not be called. Check the game console.
+test.visitor.failed,无法叫来商人。请查看游戏控制台。
+# INSPECTOR
+test.visitor.inspector,治安部盘查员
+# MERCHANT
+test.visitor.merchant,商人
+# Other callers
+test.visitors,其他来客
+# Delivered {0}. Check the console warning.
+test.warning,已发放{0}。请查看控制台警告。
+# Supplies go to your inventory, or to the back counter when it is full. F6 opens this window again.
+test.welcome,物资会放入物品栏，满了就放在后柜台。按 F6 可重新打开此窗口。
+
+# --- F6 test supplies ---
+# Box {0} · cream {1}
+test.art.box,烟盒 {0} · 奶油色 {1}
+# Open the shop before checking the pack image.
+test.art.not_ready,请先开店再检查烟盒图像。
+# Genuine pack pixels (reference in parentheses) · Cream {0} (6817) · Vines {1} (790) · Cross {2} (390) · Gold lines {3} (228) · Lettering {4} (341) · Seal {5} (437)
+test.art.pack,正品烟盒像素数（括号内为参考值）· 奶油色 {0} (6817) · 藤纹 {1} (790) · 十字 {2} (390) · 金线 {3} (228) · 字母印刷 {4} (341) · 防伪标 {5} (437)
+# Could not read the pack image. Check the game console.
+test.art.pack.error,无法读取烟盒图像。请查看游戏控制台。
+# Colour space {0}. See the console for layer details.
+test.art.space,颜色空间 {0}。图层详情请查看控制台。
+# Food Stamp pixels · Emblem {0} · Lettering {1} (320) · Chip {2} (345) · Gold seal {3}
+test.art.stamp,食品券像素数 · 商标 {0} · 字母印刷 {1} (320) · 芯片 {2} (345) · 金色防伪标 {3}
+# Could not read the stamp images. Check the game console.
+test.art.stamp.error,无法读取食品券图像。请查看游戏控制台。
+
+# Print Room
+# M.'s Print Room
+room.title,M. 的印刷间
+# M.'s stamped slip
+room.slip,M. 盖过章的纸条
+# After closing, find M.'s Print Room on the Afterhours map. Look for the green lamp. Once you know the address, you can leave this slip at home.
+room.address,打烊后在夜间地图上找到 M. 的印刷间。认准那盏绿灯。知道地址后，纸条就可以留在店里。
+# Keep this slip. My address is on the back. Come after closing.
+room.invite,收好这张纸条，背面有我的地址。打烊后来找我。
+# M. left the address of his Print Room. Look on the Afterhours map.
+room.found,M. 留下了印刷间的地址。打烊后去夜间地图上找找。
+# Sold out for tonight.
+room.empty,今晚已售罄。
+# Drag stock onto the counter. Click the sheet on the left to buy. Pair a kit with its chip or handbook to save 100 credits.
+room.help,把货物拖到柜台上，点击左侧清单购买。工具箱搭配相应的芯片或手册一起购买可省 100 信用点。
+# Stock changed. Choose again.
+room.changed,库存有变，请重新选择。
+# You need more credits.
+room.funds,信用点不足。
+# Make room in your backpack or empty your pockets. No credits taken.
+room.space,请腾出背包空间或清空口袋。未扣款。
+# M. couldn't complete the sale. No credits taken.
+room.error,M. 未能完成交易。未扣款。
+# M. and the Print Room (use a disposable save)
+test.room,M. 与印刷间（请使用测试存档）
+# M. NEXT + INVITATION
+test.room.next,下一位是 M.（附邀请）
+# his stamped slip and weekly packs
+test.room.replay,盖章的纸条和每周的假烟
+# VISIT AFTER CLOSING
+test.room.trip,打烊后前往测试
+# The test trip skips the invitation. M. stocks missing gear only. The trip uses tonight's outing and purchases cost shop credits.
+test.room.note,测试到访无需邀请。M. 只出售你缺少的装备。到访会用掉今晚的外出机会，购物会扣除店里的信用点。
+# Close the shutters, wait for the counter to clear and leave tonight's trip unused.
+test.room.closed,请先打烊，等柜台前的顾客离开。今晚需要还有外出机会。

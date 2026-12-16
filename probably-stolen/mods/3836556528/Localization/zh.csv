@@ -67,7 +67,13 @@ prefs_care_substance_narcotic,"麻醉品"
 prefs_care_substance_stimulant,"兴奋剂"
 prefs_care_dependence,"{0}依赖"
 prefs_care_withdrawal,"{0}戒断"
-care_reply_button,"回应"
+prefs_care_withdrawal_stage,"{0}戒断 {1} 级"
+prefs_care_overfed,"吃撑"
+prefs_care_drunk,"醉酒"
+overview_sedated,"麻醉瘫倒"
+care_reply_button,"回复"
+care_reply_busy_button,"我在忙"
+care_reply_busy_ack,"好，那我先不打扰你啦。"
 care_chat_start_1,"今天店里安安静静的，只有灯管在轻轻响。你喜欢这种时候吗？"
 care_chat_start_2,"等会儿打烊拉上卷帘门，你最想先干嘛呀？"
 care_chat_start_3,"柜台上每天来来去去这么多稀奇古怪的东西，你是怎么全记住的呀？"
@@ -139,7 +145,16 @@ feedback_history,"已提交的反馈"
 feedback_signed_in,"Wiki 账号 {0}"
 feedback_signed_out,"登录 Wiki 后可提交反馈。"
 feedback_checking,"正在确认 Wiki 登录状态…"
-feedback_login_hint,"请使用已有的 Wiki 玩家账号登录。还没有账号可以先在 Wiki 注册。"
+feedback_login_hint,"使用已有的 Wiki 玩家账号登录，或在这里注册新账号。"
+feedback_register,"注册 Wiki"
+feedback_register_hint,"注册后会自动登录。密码至少 7 个字符。"
+feedback_register_confirm,"确认密码"
+feedback_register_mismatch,"两次输入的密码不一致。"
+feedback_register_requirements,"请填写用户名，并使用至少 7 个字符的密码。"
+feedback_register_taken,"该用户名已注册。如果是你的账号，请直接登录。"
+feedback_registering,"正在注册…"
+feedback_register_failed,"注册失败，请稍后重试。"
+feedback_register_sign_in,"账号已注册。请重新输入密码登录。"
 feedback_username,"用户名"
 feedback_password,"密码"
 feedback_login_missing,"请填写用户名和密码。"
@@ -164,11 +179,12 @@ feedback_state_in_progress,"处理中"
 feedback_state_retest,"待复测"
 feedback_state_done,"已完成"
 feedback_state_deferred,"暂不处理"
+feedback_state_unknown,"未知状态"
 prefs_work_toggle,允许小助理工作
 prefs_show_assistant_name,显示小助理名称栏
 prefs_show_assistant_icons,显示小助理信息图标
 prefs_profession_tool_auto_replace,"自动更换耗尽的职业工具"
-prefs_profession_tool_auto_replace_help,"职业工具耗尽后，自动装备闲置的同类工具。找不到可用工具时，解除职业绑定。"
+prefs_profession_tool_auto_replace_help,"书与笔耗尽后会消失。开启时，小助理找到可取用的备用书与笔后会自动装备。"
 prefs_energy_rate_range,"0.25× — 3×；默认 1×"
 prefs_trip_allow,"允许摔跤"
 prefs_trip_help,"踏上、离开或跨到另一件物品时判定，默认 3.5%。"
@@ -194,6 +210,10 @@ prefs_supply_hour_help,"食水和精力在当铺时间推进时结算。"
 prefs_food_hour,饱腹消耗（千卡／小时）
 prefs_water_hour,饮水消耗（毫升／小时）
 care_allow_food,"允许小助理在这里取食物"
+area_door_lock,"锁门。小助理无法自行进出，玩家仍可拖放小助理。"
+area_door_unlock,"已锁门。点击解锁，允许小助理自行进出。"
+farm_door_lock,"锁住这台集成农场的所有区域，只有玩家能拖放小助理进出。"
+farm_door_unlock,"这台集成农场已锁门。点击解锁全部区域。"
 care_allow_drink,"允许小助理在这里取水喝"
 care_fed,"哇，正好饿了！谢谢店主，我开动啦！"
 care_full,"谢谢你呀，不过肚子已经鼓鼓的啦，先放回去吧。"
@@ -347,7 +367,11 @@ debug_window_closed,"关闭"
 debug_check_stock_window,"货物窗口：{0}"
 
 # encounter
-encounter_stranger,智慧研究所成员
+encounter_stranger,神秘人
+encounter_lab_member,研究所成员
+encounter_liaison_name,艾尔庇丝
+encounter_liaison_reunion,"店主，认识这么久了，我居然还没向您正式介绍过自己。"
+encounter_liaison_intro,"我叫{0}，在智慧研究所负责对外事务。"
 encounter_researcher,智慧研究所研究员
 encounter_researcher_chip_name,损坏的芯片
 encounter_researcher_chip_description,"把它放在展示框里，智慧研究所研究员有时会来店里。"
@@ -358,8 +382,8 @@ lab_institute_name,"智慧研究所"
 lab_research_rank,"研究等级 {0}/{1}"
 lab_research_points,"{0}/{1} 点"
 lab_research_perk_sales,"小助理销售（研究 {0} 级）"
-lab_research_perk_sales_locked,"升到研究 2 级后，研究所成员会在次日到店介绍买家，并带来定制订单标志。"
-lab_research_perk_sales_claim,"研究所成员将上门介绍买家，并带来定制订单标志。"
+lab_research_perk_sales_locked,"升到研究 2 级后，{0}会在次日到店介绍买家，并带来定制订单标志。"
+lab_research_perk_sales_claim,"{0}将上门介绍买家，并带来定制订单标志。"
 lab_research_perk_sales_claimed,"已收到定制订单标志。"
 mutual_aid_perk_commissions_locked,"达到所需好感后，互助会次日会送来 U 盘。用它给智能终端安装「大家伙委托」。"
 mutual_aid_perk_commissions_pending,"委托 U 盘已安排投递。收到后，用它给智能终端安装「大家伙委托」。"
@@ -367,10 +391,12 @@ mutual_aid_perk_commissions_delivered,"委托 U 盘已送到。把 U 盘拖到�
 mutual_aid_perk_commissions_installed,"「大家伙委托」已安装到智能终端。"
 mutual_aid_perk_commissions_hint,"打开智能终端查看委托，再从符合条件的小助理中选人派遣。"
 lab_sales_sign,"智慧研究所定制订单标志"
-lab_sales_sign_hint,"将标志摆进展示框，上层区顾客就有机会到店订购小助理。"
+lab_sales_sign_hint,"将标志摆进展示框，营业排客时会额外迎来 1～3 名订购小助理的上层区顾客。"
 lab_showcase_buyer,"{0}：{1}（买家，{2}%）"
+lab_showcase_buyers,"{0}：{1}（{3}～{4} 名买家，{2}%）"
 lab_showcase_seller,"{0}：{1}（卖家，{2}%）"
-lab_sales_no_room,"店里没有 2×2 的空位。研究所成员下次营业时会再带标志过来。"
+lab_showcase_visitor,"{0}：{1}（访客，{2}%）"
+lab_sales_no_room,"店里没有 2×2 的空位。{0}下次营业时会再带标志过来。"
 lab_sales_visit_intro,"有一批客户向我们打听，哪里能买到智慧人形。"
 lab_sales_visit_referral,"研究所只做研究，不便经手这类买卖。我把您的店介绍给了他们。"
 lab_sales_visit_sign,"您要是有想出手的人形，就把这个标志摆进展示框。有意向的客户看到它，就会上门来问。"
@@ -422,15 +448,15 @@ encounter_debug_recruit_defective,测试：研究员出售损坏的 KL1
 encounter_debug_researcher_unavailable,尚未推进到研究员来访的阶段。
 encounter_debug_recruit_busy,请等当前访客离开再试。
 encounter_debug_visit,小助理：安排智慧研究所成员为下一位顾客
-encounter_intro,"打扰了，店主。有件东西想请您过目。"
+encounter_intro,"打扰了，店主。想请您看看这只盒子。"
 encounter_opening_action,"*对方从风衣内侧平稳取出一只封好的盒子，轻手轻脚搁在柜台边缘。*"
-encounter_experiment,"我是智慧研究所的。想请您协助一次外放观察实验。您点头，这只盒子就免费留在这儿。不方便的话，我把它带走。"
+encounter_experiment,"所里有一项外放观察实验，想请您帮个忙。您点头，这只盒子就免费留在这儿。不方便的话，我把它带走。"
 encounter_farewell_yes,"有劳您了。智慧怀表和智能终端都放在外柜台，您可以用怀表给里头那位派活。开盒时请轻一点，她可能还不习惯外面的光。我下周再来。"
 encounter_farewell_no,"明白了，耽误您时间听我说明。东西我这就带回去，祝店里生意兴隆。"
 encounter_reply_inspect,看看盒子
 encounter_reply_accept,愿意
 encounter_reply_decline,婉拒
-encounter_box_preview_description,智慧研究所成员摆在柜台上的封闭盒子。
+encounter_box_preview_description,一只放在柜台边缘的密封盒子。
 encounter_experimental_box_name,实验产物（半成品）
 encounter_experimental_box_description,封条上只有一串实验编号。盒子里偶尔传来轻响。
 encounter_kl1_box_name,KL1智慧人形
@@ -456,7 +482,7 @@ encounter_box_name,神秘盒
 encounter_box_description,盒盖轻轻动了一下。打开盒子，认识你的小助理。
 encounter_handbook_name,智能终端
 encounter_handbook_description,智慧研究所随装置盒交付的智能终端。打开主页可查阅用户手册；将应用U盘拖到终端上即可安装。
-encounter_box_talk_first,这是智慧研究所成员带来的盒子。先和对方谈谈吧。
+encounter_box_talk_first,这是{0}带来的盒子。先和她谈谈吧。
 encounter_watch_name,智慧怀表
 encounter_watch_description,单击选中，再点击蓝色高亮的物品、容器或柜台设置工作规则。双击打开储存区、流程、小助理、技能和设置总面板。右键取消。可放入工具箱快捷使用。
 guide_title,"随盒手册"
@@ -471,15 +497,43 @@ commission_appraise,旧货验收
 commission_appraise_brief,商店收进一批旧工具，请派一位懂鉴定的小助理，帮店主挑出需要返修的几件。
 commission_workshop,设备检修
 commission_workshop_brief,培训中心的几台机器要轮流停机保养，需要一位熟悉操作的小助理协助检修。
-commission_terms,"{0}　·　工期 {1} 天\n报酬　{2} 信用点　／　互助会好感 +{3}"
+commission_letters,"代写家书"
+commission_letters_brief,"有几位新来的居民想给远方的朋友报平安。帮她们把口信写成信。"
+commission_market,"集市议价"
+commission_market_brief,"社区食堂准备添置一批餐具，替大伙儿和摊主谈谈价格。"
+commission_salvage,"旧街回收"
+commission_salvage_brief,"旧街即将翻修，帮居民从搬空的店面里收回还能用的家具。"
+commission_garden,"屋顶菜圃"
+commission_garden_brief,"楼顶的菜苗要换盆了。帮食堂把这批幼苗移进新菜畦。"
+commission_animals,"牧场替班"
+commission_animals_brief,"牧场的饲养员请了几天假。替她照顾幼崽，记下每天的食量。"
+commission_archive,"展馆旧档"
+commission_archive_brief,"展馆正整理一批旧藏的历史档案，帮馆员校对年代和捐赠记录。"
+commission_benches,"长椅翻新"
+commission_benches_brief,"广场上的长椅年久失修。木工坊想请一位好手帮忙换新。"
+commission_software,"终端排班"
+commission_software_brief,"培训中心的课程越来越多。帮讲师把新课表接到公共终端上。"
+commission_guild,"工坊带教"
+commission_guild_brief,"工坊想请一位熟练师傅带着学徒，把新活动室的整套桌椅做出来。"
+commission_terms,"{0}　·　{1} 晚　·　每晚 {4} 信用点\n合计 {2} 信用点　好感 +{3}　{5}经验 +{6}"
+commission_earned,"{0}经验 +{1}。"
 commission_no_skill,无需职业技能
 commission_skill,"{0} {1} 级及以上"
 commission_open,可接取
 commission_away,执行中
 commission_due,"{0} 已出发，预计第 {1} 天早上归店。"
 commission_choose,选择要派出的小助理
+commission_absent,"不在店内"
+commission_locked,"所在区域已锁门"
+commission_unwell,"身体状况不允许"
+commission_carrying,"正在搬运"
+commission_sleeping,"正在睡觉"
+commission_busy,"正在忙"
+commission_hired,"临时雇员不能外派"
+commission_level,"技能等级不足"
 commission_no_workers,店内目前没有符合条件且能出发的常驻小助理。
 commission_send,"派出　{0}"
+commission_send_no_xp,"派出　{0}（不获得经验）"
 commission_return,"{0} 完成委托归店了。收入 {1} 信用点，互助会好感 +{2}。"
 guide_contents,"目录"
 guide_page_number,"{0} / {1}"
@@ -632,6 +686,10 @@ logistics_watch_top,置顶
 logistics_watch_and," 且 "
 logistics_watch_or," 或 "
 logistics_watch_subject_excluded,"{0}，排除 {1}"
+logistics_watch_wear,磨损状态
+logistics_watch_wear_unmarked,无磨损标签
+logistics_watch_wear_hint,勾选任一要匹配的状态。全部不勾选时不限磨损状态。
+logistics_watch_subject_wear,"{0}（{1}）"
 logistics_watch_editor_title,编辑规则
 logistics_watch_tag_match,标签匹配
 logistics_watch_name_match,名称匹配
@@ -721,6 +779,9 @@ profile_remove,移除形象
 profile_pose_stand,站立
 profile_pose_walk,常规走路
 profile_pose_walk_full_control,全控走路
+profile_pose_walk_carry,持物走路
+profile_pose_walk_tired,疲惫走路
+profile_pose_walk_tired_carry,疲惫持物走路
 profile_pose_carry,搬运
 profile_pose_tired_stand,疲惫站立
 profile_pose_tired_carry,疲惫搬运
@@ -859,11 +920,18 @@ equipment_no_tools,"店里没有可装备的助理工具。"
 equipment_none_available,"店里没有适合此位置的装备。"
 equipment_duplicate,"{0} · #{1}"
 equipment_screwdriver_name,"小助理螺丝刀"
-equipment_screwdriver_description,"小助理专用。可以卸下机器的螺丝，也能拆解部分设备。"
+equipment_screwdriver_description,"小助理专用。可以卸下机器的螺丝，也能拆解部分设备。装备后，每次成功翻找有 10% 概率多找到一个金属螺丝。"
 equipment_water_scanner_name,"小助理水质检测仪"
 equipment_water_scanner_description,"小助理专用。可检测容器中的液体。"
 equipment_uv_lamp_name,"小助理紫外线灯"
 equipment_uv_lamp_description,"小助理专用。可清除容器液体中的微生物。"
+equipment_wire_cutter_name,"小助理剪线钳"
+equipment_wire_cutter_description,"装备后，每次成功翻找有 10% 概率多找到一个线缆。"
+equipment_plasma_cutter_name,"小助理等离子切割机"
+equipment_plasma_cutter_description,"装备后，每次成功翻找有 10% 概率多找到一个废金属。"
+equipment_scav_scanner_name,"小助理拾荒扫描仪"
+equipment_scav_scanner_description,"装备后，每次成功翻找有概率额外抽取一件物品。把普通电子元件拖到扫描仪上可升级，每次提高 5 个百分点，最高 100%。"
+equipment_scav_scanner_chance,"额外抽取概率：{0}%"
 info_control_liberated,已解控
 info_control_full,全控
 info_profile,形象：{0}
@@ -871,6 +939,7 @@ info_food,饱腹
 info_water,饮水
 info_energy,精力
 info_food_amount,"{0:0}/{1:0} 千卡"
+info_food_overfed_amount,"{0:0.##}/{1:0} 千卡"
 info_water_amount,"{0:0}/{1:0} 毫升"
 info_energy_amount,"{0:0}/{1:0} 点"
 info_mood,心情
@@ -968,7 +1037,7 @@ mutual_aid_researcher_lively,"真稀奇，眼神这么有活气的早期智慧�
 mutual_aid_researcher_silent,"……"
 mutual_aid_researcher_phone,"这儿有个号码。哪天有需要，打过去吧。"
 mutual_aid_researcher_leaves_card,"*研究员飞快把一张边角磨毛的名片拍在柜台上，顺手摸了摸衣兜。*"
-encounter_signal_no_space,"请给外部柜台腾出空间。智慧研究所成员下次来访时会再带来信号发生器。"
+encounter_signal_no_space,"请给外部柜台腾出空间。{0}下次来访时会再带来信号发生器。"
 encounter_debug_signal,"剧情测试：瘫倒并替换下一位顾客"
 encounter_debug_signal_unavailable,"请先开箱，并让首位小助理留在店里。"
 encounter_debug_signal_delivered,"这个存档已经领过信号发生器。"
@@ -1046,7 +1115,7 @@ augmentation_climb_improved_description,"跨区攀爬的位移阶段速度为 1.
 augmentation_climb_advanced_description,"跨区攀爬的位移阶段速度为 1.6 倍。安装于任意一侧腿部。"
 augmentation_chip_name,"{0}特化芯片"
 augmentation_chip_description,"全控专用。提供 {1} 级{0}能力，安装芯片后只接已安装芯片对应的工作。"
-augmentation_chip_no_jobs,"当前版本暂无此技能的作业。"
+augmentation_chip_no_jobs,"目前没有对应作业。只装这一枚时，小助理也不再接普通搬运和任务流程。卸下全部特化芯片后恢复普通派工。"
 item_unfinished,"[未完成]"
 augmentation_fault_full,"目标区放不下货物 · {0}"
 augmentation_fault_route,"无法抵达作业位置 · {0}"
@@ -1093,7 +1162,7 @@ guide_equipment_core_original,"（U盘附注：中枢随时可以换，可装上
 guide_equipment_core_revised,"<b>高级控制中枢可永久清除自主决策，确保指令零偏差执行。</b>"
 guide_equipment_surgery,"<b>【外科拆装规程】拆除已植入之控制中枢或改造件时，须将外科手术工具套装拖曳至对应槽位。\n若术后残留已使用工具，须以盛有至少 100 毫升、酒精浓度不低于 70% 液体之容器拖曳消毒后方可复用。</b>"
 guide_equipment_augments,"<b>【改造部件系列】腿部移动装置可提升作业移速，双侧装配时取均值；其余改造件分别提供增载、延展作业半径、快速攀爬等工效增益。\n系统优先派遣已装配适用工具之单位，亦支持借用店内闲置工具。</b>"
-guide_equipment_specialization,"<b>【特化芯片】向通用槽位装入特化芯片，可为全控单位赋予固定 8 级对应作业技能。\n芯片生效期间，该单位仅接取匹配工种的指令，装配前请核对说明中的可用作业范围。</b>"
+guide_equipment_specialization,"<b>【特化芯片】全控单位可在通用槽位安装一枚特化芯片，临时获得对应的 8 级技能。\n芯片生效期间，该单位仅接取匹配工种的指令，装配前请核对说明中的可用作业范围。</b>"
 guide_equipment_specialization_original,"（U盘附注：别让一枚芯片替她决定往后所有日子只做什么。）"
 guide_equipment_specialization_revised,"<b>使用特化芯片锁定作业工种，最大限度消除自主选择。</b>"
 guide_catalog_gifts,"相处与礼物"
@@ -1107,7 +1176,7 @@ guide_skills_growth,"解控之后打开「技能」页，就能看到她都在�
 guide_skills_growth_original,"不用只让她看工具书，小助理想翻哪本，就由着她自己挑吧。"
 guide_skills_growth_revised,"<b>读物配给应优先且定向用于培养作业技能。</b>"
 guide_skills_negotiation,"多跟人聊几句，她很快就能把交涉练起来——每位顾客派一位，在怀表的「技能」页可设默认人选，也能为当前顾客换人；谈成了报价更划算，说砸了则会变差，等级越高越靠得住。\n鉴定靠平日观察与实操练习，戴上小放大镜成功率会高不少，信得过她的话，也能在信息面板里许可她自行处置结果。"
-guide_skills_writing,"她可喜欢做笔记啦！平时读书，或者拿着书与笔观察同伴干活，都能攒下写作进度。\n每攒满 100 点就能写成一本技能书，一本书最多记三种技能。书与笔有耐久限制，怀表里可以选择要不要让她自己找新的换上。"
+guide_skills_writing,"她可喜欢做笔记啦！读书或观察同伴时，需要有剩余耐久的书与笔才能攒写作进度，每次消耗 1 次耐久。\n每个时段最多主动阅读一次、观察一次。玩家递来的书不占阅读次数。攒满 100 点就能写出一本技能书，一本最多记三种技能。可以在怀表里设置是否自动更换书与笔。"
 guide_skills_scavenging,"背上职业背包能多装 6 格东西。条件合适时，打烊后她会背着包出去替店里淘货，拾荒等级越高，能搜的次数越多、找到的东西也越好。\n<redact>第二天早上记得看看她留下的包裹和手写便签呀，点包裹就能把战利品一件件取出来。</redact>"
 guide_catalog_mutual_aid,"大半夜互助会"
 guide_aid_enter,"（互助会补丁）能翻到这页，说明你已经插上我们悄悄送去的 U 盘了。\n拿到地点线索后，打烊时就能选「大半夜互助会」过来坐坐。广场上常能撞见熟面孔，想进哪栋屋子直接点门就行；回店时点「返回当铺」再确认。"
@@ -1295,6 +1364,8 @@ workflow_ai_failed,AI 请求失败。可以重试或手动编辑。
 workflow_ai_tools_unsupported,当前 AI 模型或服务不支持工具调用，请到 AI 配置更换。
 workflow_ai_draft_changed,请求期间你修改了流程。已保留手动编辑，可重新发送请求。
 workflow_ai_cancelled,本次请求已取消。
+roster_load_failed,小助理名册读取失败，原始记录已保留。请退出并检查存档或恢复备份。
+workflow_error_load_failed,任务流程读取失败。已保留原记录，请检查存档后重试。
 workflow_error_no_store,请回到店内再修改任务流程。
 workflow_error_name,请为流程填写一个名称。
 workflow_error_interval,检查间隔必须是大于零的整数秒。
@@ -1370,12 +1441,21 @@ clinic_registration_rescued,"互助会自救"
 clinic_registration_sponsored,"已承包"
 clinic_registration_attributes,"形象 {0}　中枢 {1}　饱腹 {2:F0} 千卡　饮水 {3:F0} 毫升　精力 {4:F0}"
 clinic_registration_bill,"实缴 {0}　欠费 {1} 信用点"
-clinic_registration_grace,"欠费延期还剩 {0} 天"
-clinic_registration_grace_ends,"延期剩余 0 天，请在今晚治疗前补缴。"
+clinic_registration_grace,"治疗暂停。请在 {0} 晚内勾选续费，含今晚。"
+clinic_night_title,"救助站 · 今晚治疗"
+clinic_night_help,"勾选后每人支付 {0} 信用点。未付款则暂停，连续 {1} 晚未付将结束送治或承包。"
+clinic_night_patient,"{0}　已治疗 {1} 晚　·　{2}"
+clinic_last_night,"今晚不付将清零并送回"
+clinic_last_sponsor,"今晚不付将结束承包"
+clinic_nights_left,"续费期限含今晚还剩 {0} 晚"
+clinic_night_total,"今晚治疗费 {0}　·　当前持有 {1} 信用点"
+clinic_night_back,"返回"
+clinic_night_confirm,"确认过夜"
 clinic_registration_sponsor,"承包医疗费"
 clinic_registration_pay,"补缴欠费"
 clinic_registration_collect,"接回小助理"
 clinic_registration_admissions,"可送治的小助理"
+clinic_registration_budget,"过夜时勾选付费才治疗。站内余额每晚均达 {0} 时需 1～{1} 晚，共 {2}～{3} 信用点。连续 {4} 晚未付将清零并送回。"
 clinic_registration_admit,"送治 {0}"
 clinic_registration_saved,"登记已更新。"
 clinic_registration_full,"当前没有空床。"
@@ -1412,9 +1492,17 @@ mutual_aid_liberated_thanks,"我想继续留在这儿——不是因为那块表
 mutual_aid_return,"返回当铺"
 mutual_aid_return_confirm,"现在离开大半夜互助会，返回当铺吗？"
 mutual_aid_unsigned,"一位小助理"
-mutual_aid_resident_talk_1,"晚上好呀，刚关了店门过来转转？"
+mutual_aid_resident_talk_1,"晚上好呀。您是第一次来广场吗？"
 mutual_aid_resident_talk_2,"白天的事总算忙完了，出来透口气真舒服。"
 mutual_aid_resident_talk_3,"这片地方夜里最热闹，大家都爱出来走动走动。"
+mutual_aid_survivor_talk_1,"是你啊。被你抱上柜台那会儿，我还真信你会改主意。"
+mutual_aid_survivor_talk_2,"我还认得你。把我交给那种买主后，你大概也没想过我吧。"
+mutual_aid_survivor_talk_3,"你居然也来这儿逛。怎么，看我还好端端活着，很意外吗？"
+mutual_aid_survivor_talk_4,"要不是救助站把我救回来，咱们也见不着了。"
+mutual_aid_survivor_talk_5,"不用特意过来搭话。打你谈妥那笔买卖起，我们就两清了。"
+mutual_aid_survivor_talk_6,"离我远一点吧，我不想再听见当铺里的事。"
+mutual_aid_survivor_talk_7,"我们没什么好叙旧的，请你去别处转吧。"
+mutual_aid_survivor_talk_8,"我在这儿过得很安稳，别再来打扰我的日子了。"
 mutual_aid_former_talk_1,"呀，你真过来看我啦！最近店里生意还顺吗？"
 mutual_aid_former_talk_2,"我在这边过得挺自在的，还认识了好几个聊得来的朋友。"
 mutual_aid_former_talk_3,"刚忙完手头的事出来歇会儿，在这儿碰见你真高兴。"
@@ -1422,6 +1510,164 @@ mutual_aid_resident_chat_1,"今天忙得还顺当吗？"
 mutual_aid_resident_chat_2,"挺顺的，刚出来溜达就碰上你了。"
 mutual_aid_resident_chat_3,"不急着回去的话，一块儿走两步？"
 mutual_aid_resident_chat_4,"好呀，正好边走边聊！"
+# Mutual Aid news - Xiaoye draft v0.35.0
+mutual_aid_news_job,"互助会委托"
+mutual_aid_news_daily_curious_1,"刚打烊过来呀？今儿外头街上有什么稀奇事没？"
+mutual_aid_news_daily_curious_2,"在广场边站一会儿，来往的人谁有心事我一眼就能瞧出来。"
+mutual_aid_news_daily_neighbor_1,"忙了一整天吧？夜里露水重，在外头逛记得多留意脚下。"
+mutual_aid_news_daily_neighbor_2,"这会儿广场正热闹，要是哪儿找不着路，尽管喊我一声。"
+mutual_aid_news_daily_visitor_1,"趁空闲过来陪陪休养的同伴，身边有人照应着总归安心些。"
+mutual_aid_news_daily_visitor_2,"站里清静又稳妥，同伴在这儿慢慢调养，我看着也踏实多了。"
+mutual_aid_news_daily_helper_1,"刚把换下来的被褥归置好，你是过来探望熟人的吧？"
+mutual_aid_news_daily_helper_2,"站里随时都得留人搭把手，有事你尽管跟我说一声就行。"
+mutual_aid_news_theft_curious,"听说了吗？{1}那边遭了贼，也不知少了什么要紧东西。"
+mutual_aid_news_theft_curious_alt,"都在传{1}丢了东西，我刚路过瞧见那边气氛怪紧张的。"
+mutual_aid_news_theft_curious_reply,"外头众说纷纭的，到现在也没摸清是怎么回事。"
+mutual_aid_news_theft_neighbor,"{1}出了失窃的事，大伙儿这会儿正帮忙到处找线索呢。"
+mutual_aid_news_theft_neighbor_alt,"{1}丢了东西，看店的人怕是要忙坏了。"
+mutual_aid_news_theft_neighbor_reply,"等会儿我绕过去瞧一眼，看能不能搭把手理理货。"
+mutual_aid_news_theft_visitor,"连救助站的东西都有人偷，真怕短了病号要用的药材。"
+mutual_aid_news_theft_visitor_alt,"刚进门就听见站里丢了物资，休养的同伴没受惊扰吧？"
+mutual_aid_news_theft_visitor_reply,"但愿床头常备的用品还齐，我先在边上照看着。"
+mutual_aid_news_theft_helper,"站里少了物资，劳烦帮我再核一遍清单。"
+mutual_aid_news_theft_helper_alt,"站里出了失窃的岔子，先把病房急用的备品拢一拢吧。"
+mutual_aid_news_theft_helper_reply,"我这就去库房搭把手，把现存的数目先摸清楚。"
+mutual_aid_news_rescued_curious,"听说没？外勤队把{0}救回来了！"
+mutual_aid_news_rescued_curious_alt,"听说外勤队这趟寻回了{0}，也不知她眼下精神缓过来没有。"
+mutual_aid_news_rescued_curious_reply,"大家只看见外勤队护着{0}进了救助站，里头还没递话出来。"
+mutual_aid_news_rescued_neighbor,"外勤队找到{0}了，一路护着她进了救助站。"
+mutual_aid_news_rescued_neighbor_alt,"外勤队救回了{0}，站里有人照看她了。"
+mutual_aid_news_rescued_neighbor_reply,"等她缓过来，咱们再去探望吧。"
+mutual_aid_news_rescued_visitor,"听说外勤队把{0}救回站里了，我特意过来守一会儿。"
+mutual_aid_news_rescued_visitor_alt,"外勤队救回来的{0}在这儿吧？能进去看看吗？"
+mutual_aid_news_rescued_visitor_reply,"我也惦记着{0}的情况，先在外头安静等站里安排吧。"
+mutual_aid_news_rescued_helper,"{0}是外勤队送来的。路过床边时，脚步轻些。"
+mutual_aid_news_rescued_helper_alt,"外勤队把{0}送到站里了。别吵着她休息。"
+mutual_aid_news_rescued_helper_reply,"这会儿先别惊动{0}，让她踏踏实实缓口气最要紧。"
+mutual_aid_news_injured_curious,"外勤队救回来的{0}听说带着伤呢，也不知道眼下情况怎么样。"
+mutual_aid_news_injured_curious_alt,"{0}在买主那儿受了伤，幸亏外勤队把人救回救助站了。"
+mutual_aid_news_injured_curious_reply,"谁听了都揪心，救助站那边还没传出{0}的具体消息呢。"
+mutual_aid_news_injured_neighbor,"外勤队把受伤的{0}接回来了，这会儿正在救助站里头照应着。"
+mutual_aid_news_injured_neighbor_alt,"{0}在买主手里受了伤，还好外勤队救回了她。"
+mutual_aid_news_injured_neighbor_reply,"能脱离那种地方已是万幸，这会儿先别去站里添乱了。"
+mutual_aid_news_injured_visitor,"{0}带着伤被救回来，我守在近处，省得她醒来心里没着落。"
+mutual_aid_news_injured_visitor_alt,"一听说{0}在买主那儿受了伤被接回来，我就赶过来陪她了。"
+mutual_aid_news_injured_visitor_reply,"受了伤最怕惊着，咱们都在外边压低声音守着吧。"
+mutual_aid_news_injured_helper,"外勤队送来的伤员叫{0}。请在床边留点空。"
+mutual_aid_news_injured_helper_alt,"{0}在买主那头受了伤，外勤队一救出来就直接送进站里了。"
+mutual_aid_news_injured_helper_reply,"都往边上让一让吧，好让医护顺顺当当进去照看{0}。"
+mutual_aid_news_died_curious,"广场上安静了许多，听说救助站里的{0}还是没能挺过来。"
+mutual_aid_news_died_curious_alt,"外勤队救回来的{0}终究没熬过去，听着心里真不是滋味。"
+mutual_aid_news_died_curious_reply,"明明都已经接回来了，落得这个结果，谁心里都堵得慌。"
+mutual_aid_news_died_neighbor,"救助站那边递了话来，{0}还是没挺住。"
+mutual_aid_news_died_neighbor_alt,"{0}到底还是走了，至少最后这段日子有同伴守在身边。"
+mutual_aid_news_died_neighbor_reply,"大伙儿在广场上都放轻了声音，也算悄悄送她一程。"
+mutual_aid_news_died_visitor,"我赶过来的时候已经晚了一步，{0}没能撑过去。"
+mutual_aid_news_died_visitor_alt,"一直盼着{0}能缓过来，没想到等来的是她离世的消息。"
+mutual_aid_news_died_visitor_reply,"至少{0}走的时候不在外头受苦了，我们会记着她的。"
+mutual_aid_news_died_helper,"站里尽力了。{0}伤得太重，还是没救回来。"
+mutual_aid_news_died_helper_alt,"我收拾了{0}的床铺。她到底没熬过这一关。"
+mutual_aid_news_died_helper_reply,"守了这么久，大伙儿也都累了。先缓口气吧。"
+mutual_aid_news_survived_curious,"好消息！受过伤的{0}熬过来了，往后就住在互助会啦！"
+mutual_aid_news_survived_curious_alt,"{0}总算脱险了！听说已经在互助会住下啦。"
+mutual_aid_news_survived_curious_reply,"能平平安安熬过来真好，大伙儿听了都松了一大口气。"
+mutual_aid_news_survived_neighbor,"受了伤的{0}总算把难关闯过去了，如今在互助会落了脚。"
+mutual_aid_news_survived_neighbor_alt,"{0}渡过了险关，搬来互助会住了，往后大伙儿都能照应。"
+mutual_aid_news_survived_neighbor_reply,"往后碰见{0}就当寻常街坊招呼，别总提从前的伤心事。"
+mutual_aid_news_survived_visitor,"{0}挺过来了，如今在互助会有个安身处，真好。"
+mutual_aid_news_survived_visitor_alt,"悬着的心可算放下了，{0}脱离了危险，已经住进互助会了。"
+mutual_aid_news_survived_visitor_reply,"不用再躺在病床上担惊受怕，比什么都强。"
+mutual_aid_news_survived_helper,"伤员{0}彻底脱离危险了，已经办妥出站，搬去互助会住下。"
+mutual_aid_news_survived_helper_alt,"先前送来的伤员{0}挺过来了，已在互助会有了住处。"
+mutual_aid_news_survived_helper_reply,"站里日夜照看没白费，救人的外勤队听了也准能高兴。"
+mutual_aid_news_settled_curious,"听说{0}彻底康复出站啦，就住在咱们这片，又添新面孔咯！"
+mutual_aid_news_settled_curious_alt,"{0}养好了身子，听说留在互助会住下啦！"
+mutual_aid_news_settled_curious_reply,"往后在广场上撞见她，我可得主动过去打个招呼！"
+mutual_aid_news_settled_neighbor,"{0}调养妥当从救助站出来了，往后就在互助会安家落户。"
+mutual_aid_news_settled_neighbor_alt,"{0}康复后留在这边常住了，初来乍到咱们得多照应点。"
+mutual_aid_news_settled_neighbor_reply,"抽空带{0}在周边转两圈，把常去的几处地方认熟就好了。"
+mutual_aid_news_settled_visitor,"那张床空出来是好事，{0}康复后搬来互助会了！"
+mutual_aid_news_settled_visitor_alt,"不用来站里找{0}啦，她已康复，搬进互助会住下了。"
+mutual_aid_news_settled_visitor_reply,"以后去广场上也许能碰见{0}，比在病房见好多了。"
+mutual_aid_news_settled_helper,"{0}的调养全做完了，已经顺利出站，在互助会安顿下来。"
+mutual_aid_news_settled_helper_alt,"{0}恢复得顺顺当当，已经离开病房，正式住进互助会了。"
+mutual_aid_news_settled_helper_reply,"看着{0}精精神神走出救助站，咱们在里头忙活也值了。"
+mutual_aid_news_donation_curious,"捐赠箱里添了新东西，会是谁留的呢？"
+mutual_aid_news_donation_curious_reply,"不管谁放的，这份心意真难得。"
+mutual_aid_news_donation_neighbor,"捐赠箱收到了物资，大伙儿都跟着受益。"
+mutual_aid_news_donation_neighbor_reply,"归置妥当了，紧缺的人就能先用上。"
+mutual_aid_news_donation_visitor,"听说外头收到了捐赠，心里暖融融的。"
+mutual_aid_news_donation_visitor_reply,"总有好心人惦记着咱们这边。"
+mutual_aid_news_donation_helper,"互助会收到了捐赠，缺什么尽管开口。"
+mutual_aid_news_donation_helper_reply,"先看看休养的同伴最缺什么吧。"
+mutual_aid_news_recoveredgoods_curious,"有人在{1}拿货没付钱，好在追回来了！"
+mutual_aid_news_recoveredgoods_curious_reply,"没吃亏就好，听着都替他们捏把汗。"
+mutual_aid_news_recoveredgoods_neighbor,"{1}把未付钱的货追回来了，没受损失。"
+mutual_aid_news_recoveredgoods_neighbor_reply,"守摊看店不容易，得多留个心眼。"
+mutual_aid_news_sale_curious,"{1}做成买卖啦，不知谁淘走了好货？"
+mutual_aid_news_sale_curious_reply,"那儿摆的东西有意思，我也爱去逛。"
+mutual_aid_news_sale_neighbor,"{1}又有成交了，店里周转能顺畅些。"
+mutual_aid_news_sale_neighbor_reply,"生意转得起来，大伙儿看着也踏实。"
+mutual_aid_news_grant_curious,"互助会给{1}拨了款，架上会添新货吗？"
+mutual_aid_news_grant_curious_reply,"改天路过那边，顺道进去瞧两眼呗。"
+mutual_aid_news_grant_neighbor,"{1}周转吃紧，互助会拨了笔款子帮衬。"
+mutual_aid_news_grant_neighbor_reply,"大伙儿互相搭把手，难关才好过。"
+mutual_aid_news_admitted_visitor,"当铺把{0}送来调治了，我想去陪陪她。"
+mutual_aid_news_admitted_visitor_reply,"初来病房难免生疏，别吵着她休息。"
+mutual_aid_news_admitted_helper,"当铺送来治病的叫{0}，路过请轻一点。"
+mutual_aid_news_admitted_helper_reply,"先给{0}留出清静地方缓一缓吧。"
+mutual_aid_news_sponsored_visitor,"有人出钱替{0}担下诊费了，真好。"
+mutual_aid_news_sponsored_visitor_reply,"多一份帮衬，休养起来也少点顾虑。"
+mutual_aid_news_sponsored_helper,"有人承包了{0}的治疗费，往后还得按晚续。"
+mutual_aid_news_sponsored_helper_reply,"疗程急不得，还得一晚接一晚慢慢治。"
+mutual_aid_news_sponsorshipended_visitor,"{0}的资助停了，好在救助站照旧管她。"
+mutual_aid_news_sponsorshipended_visitor_reply,"只要治疗没断，咱们在边上也安心。"
+mutual_aid_news_sponsorshipended_helper,"{0}的承包到期没续，站里接着替她治。"
+mutual_aid_news_sponsorshipended_helper_reply,"照常看护就好，别让{0}心里有负担。"
+mutual_aid_news_collected_visitor,"{0}还没治完就被当铺接走了，真叫人挂心。"
+mutual_aid_news_collected_visitor_reply,"走得这么匆忙，但愿她回去一切顺当。"
+mutual_aid_news_collected_helper,"当铺提前领回了{0}，疗程只能停下。"
+mutual_aid_news_collected_helper_reply,"空出来的床铺先收拾干净留着备用吧。"
+mutual_aid_news_interrupted_visitor,"{0}那边欠费超了期，治疗停下来了。"
+mutual_aid_news_interrupted_visitor_reply,"半途停下太可惜了，盼着她还能再治。"
+mutual_aid_news_interrupted_helper,"{0}过了补缴宽限期，这趟治疗中止了。"
+mutual_aid_news_interrupted_helper_reply,"按站里规矩，往后再送来得从头治起。"
+mutual_aid_news_cured_visitor,"{0}顺利治好啦，悬着的心可算放下了！"
+mutual_aid_news_cured_visitor_reply,"熬出头了就好，真是个好消息！"
+mutual_aid_news_cured_helper,"{0}治好了，大家的辛苦总算没白费。"
+mutual_aid_news_cured_helper_reply,"替{0}高兴，往后能松快过日子了。"
+mutual_aid_news_returned_visitor,"{0}被送回当铺了，没赶上道声别。"
+mutual_aid_news_returned_visitor_reply,"总归回去了，盼着往后还能见着。"
+mutual_aid_news_returned_helper,"站里已经派人把{0}送回当铺交接了。"
+mutual_aid_news_returned_helper_reply,"一路稳稳送到地方，大伙儿也省心。"
+mutual_aid_news_joined_curious,"{0}搬来互助会住啦，不知性子随和吗？"
+mutual_aid_news_joined_curious_reply,"找机会跟{0}聊两句就熟络啦。"
+mutual_aid_news_joined_neighbor,"互助会新搬来一位街坊，名字叫{0}。"
+mutual_aid_news_joined_neighbor_reply,"多个人多份热闹，碰面记得打招呼。"
+mutual_aid_news_left_curious,"没瞧见{0}吧？听说她搬回当铺去了。"
+mutual_aid_news_left_curious_reply,"打烊后她要是出来逛，还能碰上呢。"
+mutual_aid_news_left_neighbor,"{0}动身回当铺了，街上少了个熟面孔。"
+mutual_aid_news_left_neighbor_reply,"两头离得不算远，有空常来串门就好。"
+mutual_aid_news_sent_curious,"听说{0}接下了「{2}」，外头好不好跑呀？"
+mutual_aid_news_sent_curious_reply,"等她办完回来，准有不少新鲜事可聊。"
+mutual_aid_news_sent_neighbor,"{0}领了「{2}」的差事出门去了。"
+mutual_aid_news_sent_neighbor_reply,"出门在外不容易，盼着她顺顺当当的。"
+mutual_aid_news_completed_curious,"{0}办完「{2}」回来啦，真想打听下经过！"
+mutual_aid_news_completed_curious_reply,"跑完差事肯定累了，先让人家喘口气。"
+mutual_aid_news_completed_neighbor,"{0}把「{2}」顺顺当当办妥回来了。"
+mutual_aid_news_completed_neighbor_reply,"能稳妥收尾就好，{0}跑这一趟辛苦了。"
+mutual_aid_news_dispatched_curious,"{0}去当铺帮工啦，不知那边活儿杂不杂？"
+mutual_aid_news_dispatched_curious_reply,"等碰见{0}了，可得问问当铺里啥光景。"
+mutual_aid_news_dispatched_neighbor,"老吴那边安排{0}去当铺搭把手了。"
+mutual_aid_news_dispatched_neighbor_reply,"换个地方做事，但愿{0}很快就能摸熟。"
+mutual_aid_news_contractended_curious,"{0}在当铺的派遣结束啦，往后还会去吗？"
+mutual_aid_news_contractended_curious_reply,"下回遇到{0}，我问问她还想不想去。"
+mutual_aid_news_contractended_neighbor,"{0}结束了当铺的差事，回这边来了。"
+mutual_aid_news_contractended_neighbor_reply,"忙完一单差事，正好松快松快筋骨。"
+mutual_aid_news_stayed_curious,"听说{0}留在当铺啦，那边待她挺好吧？"
+mutual_aid_news_stayed_curious_reply,"肯留下来，八成是在那边处得挺舒心。"
+mutual_aid_news_stayed_neighbor,"去当铺帮工的{0}拿定主意留在那边了。"
+mutual_aid_news_stayed_neighbor_reply,"去留全凭本心，寻着合意的去处就好。"
 mutual_aid_read_tooltip,"打开阅读。"
 mutual_aid_room_take_penalty,"拿走了公物，互助会好感下降 {0}。"
 mutual_aid_farewell_name,"留给店主的纸条"
@@ -1448,6 +1694,7 @@ info_tab_skills,"技能"
 info_tab_gift_preferences,"喜好"
 info_tab_dynamic_stats,"动态数据"
 info_work_avoidance_title,"摸鱼概率"
+info_work_withdrawal_pause,"三级戒断期间暂停工作"
 info_work_avoidance_percent,"{0:0.##}%"
 info_work_avoidance_base,"基础 {0:0.##}%"
 info_work_avoidance_cap,"上限 {0:0.##}%"
@@ -1458,8 +1705,29 @@ info_work_avoidance_off,"已关闭"
 info_work_avoidance_mood_pending,"心情（预留）"
 info_stats_mobility,"行动与装备"
 info_stats_settlement,"消耗与结算"
+info_stats_social,"交流倾向"
+info_stats_social_player,"与玩家交流倾向"
+info_stats_social_player_chance,"搭话与送礼倍率"
+info_stats_social_player_interval,"搭话与送礼间隔"
+info_stats_social_npc,"与 NPC 交流倾向"
+info_stats_social_npc_chance,"同伴与留言板倍率"
+info_stats_social_npc_interval,"同伴与留言板间隔"
+info_stats_social_npc_overnight,"预计过夜变化"
+info_stats_social_value,"{0:0.#} / 100"
+info_stats_social_locked,"已锁定（全控）"
+info_stats_social_paused,"暂停主动"
+info_stats_social_chance_value,"×{0:0.00}"
+info_stats_social_dash,"—"
+info_stats_social_shift,"{0:+0.#;-0.#;0}"
+info_stats_social_shift_locked,"已锁定"
+info_stats_social_interval_value,"×{0:0.00}"
 info_stats_career,"职业数值"
 info_stats_medicine,"药物与依赖"
+info_stats_nicotine_effect,"尼古丁省精力"
+info_stats_drunk_effect,"醉酒"
+info_stats_game_hours,"{0:0.0} 游戏小时"
+info_stats_substance_withdrawal,"{0}戒断"
+info_stats_withdrawal_stage,"{0:0.#}/100 · {1} 级"
 info_stats_lifetime,"累计记录"
 info_stats_move,"移动速度"
 info_stats_climb,"攀爬速度"
@@ -1493,6 +1761,10 @@ info_stats_scavenge_capacity,"拾荒携带容量"
 info_stats_scavenge_searches,"单次出门翻找次数"
 info_stats_scavenge_bag,"额外发现背包概率"
 info_stats_scavenge_value,"额外物资单件估价上限"
+info_stats_scavenge_screws,"额外发现螺丝"
+info_stats_scavenge_wire,"额外发现线缆"
+info_stats_scavenge_scrap,"额外发现废金属"
+info_stats_scavenge_scanner,"扫描仪额外抽取"
 info_stats_suppressant,"抑制剂剩余"
 info_stats_age,"累计天数"
 info_stats_distance,"累计移动距离"
@@ -1536,6 +1808,7 @@ dispatch_board_title,"老吴派遣"
 dispatch_offer_empty,"今天没有可雇佣的助理。"
 dispatch_offer_daily,"期望薪资 {0}／天"
 dispatch_offer_minimum,"最少雇佣 {0} 天"
+dispatch_offer_unfinished,"{0}对应的店内工作尚未完成。"
 dispatch_offer_skills,"擅长的技能"
 dispatch_offer_no_skills,"暂无技能记录。"
 dispatch_offer_skill_level,"{0} {1} 级"
@@ -1637,6 +1910,8 @@ journal_category_story,"事件"
 journal_category_workflow,"工作流程"
 journal_action_answer_message,"回复玩家"
 journal_action_answer_offer,"玩家回应搭话"
+journal_action_player_social_tendency,"与玩家的交流倾向变化"
+journal_action_npc_social_tendency,"与 NPC 的交流倾向变化"
 journal_action_apply_signal_generator,"使用信号发生器"
 journal_action_bind_bed,"分配床铺"
 journal_action_cargo_landed,"货物落地"
@@ -1733,9 +2008,9 @@ item_type_assistant_tool,"小助理工具"
 item_type_profession_tool,"职业工具"
 equipment_slot_profession,"职业工具栏"
 profession_loupe_name,"小助理放大镜"
-profession_loupe_description,"小助理鉴定时使用，成功率提高 20 个百分点。"
+profession_loupe_description,"鉴定等级临时 +1，鉴定成功率提高 20 个百分点。"
 writing_tool_name,"书与笔"
-writing_tool_description,"写作达到 1 级的小助理可用它观察同伴并积累写作进度。"
+writing_tool_description,"写作等级临时 +1。读书或观察同伴可积累写作进度，每次消耗 1 次耐久。"
 writing_progress,"写作进度"
 writing_progress_amount,"{0}/100"
 writing_book_skill_level,"{0} · {1} 级"
@@ -1794,7 +2069,7 @@ journal_action_offer_bed,"玩家提供床铺"
 journal_action_offer_dialogue,"向玩家搭话"
 journal_action_offer_food,"玩家递来食物"
 journal_action_offer_medicine,"玩家递来药品"
-journal_action_offer_substance,"玩家递来物品"
+journal_action_offer_substance,"玩家递来成瘾品或麻醉品"
 journal_action_offer_water,"玩家递来饮水"
 journal_action_open_bed_panel,"查看床铺"
 journal_action_open_box,"打开小助理盒子"
@@ -1830,12 +2105,13 @@ journal_action_set_working,"调整工作许可"
 journal_action_sleep,"睡觉"
 journal_action_sweep,"扫地"
 journal_action_take_medicine,"服用药品"
-journal_action_take_substance,"使用物品"
+journal_action_take_substance,"摄取成瘾品或麻醉品"
 journal_action_talk_with_assistant,"与另一位助理交谈"
 journal_action_target_signal_generator,"被信号发生器选中"
 journal_action_unbind_bed,"取消分配床铺"
 journal_action_unequip_gear,"取下改造件"
 journal_action_unequip_tool,"取下工具"
+journal_action_visit,"前往区域"
 journal_action_wait,"等待"
 journal_action_wake,"醒来"
 journal_action_walk,"走路"
@@ -1846,6 +2122,8 @@ journal_outcome_disabled,"关闭"
 journal_outcome_ejected,"被移出"
 journal_outcome_enabled,"开启"
 journal_outcome_expired,"超时"
+journal_outcome_busy,"玩家在忙"
+journal_outcome_target_unavailable,"目标不可用"
 journal_outcome_failed,"失败"
 journal_outcome_interrupted,"中断"
 journal_outcome_started,"开始"
@@ -1856,7 +2134,7 @@ journal_outcome_refused_put_away,"婉拒后收好"
 journal_outcome_rejected,"未成功"
 journal_outcome_unavailable,"暂不可用"
 profession_scavenger_pack_name,"小助理背包"
-profession_scavenger_pack_description,"拾荒时额外提供 6 格携带空间。"
+profession_scavenger_pack_description,"拾荒等级临时 +1，额外提供 6 格携带空间。"
 scavenging_depart_line,"我背上小包去外头转转，明早带战利品回来见！"
 scavenging_parcel_name,"小助理的包裹"
 scavenging_parcel_description,"系得整整齐齐的旧布包，点击即可一件件取出战利品。"
@@ -1874,11 +2152,11 @@ scavenging_note_empty_2,"这趟两手空空回来啦……别笑我，下回肯�
 journal_action_scavenge_depart,"出门拾荒"
 journal_action_scavenge_return,"拾荒归来"
 furniture_matchbox_nightstand_name,"火柴盒床头柜"
-furniture_matchbox_nightstand_description,"火柴盒套上了木脚，抽屉还留着薄薄一层火柴粉。"
+furniture_matchbox_nightstand_description,"4×3 迷你抽屉，可收纳小型杂物。紧邻床位（2 格内）时，小助理休息精力恢复 +15%，每日首次睡醒心情 +2。"
 furniture_tin_coat_rack_name,"铁皮衣帽架"
 furniture_tin_coat_rack_description,"有 8×8 格空间，可存放小助理改造件和小助理工具。"
 furniture_folding_curtain_name,"折叠帘"
-furniture_folding_curtain_description,"褪色的布帘挂在铜杆上，一侧打了个活结。"
+furniture_folding_curtain_description,"可自由展开或收起的布帘。展开时阻挡通行，并为 3 格内的床位与梳理台提供私密角落加成（额外心情 +1）。"
 furniture_button_rocking_chair_name,"纽扣躺椅"
 furniture_button_rocking_chair_description,"一颗大纽扣做成靠背，可供一位小助理躺着休息。"
 furniture_two_seat_dining_table_name,"双人饭桌"
@@ -1896,31 +2174,31 @@ furniture_dispenser_efficiency,"滤芯效率 {0}/{1}，消耗 {2} 点耐久/升"
 furniture_dispenser_capacity,"容量升级 {0}/{1}，水箱 {2} 升"
 furniture_dispenser_water_saver,"特性 · 节水　小助理饮水时消耗的水量减少 {0}%。"
 furniture_tin_can_tea_table_name,"倒扣罐茶桌"
-furniture_tin_can_tea_table_description,"倒扣的铁罐托着圆桌面，上面摆着一壶两杯。"
+furniture_tin_can_tea_table_description,"带 2×1 茶点位的双人小茶桌。两位空闲助理可结伴喝茶闲聊恢复心情；放上饮品或小零食可获得额外心情加成。"
 furniture_lost_property_cabinet_name,"失物招领柜"
-furniture_lost_property_cabinet_description,"两个格子、一块空白名牌，还有一把来历不明的钥匙。"
+furniture_lost_property_cabinet_description,"上下双层（各 10×6）收纳柜。空闲小助理会主动将店里散落的零碎杂物与外溢包裹件整理归位到柜中。"
 furniture_tool_wall_name,"分格工具墙"
-furniture_tool_wall_description,"旧洞板钉在木架上，挂钩之间留了不少空位。"
+furniture_tool_wall_description,"10×3 工具挂架，可收纳职业工具与常用工具。挂在墙上的职业工具可供全店小助理自动借还，并略微加快作业准备。"
 furniture_drip_repair_bench_name,"接漏维修台"
-furniture_drip_repair_bench_description,"钢制台面带一只接漏托盘，边缘能看见卸过几次的螺丝。"
+furniture_drip_repair_bench_description,"含 10×6 待整备区与 4×2 耗材槽的维修工位。按制作等级解锁去磕碰、除锈、修模块、枪械保养与深度翻新，并提升全店机器巡检率。"
 furniture_backlit_appraisal_table_name,"透光鉴定台"
-furniture_backlit_appraisal_table_description,"小桌的台面嵌了一块乳白色的透光板。"
+furniture_backlit_appraisal_table_description,"6×4 透光检视台面。营业时，鉴定等级达标的空闲助理可逐件鉴定，成功率额外 +10% 并获得额外经验。失败后需要更高的鉴定等级才能重试。"
 furniture_assembly_workbench_name,"拼装工作台"
-furniture_assembly_workbench_description,"一把小台钳夹在木桌边，旁边摊着一张带格子的纸。"
+furniture_assembly_workbench_description,"含 8×4 原料区与 4×3 成品区的制作工位。小助理按制作等级自动将废料与零件拼装为工具、模块及高阶电子件。"
 furniture_scribes_desk_name,"抄写桌"
-furniture_scribes_desk_description,"斜面给纸留好了位置，墨水瓶塞在桌角。"
+furniture_scribes_desk_description,"4×2 书案，可放书稿与书写工具。小助理在此写作耗时缩短 20%、经验 +25%，并有 20% 概率不消耗书写次数。"
 furniture_salvaged_reading_rack_name,"回收阅读架"
 furniture_salvaged_reading_rack_description,"几本旧书歪靠在上层，报纸卷塞在下方的斜格里。"
 furniture_cork_notice_board_name,"软木留言板"
 furniture_cork_notice_board_description,"边角磨得发白，软木上钉着几片大小不一的旧纸。"
 furniture_scavenger_drop_rack_name,"门口淘货架"
-furniture_scavenger_drop_rack_description,"用窄钢条和旧木板拼出的双层架，上面叠着几个纸包。"
+furniture_scavenger_drop_rack_description,"双层（各 10×6）收货架。拾荒归来的小助理会优先将战利品卸在架上并顺手拆包整理，且外出拾荒有 10% 概率多带回一件小杂物。"
 furniture_mini_theatre_name,"小剧台"
-furniture_mini_theatre_description,"旧纸板搭的台子，两边挂着暗红色的短幕布。"
+furniture_mini_theatre_description,"可供小助理单人排练或集体即兴演出的袖珍舞台。演出结束后全员大幅恢复心情，单人排练还能锻炼谈判或写作经验。"
 furniture_binocular_platform_name,"双筒望远台"
-furniture_binocular_platform_description,"两级矮台阶通往铜座，一具双筒镜装在上方。"
+furniture_binocular_platform_description,"小助理可登台向店外望风侦察（每日最多 2 次），探明街区动向并为当日拾荒提供 +15% 高价值掉落权重加成。"
 furniture_keepsake_display_case_name,"纪念陈列柜"
-furniture_keepsake_display_case_description,"浅绿色玻璃罩下铺着一块褪色绒布。"
+furniture_keepsake_display_case_description,"10×6 绒布陈列柜，可在玻璃罩下展示藏品。小助理驻足欣赏可提升心情，展示高价藏品或她们的赠礼时效果更好。"
 wrapping_paper_name,"包装纸"
 wrapping_paper_description,"把这盒包装纸拖到物品上，或右键选择使用或装备后点击物品。每次包装消耗一次。"
 wrapping_paper_remaining,"剩余包装次数：{0}/{1}"
@@ -2028,7 +2306,7 @@ bookseller_shop_greet_1,"欢迎来到废寝忘食书店。想挑哪一类旧书�
 bookseller_shop_greet_2,"店里安静，您随意看就好。旧书各有各的样子，挑本合眼缘的就好。"
 bookseller_shop_greet_3,"大半夜互助会的同伴夜里常来这儿逛逛，挑几本称心的书买回去。您也请自便。"
 clone_chamber_name,"克隆装置"
-clone_chamber_description,"智慧研究所的拟态重塑设备。启动需要 100 毫升组织液。"
+clone_chamber_description,"智慧研究所的拟态重塑设备。将食物拖到仪器上补充热量，每次重塑消耗 2,000 卡路里，余量保留。"
 clone_abandoned_name,"废弃的克隆装置"
 clone_abandoned_description,"舱体有裂纹。残余供能还够重塑一次。"
 clone_broken_name,"损坏的克隆装置"
@@ -2044,7 +2322,7 @@ clone_chamber_cancel,"取消"
 clone_chamber_choose_assistant,"选择小助理"
 clone_chamber_start,"启动"
 clone_chamber_single_use,"残余供能可启动一次。"
-clone_chamber_needs_tissue,"启动需要 {0} 毫升组织液。"
+clone_chamber_preset_only,"标准型目前只能保存预设，暂不能重塑。"
 clone_chamber_busy,"克隆装置正在使用中。"
 clone_chamber_unavailable,"这台克隆装置当前无法使用。"
 clone_chamber_select_profile,"请先选择可用的形象包。"
@@ -2091,7 +2369,6 @@ workflow_node_check_installed_filter,"检查水罐过滤层"
 workflow_node_find_filter,"检索滤芯"
 workflow_node_transfer_vessel,"将 A 倒入 B"
 workflow_node_drain_vessel,"倒掉液体"
-workflow_node_fill_from_pipe,"废水管接水"
 workflow_node_refilter_vessel,"用原滤芯再过滤"
 workflow_node_install_filter,"安装滤芯"
 workflow_node_notify,"提醒"
@@ -2122,7 +2399,7 @@ workflow_water_8,"检查水罐液体成分"
 workflow_water_9,"倒入剩水"
 workflow_water_10,"倒掉液体"
 workflow_water_11,"检查当前过滤层"
-workflow_water_12,"接铁锈水过滤"
+workflow_water_12,"补水到指定液量"
 workflow_water_13,"倒入过滤水"
 workflow_water_14,"结束"
 workflow_water_15,"过滤用具仓库"
@@ -2173,6 +2450,11 @@ workflow_node_find_by_value,"按价值找物品"
 workflow_node_sort_by_item,"按物品分流"
 workflow_node_liquid_percent,"比较单一成分占比"
 workflow_node_drinkable_water,"判断液体能否饮用"
+workflow_node_container_wear,"判断容器磨损"
+workflow_arg_container_wear,"磨损状态"
+workflow_choice_any_wear,"破旧或二手"
+workflow_choice_shabby,"破旧"
+workflow_choice_second_hand,"二手"
 workflow_node_pour_amount,"按指定量倒液"
 workflow_node_mix_ratio,"按比例混合液体"
 workflow_node_inspect_liquid,"用工具检测水质"
@@ -2351,9 +2633,16 @@ workflow_node_pin_exact_item,"固定物品"
 workflow_node_unpin_exact_item,"解除固定"
 workflow_node_discard_exact_item,"丢弃指定物品"
 workflow_node_open_package,"打开指定包装"
+workflow_node_use_scratcher,"使用刮刮乐彩票"
+workflow_port_scratcher,"刮刮乐彩票"
+workflow_arg_auto_redeem,"自动兑奖"
+workflow_hint_use_scratcher,"只接收单张票。刮完后保留原票。开启自动兑奖会消耗中奖票，已刮完的中奖票也可直接兑。"
+workflow_failure_scratcher_required,"请传入单张刮刮乐彩票。整叠彩票需先拆开。"
+workflow_failure_scratcher_finished,"这张票已刮完。开启自动兑奖后才能兑付中奖票。"
 workflow_node_dismantle_exact_item,"拆解指定物品"
 workflow_node_repair_exact_item,"用废金属修理养殖笼"
 workflow_node_repair_nuclear_generator,"修理核动力发电机"
+workflow_node_fund_reactor_upgrade,"补充反应堆升级点"
 workflow_node_restore_corrupt_module,"电子元件修复模组"
 workflow_node_charge_exact_item,"给指定物品充电"
 workflow_node_list_container_items,"读取容器物品清单"
@@ -2365,6 +2654,7 @@ workflow_node_feed_device_material,"投放指定设备材料"
 workflow_node_read_missing_material,"读取设备缺少的材料"
 workflow_node_set_device_parameter,"设置设备单项参数"
 workflow_node_wait_device_output,"等待设备产出"
+workflow_node_wait_calorie_increase,"等待热量增加"
 workflow_node_read_device_fault,"读取设备故障原因"
 workflow_node_submit_production,"提交一次制作"
 workflow_node_cancel_production,"取消当前制作"
@@ -2413,16 +2703,21 @@ workflow_fault_none_detected,"未发现此节点能识别的故障。"
 workflow_hint_open_package,"当前支持原版化学用品包。"
 workflow_hint_repair_exact_item,"将养殖笼接到物品实例，将废金属接到工具或材料。"
 workflow_hint_repair_nuclear_generator,"将核动力发电机接到「物品实例」，将废金属接到「工具或材料」。完整度未满时消耗一份废金属，恢复最多 60 点完整度。"
+workflow_hint_fund_reactor_upgrade,"将反应堆接到「物品实例」，将电子元件（普通）接到「工具或材料」。消耗一个电子元件获得 1 点升级点，在反应堆的升级图里分配。"
 workflow_hint_restore_corrupt_module,"将损坏的模组接到「物品实例」，将电子元件接到「工具或材料」。修复后可用「读取上一步产出」获取新模组。"
 workflow_hint_charge_exact_item,"把可充电物品送进充电器，原版在过夜时结算。"
 workflow_hint_submit_production,"当前支持已装配方芯片的 3D 打印机。提交时执行设备的一次原版启动周期。"
 workflow_hint_cancel_production,"当前版本未发现可安全取消原版制作的入口。"
 workflow_hint_harvest_plant,"从水培机输出区搬走一堆已成熟的收成。"
 workflow_status_waiting_output,"等待设备产出"
+workflow_status_waiting_calorie_increase,"等待物品热量增加"
 wiki_tip_visit,"神秘人"
 wiki_tip_note_name,"神秘人的纸条"
 wiki_tip_note_text,"嘿！这里有一些研究所和互助会的情报，偷偷告诉你，你不要告诉别人："
 wiki_tip_note_sign,"丢垃圾不留名的小夜"
+feedback_tip_note_name,"神秘人的纸条 · 报告问题"
+feedback_tip_note_text,"悄悄递张纸条给你，老板。遇到问题时，双击智慧怀表，点齿轮进入「设置」，再点「报告问题」。\n填好标题和问题经过，写明怎么复现。需要时勾上近期游戏日志和当前派工状态。\n登录 Wiki 后就能「提交反馈」。暂时不想登录，也可以「另存反馈文件」哦。"
+feedback_tip_note_sign,"丢垃圾不留名的小夜"
 clinic_visitor_chair_name,"陪护椅"
 clinic_visitor_chair_description,"供小助理坐下休息。"
 clinic_specimen_fridge_name,"样本冷藏柜"
@@ -2461,3 +2756,353 @@ clinic_mop_station_name,"拖把清洁车"
 clinic_mop_station_description,"一辆放有拖把和清洁桶的小推车。"
 clinic_rehab_steps_name,"康复阶梯"
 clinic_rehab_steps_description,"两侧装有扶手的阶梯。"
+profession_craft_kit_name,"小助理工具卷"
+profession_craft_kit_description,"维修与制作工时缩短 25%，可省料时概率提高 15 个百分点。仅维修和非家具拼装的判定等级 +1，家具解锁与成品品质按原等级计算。"
+furniture_repair_zone_work,"待整备区"
+furniture_repair_zone_supply,"耗材槽"
+furniture_repair_daily_limit,"今日品相翻新：{0} / {1}"
+furniture_assembly_zone_input,"原料区"
+furniture_assembly_zone_output,"成品区"
+furniture_assembly_recipe_auto,"自动挑选（最高价值）"
+furniture_assembly_recipe_label,"当前配方：{0}"
+furniture_assembly_output_full,"成品区空间不足，暂停拼装。"
+furniture_assembly_progress,"拼装进度：{0}%"
+craft_recipe_flashlight,"便携照明拼装（手电筒）"
+craft_recipe_hatchet,"废铁手斧打磨（手斧）"
+craft_recipe_silencer,"战术消音器精工（消音器）"
+craft_recipe_blank_module,"模块胚体封装（空白系统模块）"
+craft_recipe_welder,"电弧焊枪组装（焊枪）"
+craft_recipe_module_extractor,"模块提取器组装（模块提取器）"
+craft_recipe_module_bay_kit,"模块槽扩容套件"
+craft_recipe_rare_electronic,"精密电子件提纯（稀有电子元件）"
+craft_recipe_adv_extractor,"高阶提取器精制（高级模块提取器）"
+stats_crafting_title,"制作"
+stats_crafting_speed,"作业耗时倍率"
+stats_crafting_save_chance,"巧手省料率"
+stats_crafting_effective_level,"非家具拼装与维修等级"
+stats_crafting_tool_status,"工具卷状态"
+stats_crafting_totals,"翻新 {0} 件 · 拼装 {1} 件"
+bubble_repair_done,"擦拭校形完毕，品相看着顺眼多了。"
+bubble_assembly_done,"叮当完工，新件放进成品区了！"
+bubble_crafting_saved_material,"手顺得很，还省下一份料呢。"
+furniture_assembly_recipe_cycle,"点击切换已解锁配方或开启自动挑选。"
+furniture_assembly_recipe_switch,"切换配方"
+furniture_assembly_waiting_materials,"等待原料或可作业的小助理。"
+craft_furniture_level_required,家具需要制作 Lv.{0}（不含工具卷加成）。
+furniture_assembly_level_required,"需要有效制作等级 Lv.{0}。"
+stats_crafting_experience,"制作经验"
+stats_crafting_tool_equipped,"已装备"
+stats_crafting_tool_borrowed,"已借用"
+stats_crafting_tool_available,"可借用"
+stats_crafting_tool_missing,"未配置"
+stats_crafting_kit_bonus,"+{0:0}% 工具卷"
+stats_crafting_level,"Lv.{0}"
+furniture_curtain_open,"展开帘幕"
+furniture_curtain_fold,"收起帘幕"
+furniture_curtain_status_open,"当前：已展开（阻挡通行 · 隐私保护中）"
+furniture_curtain_status_folded,"当前：已收起（可自由通行）"
+furniture_lost_property_summary,"已暂存 {0} 件物品"
+bubble_nightstand_rested,"床头收拾整齐，睡得格外香呢。"
+bubble_tea_table_chat,"歇一会儿，喝口热茶再干活吧。"
+bubble_lost_property_stored,"把落在地上的小东西收进招领柜啦。"
+furniture_tool_wall_empty,"工具挂架为空"
+furniture_tool_wall_mounted,"已挂工具：{0}"
+furniture_tool_wall_separator,"、"
+furniture_binocular_buff_active,"今日外围侦察已生效（拾荒高价值权重 +15%）"
+furniture_binocular_buff_idle,"今日尚未望风侦察（剩余 {0} 次）"
+bubble_keepsake_admire,"玻璃罩里的东西真好看呀。"
+bubble_keepsake_own_gift,"哇，我送的礼物被好好摆在柜子里了！"
+bubble_theatre_show,"小剧场开演啦，大家坐好！"
+bubble_binocular_scout,"街口那边好像来了批新货，记下来了。"
+journal_action_backlit_appraisal,"在透光鉴定台检视商品"
+journal_action_keepsake_admire,"驻足欣赏柜中藏品"
+journal_action_rack_unpack,"拆开拾荒包裹并把物资放回淘货架"
+journal_action_theatre_rehearsal,"登台单独排练"
+journal_action_theatre_perform,"登台演出"
+journal_action_theatre_watch,"在台下观看演出"
+journal_action_binocular_scout,"登台观察街区动向"
+bubble_theatre_rehearse,"再把这一段练一遍吧。"
+bubble_theatre_applause,"（鼓掌）再来一段！"
+bubble_theatre_encouraged,"谢谢你们陪我，心里轻松多了。"
+item_type_comb,梳子
+comb_mat_empty,缺少梳子（放入任意梳子后方可使用）
+comb_mat_current,槽内梳子：{0}
+comb_manual_unavailable,这名小助理暂时无法接受梳毛。
+comb_peer_unavailable,双人梳毛需要可用的梳子或装有梳子的梳毛垫，还需要一名能参与的空闲小助理。
+journal_action_manual_grooming,接受玩家梳毛
+info_stats_grooming,梳毛养护
+info_stats_grooming_remaining,剩余游戏时间
+info_stats_grooming_instant,今日梳毛即时增益
+info_stats_grooming_manual,今日玩家手梳收益
+info_stats_grooming_uses,{0} / {1} 次
+info_stats_grooming_hours,{0:0.0} / {1:0.0} 小时
+info_stats_grooming_next,下次手梳收益：{0}
+info_stats_grooming_next_none,仅互动与刷新持续状态
+grooming_buff_none,无持续梳毛状态
+grooming_buff_acupressurerelief,穴位舒缓 · 精力消耗 -15%
+grooming_buff_sleekcoat,毛发顺滑 · 移速与作业效率 +12%
+grooming_buff_clearmind,心神澄明 · 技能经验 +20%
+comb_birch_name,桦木宽齿梳
+comb_boar_bristle_name,柔绒猪鬃刷
+comb_brass_massage_name,黄铜按摩针梳
+comb_cedar_scented_name,熏香雪松木梳
+comb_carbon_antistatic_name,防静电碳纤维梳
+comb_amber_tortoise_name,玳瑁琥珀理毛梳
+comb_birch_description,打磨光滑的素木宽齿梳。无耐久限制，可供小助理互梳、放入梳毛垫，或选中后点击小助理手动梳毛。
+comb_boar_bristle_description,柔软密排的猪鬃刷，梳理格外轻柔。梳毛时额外 +6 心情；情绪低落、微醺或戒断不适时额外再 +4 心情并缩短 1.5 小时微醺时长。
+comb_brass_massage_description,圆头黄铜弹力针梳，轻按头皮与尾根舒缓疲惫。梳毛时恢复 35 点精力，并在 4 小时内降低 15% 精力消耗。
+comb_cedar_scented_description,浸润雪松与干薰衣草香气的木梳。双人互梳时双方 NPC 交流倾向额外 +6；玩家手动梳毛时好感收益翻倍，且与玩家交流倾向额外提高。
+comb_carbon_antistatic_description,轻巧的防静电碳纤维梳，一梳到底不打结。梳毛后 4 小时内获得「毛发顺滑」，移动速度与作业效率提高 12%。
+comb_amber_tortoise_description,互助会珍藏的玳瑁琥珀精制梳具。梳毛时额外 +3 心情，并在 6 小时内获得「心神澄明」，期间获得的技能经验提高 20%。
+
+# Workshop crafting
+craft_choose_recipe,选择配方
+craft_no_recipe,未指定
+craft_dismantle_slot,拆解槽
+craft_task_queued,已排队，等待小助理空闲
+craft_task_waiting_open,已排队，等待店铺开门
+craft_task_work_paused,工作已暂停，恢复后继续派工
+craft_task_no_worker,暂无启用工作且符合要求的小助理
+craft_task_unreachable,小助理无法到达木工家具台
+craft_task_approaching,{0} 正前往木工家具台
+craft_task_dismantle_progress,{0} 正在拆解（{1}%）
+craft_dismantle_queue,"待拆 {1} 件　队首 {0}"
+craft_dismantle_hint,"放入空家具，按放入顺序自动拆解。"
+craft_dismantle_legacy_hint,"旧档实样取出再放入，即可排队拆解。"
+craft_dismantle_unavailable,队首家具暂不可拆解
+craft_dismantle_output_full,"成品区空间不足，腾出空位后继续拆解。"
+craft_dismantle_nonempty,请先清空家具内物品再拆解
+craft_dismantle_occupied,家具正在使用，无法拆解
+craft_dismantle_done,这些零件还可以再用。
+craft_category_all,全部
+craft_category_Living,生活休憩
+craft_category_Workshop,工坊功能
+craft_category_Housing,房屋建筑
+craft_category_Artisan,匠心专属
+craft_category_Clinic,救助站家具
+craft_category_Tools,工具配件
+craft_category_Electronics,电子模组
+craft_category_Benches,工作台
+craft_recipe_ready,已解锁
+craft_recipe_size,{0}　{1}×{2}
+craft_recipe_stock,{0} {1}/{2}
+craft_linked_stock,（柜内 {0}）
+craft_possible_refund,可省 {0} ×1
+craft_no_refund,此配方不触发省料
+craft_recipe_estimate,约 {0} 游戏分钟　基础产值 {1}
+craft_mode_once,单次制作
+craft_mode_repeat,连续制作
+craft_mode_auto,自动选方
+craft_pause,暂停
+craft_mode_state_Once,单次
+craft_mode_state_Repeat,连续
+craft_mode_state_Automatic,自动
+craft_lamp_active,台灯增益生效
+craft_selection,选中 {0}　·　当前 {1}（{2}）　{3}
+craft_badge_fine,[精良]
+craft_badge_masterwork,[匠心]
+craft_badge_legendary,[传世]
+craft_legendary_inscription,【传世铭文】
+craft_legendary_base_value,基础价值：{0}
+craft_legendary_shopkeeper,当铺老板
+craft_legendary_customer,一位路过的顾客
+craft_legendary_celebration,做成了！这件是传世之作！
+craft_workshop_pride_legendary,工坊荣光　心情 +6
+journal_action_craft_legendary,制作传世之作
+craft_quality_value,售价 +{0}%
+craft_quality_recovery,精力恢复速度 +{0}%
+craft_quality_speed,作业速度 +{0}%
+craft_quality_mood,观赏心情 +{0}
+craft_maker,制作者：{0}
+craft_flatpack_title,平装盒：{0}
+craft_flatpack_empty,盒内没有可摆放的家具。
+craft_flatpack_floor,请先把平装盒放在营业区地面。
+craft_flatpack_space,需要 {0}×{1} 连续空位才能拆包。
+craft_cabinet_parts,材料与零件
+craft_cabinet_tools,工具
+craft_workshop_pride,工坊荣光　心情 +4
+craft_showcase_admire,做得真精致。
+craft_cabinet_admire,抽屉也做得真精细。
+craft_plush_wake,睡得真舒服。
+craft_nest_shared,一起小憩刚刚好。
+craft_nest_solo,软乎乎的，正好歇一会儿。
+stats_crafting_quality,成品品质
+stats_crafting_quality_base,基础品质
+stats_crafting_quality_lit,灯下品质
+stats_crafting_quality_readout,{0}% / {1}% / {2}% / {3}%
+stats_crafting_quality_legend,普通 / 精良 / 匠心 / 传世
+stats_crafting_blueprints,可制作家具蓝图
+stats_crafting_blueprint_readout,{0} / {1}
+stats_crafting_workshop_totals,累计制作 {0}（精良 {1}，匠心 {2}，传世 {3}）　拆解 {4}　维修 {5}
+mat_wood_name,再生木板
+mat_wood_description,从旧货拆拼整理出的干燥木板，适合钉制家具与框架。
+mat_fabric_name,旧织物棉絮
+mat_fabric_description,洗净晒干的旧布料与填充棉絮，摸起来蓬松暖和。
+furniture_carpentry_bench_name,木工家具台
+furniture_carpentry_bench_description,"可制作家具平装盒，也能按放入顺序拆解旧家具。"
+furniture_flatpack_name,家具平装盒
+furniture_flatpack_description,捆扎整齐的家具部件盒。在营业区有足够空位时，双击即可拆包摆放。
+furniture_plush_bed_name,暖绒软垫床
+furniture_plush_bed_description,加厚软垫配拼布毛毯的舒适小床。睡眠精力恢复 +25%，自然睡醒时心情 +3。
+furniture_craft_cabinet_name,巧手多格收纳柜
+furniture_craft_cabinet_description,双区工坊物料柜，可自动为 3 格内的工作台供料。
+furniture_craft_lamp_name,暖光手工艺台灯
+furniture_craft_lamp_description,照亮 3 格内的工作台，使作业速度 +15%，高品质总概率 +10 个百分点。
+furniture_woven_nest_name,手工编织大圆窝
+furniture_woven_nest_description,可供一到两位小助理小憩，结伴同窝可提升心情和 NPC 互动倾向。
+furniture_showcase_cabinet_name,精工展示橱窗柜
+furniture_showcase_cabinet_description,陈列三件自制或精良以上的作品，可每天触发一次全店工坊荣光。
+liberation_leave_trip,"谢谢你！我想自己出门逛逛，过两天就回来。"
+liberation_return_first,"我回来啦！我找到了大半夜互助会，那儿有好多跟我一样的姐妹。打烊后一起去看看吧！"
+liberation_return_trip,"在外头转了两天，见着不少新鲜光景，总算心满意足回来啦！"
+info_skill_temp,"{0} 级 · 临时 +{1}"
+room_appraisal_level,"所需鉴定等级 ≥ {0}"
+room_mark,"标记为房屋"
+room_unmark,"取消房屋标记"
+room_mark_hint,"允许在本储物区安装家具。取消标记不会收起已有家具。"
+room_install_hint,"物品状态 · 右键装备后点击房屋或已标记的储物区安装。"
+room_unpack_hint,"安装状态 · 右键装备后点击有足够空间的位置收起。"
+war1,打扰了，店主。今天并非例行回访，只是有件事我本想……
+war2,……请别介意。只是这三晚，还请您尽量远离下层区。
+war3,倘若往后……算了，不耽误您开门做生意了。
+war4,这段时日多谢您的配合。店主，请多保重。
+war_headline,研究所挫败袭击缉拿内奸
+war_article,智慧研究所通报，院区近日遭袭，来犯的失控改造人已被全数歼灭，暗中勾连的内奸{0}亦已抓捕归案。
+war_note,这批物资能顺利接出来，多亏对外事务那边有位同胞提前替大家留了路。
+war_blocked,大半夜互助会（失去联系）
+war_silent,联络中断，没有新的委托。
+war_funding,捐赠和每周上缴的资金用于招募。救助站每接回一名伤员，怒气就会增长。每晚结算。
+war_strength,实力 {0} 阶　筹款 {1} / {2}
+war_anger,怒气　{0} / {1}
+war_supplies,研究所物资兑换
+war_balance,互助会好感度　<color=#FFD482>{0}</color>　·　物资放在地面，返店时带回
+war_plan,拼装配方 · 改良版移动装置（制作 Lv.5）
+war_learned,已学会改良版移动装置配方，可在拼装工作台制作。
+war_price,{0} 好感度
+war_insufficient,{0} 好感度 · 不足
+war_owned,已拥有
+war_short,互助会好感度不足。
+war_full,地面空间不足，未扣除好感度。
+clone_fuel,已储存 {0} 卡路里 · 每次消耗 {1} 卡路里
+clone_short,热量不足，请将食物拖到仪器上。
+clone_reward_full,研究所奖励尚未送达。请腾出空间，下次开门时重试。
+clone_reward,研究所贡献奖励已送达，获得一台完好的克隆仪器。
+clone_perk,研究等级达到 {0} 后，开门时获赠一台完好的克隆仪器。每个存档限领一次。
+war_sign_perk,研究等级达到 2 后，研究员来访时会送来定制订单标志。
+war_sign,她的交接单上还剩你这一户。把这个标志摆出来，上层区的买家就知道该找谁了。
+war_signal,她在交接簿上特意圈了这一行。信号发生器，缺了就给你补上。收好。
+war_delivery_full,柜台没有空位，下次来访再送。
+rehab_link,左上角复建室 · 免费领养（每周更新）
+rehab_offer,{0} 的高级控制中枢已造成不可逆的心智损伤。她会保持全控状态。愿意接她回家吗？
+rehab_yes,免费领养
+rehab_empty,这周的孩子已经有人接走了。下周再来吧。
+rehab_arrival,互助会明天会送 {0} 到店。
+rehab_greeting,约好送来的孩子到了。一路上我们走得慢了些，劳你久等。
+war_recruit,随机小助理<br>自愿来店 · 次日到达
+war_chip,未知用途的芯片
+war_chip_hint,研究所遗留的芯片。放在柜台或透光鉴定台，交给鉴定技能达到 Lv.6 的小助理鉴定。识别后的图纸芯片可用于 3D 打印机。
+war_chip_result,这是一枚 3D 打印机的图纸芯片。
+war_print,3D 打印机图纸芯片 · {0}
+war_print_hint,插入 3D 打印机，按图纸生产一件成品。
+ruins_debris,家具残骸
+ruins_debris_hint,从互助会废墟里找出的家具碎片。带回店内使用，可拆出木材。
+ruins_survivor_name,昏迷的小助理
+ruins_survivor_description,一只衬了棉花的救助箱，里面还有微弱的呼吸。带回店内打开，救醒她。
+ruins_note_1,广场值日交接条
+ruins_note_1_text,东边路灯底下有块砖松了，夜里踩上去会晃，小个子的姐妹容易崴脚。我垫了两片瓶盖，明早记得找块碎瓦塞实。
+ruins_note_2,不睡觉商店欠条
+ruins_note_2_text,老吴记账：赊薄荷硬糖两颗，敲碎了分给救助站刚醒的四个丫头。等我这趟外勤回来拿拾荒的铜扣抵，不许算我利息！
+ruins_note_3,裁缝量身单
+ruins_note_3_text,袖长一寸半，背后留两道翅膀暗扣。用那块洗软的旧手帕裁，她怕冷，领口多絮层棉，周四来取。
+ruins_note_4,食堂冷柜封条
+ruins_note_4_text,里头冰着三颗整草莓，谁也别偷啃！留着第四天早上外勤队凯旋，切开够十二个人一人分一瓣，连糖霜都备好了。
+ruins_note_5,救助站夜班医嘱
+ruins_note_5_text,靠窗那孩子半夜听见铁门响就会抖，别开顶灯。把温水装进眼药水瓶里喂她，拍着背哼两句歌，天亮前就能睡踏实。
+ruins_note_6,废寝忘食夹书签
+ruins_note_6_text,第四十页折角我替你抚平啦，故事里的冬天马上就要过去。等你值完这班夜岗回来接着读，靠灯的软垫一直给你留着。
+ruins_note_7,复建室步数卡
+ruins_note_7_text,三号床今天没扶任何人的手指，自己走完了两整块地砖！答应过她的，等能独立走到广场长椅，就送她一双软底新布鞋。
+ruins_note_8,招领木牌便签
+ruins_note_8_text,喷泉边捡到银发卡一只，弯得像半个月亮，收在顶针盒里了。出门前快来认领，平平安安回来。
+ruins_note_9,解控纪念日请帖
+ruins_note_9_text,下礼拜二是我们五个满一个月的自由日！各人自带一只瓶盖当酒杯，书店借了手摇八音盒，谁也不许聊研究所那边的旧事。
+ruins_note_10,宿舍熄灯公约
+ruins_note_10_text,十一点后不许在铁盒床铺里翻饼干渣，声音太响啦！睡不着的人可以去走廊看星星，记得披上那条拼布小毯子，别着凉。
+ruins_note_11,报废货箱核销签
+ruins_note_11_text,对外事务核销：取暖件十二台全数报损，弃置南巷，免送焚化。入库附记：拆封试过了，每一台都是新的，愿她那边也平安。
+ruins_note_12,老吴的进货备忘
+ruins_note_12_text,下回多进两打绒毛睡帽和果味软糖，少拿那些冷冰冰的零件。这帮傻丫头嘴上喊着去拼命，昨天还在为谁分到橘子味吵架。
+ruins_note_13,复建室握力记录
+ruins_note_13_text,左手今天终于能捏稳半截粉笔了，她在黑板最底下画了一朵歪歪扭扭的小花。擦黑板时留着那块角落吧，她看了准高兴。
+ruins_note_14,合唱排练歌单
+ruins_note_14_text,副歌第三句大家总抢拍子，换气时看我的折扇尖！等把研究所里还没出来的姐妹接回广场，咱们就在台阶上唱这首迎她们。
+ruins_note_15,给新室友的字条
+ruins_note_15_text,欢迎住进四号饼干罐！左边棉花垫归你，夜里起风盖子响别怕，不是以前那种铁笼子啦。枕头底下压着半块奶糖，见面礼。
+ruins_note_16,出发前的托付信
+ruins_note_16_text,我把攒了半年的五枚亮硬币压在茶罐底了。要是第三天早上我没跟大伙儿一块儿回来，就拿去给救助站添一盏暖光小台灯。
+ruins_note_17,书店修补登记
+ruins_note_17_text,童话集最后一页被眼泪洇湿过，拿吸墨纸压干补好了。借书的姑娘说想知道结局是不是真的团圆，等她下前线回来再告诉她。
+ruins_note_18,认字班练习纸
+ruins_note_18_text,今天学会写自己的名字了，不是编号，是名字！老师夸我最后一捺写得像小船，等打完这一仗，我要把所有好朋友都抄一遍。
+ruins_note_19,划掉的电话便签
+ruins_note_19_text,打烊后别再拨那个外线号码了。穿风衣的那位连着两早没从巷口经过，她先前给的侧门暗码昨晚也失效了，怕是出了变故。
+ruins_note_20,花园浇水排班表
+ruins_note_20_text,破茶杯里种的三株薄荷刚冒新芽，每天拿滴管浇四滴水就够，千万别浇涝了。等大伙儿回来煮薄荷甜汤喝，谁也不许赖账。
+ruins_note_21,救助站停机标签
+ruins_note_21_text,中枢暂闭，切勿碰后颈。她手里攥的半截红丝带别抽走，那是她在广场第一次扎头发别人送的。
+ruins_note_22,商店留货木签
+ruins_note_22_text,拇指长软底布鞋一双，鞋底多纳了两层线，复建室护士已付清全款。特别叮嘱：留到周四，三号床那丫头要自己走过来穿。
+ruins_note_23,哨位换班碎纸
+ruins_note_23_text,后半夜风口太冷，我把暖手盐袋留在木箱夹层了，接班时记得揣怀里。听见上层区方向有闷响也别慌，外勤队一定能得手。
+ruins_note_24,半张领物收据
+ruins_note_24_text,实领：止血棉十团、细缝衣针两枚、绝缘胶布半卷。用途备注：去研究所底层接那些还没来得及起名字的妹妹回家，归期不填。
+ruins_note_25,广场摄影约单
+ruins_note_25_text,旧相机终于修好快门啦，还剩最后三张底片。约好凯旋那天中午全员在喷泉边站三排拍全家福，矮个子站前排，不许眨眼！
+ruins_note_26,第二夜急报残页
+ruins_note_26_text,西侧通风井有埋伏，二队折回去背伤员了！家里快把救助站空床铺满棉花，能救一个是一个！
+ruins_note_27,地窖门背粉笔字
+ruins_note_27_text,绷带和两管止痛膏全带走了。冷柜里那三颗草莓实在背不动，钻排水管怕压烂，留在桌上了。要是有人回来，替大家吃掉吧。
+ruins_note_28,老吴柜台告示
+ruins_note_28_text,本店今日歇业，账本全烧了，谁欠我的糖钱房钱一笔勾销！看见字条的丫头别往广场凑，顺着后巷水沟往南跑，活下来再算账。
+ruins_note_29,复建室撤离清点
+ruins_note_29_text,走不动的四个伤员全装进衬了棉花的针线篮里，由大个子轮流抬走。拐杖和夹板顾不上拿了，一个也没落下，别回头找我们。
+ruins_note_30,书店熄灯留言
+ruins_note_30_text,最珍贵的手写日记我拆成单页塞进撤离姐妹的衣兜了，剩下的书带不走。灯我吹灭了，只要读过故事的人还在，书店就没塌。
+ruins_note_31,行囊夹层折纸
+ruins_note_31_text,帮我带话给书店老板，第四十一页我半点没弄皱。书先压在矮墙缝里了，我要是没赶上大队伍，就让救助站新来的妹妹接着看。
+ruins_note_32,撕下的值班表角
+ruins_note_32_text,若破晓前侧廊警报先响，切勿恋战，立刻退回下层排水道。我已将换防时间拖后二十分钟，图记熟即毁，务必活下去。
+ruins_note_33,揉皱的报纸边栏
+ruins_note_33_text,胡说八道，什么全数歼灭！小铃铛明明背着我钻出了铁丝网。她提起那个被捕的名字时一直在哭，我们一定会想办法打听她。
+ruins_note_34,瓦砾下的藏物签
+ruins_note_34_text,捐赠箱往左第三块砖底下埋着干火柴和两颗方糖。后来爬出废墟的姐妹自己拿，拿完盖好，继续走。
+ruins_note_35,排水管口炭笔字
+ruins_note_35_text,我们六个带着最小的病号顺旧水管撤出去了，往路灯照不到的河湾走。追兵搜过两轮已退，见到半月记号就顺着箭头跟上来。
+ruins_note_36,生锈糖盒里的纸卷
+ruins_note_36_text,别在灰堆里哭太久，天亮前露水重。把你记得的名字在心里默念一遍，带着她们那份活下去，总有一天再搭一间不熄灯的屋子。
+ruins_location,大半夜互助会废墟
+journal_action_clone_chamber,使用克隆装置重塑
+quantum_chamber_name,量子仓
+quantum_chamber_description,仓内地面为20×12格，墙面高4格。保存游戏后，仓内的家具、物品和小助理由本机已获得量子仓的存档共享。不能放入完好的克隆装置或量子仓设计图。
+quantum_blueprint_name,量子仓设计图
+quantum_blueprint_description,使用后，在拼装工作台解锁六个部件与量子仓总装配方。部件先收好，集齐后再一起放入原料区。每个存档可组装一座。
+quantum_frame_name,超导合金框架
+quantum_frame_description,撑起量子仓四壁的轻韧骨架，把外头的风雨与动荡都稳稳隔在墙外。
+quantum_fold_name,空间折叠发生器
+quantum_fold_description,将方寸箱体舒展成宽敞屋舍的折叠装置，足够容下她们喜欢的桌椅与细碎脚步。
+quantum_core_name,量子纠缠核心
+quantum_core_description,维系跨时序共鸣的量子中枢，让不同故事线里的重逢不必从陌生开始。
+quantum_clock_name,时序稳定装置
+quantum_clock_description,抚平仓内时间波纹的校准器，确保每一次跨线停靠都不会惊扰她们的浅眠。
+quantum_anchor_name,维度锚定装置
+quantum_anchor_description,将折叠空间牢牢系在当铺一隅的定位器，无论漂过多少岔路都能平安靠岸。
+quantum_life_name,独立生态循环系统
+quantum_life_description,维持仓内微风、暖意与洁净空气的循环单元，把封闭的避风港养出寻常日子的温度。
+craft_category_Quantum,量子仓
+quantum_perk,研究 Lv.10 · 战事结束且研究所仍在时，开店领取。
+quantum_award,量子仓已送达当铺。
+quantum_full,量子仓需要 6×4 的空位，下次开店时再次配送。
+quantum_learn,已掌握量子仓的六种部件及总装配方。
+quantum_error,量子仓同步暂停，已保留上次共享记录。请勿继续搬运，检查模组数据目录和物品依赖后重新读档。
+quantum_connected,量子仓已接入，带回 {0} 名小助理。
+quantum_done,本存档已完成总装

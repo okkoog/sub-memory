@@ -1,0 +1,91 @@
+0.2.13
+• Updated the artwork for eight wine crates and boxes. They now take up 4×5 slots instead of 5×5 and still hold 12 bottles each.
+• The Chemical Finisher now places Nomore injector packs upright when possible. Two packs fit side by side in an empty output tray.
+• Fixed sealed packs disappearing when the last item was removed or used with Discard Empty Packs turned off.
+• Fixed an issue that could change the quality or appearance of berries and other packed items. Previously lost attributes cannot be recovered.
+• Reduced hover lag by avoiding repeated price calculations for containers inside packs.
+
+0.2.12
+Open packs and move items directly
+• Double-click a sealed pack or choose Open to drag items in and out. Activate takes one item. Unload takes as many as fit and leaves the rest inside. You can change the double-click action in Settings.
+• Eligible legacy containers convert to sealed packs when loading a save. Back up your save before updating.
+• Improved repeated buyer checks and pricing for stacked packs. Contents count toward the pack price. Some mods may show zero when displaying the contents separately.
+16 new recipes and three large bottles
+• Mix any 6 keycards in a wallet. Glass shards, cullet and glass shivs share a 36-slot bag. Each box holds 8 packs of Rex condoms.
+• Pack each 25 mm variant separately in batches of 8 and each 12 gauge variant in batches of 9.
+• Combine 6 advanced water filters into an Integrated Self-Cleaning Filter. It recovers durability each cycle while installed. Newly crafted Large Water Filters now occupy 2×3 slots.
+• Pro chemical packs now give one large bottle instead of four small ones for each of sulfur, catalytic culture and saltpeter. Common packs yield 6 bottles in total and restricted packs yield 3.
+Catalog and languages
+• Blue badges show item counts and red grids show total slots. Items grouped by a brace can be mixed. Updated pack art and counterfeit wine names.
+• Added Brazilian Portuguese for the interface, items and manual.
+
+0.2.11
+Sealed pack trading and fill indicators
+• Reduced repeated work at the counter by briefly reusing restored items and sharing buyer checks for eligible medicines of the same grade. Sealed pack tooltips group matching labels and show a shared purity grade once.
+• Count badges turn orange at 90% for mixed grid packs and teal when any pack is full. The number still shows the item count.
+14 new packs
+• Disposable batteries, self-charging cells, standard energy cells and Mk. II cells each pack separately in batches of 8.
+• Pack each of the six BloomBerry wine grades separately, plus GloomBerry wine, in cases of 12. Crates hold 12 empty wine bottles or 8 empty beer bottles.
+• The 36-slot Compost Bin accepts all three sizes of animal waste. Updated the Double-Life artwork and Workshop Guide.
+
+0.2.10
+Eight new packs
+• The Kitchen Knife Rack holds 6 kitchen knives, or 4 kitchen knives and 1 cleaver.
+• Four new cases cover all 31 vanilla weapon attachments across the magazine, rail and underbarrel, stock and barrel, and special categories. Each case accepts a mix from its category, with capacity determined by item shape.
+• The Stun Security Case holds up to 5 stun batons and tasers in a mixed load.
+• The Stationery Box holds 6 box cutters, and “Double-Life” holds 8 crowbars. The Workshop Guide includes all eight new packs.
+
+0.2.9
+Sealed pack trading & Packaging Machine performance
+• Completed direct buyer-check coverage for 3D Printer Filament and 0.2.3/0.2.5 sealable items (ammo, melee weapons, tilapia roe, fish scrap, wine berries, yellow crystal slag, medical supplies, etc.) so they no longer fall back to full item-instantiation probes.
+• Added a per-frame patch-state cache and a per-visit customer decision cache (automatically invalidated on pack edits, customer changes, or permit updates, and always re-verified live before completing a sale), greatly reducing stutter during counter trades, Sell All, and alongside client-demand highlight mods.
+• Improved Packaging Machine performance by sharing the first-time factory sample between recipe metadata and sealed baselines, reusing the verified output slot instead of rescanning the output grid, and coalescing machine UI refreshes during batch item destruction. Added detailed packing stage timings and Dr. Jackson machine offer/restock events to diagnostics.
+
+Hopper relay & Kotton Fabric Bundle fixes
+• Improved Auto Pack integration with vanilla hoppers: overnight, Auto Pack now runs synchronously between hopper windows and relays linked intakes so large harvests (such as Kotton) are packed in full and ready for later output windows; during the day, intakes with Transfer on Add enabled also relay across frames as Input clears. All transfers use vanilla hopper filtering, keep counts, and ownership rules.
+• Fixed Kotton Fabric Bundles losing plant genetics from homegrown Kotton Fabric: durability now scales from the actual combined durability of all 6 inputs (preserving Dense bonuses alongside the 1.5x bundle multiplier), and calories now sum across all edible inputs (preserving Nutritious bonuses and no longer dropping calories when mixed with regular fabric). Delicious price bonuses still require all 6 inputs to be Delicious (taking the lowest percentage).
+
+0.2.8
+Regular and sealed pack settlement alignment
+• Sealed packs now apply vanilla permit markups for restricted items on both the public and open_beta branches. On the public branch, regular pack contents also receive the permit markup on the counter and clear stale markup tags when leaving the counter, moving off-counter, changing customers, revoking permits, or loading saves, so loose goods, regular packs, and sealed packs price consistently.
+• Regular pack sale evidence now matches vanilla single-pass rounding on open_beta, and regular packs sold inside outer vanilla containers such as suitcases inherit outer discounts and bargaining.
+• With Packed Goods Counter Premium enabled, regular and sealed Workshop packs placed inside outer containers now receive the 5% counter premium on their pack subtotal and stay aligned with sale evidence.
+• Buying a Workshop pack that mixes clean items with high-heat stolen goods now weights the trade reputation bonus by each item's value and heat multiplier instead of applying the single highest heat to the whole pack.
+• Post-sale chemical tracking for mixed packs now allocates the sale price in proportion to each item's value so overnight claims, refunds, and repeat-customer budgets better reflect each item's actual price.
+
+0.2.7
+Highlights
+• Sealed Packaging is now enabled by default, including on existing saves after updating. You can turn it off at any Packaging Machine, and your choice is saved.
+• The five Packaging Machine tooltips now have line breaks. The packaging notice resizes to fit its text and buttons. When space is limited, the text scrolls.
+
+Sealed pack fixes
+• Sealed pack quotes and sale evidence use the same pricing rules for your game branch. On open_beta, liquid container prices, wear, store events and permit markups now follow vanilla rules.
+• Formal inspections use vanilla base value thresholds for the security reputation loss from stolen goods and account for the inspection levels of the contents. Stolen goods cool down inside sealed packs and keep their updated heat when unpacked.
+• If sealed packaging support fails to load, the Packaging Machine, Chem Finisher and visitors produce regular packs. You can still take items out of existing sealed packs by hand.
+
+0.2.6
+Highlights
+• The sealed pack window now has a Take All button. Enable Double-Click to Unpack to take everything out with a double-click.
+• Set Full Pack Output and Block Packaged Input separately on each Packaging Machine.
+• Start a sealed pack with one item. Refill or merge partial packs, and take out the size and quantity you need.
+• Regular and sealed packs now share capacities. Screws, wires and printer plastic fit 24 per pack. Metal ingots and five other industrial materials fit 12.
+• Use sealed materials by the unit in supported 3D printer and beta recycler recipes, and for some equipment repairs and upgrades.
+
+Full changelog
+• Start a sealed pack with one item. Refill partial packs in Output using loose goods or seals of the same recipe. Hardcore machines use power when a new pack is successfully made.
+• Take All sits to the right of Take Out and removes every size at once. With Double-Click to Unpack enabled, double-click any Workshop sealed pack to empty it immediately. Right-click and select Activate to choose a quantity. If there is too little space, the contents stay in the pack.
+• Same Size Filling limits grid-based sealed pack refills to matching items. With Full Pack Output enabled, new sealed packs need the full recipe count, at least 90% of the grid for mixed sizes, or a full grid with Same Size Filling on.
+• Block Packaged Input makes that machine reject packs at the input. Turn it off when you want to feed sealed packs back in for merging.
+• Public and open_beta share the sealed pack buyer and trade optimizations. If another mod patches the relevant rules, the game still checks the restored contents.
+• Other mods can use the read-only packaging API to look up recipes, pack contents and fill ratios.
+• Regular and sealed packs share industrial capacities. A pack holds 24 metal screws, wires or printer plastic, or 12 common electronics, gun parts, scrap metal, common ore, junk or metal ingots. Updated the in-game guide and catalog.
+• Use sealed Workshop materials directly for supported 3D printer and beta recycler recipes, or drag them onto compatible equipment for repairs and upgrades. Packs track what the machine actually uses.
+• The same package supports the public and open_beta branches. Adapted vanilla hover valuation and packing layouts for both branches.
+• Use the beta's vanilla Filament Spools directly on the Packaging Machine to expand it. The game uses one unit at a time.
+• On beta, Basic Professional Chemical Supplies also unpack into four small bottles each of sulfur and catalytic culture. Restricted supplies also give four small bottles of saltpeter. Leave room for all outputs.
+• The notice appears automatically once per save. Use Changelog below the guide slot to reopen it, then select the lower-left button for current and past release notes.
+
+0.2.5
+• Tilapia, Gutter Tilapia, and Graft Tilapia roe each have their own box. Mix fertilized and unfertilized roe of one species. Exactly 9 pieces fill a box.
+• Pack 9 BloomBerries into a bucket or 6 pieces of Fish Scrap into a pile. The in-game guide illustrates all five recipes and their counts.
+• Fixed merchants occasionally stocking empty Workshop packs.
