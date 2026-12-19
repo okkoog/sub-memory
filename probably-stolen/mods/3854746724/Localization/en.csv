@@ -1,12 +1,9 @@
 tool_name,Junker Three-in-One Tool
-tool_desc,Scrap Compactor, Parts Organizer, Wire Spooler and Module Extractor in one frame. Comes with the scavenging bonus; the four tool abilities can be enabled at start in the settings (all enabled by default) or unlocked by using the matching vanilla tool (Scrap Compactor, Parts Organizer, Wire Spooler or Advanced Module Extractor) on this tool and consuming it. Upgraded abilities cover six materials, dismantling, prying panels, welding, screws, wire cutting (including neutering animals) and pulling stuck modules.
+tool_desc,Scrap Compactor, Parts Organizer, Wire Spooler and Module Extractor in one frame. Comes with the scavenging bonus; the four tool abilities can be enabled at start in the settings (all enabled by default) or unlocked by dragging the matching vanilla tool (Scrap Compactor, Parts Organizer, Wire Spooler or Advanced Module Extractor) onto this tool (or dragging this tool onto the matching vanilla tool; both directions work) and consuming it. Upgraded abilities cover the six vanilla materials (plus compatibility with Scavenger Tools Tweaks' ore block, glass block and gun part tray), dismantling, prying panels, welding, screws, wire cutting (including neutering animals) and pulling stuck modules.
 cfg_grid,Compactor grid
 cfg_grid_tip,Affects tools built after the change; existing tools migrate on next load and anything that no longer fits goes back to your inventory.
 cfg_price,Price
 cfg_price_tip,What the retired junker charges (base value of the tool). Enter an integer from 1 to 5000 by hand, default 600. Affects tools obtained afterwards only.
-cfg_extract,Module extract uses
-cfg_extract_tip,Only unlimited remains. Newly obtained tools have unlimited uses; previously created limited-use tools keep their own uses and are refilled when the retired junker visits every week.
-cfg_extract_note,Only unlimited remains. Previously created limited-use tools are unaffected and keep their own uses and refills.
 cfg_start_upgrade_compactor,Start upgraded: Scrap Compactor
 cfg_start_upgrade_compactor_tip,When enabled, newly obtained tools come with the Scrap Compactor ability (compact scrap metal/junk, dismantle ruined machines, pry access panels, weld). When disabled, the vanilla Scrap Compactor must be consumed to upgrade. Affects newly obtained tools only. Default on.
 cfg_start_upgrade_organizer,Start upgraded: Parts Organizer
@@ -14,18 +11,22 @@ cfg_start_upgrade_organizer_tip,When enabled, newly obtained tools come with the
 cfg_start_upgrade_spooler,Start upgraded: Wire Spooler
 cfg_start_upgrade_spooler_tip,When enabled, newly obtained tools come with the Wire Spooler ability (compact wire/printer plastic, cut/collect wires, neuter animals). When disabled, the vanilla Wire Spooler must be consumed to upgrade. Affects newly obtained tools only. Default on.
 cfg_start_upgrade_extractor,Start upgraded: Advanced Module Extractor
-cfg_start_upgrade_extractor_tip,When enabled, newly obtained tools come with the Advanced Module Extractor ability (pull stuck modules with unlimited uses). When disabled, the vanilla Advanced Module Extractor must be consumed to upgrade. Affects newly obtained tools only. Default on.
+cfg_start_upgrade_extractor_tip,When enabled, newly obtained tools come with the Advanced Module Extractor ability (pull stuck modules). When disabled, the vanilla Advanced Module Extractor must be consumed to upgrade. Affects newly obtained tools only. Default on.
 cfg_batch_compact,Left-drag box-select
 cfg_batch_compact_tip,When enabled, equip this tool and drag a selection box with the left mouse button; on release the tool is used on each selected target one by one. Only targets unlocked by current abilities are affected (materials, fixed ruined-machine parts such as access panels/screws/wires, stuck modules and every other interactable target). When disabled, targets must be clicked one by one.
 cfg_batch_compact_note,Handle anti-tamper devices first; this tool does not automatically detect anti-tamper devices.
 cfg_quick_open,Double-click blank to open storage
 cfg_quick_open_tip,When enabled, double-clicking an empty spot while this tool is equipped opens its compactor storage window directly.
 cfg_quick_open_storage_note,Drag the storage window to a corner of the screen first so an accidental open does not block the view.
+cfg_auto_use_material,Auto-use stored materials
+cfg_auto_use_material_tip,When enabled, using this tool on an object that accepts materials (when the tool has no direct action for it) automatically consumes 1 matching unit from the compactor storage via vanilla material-use logic (this tool uses vanilla delegates, so Tinkerer can trigger in most cases). Only materials unlocked by current abilities are used. Default on.
+cfg_jr_compat,Compatibility: Junker's Repair
+cfg_jr_compat_tip,When enabled, this tool can pry the ruined machine's access panel, finish welding the damaged panel (after scrap metal is added), and remove rusty screws (normally needs a screwdriver or Parts Organizer). Applies immediately. Off by default.
+cfg_jr_compat_note,Junker's Repair identifies tools only by item ID, so this tool temporarily changes its item ID to match. Do not use drag box-select on Junker's Repair parts; unknown bugs may occur.
 tip_scavenge,Scavenging bonus: carrying this tool counts as carrying the Compactor, Parts Organizer and Wire Spooler - 10% each for their extra materials.
-tip_extract_unlimited,Module extraction: unlimited uses.
 tip_upgrade_compactor,Scrap Compactor
 tip_upgrade_organizer,Parts Organizer
 tip_upgrade_spooler,Wire Spooler
 tip_upgrade_extractor,Advanced Module Extractor
 tip_upgrade_progress, ({0}/1)
-tip_upgrade_hint,Use the matching vanilla tool on this tool to upgrade it (the vanilla tool is consumed).
+tip_upgrade_hint,Drag the matching vanilla tool onto this tool (or drag this tool onto the vanilla tool) to upgrade it - both directions work; the vanilla tool is consumed.

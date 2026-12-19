@@ -274,7 +274,8 @@ namespace ProbablyStolenDoctor.Host
             if (!customersGenerated || FirstClinicShift || lateVisit || dispatchVisit || paidReplyPending ||
                 storyClient!=null || visitor!=null ||
                 doctorStore.storeState!=PlayerStore.StoreState.OPEN || bedside != null &&
-                (bedside.HasDayOneVisit || bedside.HasSilvaVisit || bedside.HasCriticalDrill || bedside.HasSentinelProcedure)) return;
+                (bedside.HasDayOneVisit || bedside.HasSilvaVisit || bedside.HasCriticalDrill || bedside.HasSentinelProcedure) ||
+                !DoctorReferralNetwork.WalkInSignOnDisplay(doctorStore) || !PlateOpen) return;
 
             bool storyCompleted = DoctorStory.Get("slot-day") == visitDay &&
                 DoctorStory.Get("pending") == 0 && DoctorStory.Get("reply-visit") == 0;
@@ -284,7 +285,6 @@ namespace ProbablyStolenDoctor.Host
                 string ordinary = ModHelper.GetModData(DoctorMod.ModId,"day"+visitDay+".counter-patient","");
                 if (ordinary != "referred" && !ordinary.StartsWith("settled/",StringComparison.Ordinal)) return;
             }
-            if (!DoctorReferralNetwork.WalkInSignOnDisplay(doctorStore) || !PlateOpen) return;
             ModHelper.SetModDataBool(DoctorMod.ModId,"day"+visitDay+".late-accepted",true);
             lateVisit=true;
             ReadVisitStatus();
@@ -603,10 +603,10 @@ namespace ProbablyStolenDoctor.Host
 
         private bool ShowCureMorningThought()
         {
-            if (doctorStore.currentClientInstance != null || bedside?.Visible == true) return false;
             var dialogue = DialogUIManager.Instance;
-            if (dialogue == null || dialogue.currentDialog != null || dialogue.HasPausedConversation ||
-                !DoctorSentinel.CureMorningThoughtDue || RackWindowOpen) return false;
+            if (!DoctorSentinel.CureMorningThoughtDue || doctorStore.currentClientInstance != null ||
+                dialogue == null || dialogue.currentDialog != null || dialogue.HasPausedConversation ||
+                bedside?.Visible == true || RackWindowOpen) return false;
             var thought = new Dialogue().SetText("PLAYER", Texts.T(DoctorSentinel.CureMorningThought));
             if (!dialogue.StartDialogue(thought, false)) return false;
             DoctorSentinel.MarkCureMorningThought();

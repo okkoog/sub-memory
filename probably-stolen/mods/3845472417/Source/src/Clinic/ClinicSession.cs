@@ -876,39 +876,13 @@ namespace ProbablyStolenDoctor.Clinic
             if (width == 0 || width != pleth.Length || width > HistoryCapacity) throw new ArgumentOutOfRangeException();
             int newest = (int)(Math.Round(_time * WaveformSampleRate) % width);
             int visible = Math.Min(_historyCount, width - Math.Max(1, width / 48));
-            CopySweep(ecg,_monitorEcgHistory ?? _ecgHistory,newest,visible);
-            CopySweep(pleth,_plethHistory,newest,visible);
-        }
-
-        private void CopySweep(double[] samples, double[] history, int newest, int visible)
-        {
-            if (history == null || visible == 0)
+            var monitor = _monitorEcgHistory ?? _ecgHistory;
+            for (int back = 0; back < width; back++)
             {
-                Array.Fill(samples,double.NaN);
-                return;
-            }
-
-            int width = samples.Length;
-            int gap = width - visible;
-            int gapStart = (newest + 1) % width;
-            int gapTail = Math.Min(gap,width-gapStart);
-            Array.Fill(samples,double.NaN,gapStart,gapTail);
-            if (gapTail < gap) Array.Fill(samples,double.NaN,0,gap-gapTail);
-
-            // Both rings run forward from their oldest retained sample. Copy to the next wrap.
-            int column = newest + 1 - visible;
-            if (column < 0) column += width;
-            int entry = _historyHead - visible;
-            if (entry < 0) entry += HistoryCapacity;
-            while (visible > 0)
-            {
-                int count = Math.Min(visible,Math.Min(width-column,HistoryCapacity-entry));
-                Array.Copy(history,entry,samples,column,count);
-                visible -= count;
-                column += count;
-                if (column == width) column = 0;
-                entry += count;
-                if (entry == HistoryCapacity) entry = 0;
+                int column = (newest - back + width) % width;
+                int entry = (_historyHead - back - 1 + HistoryCapacity) % HistoryCapacity;
+                ecg[column] = back < visible ? monitor[entry] : double.NaN;
+                pleth[column] = back < visible ? _plethHistory[entry] : double.NaN;
             }
         }
 

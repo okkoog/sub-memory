@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Reflection;
 
 namespace ProbablyStolenDoctor.Host
 {
@@ -26,17 +25,6 @@ namespace ProbablyStolenDoctor.Host
         private const string EfficiencyBonus = "TOTAL_PERCENTAGE_POWER_BONUS_INT";
         private const string QualityBonus = "TOTAL_PERCENTAGE_QUALITY_BONUS_INT";
         private static readonly string[] StarterDevices = { DoctorKit.Monitor, DoctorKit.Aed };
-        private const BindingFlags ReactorMethods = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static;
-        // Rev13 has reactors but no stored kJ. Bind only exact game members when storage is present.
-        private static readonly Func<int> ReadStoreReactorEnergy =
-            typeof(ReactorHelper).GetMethod("GetStoreEnergy",ReactorMethods) == null ? null :
-            ModReflect.StaticMethod<Func<int>>(typeof(ReactorHelper),"GetStoreEnergy");
-        private static readonly Func<GameItem,int> ReadReactorEnergy =
-            typeof(ReactorHelper).GetMethod("GetEnergy",ReactorMethods) == null ? null :
-            ModReflect.StaticMethod<Func<GameItem,int>>(typeof(ReactorHelper),"GetEnergy");
-        private static readonly Action<GameItem,int> RestoreReactorEnergy =
-            typeof(ReactorHelper).GetMethod("SetEnergy",ReactorMethods) == null ? null :
-            ModReflect.StaticMethod<Action<GameItem,int>>(typeof(ReactorHelper),"SetEnergy");
 
         internal static bool Supports(string key)
         {
@@ -423,7 +411,7 @@ namespace ProbablyStolenDoctor.Host
 
             bool Forecast(bool useGrid)
             {
-                var reservation = new Reservation(store,useGrid ? store.playerCash : 0,useReactor: useGrid);
+                var reservation = new Reservation(store,useGrid ? store.playerCash : 0);
                 bool complete = true;
                 foreach (Draw draw in draws)
                 {
@@ -440,38 +428,22 @@ namespace ProbablyStolenDoctor.Host
                         useHub: sharedCells || useGrid && grid,requireShared: useGrid && grid,useSharedCells: sharedCells))
                         complete = false;
                 }
-                return complete && reservation.CoversAnyConverterOrder;
+                return complete;
             }
         }
 
         // Keep a temporary balance per machine's socket bank. All devices fed by the hub
-        // share that one balance, while all native converters share Credits and reactor kJ.
+        // share that one balance, while native converters share the shop's Credits.
         internal sealed class Reservation
         {
             private readonly PlayerStore store;
             private readonly Dictionary<GameItem,int> cells = new Dictionary<GameItem,int>();
-            private readonly int startingCredits, startingReactorEnergy;
-            private GridReserve grid;
-            internal int Credits => grid.Credits;
+            internal int Credits { get; private set; }
 
-            internal Reservation(PlayerStore store,int credits,bool useReactor = true)
+            internal Reservation(PlayerStore store,int credits)
             {
                 this.store = store;
-                startingCredits = credits;
-                startingReactorEnergy = useReactor ? StoreReactorEnergy(store) : 0;
-                grid = new GridReserve { Credits=credits, ReactorEnergy=startingReactorEnergy, LowestRate=float.PositiveInfinity };
-            }
-
-            // A cheaper draw can consume kJ before an expensive one. Count only the minimum
-            // guaranteed credit saving when some planned grid draws will still need cash.
-            internal bool CoversAnyConverterOrder => startingReactorEnergy == 0 || Credits == startingCredits || grid.UniformDraw > 0 ||
-                grid.FullPrice - Math.Floor((startingReactorEnergy-grid.ReactorEnergy)*(double)grid.LowestRate) <= startingCredits;
-
-            private struct GridReserve
-            {
-                internal int Credits, ReactorEnergy, UniformDraw;
-                internal long FullPrice;
-                internal float LowestRate;
+                Credits = credits;
             }
 
             internal bool TryAdd(string key,double units,int uses = 1,bool useHub = true,bool requireShared = false,bool useSharedCells = true)
@@ -484,19 +456,19 @@ namespace ProbablyStolenDoctor.Host
                 if (CoveringRatedBank(shared,requireShared ? null : device,cost,out _)!=null) return true;
                 int sharedLeft = useSharedCells ? Remaining(shared) : 0, localLeft = Remaining(device);
                 GameItem sharedConverter = ConverterIn(shared), localConverter = ConverterIn(device);
-                var gridLeft = grid;
+                int creditsLeft = Credits;
                 for (int i=0; i<uses; i++)
                 {
-                    if (ReserveDraw(sharedConverter,cost,ref sharedLeft,ref gridLeft)) continue;
-                    if (requireShared || !ReserveDraw(localConverter,cost,ref localLeft,ref gridLeft)) return false;
+                    if (ReserveDraw(sharedConverter,cost,ref sharedLeft,ref creditsLeft)) continue;
+                    if (requireShared || !ReserveDraw(localConverter,cost,ref localLeft,ref creditsLeft)) return false;
                 }
                 if (shared != null && useSharedCells) cells[shared] = sharedLeft;
                 cells[device] = localLeft;
-                grid = gridLeft;
+                Credits = creditsLeft;
                 return true;
             }
 
-            private bool ReserveDraw(GameItem converter,double cost,ref int bankLeft,ref GridReserve gridLeft)
+            private bool ReserveDraw(GameItem converter,double cost,ref int bankLeft,ref int creditsLeft)
             {
                 if (TryDebit(bankLeft,cost,out int remaining))
                 {
@@ -504,17 +476,10 @@ namespace ProbablyStolenDoctor.Host
                     return true;
                 }
                 if (SourceIssue(store,converter,cost) != null) return false;
-                if (CurrentConverterHelper.isNightCycle) return true;
-                int draw = WholeDraw(cost), fromReactor = Math.Min(draw,gridLeft.ReactorEnergy);
-                float rate = CurrentConverterHelper.GetRate(converter);
-                int price = CurrentConverterHelper.ToCredits(draw-fromReactor,rate);
-                if (price < 0 || price > gridLeft.Credits) return false;
-                gridLeft.Credits -= price;
-                gridLeft.ReactorEnergy -= fromReactor;
-                gridLeft.FullPrice += CurrentConverterHelper.ToCredits(draw,rate);
-                if (gridLeft.UniformDraw == 0) gridLeft.UniformDraw = draw;
-                else if (gridLeft.UniformDraw != draw || gridLeft.LowestRate != rate) gridLeft.UniformDraw = -1;
-                gridLeft.LowestRate = Math.Min(gridLeft.LowestRate,rate);
+                int price = CurrentConverterHelper.isNightCycle ? 0 :
+                    CurrentConverterHelper.ToCredits(WholeDraw(cost),CurrentConverterHelper.GetRate(converter));
+                if (price < 0 || price > creditsLeft) return false;
+                creditsLeft -= price;
                 return true;
             }
 
@@ -545,7 +510,7 @@ namespace ProbablyStolenDoctor.Host
         {
             GameItem device = Device(store, key);
             double cost = AdjustedEnergy(device,units);
-            if (!DrawForOperation(store,device,cost,false,out _)) return false;
+            if (!DrawForOperation(store,device,cost,out _)) return false;
             NotifyMachineAction(device);
             return true;
         }
@@ -555,7 +520,7 @@ namespace ProbablyStolenDoctor.Host
             if (commit == null) return false;
             GameItem device = Device(store,key);
             double cost = AdjustedEnergy(device,units);
-            if (!DrawForOperation(store,device,cost,true,out Action refund)) return false;
+            if (!DrawForOperation(store,device,cost,out Action refund)) return false;
 
             bool accepted = false;
             try { accepted = commit(); }
@@ -565,7 +530,7 @@ namespace ProbablyStolenDoctor.Host
             return true;
         }
 
-        private static bool DrawForOperation(PlayerStore store,GameItem device,double cost,bool reversible,out Action refund)
+        private static bool DrawForOperation(PlayerStore store,GameItem device,double cost,out Action refund)
         {
             refund = null;
             if (device == null || !(cost > 0)) return false;
@@ -576,13 +541,12 @@ namespace ProbablyStolenDoctor.Host
                 refund = NoRefund;
                 return true;
             }
-            return DrawStoredOrGrid(store,shared,cost,reversible,out refund) ||
-                DrawStoredOrGrid(store,device,cost,reversible,out refund);
+            return DrawStoredOrGrid(store,shared,cost,out refund) || DrawStoredOrGrid(store,device,cost,out refund);
         }
 
         private static void NoRefund() { }
 
-        private static bool DrawStoredOrGrid(PlayerStore store,GameItem device,double cost,bool reversible,out Action refund)
+        private static bool DrawStoredOrGrid(PlayerStore store,GameItem device,double cost,out Action refund)
         {
             refund=null;
             if (device==null) return false;
@@ -591,40 +555,10 @@ namespace ProbablyStolenDoctor.Host
             int draw = WholeDraw(cost);
             if (converter == null || draw == 0 || store != PlayerStore.Instance) return false;
             int before = store.playerCash;
-            var reactors = reversible && StoreReactorEnergy(store)>0 ? SnapshotReactors() : null;
             if (!PowerHelper.DrawPowerSource(converter,draw)) return false;
-            if (!reversible) return true;
             int paid = before - store.playerCash;
-            if (reactors != null)
-                for (int i=0; i<reactors.Count; i++)
-                {
-                    var (item,charge) = reactors[i];
-                    reactors[i] = (item,charge-ReadReactorEnergy(item));
-                }
-            refund = () =>
-            {
-                store.playerCash += paid;
-                if (reactors == null) return;
-                foreach (var (item,spent) in reactors)
-                    if (spent>0) RestoreReactorEnergy(item,ReadReactorEnergy(item)+spent);
-            };
+            refund = () => store.playerCash += paid;
             return true;
-        }
-
-        private static int StoreReactorEnergy(PlayerStore store) => store != null && store == PlayerStore.Instance &&
-            !CurrentConverterHelper.isNightCycle ? ReadStoreReactorEnergy?.Invoke() ?? 0 : 0;
-
-        private static List<(GameItem Item,int Charge)> SnapshotReactors()
-        {
-            if (EmporiumEntry.Instance == null || ReadReactorEnergy == null || RestoreReactorEnergy == null) return null;
-            var reactors = new List<(GameItem,int)>();
-            foreach (var item in EmporiumEntry.Instance.GetAllItems())
-                if (ReactorHelper.IsReactor(item) && GeneralHelper.IsItemOwned(item))
-                {
-                    int charge = ReadReactorEnergy(item);
-                    if (charge>0) reactors.Add((item,charge));
-                }
-            return reactors;
         }
 
         private static void NotifyMachineAction(GameItem device)

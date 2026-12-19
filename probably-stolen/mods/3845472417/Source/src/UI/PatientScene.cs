@@ -30,7 +30,6 @@ namespace ProbablyStolenDoctor.UI
         private Color32[] regionPixels;
         private Color32[] uprightLowerPixels;
         private Color32[] tailoringPatterns;
-        private bool tailoringChecked;
         private WardPatientRegions currentRegions;
         private WardPatientRegions manikinRegions;
         private WardNativePatient nativePatient;
@@ -606,6 +605,7 @@ namespace ProbablyStolenDoctor.UI
                     if (mod.Textures.TryGetValue("doctor_patient_regions_upright",out var regionTexture) &&
                         regionTexture != null && regionTexture.width == 512 && regionTexture.height == 160 && regionTexture.isReadable)
                         regionPixels = regionTexture.GetPixels32();
+                    tailoringPatterns = WardNativePatient.LoadTailoring();
                     roomBound = true;
                     UnityEngine.Debug.Log("[Doctor Training] Bedside scene rendered with clinic room art.");
                 }
@@ -675,25 +675,13 @@ namespace ProbablyStolenDoctor.UI
                 Sprite portrait = null;
                 dictionary?.TryGetValue(key,out portrait);
                 if (portrait == null && key == "doctor_silva") mod.Sprites?.TryGetValue(key,out portrait);
-                nativePatient = WardNativePatient.ComposeRefined(key,limbLoss);
-                string bodySource = "refined pose";
+                nativePatient = key == "doctor_silva" ? WardNativePatient.ComposeSilva(portrait,limbLoss) : null;
+                bool silvaArt = nativePatient != null;
                 if (nativePatient == null)
-                {
-                    if (key == "doctor_silva") nativePatient = WardNativePatient.ComposeSilva(portrait,limbLoss);
-                    bodySource = nativePatient != null ? "Silva" : "native tailoring";
-                    if (nativePatient == null && portrait != null)
-                    {
-                        // The refined Workshop poses don't need the fallback atlas on first opening.
-                        if (!tailoringChecked)
-                        {
-                            tailoringPatterns = WardNativePatient.LoadTailoring();
-                            tailoringChecked = true;
-                        }
-                        nativePatient = WardNativePatient.ComposeTailored(key,portrait,tailoringPatterns,limbLoss);
-                    }
-                }
+                    nativePatient = WardNativePatient.ComposeTailored(key,portrait,tailoringPatterns,limbLoss);
                 if (nativePatient != null && nativePatient.Fitted)
-                    UnityEngine.Debug.Log("[Doctor Training] Fitted bedside portrait: "+key+" ("+bodySource+")");
+                    UnityEngine.Debug.Log("[Doctor Training] Fitted bedside portrait: "+key+
+                        (silvaArt ? " (Silva)" : " (native tailoring)"));
                 if (nativePatient == null && Upright && portrait != null)
                     nativePatient = WardNativePatient.Compose(portrait,uprightLowerPixels,regionPixels,index,limbLoss);
             }

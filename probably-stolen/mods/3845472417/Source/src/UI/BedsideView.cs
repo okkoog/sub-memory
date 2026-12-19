@@ -36,8 +36,7 @@ namespace ProbablyStolenDoctor.UI
         private readonly WaveformTexture _ecgTrace = WaveformTexture.FineSweep(EcgInk, MonitorTraceWidth * 2, EcgTraceHeight * 2);
         private readonly WaveformTexture _plethTrace = WaveformTexture.Live(PlethInk, true, MonitorTraceWidth, PlethTraceHeight);
         private float _canvasScale;
-        private double _lastTraceSampleTime;
-        private (bool Ecg, bool Pleth, bool Arterial, bool Capnography) _traceChannels;
+        private double _lastTraceTime;
         private ClinicSession _traceSession;
         private readonly BedsideAudio _audio;
         private bool _recordsDeskAudio;
@@ -371,7 +370,8 @@ namespace ProbablyStolenDoctor.UI
                 CloseChestPadPlacement(padsConnected:true);
             }
             _uiRefresh -= dt;
-            // The live strip advances with acquired samples, including on high-refresh displays.
+            // Present on every displayed frame. Fractional clinical ticks let
+            // the acquired strip continue scrolling on high-refresh displays.
             if (Visible) RefreshWaveforms(_session);
             UpdatePaperMotion();
             if (_uiRefresh <= 0 || defibPadsWereAttached != DefibPadsAttached ||
@@ -1499,30 +1499,24 @@ namespace ProbablyStolenDoctor.UI
 
         private void RefreshWaveforms(ClinicSession monitor)
         {
-            var view = monitor.View;
-            var channels = (Ecg:view.EcgConnected,Pleth:view.OximeterConnected,
-                Arterial:monitor.ArtConnected,Capnography:monitor.CapnographyConnected);
-            if (_traceSession == monitor && _lastTraceSampleTime == view.Time && _traceChannels == channels) return;
+            if (_traceSession == monitor && _lastTraceTime == monitor.WaveformTime) return;
             _traceSession = monitor;
-            _traceChannels = channels;
-            _lastTraceSampleTime = view.Time;
-            if (channels.Ecg || channels.Pleth) monitor.FillSweepWaveforms(_ecg, _pleth);
-            if (channels.Ecg) _ecgTrace.Update(_ecg);
-            else _ecgTrace.ClearSignal();
-            if (channels.Pleth) _plethTrace.Update(_pleth);
-            else _plethTrace.ClearSignal();
-            if (channels.Arterial)
+            monitor.FillSweepWaveforms(_ecg, _pleth);
+            if (monitor.ArtConnected)
             {
                 monitor.FillCriticalSweep(_auxSamples,true);
                 _arterialTrace.Update(_auxSamples);
             }
             else _arterialTrace.ClearSignal();
-            if (channels.Capnography)
+            if (monitor.CapnographyConnected)
             {
                 monitor.FillCriticalSweep(_capnogramSamples,false);
                 _co2Trace.Update(_capnogramSamples);
             }
             else _co2Trace.ClearSignal();
+            _ecgTrace.Update(_ecg);
+            _plethTrace.Update(_pleth);
+            _lastTraceTime = monitor.WaveformTime;
         }
 
         private void DrawSignal(Rect rect, string label, WaveformTexture trace, string equipmentIssue = null,
@@ -1762,7 +1756,6 @@ namespace ProbablyStolenDoctor.UI
 
         private static void Fill(Rect rect, Color color)
         {
-            if (Event.current.type != EventType.Repaint) return;
             Color previous = GUI.color;
             GUI.color = color;
             GUI.DrawTexture(rect, Texture2D.whiteTexture);

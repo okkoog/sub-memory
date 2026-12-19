@@ -1,6 +1,6 @@
 # Doctor · Shop Clinic / 医生专精 · 店内诊所
 
-**Probably Stolen · Doctor 1.1.21**
+**Probably Stolen · Doctor 1.1.17**
 
 English and Simplified Chinese · 支持英文与简体中文
 
@@ -34,6 +34,6 @@ The [player wiki](https://nokroni.github.io/probably-stolen-doctor-wiki/) explai
 
 ## Source and credits / 源码与署名
 
-Copyright © 2026 nokroni. The mod’s original code is available under the [Mozilla Public License 2.0](LICENSE). [Matching 1.1.21 source / 对应版本源码](Source/README.md) is included in the Source folder.
+Copyright © 2026 nokroni. The mod’s original code is available under the [Mozilla Public License 2.0](LICENSE). [Matching 1.1.17 source / 对应版本源码](Source/README.md) is included in the Source folder.
 
 See [audio credits / 音频署名](AUDIO-CREDITS.md) for the third-party CC0 monitor sample and the procedural audio. Probably Stolen belongs to its respective rights holders.

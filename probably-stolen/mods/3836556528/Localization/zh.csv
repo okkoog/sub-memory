@@ -81,7 +81,7 @@ care_chat_start_4,"偷偷问一下——你会不会在心里给难缠的客人�
 care_medicine_taken,"唔，我乖乖吃下啦。"
 care_medicine_declined,"我现在好好的用不上呢，先帮你放回原处啦。"
 encounter_ration_name,"营养剂"
-encounter_ration_description,"热量充足的助理口粮。味道很差，会降低心情。"
+encounter_ration_description,"每份 750 卡路里，基础心情 -8。在双人饭桌上分食时，热量和心情损失平分。"
 encounter_suppressant_name,"抑制剂"
 encounter_suppressant_description,"供小助理使用。两次换日内，心情的上升和下降幅度减半。"
 encounter_stimulant_name,"兴奋剂"
@@ -374,7 +374,7 @@ encounter_liaison_reunion,"店主，认识这么久了，我居然还没向您�
 encounter_liaison_intro,"我叫{0}，在智慧研究所负责对外事务。"
 encounter_researcher,智慧研究所研究员
 encounter_researcher_chip_name,损坏的芯片
-encounter_researcher_chip_description,"把它放在展示框里，智慧研究所研究员有时会来店里。"
+encounter_researcher_chip_description,"放入展示框。智慧研究所研究员能来访时，有机会前来店里。"
 encounter_researcher_chip_intro,"小声点老板，听说你手里有所里发的信号发生器？我在仓库值班，能私下弄出几台淘汰的早期智慧人形，价钱好商量，实在靠所里那点死工资交不起房租了。"
 encounter_researcher_chip_gift,"这枚报废芯片给你当咱俩的暗号。哪天想收便宜货了就摆进展示框里，我路过瞧见没人盯梢，就悄悄溜进来。"
 encounter_researcher_chip_no_space,"请给外部柜台腾出一格。研究员下次来访时会再带来芯片。"
@@ -391,7 +391,7 @@ mutual_aid_perk_commissions_delivered,"委托 U 盘已送到。把 U 盘拖到�
 mutual_aid_perk_commissions_installed,"「大家伙委托」已安装到智能终端。"
 mutual_aid_perk_commissions_hint,"打开智能终端查看委托，再从符合条件的小助理中选人派遣。"
 lab_sales_sign,"智慧研究所定制订单标志"
-lab_sales_sign_hint,"将标志摆进展示框，营业排客时会额外迎来 1～3 名订购小助理的上层区顾客。"
+lab_sales_sign_hint,"订单开放时，将标志放进展示框，营业排客时可额外迎来 1～3 名订购小助理的上层区顾客。"
 lab_showcase_buyer,"{0}：{1}（买家，{2}%）"
 lab_showcase_buyers,"{0}：{1}（{3}～{4} 名买家，{2}%）"
 lab_showcase_seller,"{0}：{1}（卖家，{2}%）"
@@ -462,7 +462,7 @@ encounter_experimental_box_description,封条上只有一串实验编号。盒�
 encounter_kl1_box_name,KL1智慧人形
 encounter_kl1_box_description,KL1 型智慧人形，早期批次。
 encounter_damaged_humanoid_name,损坏的智慧人形
-encounter_damaged_humanoid_description,外壳还完好，控制端已经烧坏了。大半夜互助会会回收这些「遗骸」。
+encounter_damaged_humanoid_description,"外壳还完好，控制端已经烧坏了。互助会广场开放时，可捐给广场的物资收集箱。"
 encounter_kl2_box_name,KL2智慧人形
 encounter_kl2_box_description,KL2 型智慧人形，搭载新版控制协议。
 encounter_gifts_no_space,请给外部柜台腾出空间。没放下的赠品会在下次开门时补送。
@@ -751,6 +751,11 @@ logistics_native_tab,第{0}页
 # profiles
 assistant_generic_name,小助理
 profile_editor_title,小助理形象编辑器
+profile_workshop_copy,形象工坊（Windows） · 复制工坊目录
+profile_workshop_copied,已复制形象工坊目录
+profile_workshop_steps,按 Win+R，粘贴目录并回车。双击 DesktopMaid.AssetEditor.exe
+profile_workshop_install,找不到时，将完整包里的 DesktopMaid.Workshop 解压到 Mods。
+profile_workshop_error,请手动打开 Mods 下的 DesktopMaid.Workshop 文件夹。
 profile_local_profiles,本地形象
 profile_list_entry,{0} · {1}
 profile_save_or_revert,请先保存修改，或点「撤销修改」。
@@ -1045,7 +1050,7 @@ encounter_debug_signal_busy,"请先结束当前回访，再安排下一次。"
 encounter_debug_signal_shop,"小助理：布置智慧研究所商店"
 encounter_debug_signal_shop_unavailable,"请先领取智慧研究所成员赠送的信号发生器。"
 signal_name,"信号发生器"
-signal_description,"研究所带来的便携设备，可重复向小助理发送控制信号。"
+signal_description,"可重复使用。选中后点击装有控制中枢的小助理。可发出的指令取决于控制程序和中枢运行状态。"
 signal_update,"更新控制协议并重启..."
 signal_disable,"关闭控制中枢"
 signal_restart_core,"重启控制中枢"
@@ -1114,13 +1119,13 @@ augmentation_footpad_advanced_description,"绊倒概率降低 75%。安装于任
 augmentation_climb_improved_description,"跨区攀爬的位移阶段速度为 1.3 倍。安装于任意一侧腿部。"
 augmentation_climb_advanced_description,"跨区攀爬的位移阶段速度为 1.6 倍。安装于任意一侧腿部。"
 augmentation_chip_name,"{0}特化芯片"
-augmentation_chip_description,"全控专用。提供 {1} 级{0}能力，安装芯片后只接已安装芯片对应的工作。"
-augmentation_chip_no_jobs,"目前没有对应作业。只装这一枚时，小助理也不再接普通搬运和任务流程。卸下全部特化芯片后恢复普通派工。"
+augmentation_chip_description,"全控专用，每人限装一枚，放入通用槽。临时提供 {1} 级{0}能力。只接对应职业的工作，不接普通搬运和行为流程。"
+augmentation_chip_no_jobs,"该职业的作业尚未开放，装上后会待命。卸下芯片可恢复普通派工。"
 item_unfinished,"[未完成]"
 augmentation_fault_full,"目标区放不下货物 · {0}"
 augmentation_fault_route,"无法抵达作业位置 · {0}"
 used_surgery_kit_name,"使用过的手术工具"
-used_surgery_kit_description,"把液体容器拖到工具上消毒。需要至少 100 毫升液体，酒精浓度须达到 70%。"
+used_surgery_kit_description,"将装有至少 100 毫升液体、酒精浓度不低于 70% 的容器拖到工具上。消毒消耗 100 毫升，完成后可再次使用。"
 used_surgery_kit_insufficient_volume,"液体不足 100 毫升，无法消毒。"
 used_surgery_kit_diluted_alcohol,"酒精浓度低于 70%，无法消毒。"
 used_surgery_kit_replace_failed,"请把工具移到有空位的储存区，再试一次。"
@@ -1176,7 +1181,7 @@ guide_skills_growth,"解控之后打开「技能」页，就能看到她都在�
 guide_skills_growth_original,"不用只让她看工具书，小助理想翻哪本，就由着她自己挑吧。"
 guide_skills_growth_revised,"<b>读物配给应优先且定向用于培养作业技能。</b>"
 guide_skills_negotiation,"多跟人聊几句，她很快就能把交涉练起来——每位顾客派一位，在怀表的「技能」页可设默认人选，也能为当前顾客换人；谈成了报价更划算，说砸了则会变差，等级越高越靠得住。\n鉴定靠平日观察与实操练习，戴上小放大镜成功率会高不少，信得过她的话，也能在信息面板里许可她自行处置结果。"
-guide_skills_writing,"她可喜欢做笔记啦！读书或观察同伴时，需要有剩余耐久的书与笔才能攒写作进度，每次消耗 1 次耐久。\n每个时段最多主动阅读一次、观察一次。玩家递来的书不占阅读次数。攒满 100 点就能写出一本技能书，一本最多记三种技能。可以在怀表里设置是否自动更换书与笔。"
+guide_skills_writing,"她可喜欢做笔记啦！读书或观察同伴时，需要有剩余耐久的书与笔才能攒写作进度。通常每次消耗 1 次耐久，在抄写桌写作有 20% 概率省下这一次。\n每个时段最多主动阅读一次、观察一次。玩家递来的书不占阅读次数。攒满 100 点就能写出一本技能书，一本最多记三种技能。可以在怀表里设置是否自动更换书与笔。"
 guide_skills_scavenging,"背上职业背包能多装 6 格东西。条件合适时，打烊后她会背着包出去替店里淘货，拾荒等级越高，能搜的次数越多、找到的东西也越好。\n<redact>第二天早上记得看看她留下的包裹和手写便签呀，点包裹就能把战利品一件件取出来。</redact>"
 guide_catalog_mutual_aid,"大半夜互助会"
 guide_aid_enter,"（互助会补丁）能翻到这页，说明你已经插上我们悄悄送去的 U 盘了。\n拿到地点线索后，打烊时就能选「大半夜互助会」过来坐坐。广场上常能撞见熟面孔，想进哪栋屋子直接点门就行；回店时点「返回当铺」再确认。"
@@ -1194,7 +1199,7 @@ guide_housing_rooms,"嫌研究所发的纸箱太挤？我们在「不睡觉」�
 guide_housing_rooms_original,"给店里的小伙伴留一个舒服又自在的小角落吧。"
 guide_housing_rooms_revised,"（互助会补丁 · 住得舒服，大家才开心嘛。）"
 guide_housing_rest,"忙活一阵子也该歇歇脚，屋里摆上纽扣躺椅或者床边长凳，小助理闲下来就会过去坐一会儿。\n坐在长凳上能慢慢回精力；要是座位被大家占满了，记得在别处多留张空椅子。"
-guide_housing_storage,"铁皮衣帽架有 8×8 格空间，正好用来收好小助理的专用工具和零碎装备。\n双人饭桌里放上吃的，闲着又有点饿（饱腹低于 80%）的小伙伴就会入座开饭——一分钟内有同伴凑过来就俩人平分，没等到人就由先坐下的那位独自吃完。"
+guide_housing_storage,"铁皮衣帽架有 10×8 格，能收好小助理的工具和零碎装备。\n双人饭桌的 10×6 格里放的是一整餐。饱腹低于 80% 的小伙伴会先坐下等一分钟。有同伴就平分，没等到就独自吃完。"
 
 # recording debug
 recording_title,"实机录制准备"
@@ -1480,13 +1485,18 @@ mutual_aid_venue_unavailable,"暂未开放..."
 mutual_aid_base_description,"食堂里飘来一阵饭香。"
 mutual_aid_ground_bag,"地面与随身物品"
 mutual_aid_collection_box,"物资收集箱"
-mutual_aid_collection_hint,"拖入捐赠 · 1000 价值换 10 好感"
+mutual_aid_collection_hint,"拖入捐赠 · 每 {0} 价值 +1 好感"
+mutual_aid_collection_hint_funding,"好感已满 · 仍可捐赠助力招募"
+mutual_aid_collection_hint_support,"好感已满 · 仍可捐赠物资"
 mutual_aid_collection_received,"已捐赠价值 {0} 的物资，互助会好感 +{1}。"
 mutual_aid_collection_accrued,"已捐赠价值 {0} 的物资，再捐 {1} 价值即可增加 1 点好感。"
 mutual_aid_collection_ineligible,"请捐赠自己拥有且可移动的物品。"
 mutual_aid_collection_empty_first,"请取出容器里的物品后再捐赠。"
 mutual_aid_collection_no_value,"收集箱只接收有价值的物品。"
-mutual_aid_collection_full,"互助会好感已达上限，物品已保留。"
+mutual_aid_collection_funded,"好感已满，本次捐赠的 {0} 已计入公款。现有公款 {1}，过夜时结算招募。"
+mutual_aid_collection_support,"好感已满，本次捐赠的 {0} 已计入互助会公款。"
+mutual_aid_collection_protected,"这是重要物品，不能捐赠。"
+mutual_aid_collection_treasury_full,"互助会公款已无法容纳这笔捐赠，物品已保留。"
 mutual_aid_base_residents,"你在这里见到了 {0}。"
 mutual_aid_liberated_thanks,"我想继续留在这儿——不是因为那块表，是我想跟你一起把店看下去。"
 mutual_aid_return,"返回当铺"
@@ -2010,7 +2020,7 @@ equipment_slot_profession,"职业工具栏"
 profession_loupe_name,"小助理放大镜"
 profession_loupe_description,"鉴定等级临时 +1，鉴定成功率提高 20 个百分点。"
 writing_tool_name,"书与笔"
-writing_tool_description,"写作等级临时 +1。读书或观察同伴可积累写作进度，每次消耗 1 次耐久。"
+writing_tool_description,"写作等级临时 +1。读书或观察同伴后可做笔记，每次积累进度消耗 1 次耐久。在抄写桌写作有 20% 概率不消耗。"
 writing_progress,"写作进度"
 writing_progress_amount,"{0}/100"
 writing_book_skill_level,"{0} · {1} 级"
@@ -2127,6 +2137,12 @@ journal_outcome_target_unavailable,"目标不可用"
 journal_outcome_failed,"失败"
 journal_outcome_interrupted,"中断"
 journal_outcome_started,"开始"
+journal_action_handoff_pickup,"拿起待交接的物品"
+journal_action_handoff_receive,"接过物品"
+journal_action_handoff_put_away,"放好接到的物品"
+journal_action_loop,"流程循环"
+journal_outcome_no_progress,"没有进展，已停止"
+journal_outcome_waiting_next_day,"已挂起等待"
 journal_outcome_completed,"完成"
 journal_outcome_occupied,"已被使用"
 journal_outcome_refused,"婉拒"
@@ -2152,19 +2168,19 @@ scavenging_note_empty_2,"这趟两手空空回来啦……别笑我，下回肯�
 journal_action_scavenge_depart,"出门拾荒"
 journal_action_scavenge_return,"拾荒归来"
 furniture_matchbox_nightstand_name,"火柴盒床头柜"
-furniture_matchbox_nightstand_description,"4×3 迷你抽屉，可收纳小型杂物。紧邻床位（2 格内）时，小助理休息精力恢复 +15%，每日首次睡醒心情 +2。"
+furniture_matchbox_nightstand_description,"10×6 抽屉，收纳不超过 2×2 的小件。放在床位 2 格内，睡眠精力恢复加快 15%，每天首次在附近睡醒时心情 +2。"
 furniture_tin_coat_rack_name,"铁皮衣帽架"
-furniture_tin_coat_rack_description,"有 8×8 格空间，可存放小助理改造件和小助理工具。"
+furniture_tin_coat_rack_description,"10×8 收纳格，可放小助理工具、职业工具、改造件、特化芯片和控制中枢。"
 furniture_folding_curtain_name,"折叠帘"
-furniture_folding_curtain_description,"可自由展开或收起的布帘。展开时阻挡通行，并为 3 格内的床位与梳理台提供私密角落加成（额外心情 +1）。"
+furniture_folding_curtain_description,"可展开或收起。展开时阻挡通行，3 格内的床位与尾巴梳理台可提供私密加成。每次心情 +1，每人每天最多 2 次。"
 furniture_button_rocking_chair_name,"纽扣躺椅"
 furniture_button_rocking_chair_description,"一颗大纽扣做成靠背，可供一位小助理躺着休息。"
 furniture_two_seat_dining_table_name,"双人饭桌"
-furniture_two_seat_dining_table_description,"可存放 3×2 格食物。两位空闲且饱腹低于 80% 的助理会入座，吃完后平分营养。"
+furniture_two_seat_dining_table_description,"10×6 餐格里所有食物算一餐。饱腹低于 80% 时入座等一分钟。两人平分，超时则独自吃完。"
 furniture_window_bench_name,"床边长凳"
 furniture_window_bench_description,"有三个座位。小助理坐下休息时会缓慢恢复精力。"
 furniture_grooming_station_name,"尾巴梳理台"
-furniture_grooming_station_description,"小助理可以在软垫上等上一分钟，让有空的同伴帮忙梳理尾巴。"
+furniture_grooming_station_description,"可放一把梳子。小助理会在台上等同伴梳毛，最多等一分钟。"
 furniture_bottle_cap_water_station_name,"瓶盖饮水台"
 furniture_bottle_cap_water_station_description,"内置 10 升容器，液体可倒入或倒出。小助理会来喝达标的水。"
 furniture_enclosed_water_dispenser_name,"全封闭饮水机"
@@ -2174,35 +2190,35 @@ furniture_dispenser_efficiency,"滤芯效率 {0}/{1}，消耗 {2} 点耐久/升"
 furniture_dispenser_capacity,"容量升级 {0}/{1}，水箱 {2} 升"
 furniture_dispenser_water_saver,"特性 · 节水　小助理饮水时消耗的水量减少 {0}%。"
 furniture_tin_can_tea_table_name,"倒扣罐茶桌"
-furniture_tin_can_tea_table_description,"带 2×1 茶点位的双人小茶桌。两位空闲助理可结伴喝茶闲聊恢复心情；放上饮品或小零食可获得额外心情加成。"
+furniture_tin_can_tea_table_description,"10×6 茶点区，可放零食、果汁、代乳、小份食物和小瓶饮用水。两位小助理结伴喝茶时恢复心情与精力，共享一份茶点还能额外恢复心情。"
 furniture_lost_property_cabinet_name,"失物招领柜"
-furniture_lost_property_cabinet_description,"上下双层（各 10×6）收纳柜。空闲小助理会主动将店里散落的零碎杂物与外溢包裹件整理归位到柜中。"
+furniture_lost_property_cabinet_description,"上下两层，每层 10×6。空闲小助理可将房屋地面上的小件和散落的合适物资收进柜里。"
 furniture_tool_wall_name,"分格工具墙"
-furniture_tool_wall_description,"10×3 工具挂架，可收纳职业工具与常用工具。挂在墙上的职业工具可供全店小助理自动借还，并略微加快作业准备。"
+furniture_tool_wall_description,"10×6 工具挂架，收纳职业工具与常用工具。小助理可借还职业工具，从架上取用时准备速度提高 10%。"
 furniture_drip_repair_bench_name,"接漏维修台"
-furniture_drip_repair_bench_description,"含 10×6 待整备区与 4×2 耗材槽的维修工位。按制作等级解锁去磕碰、除锈、修模块、枪械保养与深度翻新，并提升全店机器巡检率。"
+furniture_drip_repair_bench_description,"待修区和耗材区各 10×6。能消毒用过的手术工具，随制作等级解锁去磕碰、除锈、修模块、枪械保养和翻新。放好后提高全店机器巡检率。"
 furniture_backlit_appraisal_table_name,"透光鉴定台"
-furniture_backlit_appraisal_table_description,"6×4 透光检视台面。营业时，鉴定等级达标的空闲助理可逐件鉴定，成功率额外 +10% 并获得额外经验。失败后需要更高的鉴定等级才能重试。"
+furniture_backlit_appraisal_table_description,"10×6 检视台。营业时由鉴定等级达标的小助理逐件检查，成功率加 10 个百分点，尝试鉴定有额外经验。同一项目失败后需要更高等级才能再试。"
 furniture_assembly_workbench_name,"拼装工作台"
-furniture_assembly_workbench_description,"含 8×4 原料区与 4×3 成品区的制作工位。小助理按制作等级自动将废料与零件拼装为工具、模块及高阶电子件。"
+furniture_assembly_workbench_description,"原料区和成品区各 10×6。可指定配方或自动选方，由制作等级达标的小助理拼装成品。"
 furniture_scribes_desk_name,"抄写桌"
-furniture_scribes_desk_description,"4×2 书案，可放书稿与书写工具。小助理在此写作耗时缩短 20%、经验 +25%，并有 20% 概率不消耗书写次数。"
+furniture_scribes_desk_description,"10×6 桌面可放文献和书与笔。写作耗时减少 20%，成书经验增加 25%，每次有 20% 概率不消耗耐久。"
 furniture_salvaged_reading_rack_name,"回收阅读架"
-furniture_salvaged_reading_rack_description,"几本旧书歪靠在上层，报纸卷塞在下方的斜格里。"
+furniture_salvaged_reading_rack_description,"上下两层，每层 16×6，可收纳书籍和文献。小助理只会选读未固定的可读书籍，当天不复读。"
 furniture_cork_notice_board_name,"软木留言板"
 furniture_cork_notice_board_description,"边角磨得发白，软木上钉着几片大小不一的旧纸。"
 furniture_scavenger_drop_rack_name,"门口淘货架"
 furniture_scavenger_drop_rack_description,"双层（各 10×6）收货架。拾荒归来的小助理会优先将战利品卸在架上并顺手拆包整理，且外出拾荒有 10% 概率多带回一件小杂物。"
 furniture_mini_theatre_name,"小剧台"
-furniture_mini_theatre_description,"可供小助理单人排练或集体即兴演出的袖珍舞台。演出结束后全员大幅恢复心情，单人排练还能锻炼谈判或写作经验。"
+furniture_mini_theatre_description,"每天可举办一场集体演出，为表演者和到场观众恢复心情与精力。单人排练可提升心情并获得谈判或写作经验。"
 furniture_binocular_platform_name,"双筒望远台"
-furniture_binocular_platform_description,"小助理可登台向店外望风侦察（每日最多 2 次），探明街区动向并为当日拾荒提供 +15% 高价值掉落权重加成。"
+furniture_binocular_platform_description,"每天最多侦察 2 次。首次侦察后，当天拾荒的高价值物品抽取权重提高 15%，重复侦察不叠加。"
 furniture_keepsake_display_case_name,"纪念陈列柜"
 furniture_keepsake_display_case_description,"10×6 绒布陈列柜，可在玻璃罩下展示藏品。小助理驻足欣赏可提升心情，展示高价藏品或她们的赠礼时效果更好。"
 wrapping_paper_name,"包装纸"
-wrapping_paper_description,"把这盒包装纸拖到物品上，或右键选择使用或装备后点击物品。每次包装消耗一次。"
+wrapping_paper_description,"把包装纸拖到物品上，或选中后点击物品。每次包装消耗 1 次。关键物品、礼物和装有物品的容器不能包装。"
 wrapping_paper_remaining,"剩余包装次数：{0}/{1}"
-wrapping_paper_invalid_source,"只能包装可移除的自有物品，装着东西的容器不能包装。"
+wrapping_paper_invalid_source,"只能包装可移除的自有物品。关键物品、礼物、包装纸和装有物品的容器不能包装。"
 wrapping_paper_no_space,"没有可放礼品的空格。"
 wrapped_gift_name,"礼品"
 wrapped_gift_description,"双击拆开，或拖给空闲的小助理，由她当面拆开。"
@@ -2347,7 +2363,7 @@ item_type_augment_part,"改造部件"
 negotiation_quote_supplier,"书店供货加价"
 negotiation_quote_assistant,"小助理交涉"
 negotiation_quote_no_adjustments,"当前报价无额外调价条目"
-workflow_water_template,"净水流程草稿"
+workflow_water_template,"分步净水模板"
 workflow_water_name,"过滤水储备补充"
 workflow_water_receiver,"净水器储水容器"
 workflow_water_receiver_empty_space,"储水容器还有空间？"
@@ -2389,7 +2405,7 @@ workflow_components_only,"仅允许"
 workflow_components_none,"全部排除"
 workflow_composition_summary,"{0} · {1} 种成分"
 workflow_notice_text,"提醒文本"
-workflow_water_no_filter,"没有找到可用的过滤芯"
+workflow_water_no_filter,"没有找到合适的滤芯，或没能完成更换。请检查滤芯库存和旧滤芯的存放空间。"
 workflow_water_1,"开始"
 workflow_water_2,"过滤水罐"
 workflow_water_5,"过滤水容器"
@@ -2519,11 +2535,11 @@ workflow_port_second_vessel,"第二来源容器"
 workflow_port_stock_item,"物品实例"
 workflow_port_measured_value,"测量数值"
 workflow_port_numeric_threshold,"参考数值"
-workflow_hint_timeout_branch,"从此处开始计时。后续步骤超时后，跳到此节点的不成立出口。"
+workflow_hint_timeout_branch,"按助理实际执行的时间计时。跨日或等产出挂起期间暂停，超时跳到不成立出口。"
 workflow_hint_wait_next_day,"暂停流程并释放助理，次日有助理空闲时继续。"
 workflow_status_waiting_next_day,等待第 {0} 天继续
 workflow_hint_measured_pour,"定量操作使用普通容器。带有可用滤芯的接收罐请使用过滤节点。"
-workflow_hint_recipe_ready,"逐项填写所需材料、数量和储存区。"
+workflow_hint_recipe_ready,"逐项填写材料、数量和储存区。同一份材料只能分给一条要求。"
 workflow_device_option,"{0} · #{1}"
 workflow_ingredient_add,"添加材料"
 workflow_error_node_configuration,"请补齐节点必填参数，并检查它们是否有效。"
@@ -2569,10 +2585,10 @@ workflow_node_read_liquid_volume,"读取当前液量（毫升）"
 workflow_node_read_free_volume,"读取剩余容积（毫升）"
 workflow_node_read_component_volume,"读取成分体积（毫升）"
 workflow_node_read_filter_capacity,"计算滤芯剩余处理量（毫升）"
-workflow_node_read_device_level,"读取设备目标液位（毫升）"
+workflow_node_read_device_level,"读取满水量（毫升）"
 workflow_node_read_battery,"读取电池电量"
-workflow_node_read_device_recipe,"读取设备当前配方"
-workflow_node_set_device_recipe,"设置设备配方"
+workflow_node_read_device_recipe,"读取 3D 打印机配方芯片"
+workflow_node_set_device_recipe,"安装 3D 打印机配方芯片"
 workflow_node_start_device,"启动设备"
 workflow_node_stop_device,"停止设备"
 workflow_node_read_assistant_skill,"读取助理技能等级"
@@ -2617,9 +2633,9 @@ workflow_failure_device_cannot_switch,"原版设备开关无法切换。"
 workflow_failure_player_declined,"玩家拒绝或关闭了确认窗口。"
 workflow_failure_timeout,"超过等待时间。"
 workflow_hint_read_filter_capacity,"水罐返回可过滤的指定成分体积。全封闭饮水机返回可处理的进水量，升满滤芯效率后视为无限。"
-workflow_hint_set_device_recipe,"将配方芯片安装到 3D 打印机的空配方槽。可先用「取下部件」腾出配方槽。"
+workflow_hint_set_device_recipe,"将一枚配方芯片安装到 3D 打印机的空配方槽。可先用「拆出部件」腾出配方槽。"
 workflow_hint_read_device_level,"读取饮水设施或净水器、水分收集器已装水箱的满水液量。"
-workflow_hint_device_switch,"只支持提供原版设备开关的物品。"
+workflow_hint_device_switch,"只操作电源或加热开关。启动加热板时，关闭状态切到低档，已开启则保留原档位。弹盘和自动混合请用专用节点。"
 workflow_node_find_matching_item,"查找首件匹配物品"
 workflow_node_read_grid_item,"读取指定格子的物品"
 workflow_node_read_slot_item,"读取指定槽位的物品"
@@ -2632,7 +2648,7 @@ workflow_node_place_at_cell,"放到指定格子"
 workflow_node_pin_exact_item,"固定物品"
 workflow_node_unpin_exact_item,"解除固定"
 workflow_node_discard_exact_item,"丢弃指定物品"
-workflow_node_open_package,"打开指定包装"
+workflow_node_open_package,"打开化学用品包"
 workflow_node_use_scratcher,"使用刮刮乐彩票"
 workflow_port_scratcher,"刮刮乐彩票"
 workflow_arg_auto_redeem,"自动兑奖"
@@ -2646,18 +2662,18 @@ workflow_node_fund_reactor_upgrade,"补充反应堆升级点"
 workflow_node_restore_corrupt_module,"电子元件修复模组"
 workflow_node_charge_exact_item,"给指定物品充电"
 workflow_node_list_container_items,"读取容器物品清单"
-workflow_node_read_operation_products,"读取上一步产出"
+workflow_node_read_operation_products,"读取上一步的即时产出"
 workflow_node_get_list_item,"读取清单指定项"
 workflow_node_fill_to_volume,"补水到指定液量"
 workflow_node_drain_exact_volume,"排出指定液量"
 workflow_node_feed_device_material,"投放指定设备材料"
-workflow_node_read_missing_material,"读取设备缺少的材料"
-workflow_node_set_device_parameter,"设置设备单项参数"
-workflow_node_wait_device_output,"等待设备产出"
+workflow_node_read_missing_material,"读取 3D 打印机首项缺料"
+workflow_node_set_device_parameter,"设置饲料分配器喂食目标"
+workflow_node_wait_device_output,"等待设备输出区变化"
 workflow_node_wait_calorie_increase,"等待热量增加"
 workflow_node_read_device_fault,"读取设备故障原因"
-workflow_node_submit_production,"提交一次制作"
-workflow_node_cancel_production,"取消当前制作"
+workflow_node_submit_production,"提交一次 3D 打印"
+workflow_node_cancel_production,"确认取消打印或基因操作"
 workflow_node_add_wine_culture,"投加菌种"
 workflow_node_add_wine_ingredient,"投加一种酿酒原料"
 workflow_node_read_wine_state,"读取发酵状态"
@@ -2672,7 +2688,7 @@ workflow_node_stock_fish,"投放指定鱼苗"
 workflow_node_feed_livestock,"投喂指定养殖设备"
 workflow_node_read_livestock_count,"读取养殖数量"
 workflow_node_read_livestock_health,"读取养殖健康状态"
-workflow_node_collect_livestock_product,"收取指定养殖产物"
+workflow_node_collect_livestock_product,"收取自动屠宰机产物"
 workflow_group_item_use,"使用物品"
 workflow_group_production,"制造与酿造"
 workflow_group_farm,"种植与养殖"
@@ -2686,7 +2702,7 @@ workflow_arg_list_index,"清单序号"
 workflow_arg_device_setting,"参数"
 workflow_arg_wait_days,"最多等待天数"
 workflow_arg_seed_trait,"性状"
-workflow_choice_feed_ratio,"饲料目标配比"
+workflow_choice_feed_ratio,"喂食目标"
 workflow_choice_harvest_quantity,"基础收成"
 workflow_choice_required_progress,"成熟所需进度"
 workflow_choice_health,"初始健康"
@@ -2700,17 +2716,202 @@ workflow_fault_recipe,"未安装配方芯片。"
 workflow_fault_material,"缺少制作材料。"
 workflow_fault_tank,"未安装水箱。"
 workflow_fault_none_detected,"未发现此节点能识别的故障。"
-workflow_hint_open_package,"当前支持原版化学用品包。"
+workflow_hint_open_package,"每次按原版规则打开一份化学用品包，紧接「读取上一步的即时产出」可取出结果。"
 workflow_hint_repair_exact_item,"将养殖笼接到物品实例，将废金属接到工具或材料。"
 workflow_hint_repair_nuclear_generator,"将核动力发电机接到「物品实例」，将废金属接到「工具或材料」。完整度未满时消耗一份废金属，恢复最多 60 点完整度。"
 workflow_hint_fund_reactor_upgrade,"将反应堆接到「物品实例」，将电子元件（普通）接到「工具或材料」。消耗一个电子元件获得 1 点升级点，在反应堆的升级图里分配。"
-workflow_hint_restore_corrupt_module,"将损坏的模组接到「物品实例」，将电子元件接到「工具或材料」。修复后可用「读取上一步产出」获取新模组。"
+workflow_hint_restore_corrupt_module,"将损坏的模组接到「物品实例」，将电子元件接到「工具或材料」。修复后可用「读取上一步的即时产出」获取新模组。"
 workflow_hint_charge_exact_item,"把可充电物品送进充电器，原版在过夜时结算。"
-workflow_hint_submit_production,"当前支持已装配方芯片的 3D 打印机。提交时执行设备的一次原版启动周期。"
-workflow_hint_cancel_production,"当前版本未发现可安全取消原版制作的入口。"
+workflow_hint_submit_production,"仅启动一次原版打印周期。需要跟踪这一单时，接「等待本次制作完成」。"
+workflow_hint_cancel_production,"每次先请玩家确认。取消打印不退已消耗的材料。取消基因操作会解锁种子、数据盘和模组。"
 workflow_hint_harvest_plant,"从水培机输出区搬走一堆已成熟的收成。"
-workflow_status_waiting_output,"等待设备产出"
+workflow_status_waiting_output,"正在监听设备输出区"
 workflow_status_waiting_calorie_increase,"等待物品热量增加"
+workflow_hint_add_wine_culture,"往酒瓶的原材料区放入一份菌种。要加水，先用另一只容器接水，再给酒瓶补到 750 毫升。"
+workflow_hint_add_wine_ingredient,"往酒瓶的原材料区放入一份原料。备好原料和水后，对酒瓶使用「按下设备按钮」开始发酵。"
+workflow_button_status_ready,"可以按下按钮。"
+workflow_button_status_busy,"设备正被占用或无法操作。"
+workflow_button_status_unsupported,"设备不支持这个按钮。"
+workflow_button_status_selected,"已经处于所选档位。"
+workflow_button_status_disabled,"按钮当前不可用，请检查设备和模组。"
+workflow_button_status_single,"请先分出一个酒瓶。"
+workflow_button_status_started,"酒瓶已开始发酵或已酿成。"
+workflow_button_status_water,"酒瓶里的水还不够。请先用另一只容器把水倒进去。"
+workflow_button_status_empty,"没有可用原料。"
+workflow_button_status_power,"请装入电量足够的电源。"
+workflow_button_status_full,"输出区放不下要打印的水瓶。"
+workflow_button_status_locked,"水瓶打印机尚未解锁这个规格。"
+workflow_button_status_limit,"已到调温范围的边界。"
+workflow_button_status_container,"需要装入还有余量的容器。"
+workflow_button_status_changed,"已按下按钮，设备状态有变化。"
+workflow_button_status_unchanged,"已按下按钮，未检测到预期变化。"
+workflow_failure_destination_full,"目标区域没有能放下手持物品的位置，已尝试归还。"
+workflow_choice_print_small,"打印小号水瓶"
+workflow_choice_print_normal,"打印普通水瓶"
+workflow_choice_print_large,"打印大号水瓶"
+workflow_choice_bottle_upgrades,"水瓶打印机升级次数"
+workflow_choice_ferment,"开始发酵"
+workflow_choice_ferment_days,"发酵剩余天数"
+workflow_node_read_list_count,"读取清单长度"
+workflow_node_each_list_item,"遍历物品清单"
+workflow_node_item_as_vessel,"判断并取得液体容器"
+workflow_port_list_count,"原清单长度"
+workflow_port_list_available,"仍可用的项数"
+workflow_port_list_index,"原清单序号"
+workflow_hint_read_list_count,"一堆物品算一项。原清单长度保留已移出项的位置，仍可用的项数只计算当前还能取得的物品。"
+workflow_hint_each_list_item,"先在循环外读取一次清单。将「成立」接到处理步骤，再接回本节点。跳过移出原区域的物品，保留原序号，遍历完走「不成立」。"
+workflow_hint_get_list_item,"序号从 1 开始。物品被移走后，原序号会走失败分支，后面的物品不会向前补位。"
+workflow_hint_item_as_vessel,"单件、已拥有、可使用的液体容器走「成立」，输出同一件容器。整堆、锁定或其他物品走「不成立」。"
+workflow_failure_transfer_failed,"本次净水操作的搬运中断了。请检查容器、滤芯和通行路线。"
+workflow_failure_remainder_unavailable,"水罐里的剩液无法倒入缓存瓶。"
+workflow_failure_drain_unavailable,"水罐里有剩液，当前无法排空。"
+workflow_failure_water_source_unavailable,"无法从所选水源给缓存瓶补水。"
+workflow_failure_water_source_shortage,"补水后缓存瓶仍未装满，请检查水源余量。"
+workflow_failure_invalid_batch,"请先装好缓存瓶并清空过滤水罐。"
+workflow_failure_pitcher_unavailable,"缓存瓶里的液体无法倒进过滤水罐。"
+workflow_failure_buffer_unavailable,"过滤后的水无法倒回缓存瓶。"
+workflow_failure_buffer_capacity,"缓存瓶未能收下整批水，剩余的水还在水罐里。"
+workflow_failure_no_filtering_progress,"本轮没有减少待过滤的杂质，请检查滤芯能否过滤这些成分。"
+workflow_ratio_suggestion,"相邻的可选档位是 {0}% 和 {1}%。"
+workflow_water_21,"复查水罐里是否只剩允许的成分"
+workflow_failure_handoff_busy,"接收方是自己、暂时不在店或正忙，无法接手。"
+workflow_failure_handoff_declined,"对方这次没有接下工作。"
+workflow_failure_handoff_no_room,"对方没有合适的位置安放这件物品。"
+workflow_failure_handoff_unreachable,"小助理没能走到对方身边。"
+workflow_port_durability,"耐久度"
+workflow_port_removed_filter,"卸下的滤芯"
+workflow_water_20,"空的中转水瓶"
+workflow_hint_notify,"立即在店内显示一次提醒。接入文字端口后使用传入的内容，无需玩家确认。"
+workflow_notice_from,"{0} 提醒你，{1}"
+workflow_hint_install_filter,"安装指定的可用滤芯。原有滤芯会先收回库存，找不到存放位置时停止。仅成功更换后输出卸下的滤芯。"
+workflow_hint_refilter_vessel,"把水罐里的液体倒进容量足够的空瓶，再通过原滤芯倒回。每次只做一轮，没有减少杂质时走失败分支。"
+workflow_failure_invalid_vessels,"请选择不同的过滤水罐和空的中转瓶，中转瓶必须能装下整批液体。"
+workflow_failure_filter_unavailable,"没有可用的滤芯。"
+workflow_failure_filter_install_unavailable,"无法安装所选滤芯。"
+workflow_failure_spent_filter_return_unavailable,"没有地方存放原来的滤芯。"
+workflow_failure_filter_in_buffer,"未能全部倒回，请检查中转瓶和水罐。"
+workflow_failure_filter_unchanged,"本次过滤没有减少杂质，请检查滤芯类型和耐久度。"
+workflow_failure_vessel_unavailable,"找不到可用的容器。"
+workflow_node_select_tap_source,"切换管道水源"
+workflow_arg_tap_source,"目标水源"
+workflow_port_feed_target,"喂食目标"
+workflow_choice_rustwater,"工业排放管"
+workflow_choice_gutterflow,"下水道"
+workflow_hint_select_tap_source,"会改变全店水龙头的选择，包括玩家手动取水。水源已选中时不会重复切换，未解锁时走失败分支。输出选择后的水源和当日纯度。"
+workflow_failure_tap_unavailable,"所选水源未解锁或当前无法切换。"
+workflow_variable_property,"使用属性"
+workflow_arg_feed_target,"喂食目标"
+workflow_choice_heat_off,"关闭加热"
+workflow_choice_heat_low,"低档加热"
+workflow_choice_heat_high,"高档加热"
+workflow_choice_heat_mode,"加热档位"
+workflow_choice_can_power,"供电是否足够"
+workflow_power_available,"足够"
+workflow_power_insufficient,"不足"
+workflow_confirm_cancel_job,"确认取消"
+workflow_confirm_keep_job,"保留任务"
+workflow_failure_integer,"当前参数需要整数，已停止这一步。"
+workflow_arg_material_input,"机器材料区"
+workflow_arg_value_basis,"单件价值口径"
+workflow_arg_device_button,"设备按钮"
+workflow_arg_enabled,"开启"
+workflow_arg_text_match,"对照文本"
+workflow_port_device,"设备物品"
+workflow_port_text_match,"对照文本"
+workflow_port_reason_code,"状态码"
+workflow_port_checks,"已检查范围"
+workflow_choice_base_value,"基础价值"
+workflow_choice_current_value,"当前估价"
+workflow_choice_feed_calories,"饲料储量"
+workflow_choice_blend,"开始混合"
+workflow_choice_heat_up,"升高目标温度"
+workflow_choice_heat_down,"降低目标温度"
+workflow_choice_power,"电源开关"
+workflow_choice_progress,"加工进度"
+workflow_choice_eject_disk,"完成后弹出数据盘"
+workflow_choice_auto_blend,"自动混合"
+workflow_choice_target_temperature,"加热板目标温度"
+workflow_choice_liquid_temperature,"加热板容器内液温"
+workflow_choice_equals,"完全相同"
+workflow_choice_contains,"包含"
+workflow_choice_starts_with,"开头是"
+workflow_choice_empty,"是空文本"
+workflow_option_on,"开启"
+workflow_option_off,"关闭"
+workflow_parameter_text,"{0}　{1}"
+workflow_cancel_print,"取消 {0}（编号 {1}）的打印吗？已消耗的材料不会返还。"
+workflow_cancel_gene,"取消 {0}（编号 {1}）的基因操作吗？进度会丢失，种子、数据盘和模组会解锁。"
+workflow_failure_not_power,"请重选带电源开关的设备。弹盘和自动混合请用专用设置节点。"
+workflow_failure_hands_full,"手持物品或数量与这次搬运不符，已尝试归还。"
+workflow_failure_transfer_busy,"等待搬运空闲超时。"
+workflow_failure_material_area,"请选择打印机、熔炉或分解机的材料区。"
+workflow_failure_output_area,"需要可取货的设备成品区或已安装的输出托盘。"
+workflow_failure_ratio,"喂食目标必须是 0～100 之间的 5 的倍数。"
+workflow_failure_no_production,"没有可跟踪或可取消的制作。"
+workflow_failure_changed_job,"设备或制作任务已改变，已停止本次操作。"
+workflow_failure_production_cancelled,"这次制作已被取消。"
+workflow_failure_button_unavailable,"当前不能使用这个设备按钮。"
+workflow_failure_button_unchanged,"按钮已按下，未读到预期变化。请先核对原料和设备状态。"
+workflow_fault_unsupported,"此设备没有可用的故障检查。"
+workflow_scope_power,"供电"
+workflow_scope_recipe,"供电、配方芯片"
+workflow_scope_material,"供电、配方芯片、材料"
+workflow_scope_tank,"供电、水箱"
+workflow_scope_none,"无可用检查"
+workflow_status_waiting_production,"等待本次制作完成"
+workflow_status_output_ready,"已满足条件，等待助理接手"
+workflow_status_output_timeout,"已超时，等待处理失败分支"
+workflow_status_output_unavailable,"目标失效或制作取消，等待处理"
+workflow_error_graph_future_input,"有输入引用了执行前无法取得的结果。请调整顺序或改用已赋初值的变量。"
+workflow_error_storage_required,"已连接的储存区变量尚未指定区域。"
+workflow_error_feed_ratio,"喂食目标每档 5%，请在 0～100% 之间重新选择。"
+workflow_error_integer,"次数、件数、格位、槽位和天数等参数必须是范围内的整数。"
+workflow_binding_future,"[顺序错误] {0}"
+workflow_binding_conditional,"[依赖分支] {0}"
+workflow_warning_future,"首次执行前取不到「{0}」的结果。请调整执行顺序或使用有初值的变量。"
+workflow_warning_conditional,"部分路径会跳过「{0}」。需要默认值时，请先给变量赋初值。"
+workflow_library_drafts,"草稿节点（仅停用时可添加）"
+workflow_draft_disable_first,"这个节点尚未完成。请先在流程设置中停用流程，再编辑草稿。"
+workflow_bound_item,"限定物品　{0}"
+workflow_clear_bound_item,"解除物品限定，保留筛选"
+workflow_device_from_port,"设备取自输入端口。断开连接后恢复原先的选择。"
+workflow_alias_read_device_level,"读取设备目标液位（毫升）"
+workflow_alias_read_device_recipe,"读取设备当前配方"
+workflow_alias_set_device_recipe,"设置设备配方"
+workflow_alias_submit_production,"提交一次制作"
+workflow_alias_read_missing_material,"读取设备缺少的材料"
+workflow_alias_set_device_parameter,"设置设备单项参数"
+workflow_alias_wait_device_output,"等待设备产出"
+workflow_alias_read_operation_products,"读取上一步产出"
+workflow_alias_open_package,"打开指定包装"
+workflow_alias_collect_livestock_product,"收取指定养殖产物"
+workflow_node_set_device_option,"设置弹盘或自动混合"
+workflow_node_read_device_parameter,"读取设备参数"
+workflow_node_read_device_panel,"读取设备面板文字"
+workflow_node_check_device_button,"检查设备按钮"
+workflow_node_press_device_button,"按下设备按钮"
+workflow_node_compare_text,"比较文本或状态码"
+workflow_node_read_tap_source,"读取管道水源和纯度"
+workflow_node_wait_own_production,"等待本次制作完成"
+workflow_alias_remove_part,"取下部件"
+workflow_hint_read_missing_material,"返回已装芯片所需的第一项缺料及缺口。齐备时材料为空，缺口为 0。"
+workflow_hint_feed_device_material,"一次放入一件，只可选 3D 打印机、熔炉或分解机的材料区。"
+workflow_hint_wait_device_output,"监听整个输出区。新增物品、增堆或饲料粒热量增加都算变化，包括其他人放入的物品。只跟踪本次打印或基因操作请用「等待本次制作完成」。"
+workflow_hint_wait_calorie_increase,"只比较开始等待时已在该区域的同一件物品。新放入的物品不会触发。"
+workflow_hint_wait_own_production,"跟踪本轮最近提交的打印或基因操作，返回完工时新增或增加的物品堆及本次弹出的数据盘。盘留在工作槽里时清单可为空。完工只表示设备结束了本次操作，基因处理仍有失败可能。"
+workflow_hint_read_operation_products,"紧跟打开化学用品包、拆解、修复损坏模组、打印水瓶或即时完成的制作。只读上一步当场产生或增加的物品堆。"
+workflow_hint_find_by_value,"按单件价值排序。旧流程沿用基础价值。选「当前估价」可与「读取单件估价」对照。"
+workflow_hint_read_item_value,"读取当前状态下的单件估价，不乘堆数。成交价还会受交易条件影响。"
+workflow_hint_collect_livestock_product,"只收取自动屠宰机输出区内指定的一堆物品。"
+workflow_hint_read_device_fault,"输出可读原因、状态码和已检查范围。none_detected 表示在所查范围内未发现问题。unsupported 表示没有可用检查。"
+workflow_hint_set_device_parameter,"目标为 0～100%，每档 5%。连接数值端口时按输入值执行，输出实际生效的百分比。"
+workflow_hint_set_device_option,"DNA 编辑器开启后完成时弹盘，关闭后保留。搅拌机和饲料分配器开启自动混合时可能立即消耗原料。返回开 1 或关 0。"
+workflow_hint_read_device_parameter,"同时输出数值和文字。供电和开关用 1 或 0。加热档位关、低、高分别为 0、1、2。进度和喂食目标用百分数，温度用摄氏度。发酵剩余天数只在发酵中可读。没有读数走失败分支。"
+workflow_hint_read_device_panel,"读取当前面板的标题、文字、按钮和读数。不会切换页签或刷新设备。要依据数值判断，请用「读取设备参数」。"
+workflow_hint_check_device_button,"可按返回 1，否则返回 0。状态码可接「比较文本或状态码」，原因文字可接「提醒」。检查本身不会按下按钮或扣费。"
+workflow_hint_press_device_button,"到场后按一次。混合和发酵会消耗原料。加热板装入两个化学模组后每次调 5°C。打印水瓶要有电、规格已解锁且放得下。紧接「读取上一步的即时产出」可取得水瓶。没有变化走失败分支。"
+workflow_hint_compare_text,"区分大小写。可接上游文字或故障状态码。跨语言流程建议比较状态码。"
+workflow_hint_read_tap_source,"读取玩家当前选择的水源名称、水源代号和当日原版纯度值。定量补水使用同一水源。"
 wiki_tip_visit,"神秘人"
 wiki_tip_note_name,"神秘人的纸条"
 wiki_tip_note_text,"嘿！这里有一些研究所和互助会的情报，偷偷告诉你，你不要告诉别人："
@@ -2828,7 +3029,7 @@ item_type_comb,梳子
 comb_mat_empty,缺少梳子（放入任意梳子后方可使用）
 comb_mat_current,槽内梳子：{0}
 comb_manual_unavailable,这名小助理暂时无法接受梳毛。
-comb_peer_unavailable,双人梳毛需要可用的梳子或装有梳子的梳毛垫，还需要一名能参与的空闲小助理。
+comb_peer_unavailable,"双人梳毛需要可用的梳子或装有梳子的尾巴梳理台，还需要一名能参与的空闲小助理。"
 journal_action_manual_grooming,接受玩家梳毛
 info_stats_grooming,梳毛养护
 info_stats_grooming_remaining,剩余游戏时间
@@ -2848,10 +3049,13 @@ comb_brass_massage_name,黄铜按摩针梳
 comb_cedar_scented_name,熏香雪松木梳
 comb_carbon_antistatic_name,防静电碳纤维梳
 comb_amber_tortoise_name,玳瑁琥珀理毛梳
-comb_birch_description,打磨光滑的素木宽齿梳。无耐久限制，可供小助理互梳、放入梳毛垫，或选中后点击小助理手动梳毛。
-comb_boar_bristle_description,柔软密排的猪鬃刷，梳理格外轻柔。梳毛时额外 +6 心情；情绪低落、微醺或戒断不适时额外再 +4 心情并缩短 1.5 小时微醺时长。
+comb_manual_limit,"手动梳毛基础收益每日前 {0} 次有效，第二次减半。"
+comb_instant_limit,"梳子即时特效每人每天合计最多 {0} 次。"
+comb_timed_limit,"持续梳毛效果只保留最近一种。"
+comb_birch_description,"无耐久限制。可供小助理互梳或放入尾巴梳理台。选中梳子后点击小助理，可手动梳毛。"
+comb_boar_bristle_description,"梳毛时心情 +6，微醺时间缩短 1.5 小时。心情低于 50、微醺或有戒断反应时，改为心情 +10。"
 comb_brass_massage_description,圆头黄铜弹力针梳，轻按头皮与尾根舒缓疲惫。梳毛时恢复 35 点精力，并在 4 小时内降低 15% 精力消耗。
-comb_cedar_scented_description,浸润雪松与干薰衣草香气的木梳。双人互梳时双方 NPC 交流倾向额外 +6；玩家手动梳毛时好感收益翻倍，且与玩家交流倾向额外提高。
+comb_cedar_scented_description,"互梳时双方同伴交流倾向额外 +6。手动梳毛时，好感和对玩家的交流倾向收益翻倍。"
 comb_carbon_antistatic_description,轻巧的防静电碳纤维梳，一梳到底不打结。梳毛后 4 小时内获得「毛发顺滑」，移动速度与作业效率提高 12%。
 comb_amber_tortoise_description,互助会珍藏的玳瑁琥珀精制梳具。梳毛时额外 +3 心情，并在 6 小时内获得「心神澄明」，期间获得的技能经验提高 20%。
 
@@ -2872,6 +3076,7 @@ craft_dismantle_legacy_hint,"旧档实样取出再放入，即可排队拆解。
 craft_dismantle_unavailable,队首家具暂不可拆解
 craft_dismantle_output_full,"成品区空间不足，腾出空位后继续拆解。"
 craft_dismantle_nonempty,请先清空家具内物品再拆解
+craft_dismantle_assigned,"这张床已有归属，请先解除床位分配。"
 craft_dismantle_occupied,家具正在使用，无法拆解
 craft_dismantle_done,这些零件还可以再用。
 craft_category_all,全部
@@ -2939,19 +3144,19 @@ mat_wood_description,从旧货拆拼整理出的干燥木板，适合钉制家�
 mat_fabric_name,旧织物棉絮
 mat_fabric_description,洗净晒干的旧布料与填充棉絮，摸起来蓬松暖和。
 furniture_carpentry_bench_name,木工家具台
-furniture_carpentry_bench_description,"可制作家具平装盒，也能按放入顺序拆解旧家具。"
+furniture_carpentry_bench_description,"原料、拆解和成品区各 10×6。可制作家具平装盒，按放入顺序拆解旧家具。制作大型拼板屋时，把多余原料放进 3 格内的巧手多格收纳柜。"
 furniture_flatpack_name,家具平装盒
 furniture_flatpack_description,捆扎整齐的家具部件盒。在营业区有足够空位时，双击即可拆包摆放。
 furniture_plush_bed_name,暖绒软垫床
 furniture_plush_bed_description,加厚软垫配拼布毛毯的舒适小床。睡眠精力恢复 +25%，自然睡醒时心情 +3。
 furniture_craft_cabinet_name,巧手多格收纳柜
-furniture_craft_cabinet_description,双区工坊物料柜，可自动为 3 格内的工作台供料。
+furniture_craft_cabinet_description,"材料区和工具区各 10×6，同一区域 3 格内的工作台可取用柜中物资。"
 furniture_craft_lamp_name,暖光手工艺台灯
 furniture_craft_lamp_description,照亮 3 格内的工作台，使作业速度 +15%，高品质总概率 +10 个百分点。
 furniture_woven_nest_name,手工编织大圆窝
 furniture_woven_nest_description,可供一到两位小助理小憩，结伴同窝可提升心情和 NPC 互动倾向。
 furniture_showcase_cabinet_name,精工展示橱窗柜
-furniture_showcase_cabinet_description,陈列三件自制或精良以上的作品，可每天触发一次全店工坊荣光。
+furniture_showcase_cabinet_description,"三个展位各放一件非家具单品。三个展位都放上自制作品时，每天可触发一次全店工坊荣光。"
 liberation_leave_trip,"谢谢你！我想自己出门逛逛，过两天就回来。"
 liberation_return_first,"我回来啦！我找到了大半夜互助会，那儿有好多跟我一样的姐妹。打烊后一起去看看吧！"
 liberation_return_trip,"在外头转了两天，见着不少新鲜光景，总算心满意足回来啦！"
@@ -2971,8 +3176,12 @@ war_article,智慧研究所通报，院区近日遭袭，来犯的失控改造�
 war_note,这批物资能顺利接出来，多亏对外事务那边有位同胞提前替大家留了路。
 war_blocked,大半夜互助会（失去联系）
 war_silent,联络中断，没有新的委托。
-war_funding,捐赠和每周上缴的资金用于招募。救助站每接回一名伤员，怒气就会增长。每晚结算。
-war_strength,实力 {0} 阶　筹款 {1} / {2}
+war_funding,"捐赠和每周上缴的公款用于招募。救助站收治新人会增加怒气，名额已满时每晚至少增加 1 点。两条进度每晚结算。"
+war_funding_pending,"上次结算公款为 {0}，今晚更新进度。"
+war_strength,"实力 {0}/{1} 阶　距下阶还差 {2}"
+war_strength_balance,"现有公款 {0} / {1}"
+war_strength_ready,"实力 {0}/{1} 阶　筹款达标，待结算"
+war_strength_complete,实力 {0} 阶　招募完成
 war_anger,怒气　{0} / {1}
 war_supplies,研究所物资兑换
 war_balance,互助会好感度　<color=#FFD482>{0}</color>　·　物资放在地面，返店时带回
@@ -2986,8 +3195,8 @@ war_full,地面空间不足，未扣除好感度。
 clone_fuel,已储存 {0} 卡路里 · 每次消耗 {1} 卡路里
 clone_short,热量不足，请将食物拖到仪器上。
 clone_reward_full,研究所奖励尚未送达。请腾出空间，下次开门时重试。
-clone_reward,研究所贡献奖励已送达，获得一台完好的克隆仪器。
-clone_perk,研究等级达到 {0} 后，开门时获赠一台完好的克隆仪器。每个存档限领一次。
+clone_reward,"研究所贡献奖励已送达，获得一台完好的克隆装置。"
+clone_perk,"研究等级达到 {0} 后，开门时在后柜台或店内领取完好的克隆装置。每个存档限领一次。"
 war_sign_perk,研究等级达到 2 后，研究员来访时会送来定制订单标志。
 war_sign,她的交接单上还剩你这一户。把这个标志摆出来，上层区的买家就知道该找谁了。
 war_signal,她在交接簿上特意圈了这一行。信号发生器，缺了就给你补上。收好。
@@ -3083,7 +3292,7 @@ ruins_note_36_text,别在灰堆里哭太久，天亮前露水重。把你记得�
 ruins_location,大半夜互助会废墟
 journal_action_clone_chamber,使用克隆装置重塑
 quantum_chamber_name,量子仓
-quantum_chamber_description,仓内地面为20×12格，墙面高4格。保存游戏后，仓内的家具、物品和小助理由本机已获得量子仓的存档共享。不能放入完好的克隆装置或量子仓设计图。
+quantum_chamber_description,"地面 20×12 格，墙高 4 格。存档后，本机拥有量子仓的存档共享仓内家具、物品和小助理。量子仓、量子仓设计图和完好的克隆装置不能放入仓内或仓里的容器。"
 quantum_blueprint_name,量子仓设计图
 quantum_blueprint_description,使用后，在拼装工作台解锁六个部件与量子仓总装配方。部件先收好，集齐后再一起放入原料区。每个存档可组装一座。
 quantum_frame_name,超导合金框架
@@ -3106,3 +3315,311 @@ quantum_learn,已掌握量子仓的六种部件及总装配方。
 quantum_error,量子仓同步暂停，已保留上次共享记录。请勿继续搬运，检查模组数据目录和物品依赖后重新读档。
 quantum_connected,量子仓已接入，带回 {0} 名小助理。
 quantum_done,本存档已完成总装
+craft_category_Leisure,"娱乐"
+leisure_mood,"玩完一轮　心情 +{0}"
+leisure_energy,"精力 +{0}"
+leisure_practice,"解控后{0}经验 +{1}"
+leisure_limit,"每人每天前{0}种有收益，同种只算一次。"
+leisure_pair,"两人对弈时，双方额外获得 {0} 点心情。"
+furniture_play_swing_name,"彩绳秋千"
+furniture_play_swing_description,"坐上软垫荡秋千，歇一歇腿。"
+furniture_play_pony_name,"弹簧木马"
+furniture_play_pony_description,"骑上木马，跟着弹簧前后摇晃。"
+furniture_play_trampoline_name,"绷布蹦床"
+furniture_play_trampoline_description,"踩着绷布的回弹节奏连续起跳。"
+furniture_play_roller_name,"滚筒平衡板"
+furniture_play_roller_description,"跟着木板左右挪步，练习保持平衡。"
+furniture_play_dance_name,"霓虹跳舞机"
+furniture_play_dance_description,"踩亮彩色踏板，跟着节拍跳完一曲。"
+furniture_play_rings_name,"彩环套瓶架"
+furniture_play_rings_description,"从垫子上抛出彩环，试着套住瓶口。"
+furniture_play_pinball_name,"星灯弹珠台"
+furniture_play_pinball_description,"拨动挡板，让弹珠撞亮得分灯。"
+furniture_play_claw_name,"抓玩偶机"
+furniture_play_claw_description,"操纵抓钩，把玩偶送回玩偶堆。玩偶留在机内。"
+furniture_play_train_name,"发条小火车"
+furniture_play_train_description,"拧动发条，看小火车绕站台跑圈。"
+furniture_play_checkers_name,"瓶盖跳棋桌"
+furniture_play_checkers_description,"先落座等同伴。两人可以对弈，独自一人也能练棋。"
+furniture_play_piano_name,"旧键小钢琴"
+furniture_play_piano_description,"踩上软垫，用旧琴键弹一段短曲。"
+furniture_play_drums_name,"罐头架子鼓"
+furniture_play_drums_description,"敲响罐头鼓和铜镲，打一段鼓点。"
+furniture_play_carousel_name,"旋转木马八音盒"
+furniture_play_carousel_description,"转动摇柄，让小木马随着音乐起伏。"
+furniture_play_karaoke_name,"小喇叭歌台"
+furniture_play_karaoke_description,"站到话筒前，跟着伴奏哼唱。"
+furniture_play_xylophone_name,"彩条木琴"
+furniture_play_xylophone_description,"用两支小槌敲出轻快的旋律。"
+furniture_play_easel_name,"拼色小画架"
+furniture_play_easel_description,"从天空画到花丛，画完一幅小风景。"
+furniture_play_pottery_name,"手摇陶轮"
+furniture_play_pottery_description,"转动陶轮，把练习用的泥团拉成花瓶。"
+furniture_play_aquarium_name,"旧电视鱼缸"
+furniture_play_aquarium_description,"看小鱼在水草间穿梭，观察鱼群的习性。"
+furniture_play_orrery_name,"齿轮星象仪"
+furniture_play_orrery_description,"观察齿轮带动星球运转，推算下一次交会。"
+furniture_play_garden_name,"叠石沙庭"
+furniture_play_garden_description,"用小耙梳理细沙，在叠石边留下一圈圈波纹。"
+career_open,"职业工作  ·  {0}"
+career_edit,"正在托管  ·  {0}  ·  管理工作"
+career_title,"职业工作  /  {0}"
+career_active_area,"◆ {0}"
+career_workbench,"枪械与图纸"
+career_link_hint,"给本设备或这页储物区单独派工。普通搬运权限不变。"
+career_back,"返回"
+career_reset,"全部停用"
+career_none,"不指定"
+career_empty,"未放入"
+career_missing,"原选择不可用，请重选"
+career_supply,"供料区"
+career_output,"收取区"
+career_enabled,"已保存。关上怀表和设备窗口，小助理会在营业时接手。"
+career_disabled,"还没有派工。勾选要做的工作，设置会自动保存。"
+career_farm_reading,"作物　{0}　·　余液 {1} mL　·　待收 {2} 件"
+career_crop_reading,"健康 {0}%　·　每轮用水 {1} mL　·　目标矿物 {2:0.##}±{3:0.##}%"
+career_crop,"续种作物"
+career_no_resow,"不自动播种"
+career_harvest,"收获入库，优先留一份符合要求的种子"
+career_water,"Lv.2　水量不足一轮时换瓶，优先选合适的矿物浓度"
+career_edited,"允许播种改过特性的种子"
+career_trait,"限定特性"
+career_any_trait,"不限特性"
+career_remove_trait,"扫描仪已关，点击取消特性限制"
+career_seed_hint,"有电且水量足够才播种。开基因扫描仪可限定特性，按等级择优。"
+career_gene_plan,"{0}　·　{1}　·　成功率 {2}%　·　需要 {3} 进度"
+career_apply,"写入"
+career_extract,"提取"
+career_random,"由设备选取"
+career_gene_loss,"已安装稳定模组。提取成功仍会降低一层特性，并积累热度。"
+career_gene_destroy,"没有稳定模组，提取无论成败都会销毁这颗种子！"
+career_gene_spend,"写入会增加热度。成功时消耗数据盘使用次数。"
+career_gene_load,"放入目标种子和数据盘后，可以按当前方案派工一次。"
+career_submit_gene,"Lv.4　确认按当前方案操作一次"
+career_disk_collect,"收取已经弹到输出区的数据盘"
+career_stale,"材料或设置已变，本次派工暂停。取消后可重新指定。"
+career_cancel,"取消这次派工"
+career_cage_reading,"活鼠 {0} 只　·　拥挤 {1}/3　·　笼子耐久 {2}/{3}"
+career_food_reading,"分配器 {0} kcal　·　散食 {1} 份　·　待补 {2} kcal　·　病鼠 {3} 只"
+career_cage_danger,"可能逃脱或争斗，请及时修笼、扩建或分笼。"
+career_feed,"按需补充普通食物，不用肉、罐头、种子或配给粮"
+career_clean,"把粪便和未标记的尸体移到收取区"
+career_repair,"笼子半损或可能逃鼠时，用一份废金属修理"
+career_collect,"收取自动屠宰机已有产物"
+career_pair,"Lv.2　把这对成鼠合笼一次  ·  #{0} 和 #{1}"
+career_pair_hint,"合笼需笼内与供料区合计一对可配的异性成鼠，无标记、无屠宰机。"
+career_fish_reading,"水量 {0}/{1} mL　·　废物 {2:0.#}%　·　滤芯 {3}/4"
+career_fish_feed,"给饲料分配器补工业鱼饲料"
+career_filters,"Lv.2　给有鱼的水箱补装普通滤芯"
+career_fish_hint,"工业鱼饲料只供杂食和草食鱼。肉食鱼要另备肉食，水箱请手动换水。"
+career_bait,"给空捕鼠夹补合成奶酪"
+career_catch,"把捕到的无标记活鼠移入收取区"
+career_card_hint,"先装好密码解序器芯片。只消耗一次性空白卡，原版机器负责写卡。"
+career_cards,"收取成品卡，Lv.2 起补一次性空白卡"
+career_module,"当前模组　{0}　·　可用 {1} 次"
+career_module_warning,"改写会消耗一次充能，随机覆盖指定特性，可能出现负面效果。"
+career_rewrite,"Lv.4　确认改写特性 {0} 一次"
+career_bench_hint,"只处理本页物品。请把要用的零件或芯片放在一起，保留品请固定。"
+career_guns,"尝试修枪，每把枪每天最多一次"
+career_frames,"Lv.2　用一份枪械零件组装一个枪械框架"
+career_gun_warning,"每次尝试消耗一份枪械零件，修理失败也会扣除。"
+career_library,"让可编程3D打印机芯片学习本页图纸"
+career_library_hint,"保留已启用的配方。空芯片首次学习会启用该配方，原图纸保留。"
+journal_action_career_duty,"职业工作"
+duty_harvest,"收取水培作物"
+duty_sow,"播种"
+duty_refill,"补充水培用水"
+duty_emptybottle,"取回水量不足的瓶子"
+duty_gene,"按预定方案启动了基因编辑"
+duty_clean,"清理动物笼"
+duty_feed,"补充饲料"
+duty_repair,"修理动物笼"
+duty_collect,"收取产物"
+duty_pair,"将指定种鼠送入动物笼"
+duty_bait,"给捕鼠夹放诱饵"
+duty_filter,"补装养殖系统滤芯"
+duty_loadcard,"装入一次性空白卡"
+duty_storecard,"收取已写入的钥匙卡"
+duty_scan,"把新图纸录入可编程芯片"
+duty_program,"改写一次模组特性"
+duty_maintain,"修枪成功，品相提升"
+duty_no_improvement,"消耗了一份枪械零件，品相没有提升"
+duty_assemble,"完成枪械框架组装"
+info_stats_career_seconds,"Lv.{0}  ·  {1:0.0} 秒"
+info_stats_career_xp,"{0:0} / {1:0} 经验"
+guide_skills_farm,"用怀表点水培系统或动物笼，打开「职业工作」，选好供料区和收取区。水培可以收获、留种和续种。打开基因扫描仪，还能让她优先挑中你要的特性。\n动物笼可以补粮、清理和修笼。要给两只鼠配对，请先取下自动屠宰机。合笼后能不能怀上，要等过夜才知道。"
+guide_skills_bench,"在一个单独的箱子里放好枪和枪械零件，或者把可编程3D打印机芯片和图纸放在一起。用怀表点箱子，打开「职业工作」就能派工。单独点密码解序器，可以让她帮你补卡。\nDNA编辑器和模组编程器需要单独派工，每次只做你刚确认的那一次。"
+info_stats_cultivation_time,"等级与操作用时"
+info_stats_cultivation_practice,"今日作业经验"
+info_stats_husbandry_time,"等级与操作用时"
+info_stats_husbandry_practice,"今日作业经验"
+info_stats_firearms_time,"等级与操作用时"
+info_stats_firearms_practice,"今日作业经验"
+info_stats_programming_time,"等级与操作用时"
+info_stats_programming_practice,"今日作业经验"
+career_nutrients,"Lv.4　有空间且加一片就能达标时，补充营养片"
+career_nursery,"Lv.4　保育笼"
+career_nursery_hint,"拥挤时移走未标记的健康幼鼠。保育笼要有空位、无成鼠、无屠宰机。"
+career_fish_thirst,"水量不够，过夜前请补水。"
+career_need_output,"已保存。还要选收取区，才能取出这些物品。"
+career_need_supply,"已保存。还要选供料区，才能补充物资。"
+career_power,"已保存。请检查设备的电池和剩余电量。"
+career_charge,"已排队。充能不足，请装入电池并过夜充能。"
+career_template,"已保存。请先在密码解序器装入模板芯片。"
+career_bottle_out,"已保存。请选收取区来存放换下来的水瓶。"
+career_no_seed,"已保存。供料区和作物输出里暂时没有可续种的种子。"
+career_door,"已保存。此区域已上锁，请先打开区域门。"
+career_chip_cultivation,"用怀表在水培系统或DNA编辑器上指定职业工作。"
+career_chip_husbandry,"用怀表在动物笼、循环水养殖系统或捕鼠夹上指定职业工作。"
+career_chip_firearms,"用怀表在同一储物区为枪、框架和枪械零件指定职业工作。"
+career_chip_programming,"用怀表在图纸所在储物区、密码解序器或模组编程器上指定职业工作。"
+duty_nourish,"给水培系统补了一片营养片"
+duty_separate,"把幼鼠送到指定保育笼"
+career_gene_target,"本次种子　{0}"
+career_gene_stats,"有效复杂度 {0}　·　热度 {1}"
+career_gene_cycle,"只代为启动。请留足电量，停用派工不会阻止设备过夜运行。"
+career_need_worker,"已保存。店里还需要一位可以做{0}工作的小助理。"
+career_need_rank,"已保存。高级工作还缺{0} Lv.{1} 的小助理。"
+career_card_target,"已装模板　{0}"
+career_need_scanner,"保留了特性要求，重新开启基因扫描仪后才会续种。"
+career_nursery_blocked,"暂时无法分笼，请检查保育笼、笼内动物和派工。"
+career_cage_sick,"请单独安置病鼠，助理不会擅自处置。"
+
+# postwar placements
+placement_letter_text,大半夜互助会已接管研究所，多处岗位正招募人手。若店里有同伴愿来，请打开终端登记去向，我们会妥善接应。
+placement_anonymous_text,我们还活着，正暗中接应同伴撤离。请打开终端查看秘密联络，失去意识的姐妹我们也会一并带走，悉心照应。
+placement_consent,谢谢您放我走，我想试着自己过日子。
+placement_bye,这段日子多谢照顾，我出发啦，保重呀。
+placement_dear,舍不得打烊的暖灯，可我也想去闯一闯啦。
+placement_agent,放心吧，跟咱们走的每一位都会照顾妥当。
+placement_guide,外头巡逻刚过去，趁现在可以动身了。
+placement_settled,小助理已平安抵达大半夜互助会。办妥手续安顿下来后，她已按自己的心意选好了住处与今后的去向，请店主放心。
+placement_healed,经过救助站的调养，她已顺利恢复自主意识。如今她决定留在这边安稳生活，日常起居都很顺遂，特此告知。
+placement_care,救助站已将她安顿在清静的复建室，每日由专人轮流擦拭照料、维持起居。这边一切稳妥，请不必挂心。
+placement_adopted,近日有一户稳重细心的人家办妥手续，将她从复建室接回家中继续长期照护。对方待人周全，特来信知会一声。
+placement_safe,一路避开盘查，我们已平安抵达落脚处。身边需要照护的同伴也都安顿妥当，有人日夜守着，请放心并销毁此信。
+placement_hello,呀，你也来广场散步啦？好久不见！
+placement_return,收到你的信就收拾行李啦，我搬回来住咯！
+placement_letter1,领到第一份薪水啦！我买了一只带花纹的顶针当茶杯，还在窗台摆了颗小石子。每天下班泡杯热茶，日子真踏实。
+placement_letter2,昨晚下了场小雨，我和隔壁同伴凑了半罐甜豆汤，围着小暖炉聊到深夜。当铺屋檐没漏雨吧？记得按时吃饭呀。
+placement_letter3,这边的街巷我已经全认熟了，出门再也不怕迷路。就是每次路过摆满杂货的橱窗，还是会忍不住停下来替人家估个价。
+placement_gift,最近日子过得挺顺，外出时碰见这件东西，一下子就想到了你。随信捎过去给你，愿店里生意也顺顺当当。
+placement_far1,托顺路的车捎信给你，我们已经走到了很远的南方小镇。这边没人盘查，夜里能听见河水声，大家都平平安安的。
+placement_far2,这阵子换了处僻静屋檐落脚，白日晒得到太阳，三餐也有着落。不必打听我们的去处，知道你那边安好就足够了。
+placement_nurse,我是随行逃出来的医护。她依旧安静睡着，我每天替她擦身保暖，住处也隐蔽安稳，只要我在就不会丢下她。
+mutual_aid_news_escorted_curious,听说外勤搜救，{0}也跟着去帮忙啦！
+mutual_aid_news_escorted_curious_reply,真有干劲，换我也想去搭把手。
+mutual_aid_news_escorted_neighbor,接应伤员那会儿，我还瞧见{0}在忙前忙后呢。
+mutual_aid_news_escorted_neighbor_reply,多个人照应，大伙儿心里都踏实不少。
+mutual_aid_news_escorted_visitor,听说{0}也跟着出门接应外勤队伍去了。
+mutual_aid_news_escorted_visitor_reply,难怪没见着她身影，盼着一路顺当。
+mutual_aid_news_escorted_helper,多亏{0}在外头帮着接应，队伍平平安安回来了。
+mutual_aid_news_escorted_helper_reply,是呀，等她歇过劲来，可得当面道声谢。
+placement_treatment,救助站已接手她的调养照护。等她恢复自主、能自己拿主意了，我们会替她安顿妥当，再给您去信。
+placement_queued,救助站眼下暂无空床，已先由医护人员妥善照看。腾出床位后，会按登记顺序安排她入站。
+placement_takehome,她已由其他家庭接去照料。
+placement_no_adopt,复建室正在替 {0} 寻访愿意长期照护的家庭。她的神经信号已无法恢复。
+placement_app,去向登记
+placement_secret,秘密联络
+placement_letter_name,互助会招募启事
+placement_anonymous_name,匿名短笺
+placement_register,登记离店
+placement_contacts,去向与来信
+placement_waiting,待接应
+placement_settle,已安顿
+placement_clinic,救助站治疗中
+placement_queue,等候床位
+placement_ongoing,复建室长期照护
+placement_travel,途中
+placement_invited,已邀请回店
+placement_offsite,随行医护照料
+placement_trainee,社区培训学员
+placement_negotiation,商店采购员
+placement_appraisal,商店鉴定员
+placement_cultivation,食堂种植员
+placement_husbandry,食堂饲养员
+placement_scavenging,外勤搜索队员
+placement_crafting,家具工坊工匠
+placement_firearms,护送队员
+placement_writing,书店作者
+placement_programming,研究所系统维护员
+placement_operation,研究所设备维护员
+placement_evacuate,前往安全地区
+placement_escort,协助同伴撤离
+placement_consent_hint,她愿意尝试独立生活，抵达后会有人协助解除控制。
+placement_aware_hint,她愿意前往新住处，自己安排今后的生活。
+placement_clinic_hint,送往救助站调养，恢复自主后在当地定居，无需支付治疗费。
+placement_care_hint,神经信号已无法恢复，由复建室长期照护，也可能由其他家庭接走，无法邀请回店。
+placement_medic_hint,随行撤离的医护人员会负责照料她，无法邀请回店。
+placement_refund,背包、工具、职业芯片与随身物品归还店主，身体改造予以保留。
+placement_review,核对名单
+placement_go,确认登记
+placement_undo,撤销登记
+placement_back,返回修改
+placement_done,已登记 {0} 名，打烊前可随时撤销。
+placement_claim,收下礼物
+placement_inviteback,邀请回店
+placement_day,第 {0} 天
+placement_cooldown,再过 {0} 天可邀请
+placement_reward,补贴 {0} · 好感 +{1}
+placement_noreward,无额外报酬
+placement_none,暂无可登记的小助理
+placement_empty,暂无离店安置记录
+placement_select,已选 {0} 名
+placement_delay,未能完成交接，人已留在店中，请重新登记。
+placement_timing,打烊时接走，次日送达回执。
+placement_retry,小助理状态有变，请重新核对名单。
+placement_gift_full,店内空位不足，请先腾出放置礼物的空间。
+placement_inviteconfirm,确认邀请 {0} 回店常住吗？若日后再次登记离店，不会重复发放补贴与好感。
+placement_guard,正在执行其他安排
+placement_reserve,计划离店
+placement_title,{0} 著 · {1}
+placement_cool_hint,能够独立生活的小助理在安顿满 7 天后，可邀请回店常住。
+placement_visit_book,顺路回来看看你，顺便挑两本书带回去读。
+placement_visit_yes,这本好呀，我正想找来读读看呢！
+placement_visit_no,我今天只打算挑几本书回去哦。
+placement_visit_bought,多谢啦！等我读完再回来找你聊。
+placement_visit_left,那我先回去啦，下回再来看你！
+placement_mail,收到 {0} 的来信，请在智能终端查看。
+placement_arrivals,收到 {0} 份安置回执，请在智能终端查看。
+placement_home,已回店
+placement_after,已约好明天回店，开店后她便会过来。
+placement_staff,每周为{0}增加 {1} 资金，每处每周上限 100。
+placement_pickup_when,下次打烊时动身，交接前可撤销登记。
+placement_choose,选择
+placement_chosen,已选
+placement_summary,共 {0} 名 · 补贴 {1} · 好感最多 +{2}
+placement_check,请确认预计去向与随身物品的处理方式。
+placement_historic,此前已安置过，不会重复发放补贴与好感。
+placement_pending_cure,待康复后发放
+placement_payout,已收到补贴 {0} · 好感 +{1}
+placement_inv_limit,她正巧来店里探望，等送走她再发邀请吧。
+placement_claimok,随信礼物已放入店中。
+placement_basic,初版
+placement_full,全控
+placement_liberated,解控
+placement_mindlost,心智停滞
+placement_send,发出邀请
+placement_adopt_label,已由家庭领养
+placement_ward,复建室照护中
+placement_hidden,医护隐蔽照料
+placement_place,左侧小方块表示有未读来信或待领礼物
+placement_sent,第 {0} 天离店
+placement_tomorrow,预计明天打烊时接走
+placement_transit,正在前往安置处的路上，预计明日来信告知安置结果。
+placement_medic2,天转凉了，我替她多盖了一层软棉被，枕边也垫了温水袋。她呼吸一直很平稳，我们藏身的住处偏僻安宁，请店主放心。
+placement_medic3,午后屋里照进一点阳光时，我会把她的铺位挪过去晒晒暖，顺手替她梳顺头发。手头的药和吃食都够用，这边一切安稳。
+placement_summary_later,{0}名 · 预计补贴{1} · 好感最多+{2}
+debug_group_setup,"数值与环境设定"
+debug_group_work,"流程与动作测试"
+debug_group_story,"剧情与状态触发"
+debug_group_visits,"研究所与来客"
+claims_group_recover,"数值与物品补偿"
+claims_group_visits,"研究所来访补救"
+debug_claims_back,"返回理赔面板"
+debug_group_practice,"搬运与储物练习"
+journal_outcome_fully_controlled,"已升级至全控"
+journal_outcome_liberated_left,"解控并计划外出两天"
+journal_outcome_liberated_stayed,"解控并自愿留店"
+journal_outcome_mind_lost,"正式中枢已停机"
+journal_outcome_control_restored,"重启并恢复全控"

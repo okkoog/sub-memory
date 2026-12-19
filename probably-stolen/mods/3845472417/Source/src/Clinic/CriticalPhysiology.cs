@@ -53,7 +53,9 @@ namespace ProbablyStolenDoctor.Clinic
             int visible = Math.Min(_historyCount,width - Math.Max(1,width / 48));
             var history = arterial ? (_arterialConnected ? _arterialHistory : null) :
                 (CapnographyConnected ? _co2History : null);
-            CopySweep(samples,history,newest,visible);
+            for (int back = 0; back < width; back++)
+                samples[(newest - back + width) % width] = back < visible && history != null ?
+                    history[(_historyHead - back - 1 + HistoryCapacity) % HistoryCapacity] : double.NaN;
         }
         public bool CriticalBusy { get { return _machineEnd > 0 || _pumpEnd > 0 || _bloodEnd > 0 || _repairEnd > 0; } }
         public int MachineSeconds(CriticalAction action)

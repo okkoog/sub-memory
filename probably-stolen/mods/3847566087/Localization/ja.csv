@@ -7,7 +7,7 @@ handbook.colonies.1.c,注意
 handbook.colonies.1.title,産業の運営権
 handbook.colonies.2.a,原料の自動引き出し
 handbook.colonies.2.b,貨物の受け取り
-handbook.colonies.2.body_a,原料が必要な事業では自動引き出しを有効にする。在庫が足りない日は生産されない。
+handbook.colonies.2.body_a,自動補給を有効にします。ばらの資材と対応する圧縮品は併用でき、20個入りから7個使うと13個残ります。資材が足りない日は生産しません。産業詳細の「登録」で保存し、市場の「登録済」または「保有中」で絞り込めます。
 handbook.colonies.2.body_b,受け取り箱を指定するか自動収納を選びます。一括受け取りは分割処理され、途中で停止できます。超過分は植民地に残ります。
 handbook.colonies.2.body_c,受け取り箱の搬入ホッパーを搬出側に接続し、アイテム追加時の自動搬送を有効にします。
 handbook.colonies.2.c,ホッパー搬送
@@ -7209,11 +7209,11 @@ t_5r2u5rGQ6ZSB5a6a5Y6f55Sf55Sf5oCB5L+d56eN56uZ,洪水が惑星を閉じる。 ·
 t_6Je75rW35Y6f55Sf55Sf5oCB5L+d56eN56uZ,アルガー惑星 · 在来種保護区
 handbook.colonies.10.title,巨大構造物
 handbook.colonies.10.a,一覧と建設
-handbook.colonies.10.body_a,巨構 → 計画の詳細 → 建設・管理 → 資材。着工前に全4期の資材を確認し、手持ちの在庫を指定できます。
+handbook.colonies.10.body_a,「建設と管理」から「材料と工事」を開きます。着工時に店内の在庫を使い、圧縮品は個数で差し引きます。ロック品・固定品は使いません。
 handbook.colonies.10.b,稼働
 handbook.colonies.10.body_b,ゲートは2基で開通。反射帆の改造方針は支払い前に選ぶ。取引港は権利を買い、自動補給と輸送を有効に。
 handbook.colonies.10.c,費用と単独利用
-handbook.colonies.10.body_c,施工費は基準額の20%。不足分は1.5倍で購入。追加拡張不要。既存工事は旧価格。
+handbook.colonies.10.body_c,工事費は材料基準額の20%。不足分は基準価格の1.5倍で購入します。追加拡張不要。旧工事は元の価格です。
 t_56ys5LiA55m+5Lmd5Y2B5LiJ5Liq562U5qGI,第193の答え
 t_5LiA55m+5Lmd5Y2B5LqM5bit77yM5pyr5bit56m6552A44CC5paH5piO5rKh5pyJ6Kej5Ye65a6H5a6Z44CC,192の席。最後の席は空だ。宇宙の謎は解けなかった。
 t_5LuW5Lus5pS55Y+Y5LqG5LiJ5pif55qE6LW354K544CC5oGS57qq5YWD6YeM77yM5oG25Zyf5Lmf6IO95aSN6IKy77yM5a6e54mp5Lqn5Lia5LiN5YaN6ZqP5aSp6LGh5pq05rao5pq06LeM44CC,三つの太陽の初期条件を変えた。恒紀元には荒地の生態系を再生でき、現物生産の変動も収まる。
@@ -7263,7 +7263,7 @@ t_5qC45a+55p2Q5paZ5bm25byA5bel,資材を確認して着工
 t_bWVnYS5hbmNob3IubG9jYXRl,位置
 handbook.colonies.11.title,星系図と巨大構造物
 handbook.colonies.11.a,建設地を選ぶ
-handbook.colonies.11.body_a,「建設可」で条件を確認し、「建設地を選ぶ」で場所を指定します。星図の選択とは別です。
+handbook.colonies.11.body_a,建設地を選びます。登録は星図と共通です。記録の「着工待ち」は今の段階が未着工という意味です。計画登録は無料で、着工確認時に資金と資材を使用します。
 handbook.colonies.11.b,建設地へ戻る
 handbook.colonies.11.body_b,記録または詳細の「位置」を押すと星系図に移動します。選んだ建造物を金色の枠で示し、線が対応する天体を指します。
 handbook.colonies.11.c,同じ星系に複数あるとき
@@ -7672,3 +7672,50 @@ industry.wonders.site.developed,調査・開発済みの惑星を選んでくだ
 industry.wonders.site.rim,開発済みの惑星で登録し、星系の外縁に建設します。
 industry.wonders.site.pair,異なる2つの星系で、開発済みの惑星を1つずつ選びます。
 industry.wonders.site.ring,太陽系外の明るい恒星。惑星は7個以下で、全て調査済みであること。
+industry.filter.compact.all,すべて
+industry.filter.compact.buy,購入可
+industry.filter.compact.unowned,未保有
+industry.filter.compact.owned,保有中
+industry.filter.compact.pin,登録済
+industry.filter.compact.paused,停止中
+industry.filter.compact.stock,在庫あり
+industry.filter.compact.active,稼働中
+industry.filter.compact.attention,要確認
+industry.filter.compact.reset,リセット
+industry.wonders.filing.success,計画を登録しました。支払いはまだです。資材を確認して着工してください。
+industry.wonders.filing.exists,この範囲では既に同じ計画があります。計画記録を確認してください。
+industry.wonders.filing.changed,工事用地か表示中の計画が変わりました。工事用地を選び直してください。
+industry.wonders.filing.select,先に工事用地を選んでください。
+industry.wonders.filing.unavailable,現在は計画を操作できません。取引かドラッグを終えてから試してください。
+industry.wonders.filing.busy,計画を処理中です。少し待ってから試してください。
+industry.wonders.filing.invalid,この工事用地は利用できないか、未調査です。別の場所を選んでください。
+industry.wonders.filing.quote,この段階の見積もりか条件が変わりました。資金も資材も未使用です。確認し直してください。
+industry.wonders.filing.error,計画を保存できませんでした。新たな支払いはありません。計画画面を開き直してください。
+industry.wonders.filing.free,計画登録は無料です。着工を確認したときだけ資材と資金を使います。
+industry.wonders.filing.button,計画登録（無料）
+industry.wonders.filing.hint,ボタンか Enter で計画を登録し、次に資材を確認します。
+industry.wonders.filing.limit,未完成の巨大建造物が上限（{0} 件）に達しました。
+industry.wonders.filing.full,巨大建造物の記録が満杯のため、計画を登録できません。
+industry.wonders.filing.archive,計画記録を読み込めません。既存の記録は保持されています。
+industry.wonders.filing.gate,対になる星間ゲートは両方とも登録済みです。
+industry.wonders.filing.terraform,このテラフォーミング方式に適した開発済みの空き惑星がありません。
+industry.wonders.filing.outside,太陽系の外にある開発済みの星系を選んでください。
+industry.wonders.site.pin.all,すべて
+industry.wonders.site.pin.empty,この計画の条件を満たす登録済みの惑星がありません。「すべて」に戻れます。
+industry.cinema.awaiting,着工待ち
+industry.wonders.quote.timing,着工を確定するまで、資材もお金も減りません。
+industry.wonders.quote.preview,今は見積もりのみ。この工程の開始時に着工できます。
+industry.wonders.quote.stock,自動取り出し
+industry.wonders.quote.nochange,閲覧のみ。資材の取り出しや購入はありません。
+industry.wonders.quote.source,手持ち、カウンター、展示棚、保管箱が対象です。
+industry.wonders.quote.cost,今回の費用
+industry.wonders.quote.fee,工事費は全資材の基準額の20％。
+industry.wonders.quote.buy,不足分だけ、基準単価の1.5倍で購入します。
+industry.wonders.quote.hint,着工時は店内の在庫から使い、不足分だけ購入します。
+industry.wonders.quote.scope,店内の利用可能な在庫
+industry.wonders.quote.auto,着工時に自動で取り出し、圧縮品は個数で使います。
+industry.wonders.quote.protect,ロック品、固定品、機械内の材料は使いません。
+industry.wonders.quote.estimate,全量購入で試算。着工時に在庫を再確認します。
+industry.wonders.quote.review,今期の費用を確認：{0}
+industry.wonders.quote.shortcash,在庫を使っても、着工資金が足りません。
+industry.wonders.quote.changed,在庫や残高が変わりました。見積もりを再確認してください。

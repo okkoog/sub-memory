@@ -489,6 +489,9 @@ dj_net_no_firewall,{0} has no firewall.
 dj_net_already_open,{0}: firewall is already down.
 dj_net_cracked,Login for {0}: {1} / {2}
 dj_net_already_cracked,You already have an admin login for {0}.
+dj_net_already_cracked_user,You already have the {1} login for {0}. It has no admin login to crack.
+dj_net_crack_nothing,{0} has no password to crack. Log in as guest.
+dj_net_crack_none,{0} has no logins at all. There is nothing to crack.
 dj_net_netmap_head,Next to {0} ({1}):
 dj_net_netmap_none,Nothing further on from here.
 dj_net_probe_services,services
@@ -3918,6 +3921,8 @@ dj_map_spread,Pull apart
 dj_map_join,Put together
 dj_map_reset,Reset view
 dj_map_net,Net
+dj_map_public,Public only
+dj_map_public_hidden,{0} LAN machines hidden.
 dj_map_count,Machines charted: {0}
 dj_map_how,Drag: turn. Right-drag: move. Wheel: zoom. 1-7: levels.
 dj_map_learn,Nothing charted yet. Connect to a machine and it goes on the map.
@@ -4769,7 +4774,7 @@ dj_teth_h_yours,Your run
 dj_teth_h_runs,Going out today
 dj_teth_h_crews,Crews
 dj_teth_h_wall,The Wall
-dj_teth_yours,{lead}'s crew is at the hatch into {place}. Uplink {address}, login {user}, password {pass}. Connect from your terminal and open Comms on your deck to talk to them. Nobody on the line by tonight and they go in alone.
+dj_teth_yours,{lead}'s crew is at the hatch into {place}. Uplink {address}, basic login {user}, password {pass}. Connect from your terminal and open Comms on your deck to talk to them. Nobody on the line by tonight and they go in alone.
 dj_teth_live,LIVE on {chan}: T+{time}, signal {sig}%, {up} of {crew} on the line, masks {masks}%. Comms on your deck has them.
 dj_teth_none,Nothing going out today. Crews post here every morning.
 dj_teth_offer_right,{size} scavs - your cut {cut}%
@@ -4848,7 +4853,7 @@ dj_drill_again,Run the shakedown again
 dj_drill_h_yours,Your shakedown
 dj_drill_yours,{lead} is at the hatch into the shakedown section. Uplink {address}, login {user}, password {pass}. The channel is in Comms. Not finished by tonight and it's called off: start it again from here.
 dj_drill_brief_subject,shakedown: at the hatch
-dj_drill_brief_body,{lead} here, Tether's instructor. {crew}, at the hatch into the shakedown section.\n\nThe uplink is {address}. Log in as {user}, password {pass}. Everything in the section hangs off it.\n\nI'll talk you through it on Comms, one thing at a time. The commands for each go up over the channel as we get to them. Nothing in there bites and nothing in there pays. Get us to the stores at the far end and back out the hatch, and the board is yours.\n\nNot done by tonight and we call it off. Start it again from the board.\n\nNo reply to this. Talk to me on Comms.
+dj_drill_brief_body,{lead} here, Tether's instructor. {crew}, at the hatch into the shakedown section.\n\nThe uplink is {address}. Log in as {user}, password {pass}. That's a basic login for the uplink, nothing more. Everything in the section hangs off it, and the logins for the rest you pick up as we go.\n\nI'll talk you through it on Comms, one thing at a time. The commands for each go up over the channel as we get to them. Nothing in there bites and nothing in there pays. Get us to the stores at the far end and back out the hatch, and the board is yours.\n\nNot done by tonight and we call it off. Start it again from the board.\n\nNo reply to this. Talk to me on Comms.
 dj_drill_end_ok_subject,shakedown: passed
 dj_drill_end_ok_body,{lead} here. You got us in and out. That's the shakedown passed.\n\nThe board in Comms will hand you crews now. Real ones don't wait as nicely as we do, and real sections bite. Keep The Tether Module open for your first few.\n\nNo reply needed. Bring them home.
 dj_drill_end_again_subject,shakedown: called off
@@ -4880,7 +4885,7 @@ dj_drill_card_jack,Sealed: a10 to a11\nThe stores door has its dogs thrown. Its 
 dj_drill_card_load,Loading\nThey're in the stores. Here, any time:\n> status
 dj_drill_card_out,Out the hatch\nBags full. They walk back the way they came. Keep the line till they're through the hatch.
 dj_teth_brief_subject,at the hatch: {place}
-dj_teth_brief_body,{lead} here. We're at the hatch into {place}: {crew}. We're after the {store}: {goods}. {danger}.\n\nThe section's uplink is {address}. Log in as {user}, password {pass}. Everything inside hangs off it: doors, air, lights, cameras. There's a plan of the first zone on it. Read it.\n\nWe're on Comms. Type go there when you're on the line. We don't step in till you do. Nobody on the line by tonight and we go in on our own, and you get what's left over.\n\nNo reply to this. Talk to us on Comms.
+dj_teth_brief_body,{lead} here. We're at the hatch into {place}: {crew}. We're after the {store}: {goods}. {danger}.\n\nThe section's uplink is {address}. Log in as {user}, password {pass}. That's a basic login for the uplink, nothing more. Everything inside hangs off it: doors, air, lights, cameras. Each of those has its own login, and you get them on the job: the desks keep notes, the rest you crack. There's a plan of the first zone on the uplink. Read it.\n\nWe're on Comms. Type go there when you're on the line. We don't step in till you do. Nobody on the line by tonight and we go in on our own, and you get what's left over.\n\nNo reply to this. Talk to us on Comms.
 dj_teth_casualty_hurt,Hurt: {hurt}. Laid up a few days.
 dj_teth_casualty_dead,Lost: {dead}. Their names are on the Wall.
 dj_teth_casualty_none,Nobody hurt.
@@ -5106,7 +5111,7 @@ dj_comms_tab_board,BOARD
 dj_mod_title,The Tether Module
 dj_mod_intro,For Deck Jockeys new to the line. A crew walks the section; you work its network from your deck. Every door, light, gun and air plant in there is a machine with a name, and each one takes a few commands. These are the ones you'll use.
 dj_mod_h_line,Getting on the line
-dj_mod_lede_line,The brief in your mail gives the section's uplink address and the crew's login. Everything inside hangs off the uplink.
+dj_mod_lede_line,The brief in your mail gives the section's uplink address and a basic login for the uplink alone. Everything inside hangs off the uplink, each machine on its own login: found on a desk's notes, or cracked.
 dj_mod_cmds_line,login <address> <user> <password> = Tries a login. On a section's network it reaches any machine in it from anywhere on it: try the ones the desks' notes give you.|connect <machine> = Gets you on. On a section's network it finds its own way through the switches, and stops at the first machine that wants a login you don't have.|crack <machine> = Works out an admin login the hard way, from the machine next to it. Loud.|exit = Steps back one machine.|netmap = The machines one hop from the one you're on.|status = What the machine you're on is, what it covers, and which commands it takes.
 dj_mod_h_find,Finding things
 dj_mod_lede_find,Machines are named for where they are. door-a10-a18 is the door between a10 and a18, air-b03 the air monitor in b03, lights-red-a red-a's light board. A zone's machines sit behind its switch: sw-red-a.

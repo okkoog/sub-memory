@@ -70,6 +70,15 @@ splitter_desc,"Shares water from what touches its back end evenly among what tou
 splitter_tip_outlets,Shares water evenly among {0} of 3 outlets
 splitter_tip_off,Off: {0}
 splitter_list_sep,", "
+uv_pipe_name,UV Pipe
+uv_pipe_desc,A smart pipe with a UV lamp: clears microbes from the water it moves.
+uv_pipe_tip,Clears microbes from water it moves
+filter_pipe_name,Filter Pipe
+filter_pipe_desc,A smart pipe with a filter slot: the filter cleans the water it moves.
+filter_pipe_label_filter,Filter
+filter_pipe_tip_filter,Filter: {0}
+filter_pipe_tip_none,No filter: water passes untreated
+filter_pipe_tip_worn,Filter worn out: water passes untreated
 splitter_outlet_forward,Forward outlet
 splitter_outlet_left,Left outlet
 splitter_outlet_right,Right outlet
@@ -112,7 +121,7 @@ pure_module_tip,Fits a water purifier only; one per machine. Refuses water below
 faucet_label_control,Control
 faucet_grade_line,Line setting
 config_line_grade,Line grade
-config_line_grade_tip,"Needs the Hypertech Line Filter. The grade your water line serves, never above what you have. The vanilla faucet follows it from the next morning."
+config_line_grade_tip,"Needs the Hypertech Line Filter. The grade your water line serves, never above what you have."
 config_line_grade_best,Best you have bought
 line_ghost_title,Industrial Line Filter
 line_ghost_desc,"A large industrial filter installed over your existing line. Every faucet serves ghostwater instead of rustwater."
@@ -239,6 +248,8 @@ line_hq_kit_name,Hypertech Line Filter
 line_hq_kit_desc,"A Hypertech filter for your store's water line. Drop it on your store's faucet to fit it: the line serves High Quality water, and the line and each Faucet can serve a lower grade than the best you have. Needs the Luxury Line Filter first."
 kit_tip_use,"Drop on the store's faucet to install. Used up when installed."
 kit_refuse,"{0} can't go on {1}: {2}"
+filler_refuse_host,"{0} can't go in {1}: {2}"
+filler_refuse_host_reason,neither the Water Bottler nor the store has room for what it holds
 kit_refuse_installed,Already installed.
 kit_refuse_setting_off,Turned off in the mod settings.
 kit_refuse_needs,Needs the {0} first.
@@ -263,3 +274,53 @@ nutrient_match_inert_conflict,"No level suits every plant: {0} needs {1} or more
 nutrient_level_plants,matches the plants
 nutrient_level_slider,set in its window
 debug_kit,"Water pipe kit"
+plant_hookup_name,Treatment Plant Hookup
+plant_hookup_desc,"Sells water to the station's treatment plant. Pipe water in; it is paid each morning."
+plant_tip_grid,Place it in the store grid
+plant_tip_other,Another hookup is connected
+plant_tip_closed,Not buying today: {0}
+plant_tip_today,"Today: up to {0} L, {1} or better"
+plant_tip_price,Pays {0} credits/L for {1}
+plant_tip_last,Last night: {0} L for {1} credits
+plant_reason_grid,not in the store grid or on a shelf
+plant_reason_other,another hookup is connected
+plant_reason_closed,not buying today: {0}
+plant_reason_no_quota,the plant's quota is 0
+night_plant_sold,Treatment plant bought {0} L of {1}: {2} credits.
+night_plant_flushed,"Treatment plant flushed {0} L below {1}, unpaid."
+config_plant_daily_quota,Plant daily quota (L)
+config_plant_daily_quota_tip,"Litres the Treatment Plant Hookup sells each ordinary day, at a wholesale markdown. 0 stops ordinary sales. Applies from the next morning."
+config_plant_event_quota,Plant outage quota (L)
+config_plant_event_quota_tip,"Litres the Treatment Plant Hookup sells each day of a treatment plant breakdown or maintenance, at the full raised price. Applies from the next morning."
+config_plant_markdown,Plant wholesale markdown (%)
+config_plant_markdown_tip,"How far below the water's value the plant pays on an ordinary day. The most common vanilla wholesale is 33. Outage days pay in full."
+config_plant_grade_floor,Plant grade floor
+config_plant_grade_floor_tip,"The worst grade the plant buys. Water below it is flushed unpaid at night."
+config_buyers,New water buyers
+config_buyers_tip,"Lets four more water buyers visit: a coolant hauler, a lab technician, a hydroponic grower and a brewer. They also come during treatment plant breakdowns and maintenance."
+client_hauler_name,Coolant Hauler
+client_hauler_1,Rig's running hot.
+client_hauler_2,"Ghostwater, rustwater, I don't care. Big containers only."
+client_hauler_3,I've got {0} credits. Fill my tanks.
+client_hauler_right,That'll cool the rig.
+client_hauler_wrong,Too clean, or too small. I haul dirty water in bulk.
+client_lab_name,Lab Technician
+client_lab_1,I need samples.
+client_lab_2,Pure water only. Small containers. I test everything.
+client_lab_3,My budget is {0} credits.
+client_lab_right,Clean. Exactly what I needed.
+client_lab_wrong,Not pure enough, or too big a sample.
+client_lab_mislabel,The label says pure. My test says otherwise.
+client_grower_name,Hydroponic Grower
+client_grower_1,My roots are thirsty.
+client_grower_2,Base grade or better. No microbes.
+client_grower_3,I can spend {0} credits.
+client_grower_right,My plants will thank you.
+client_grower_wrong,This won't do for my racks.
+client_grower_microbes,Microbes. My crop would rot.
+client_brewer_name,Brewer
+client_brewer_1,Batch day.
+client_brewer_2,Jugs of decent water. Base or better.
+client_brewer_3,I'm good for {0} credits.
+client_brewer_right,Good water makes good beer.
+client_brewer_wrong,Jugs only, and nothing murky.

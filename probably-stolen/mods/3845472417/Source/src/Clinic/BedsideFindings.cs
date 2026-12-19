@@ -162,6 +162,7 @@ namespace ProbablyStolenDoctor.Clinic
             foreach (CaseSymptom kind in FindingKinds)
             {
                 if ((_knownFindings & kind) == 0) continue;
+                int index = _bedsideFindings.FindIndex(f => f.Kind == kind);
                 bool ongoing = (current & kind) != 0;
                 if (kind == CaseSymptom.NoPulse)
                 {
@@ -173,9 +174,6 @@ namespace ProbablyStolenDoctor.Clinic
                     if (!newGlucose) continue;
                     ongoing = MeasuredGlucose < StableGlucose;
                 }
-                int index = 0;
-                while (index < _bedsideFindings.Count && _bedsideFindings[index].Kind != kind) index++;
-                if (index == _bedsideFindings.Count) index = -1;
                 if (index >= 0 && _bedsideFindings[index].Status == FindingStatus.Corrected &&
                     (!ongoing || (discovered & kind) == 0)) continue;
                 bool needsRecheck = kind switch

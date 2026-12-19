@@ -1,0 +1,339 @@
+{
+  "id": "psa_pizza_manual",
+  "title": "披萨制作指南",
+  "background": "tutorial_sheet",
+  "width": 600,
+  "height": 803,
+  "designWidth": 600,
+  "designHeight": 803,
+  "posX": 0,
+  "posY": 0,
+  "draggable": true,
+  "zoomable": true,
+  "chrome": [
+    {
+      "type": "button",
+      "id": "btn_close",
+      "action": "close",
+      "x": 556,
+      "y": 10,
+      "w": 24,
+      "h": 24
+    },
+    {
+      "type": "button",
+      "id": "btn_zoom",
+      "action": "zoom",
+      "x": 520,
+      "y": 10,
+      "w": 24,
+      "h": 24
+    },
+    {
+      "type": "button",
+      "id": "btn_prev",
+      "action": "flip_left",
+      "x": 250,
+      "y": 758,
+      "w": 28,
+      "h": 28
+    },
+    {
+      "type": "button",
+      "id": "btn_next",
+      "action": "flip_right",
+      "x": 330,
+      "y": 758,
+      "w": 28,
+      "h": 28
+    },
+    {
+      "type": "text",
+      "id": "page_no",
+      "action": "page_indicator",
+      "text": "{0}/{1}",
+      "x": 270,
+      "y": 752,
+      "w": 60,
+      "h": 24,
+      "style": "page_number",
+      "align": "center",
+      "valign": "middle",
+      "wrap": false,
+      "color": "#5d5c4e"
+    }
+  ],
+  "templates": [],
+  "pages": [
+    {
+      "name": "披萨制作指南",
+      "elements": [
+        {
+          "id": "head",
+          "type": "line",
+          "x": 40,
+          "x2": 560,
+          "y": 58,
+          "y2": 58,
+          "thickness": 40,
+          "color": "#a13a27"
+        },
+        {
+          "id": "batter_page",
+          "type": "text",
+          "x": 44,
+          "y": 38,
+          "w": 512,
+          "h": 40,
+          "text": "披萨制作指南",
+          "translations": {
+            "en": "Pizza Guide"
+          },
+          "fontSize": 22,
+          "style": "title",
+          "align": "center",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#ffffff",
+          "loc": "book_pizza_batter_page"
+        },
+        {
+          "id": "batter_img",
+          "type": "image",
+          "sprite": "psa_pizza_pan",
+          "x": 45,
+          "y": 105,
+          "w": 105,
+          "h": 134,
+          "fit": "fit"
+        },
+        {
+          "id": "batter_label",
+          "type": "text",
+          "x": 165,
+          "y": 97,
+          "w": 390,
+          "h": 30,
+          "text": "1. 饼底配方",
+          "translations": {
+            "en": "1. Crust recipe"
+          },
+          "fontSize": 19,
+          "style": "header",
+          "align": "left",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#a13a27",
+          "loc": "book_pizza_batter_label"
+        },
+        {
+          "id": "batter",
+          "type": "text",
+          "x": 165,
+          "y": 127,
+          "w": 390,
+          "h": 119,
+          "text": "取一份面粉和两份水，用打发机搅匀。小披萨需用300毫升面粉糊，大披萨则需600毫升。",
+          "translations": {
+            "en": "Whisk one part flour with two parts water. Allow 300 ml of batter for a small pizza or 600 ml for a large one."
+          },
+          "fontSize": 17,
+          "style": "body",
+          "align": "left",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#322821",
+          "loc": "book_pizza_batter"
+        },
+        {
+          "id": "bake_rule",
+          "type": "line",
+          "x": 40,
+          "x2": 560,
+          "y": 253,
+          "y2": 253,
+          "thickness": 1,
+          "color": "#b9aea0"
+        },
+        {
+          "id": "bake_img",
+          "type": "image",
+          "sprite": "psa_pizza_crust_3",
+          "x": 45,
+          "y": 267,
+          "w": 105,
+          "h": 134,
+          "fit": "fit"
+        },
+        {
+          "id": "bake_label",
+          "type": "text",
+          "x": 165,
+          "y": 259,
+          "w": 390,
+          "h": 30,
+          "text": "2. 烘烤",
+          "translations": {
+            "en": "2. Baking"
+          },
+          "fontSize": 19,
+          "style": "header",
+          "align": "left",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#a13a27",
+          "loc": "book_pizza_bake_label"
+        },
+        {
+          "id": "bake",
+          "type": "text",
+          "x": 165,
+          "y": 289,
+          "w": 390,
+          "h": 119,
+          "text": "将面粉糊倒入披萨盘，以220°C烘烤一夜。低于200°C烤出的饼底往往火候不足。",
+          "translations": {
+            "en": "Pour the batter into a pizza pan and bake overnight at 220°C. Crusts baked below 200°C tend to be underdone."
+          },
+          "fontSize": 17,
+          "style": "body",
+          "align": "left",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#322821",
+          "loc": "book_pizza_bake"
+        },
+        {
+          "id": "cut_rule",
+          "type": "line",
+          "x": 40,
+          "x2": 560,
+          "y": 415,
+          "y2": 415,
+          "thickness": 1,
+          "color": "#b9aea0"
+        },
+        {
+          "id": "cut_img",
+          "type": "image",
+          "sprite": "psa_pizza_prep_sausage",
+          "x": 45,
+          "y": 429,
+          "w": 105,
+          "h": 134,
+          "fit": "fit"
+        },
+        {
+          "id": "cut_label",
+          "type": "text",
+          "x": 165,
+          "y": 421,
+          "w": 390,
+          "h": 30,
+          "text": "3. 配料",
+          "translations": {
+            "en": "3. Toppings"
+          },
+          "fontSize": 19,
+          "style": "header",
+          "align": "left",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#a13a27",
+          "loc": "book_pizza_cut_label"
+        },
+        {
+          "id": "cut",
+          "type": "text",
+          "x": 165,
+          "y": 451,
+          "w": 390,
+          "h": 119,
+          "text": "饼底烤好后再加配料。起司切成细条，肉肠、梦帽菇和填料草切片，营养果切成小块。梦尘可直接撒在饼底上。",
+          "translations": {
+            "en": "Add toppings after baking. Cut cheese into strips, slice sausage, dream caps and fillerweed, and dice nutrifruit. Dream dust can be sprinkled directly onto the crust."
+          },
+          "fontSize": 17,
+          "style": "body",
+          "align": "left",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#322821",
+          "loc": "book_pizza_cut"
+        },
+        {
+          "id": "serve_rule",
+          "type": "line",
+          "x": 40,
+          "x2": 560,
+          "y": 577,
+          "y2": 577,
+          "thickness": 1,
+          "color": "#b9aea0"
+        },
+        {
+          "id": "serve_img",
+          "type": "image",
+          "sprite": "psa_dine_box_full",
+          "x": 45,
+          "y": 591,
+          "w": 105,
+          "h": 134,
+          "fit": "fit"
+        },
+        {
+          "id": "serve_label",
+          "type": "text",
+          "x": 165,
+          "y": 583,
+          "w": 390,
+          "h": 30,
+          "text": "4. 预订的披萨",
+          "translations": {
+            "en": "4. Pizza orders"
+          },
+          "fontSize": 19,
+          "style": "header",
+          "align": "left",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#a13a27",
+          "loc": "book_pizza_serve_label"
+        },
+        {
+          "id": "serve",
+          "type": "text",
+          "x": 165,
+          "y": 613,
+          "w": 390,
+          "h": 119,
+          "text": "预订的披萨须整张装盒。即使顾客没指定配料，也不能只给一张空饼。加料前请核对订单，放上去的配料无法取下。",
+          "translations": {
+            "en": "Box each pizza whole. Even customers who leave the choice of toppings to you will refuse a bare crust. Check the order first, as toppings cannot be removed."
+          },
+          "fontSize": 17,
+          "style": "body",
+          "align": "left",
+          "valign": "middle",
+          "wrap": true,
+          "color": "#322821",
+          "loc": "book_pizza_serve"
+        }
+      ]
+    }
+  ],
+  "item": {
+    "id": "psa_pizza_manual",
+    "name": "披萨制作指南",
+    "description": "一张烤饼和加料的折页。",
+    "sprite": "psa_pizza_book",
+    "value": 25,
+    "important": true,
+    "nameLoc": "book_pizza_name",
+    "descriptionLoc": "book_pizza_desc"
+  },
+  "locales": [
+    "zh",
+    "en"
+  ]
+}

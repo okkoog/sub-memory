@@ -270,6 +270,7 @@ barkeep_join_join_1,Wise choice! Welcome to the Bartender's Guild.
 barkeep_join_join_2,Here is your Junior Bartender plaque. Keep it safe.
 barkeep_join_join_3,"Display it in your shop, and drink-order customers will start coming."
 barkeep_join_join_4,Keep it up—the Guild will send someone to evaluate you for higher ranks later.
+barkeep_join_beer_tip,"Oh, I’d recommend buying some beer from Red Imp Brewery for your cocktails."
 barkeep_join_choice_decline,"No, I'm not interested in joining."
 barkeep_join_decline_1,"Fair enough, it's your choice."
 barkeep_join_decline_2,"Just note that without a plaque, drink-order customers won't visit."
@@ -326,7 +327,7 @@ item_psa_wheat_grain_name,Small Wheat Sheaf
 item_psa_wheat_grain_desc,Blend to extract flour with a little organic waste.
 liquid_psa_wheat_batter,Wheat Batter
 item_bartender_workbench_name,Bartender Workbench
-item_bartender_workbench_desc,"A bar with a mixer, an evaporator and a cold compartment. There's still a little room for glasses."
+item_bartender_workbench_desc,"A cocktail workstation equipped with a blender, an evaporator and a refrigerated compartment."
 bartender_workbench_pour,Pour into cocktail bottle
 bartender_workbench_blend,Blend ingredients
 bartender_workbench_evaporate,Evaporate
@@ -364,11 +365,11 @@ bartender_workbench_efficiency_upgraded,Refrigeration efficiency upgraded
 baking_service_title,Baking
 baking_service_subtitle,Service
 baking_service_owned,Unlocked
-baking_service_desc,Unlock basic baking equipment and starter ingredients. The retired baker brings varying quantities of ingredients plus pans and a machine; Dr. Jackson also stocks baking equipment.
+baking_service_desc,Unlock basic baking equipment and starter ingredients. The retired baker brings varying quantities of ingredients plus pans and a machine; Dr. Jackson also stocks baking equipment. Upper district customers may order cakes from day 14.
 start_pastry_chef_name,Pastry Chef
 start_pastry_chef_tag,Advanced Start
-start_pastry_chef_body,"You arrive with baking equipment, a dessert guide and just 300 in your pocket. Wilde has set up your baking contacts, and a retired baker will bring supplies. Hang up your food sign while the first batch is in the oven."
-start_pastry_chef_gear_supplies,"Food sign; scanner; normal empty bottle; small bottle of ordinary water; two ordinary meshes; one battery; ingredients; 300 cash"
+start_pastry_chef_body,"You arrive with baking equipment, a dessert guide and just 300 in your pocket. Wilde has set up your baking contacts, and a retired baker will bring supplies. Your first batch will be ready tomorrow. Sell the four white loaves you have on hand today."
+start_pastry_chef_gear_supplies,"5 ml dropper; 25 ml cylinder; scanner; normal empty bottle; small bottle of ordinary water; two ordinary meshes; one battery; ingredients; 300 cash"
 bread_near_expiry,Near expiry
 baked_food_fresh,Freshly baked
 start_pastry_chef_gear_oven,An oven
@@ -428,14 +429,14 @@ baking_cake_table_status_no_decoration,No pattern selected
 baking_cake_table_status_done,Decoration applied
 baking_cake_table_status_failed,Decoration failed
 item_baking_oven_name,Baking oven
-item_baking_oven_desc,"An oven for overnight baking. Can be made roomier or a little cheaper to run."
+item_baking_oven_desc,"Bakes bread, cakes and pizza crusts overnight. Modules can increase capacity or reduce power consumption."
 item_baking_whisk_name,Whisking machine
 liquid_psa_whipped_cream_liquid,Cream
 item_baking_pan_desc,"A baking tin that holds a litre of batter."
 item_cake_pan_name,Cake pan
 item_bread_pan_name,Bread pan
 item_baking_cake_table_name,Cake decorating table
-item_baking_cake_table_desc,"A machine that prints patterns on cakes in cream. Takes interchangeable pattern modules."
+item_baking_cake_table_desc,Applies cream to the surface of a cake. The installed module determines the pattern.
 item_baked_cake_name,Cake
 item_baked_cake_desc,"A plain cake with plenty of room on top for icing."
 item_cake_slice_name,Cake slice
@@ -610,7 +611,7 @@ bread_quality_5,"Heavily contaminated"
 oven_upgrade_efficiency,"Electronic efficiency: {0}/7 / reduces power by 2 (minimum 2)"
 book_baking_name,Baking Guide
 book_baking_desc,"A flour-dusted baking guide. There's even a section on making cheese."
-start_pastry_chef_gear_set,"Baking equipment and essential tools"
+start_pastry_chef_gear_set,"Baking equipment, 1 and 5 ml droppers, and 25, 50 and 100 ml cylinders"
 cake_module_fancy_desc,"A reusable piping module for roses and swans."
 cake_print_done,"Printing complete"
 cake_module,"Printing module"
@@ -664,9 +665,9 @@ coarse_flour_desc,"Coarse flour with visible flecks of bran. Net contents {0} ml
 refined_flour_desc,"Fine pale flour with nearly all the bran removed. Net contents {0} ml."
 item_wheat_sheaf_desc,"A handful of wheat ears. Milling gives you flour and, of course, bran."
 wheat_gene_sizes," (small / medium / plump)"
-item_baking_whisk_desc,"An electric whisk. Saves a lot of work mixing batter or whipping cream."
+item_baking_whisk_desc,"An electric appliance used to mix ingredients, prepare batter and whip cream."
 item_psa_food_maker,Food Maker
-food_maker_desc,"A food maker. The same machine turns out noodle cakes, sausages, cheese and chocolate bars."
+food_maker_desc,"Processes ingredients into noodle cakes, sausages, cheese or chocolate according to the selected recipe."
 noodle_cake_desc,"A dry block of noodles. Most people soak it first."
 item_psa_noodle_soft,Soft Noodle Cake
 item_psa_noodle_balanced,Balanced Noodle Cake
@@ -691,7 +692,7 @@ noodle_quality_5,Contaminated noodles
 fresh_cheese_description,"A piece of pressed cheese. Can be broken down in a blender. Mice like it too."
 
 auto_bread_name,"Baking Doser"
-auto_bread_desc,"A machine that measures out ingredients. Handy if you can never remember whether you've added the sugar."
+auto_bread_desc,An automated bread maker that measures ingredients according to the selected recipe.
 auto_bread_recipe,"Choose recipe"
 auto_bread_volume,"Next volume"
 auto_bread_fill,"Dispense"
@@ -796,7 +797,7 @@ noodle_error_sausage_min,"Mince, fat and protein must total at least 30%"
 food_press_recipe_cheese,"Cheese"
 food_press_req_cheese,"Light milk + rich milk + milk fat + cream ≥5% (Light / Balanced / Rich cheese)"
 item_psa_noodle_machine,Instant Noodle Machine
-noodle_machine_desc,"A machine for pressing blocks of noodles. More gluten gives them a firmer bite."
+noodle_machine_desc,Presses dough into noodle cakes. Higher gluten content gives the noodles a firmer texture.
 noodle_error_evaporative,Remove all evaporative liquids first
 noodle_error_sausage_mince_share,"At least half of the meat ingredients must be mince"
 psa_baker_pack_sugar,Sugar pouch
@@ -1734,7 +1735,7 @@ book_baking_guide_4_3,"Use 2 parts flour batter, 3 egg, 2 sugar and 1 fat. Pour 
 book_baking_guide_4_5,Whip cream
 book_baking_guide_4_6,"Whisk 1 part egg, 2 sugar and 1 dairy. See page 2."
 book_baking_guide_4_8,Decorate
-book_baking_guide_4_9,Put the base and piping module on the cake station. Place cream in the container slot and start piping.
+book_baking_guide_4_9,Fill the piping bag with cream. Choose a nozzle and pipe onto the cake base.
 book_baking_guide_4_11,Whole cake orders
 book_baking_guide_4_12,Match the size on the order. Customers only accept whole cakes.
 book_baking_guide_4_13,Size and slices
@@ -2298,7 +2299,7 @@ book_baking_recipe_9_22,Balanced
 book_baking_recipe_9_23,Firm
 book_baking_recipe_9_25,Sausages
 book_baking_recipe_9_26,"Mince, fat and protein make up the meat mix. At least half must be mince. Everything else, including starch, counts as filler."
-book_baking_recipe_9_27,Each sausage takes 200 ml in total. The percentages below include filler in the total volume.
+book_baking_recipe_9_27,Each sausage takes 200 ml. Pure meat also needs 120 ml of mince or it counts as Quality.
 book_baking_recipe_9_29,Product
 book_baking_recipe_9_30,Meat share
 book_baking_recipe_9_31,Minimum meat mix
@@ -2309,11 +2310,11 @@ book_baking_recipe_9_37,Regular
 book_baking_recipe_9_38,45% to below 65%
 book_baking_recipe_9_39,90 ml
 book_baking_recipe_9_41,Quality
-book_baking_recipe_9_42,65% to below 85%
+book_baking_recipe_9_42,≥65% unless Pure
 book_baking_recipe_9_43,130 ml
 book_baking_recipe_9_45,Pure meat
-book_baking_recipe_9_46,85% or more
-book_baking_recipe_9_47,170 ml
+book_baking_recipe_9_46,90% or more
+book_baking_recipe_9_47,180 ml
 book_chem_guide_1_1,Flavours and sediments
 book_chem_recipe_1_2,Precipitation and reduction
 book_chem_recipe_1_3,Each of the three fats below forms its own sediment. Measure by volume.
@@ -2450,3 +2451,361 @@ debug_char_move,Scan the second bottle. Move it to the plate at 140°C and check
 debug_action_charPlate,Hot plate test kit
 debug_action_charOven,Oven control kit
 debug_char_sample,Plant matter (100 ml)
+liquid_psa_tea_vanilla,Vanilla flavor
+psa_tea_vanilla,Vanilla
+liquid_psa_tea_taro,Taro flavor
+psa_tea_taro,Taro
+liquid_psa_tea_strawberry,Strawberry flavor
+psa_tea_strawberry,Strawberry
+liquid_psa_tea_melon,Melon flavor
+psa_tea_melon,Melon
+liquid_psa_tea_coconut,Coconut flavor
+psa_tea_coconut,Coconut
+liquid_psa_tea_mango,Mango flavor
+psa_tea_mango,Mango
+liquid_psa_tea_chocolate,Chocolate flavor
+psa_tea_chocolate,Chocolate
+liquid_psa_tea_blueberry,Blueberry flavor
+psa_tea_blueberry,Blueberry
+psa_boba_pearl,Pearls
+psa_boba_coconut,Coconut jelly
+psa_boba_pudding,Pudding
+psa_boba_jelly,Grass jelly
+psa_boba_bean,Red bean
+psa_boba_taro,Taro balls
+psa_boba_popping,Popping boba
+psa_boba_sago,Sago
+psa_tea_powders,Milk tea powder assortment
+psa_tea_toppings,Topping assortment
+psa_tea_powders_desc,Contains four flavors of milk tea powder.
+psa_tea_toppings_desc,One serving each of six different toppings.
+psa_tea_powder_name,{0} milk tea powder
+psa_tea_powder_desc,Use 1 ml per 200 ml of drink. Double for extra strength. {0} ml left.
+psa_boba_desc,Up to four servings of toppings per cup.
+psa_tea_film,Cup sealing film
+psa_tea_uses,Enough film for {0} cups.
+psa_tea_extract,Tea concentrate
+psa_tea_creamer,Creamer
+psa_tea_syrup,Sugar syrup
+psa_tea_dispenser,Milk tea dispenser
+psa_tea_sealer,Cup sealer
+psa_tea_dispenser_desc,Measures ingredients by the cup and tops up with water. Accepts two flavors at once.
+psa_tea_sealer_desc,Draws one cup at a time and uses all loaded toppings. Requires a roll of film.
+psa_tea_base_MilkTea,Milk tea
+psa_tea_base_YogurtTea,Yogurt tea
+psa_tea_base_Tea,Tea
+psa_tea_base_Milk,Milk
+psa_tea_base_Yogurt,Yogurt
+psa_tea_base_FruitDrink,Fruit drink
+psa_tea_base_Mixed,Mixed drink
+psa_tea_flavored,{0} {1}
+psa_tea_flavored_tea,{0} tea
+psa_tea_size_200,Medium
+psa_tea_size_400,Large
+psa_tea_size_600,Extra Large
+psa_tea_dairy_Light,Light milk
+psa_tea_dairy_Rich,Rich milk
+psa_tea_dairy_Foam,Cream foam
+psa_tea_dairy_Yogurt,Yogurt
+psa_tea_sugar_0,Unsweetened
+psa_tea_sugar_1,Light sugar
+psa_tea_sugar_2,Full sugar
+psa_tea_tea_0,No tea
+psa_tea_tea_1,Weak tea
+psa_tea_tea_2,Strong tea
+psa_tea_strong,Extra flavor
+psa_tea_mixed,Muddled flavors
+psa_tea_alcohol,Contains alcohol
+psa_tea_industrial,Industrial aftertaste
+psa_tea_hangover,Hangover
+psa_tea_unsafe,Too contaminated to sell.
+psa_tea_ingredients,Ingredients
+psa_tea_control,Controls
+psa_tea_stock,Supplies
+psa_tea_output,Output
+psa_tea_fill,Dispense
+psa_tea_seal,Seal
+psa_tea_off,Off
+psa_tea_on,On
+psa_tea_normal,Regular
+psa_tea_a,Powder A
+psa_tea_b,Powder B
+psa_tea_tea,Tea
+psa_tea_dairy,Dairy
+psa_tea_sugar,Syrup
+psa_tea_water,Water
+psa_tea_auto,Auto
+psa_tea_None,Dispensed
+psa_tea_Capacity,Not enough room
+psa_tea_PowderA,Not enough powder in A
+psa_tea_PowderB,Not enough powder in B
+psa_tea_Tea,Not enough tea
+psa_tea_Dairy,Not enough dairy
+psa_tea_Sugar,Not enough syrup
+psa_tea_Water,Not enough water
+psa_tea_Dilute,Concentrate ingredients first
+psa_tea_container,Insert a container
+psa_tea_empty,Not enough liquid
+psa_tea_need_film,Insert a film roll
+psa_tea_invalid,"Too little tea, dairy or flavor"
+psa_tea_full,Output full
+psa_tea_failed,Operation failed
+psa_tea_done,Sealed
+psa_tea_cup,Sealed drink
+psa_tea_sign,Milk tea sign
+psa_tea_sign_desc,Display at opening to take milk tea orders and possibly attract the milk tea wholesaler.
+psa_tea_service,Milk tea service
+psa_tea_service_desc,"Receive a dispenser, a cup sealer, a sign, a handbook and starter supplies. A wholesaler will visit regularly."
+psa_tea_supplier,Milk tea wholesaler
+psa_tea_hello,Hi. Joe Wilde said you needed someone to supply you with milk tea ingredients.
+psa_tea_water_line,I've got everything you need except the water.
+psa_tea_schedule,I stop by every two or three days. I might come by more often if I see your milk tea sign.
+psa_tea_back,I've brought some more milk tea supplies.
+psa_tea_offer,Take a look. See if you need anything.
+psa_tea_bundle,I only sell the powder in mixed packs.
+psa_tea_unsold,There are a few flavors I'd never sell otherwise.
+book_tea_name,Milk Tea Handbook
+book_tea_desc,"Recipes, powder quantities and special orders."
+book_tea_supplies_page,Mixing milk tea
+book_tea_supplies_label,Ingredients
+book_tea_supplies,2 ml of milk tea powder in any flavor.
+book_tea_mix_label,Mixing
+book_tea_mix,Mix the milk tea in the dispenser or by hand.
+book_tea_seal_label,Sealing
+book_tea_seal,Add toppings when sealing the cup. No toppings can be added afterward.
+book_tea_serve_label,Serving
+book_tea_serve,The sealer draws the selected serving size and leaves the rest in the container.
+book_tea_dose_page,Powder per cup (ml)
+book_tea_dose_label,Regular
+book_tea_dose,1
+book_tea_blend_label,Two flavors
+book_tea_blend,1 each
+book_tea_residue_label,Carryover
+book_tea_residue,Each flavor counts at 0.5%. A third flavor left in the container can turn the whole batch into a mixed drink.
+book_tea_strong_label,Extra
+book_tea_strong,2
+book_tea_leaf_page,"Tea, dairy and sugar"
+book_tea_leaf_label,Tea polyphenols + tannic acid
+book_tea_leaf,Weak tea
+book_tea_milk_label,Total dairy
+book_tea_milk,Dairy drink
+book_tea_tie_label,Dairy with the largest share
+book_tea_tie,Creamer is mostly light milk and gives the Light milk label.
+book_tea_sweet_label,Sugar
+book_tea_sweet,Light sugar
+book_tea_extras_page,Milk tea orders
+book_tea_extras_label,Toppings
+book_tea_extras,The sealer draws one cup of tea but takes all the toppings. Add them one cup at a time.
+book_tea_ticket_label,Flavor
+book_tea_ticket,A strawberry and blueberry blend also fills a strawberry order.
+book_tea_score_label,Water quality
+book_tea_score,Milk tea below basic water quality is unfit to drink.
+book_tea_handover_label,Collection
+book_tea_handover,Customers take only matching drinks. Missing cups cannot be supplied later.
+psa_pizza_service,Pizza service
+psa_pizza_service_desc,"Includes a pizza sign, two pizza pans and a guide. Display the sign to take reservations."
+psa_pizza_sign,Pizza sign
+psa_pizza_sign_desc,Display at opening to take pizza orders and possibly attract the retired baker.
+psa_pizza_pan,Pizza pan
+psa_pizza_whole,Pizza
+psa_pizza_crust,Pizza crust
+psa_pizza_crust_2,Small pizza crust
+psa_pizza_crust_3,Large pizza crust
+psa_pizza_slice,Pizza slice
+psa_pizza_fill,Toppings cannot be removed
+psa_pizza_prep_desc,One sausage yields one serving.
+psa_pizza_size_2,Small
+psa_pizza_size_3,Large
+psa_pizza_quality,High quality
+psa_pizza_cold,Poor heat
+psa_pizza_perfect,Perfect heat
+psa_pizza_prep_cheese,Cheese strips
+psa_pizza_prep_sausage,Regular sausage slices
+psa_pizza_prep_sausage_starch,Starch sausage slices
+psa_pizza_prep_sausage_quality,Quality sausage slices
+psa_pizza_prep_sausage_pure,Pure meat sausage slices
+psa_pizza_prep_fruit,Diced nutrifruit
+psa_pizza_prep_veg,Sliced vegetables
+psa_pizza_prep_cap,Sliced dream cap
+psa_pizza_cheese,Cheese
+psa_pizza_veg,Vegetables
+psa_pizza_cap,Mushrooms
+psa_pizza_sausage,Sausage
+psa_pizza_fruit,Nutrifruit
+psa_pizza_dust,Dream dust
+book_pizza_name,Pizza Guide
+book_pizza_desc,A recipe for pizza crusts and instructions for baking them.
+book_pizza_batter_page,Pizza Guide
+book_pizza_batter_label,1. Crust recipe
+book_pizza_batter,Whisk one part flour with two parts water. Allow 300 ml of batter for a small pizza or 600 ml for a large one.
+book_pizza_bake_label,2. Baking
+book_pizza_bake,Pour the batter into a pizza pan and bake overnight at 220°C. Crusts baked below 200°C tend to be underdone.
+book_pizza_cut_label,3. Toppings
+book_pizza_cut,"Add toppings after baking. Cut cheese into strips, slice sausage, dream caps and fillerweed, and dice nutrifruit. Dream dust can be sprinkled directly onto the crust."
+book_pizza_serve_label,4. Pizza orders
+book_pizza_serve,"Box each pizza whole. Even customers who leave the choice of toppings to you will refuse a bare crust. Check the order first, as toppings cannot be removed."
+psa_tea_dairy_None,Dairy-free
+psa_tea_plain,No toppings
+psa_dine_box,Pizza box
+psa_dine_bag,Milk tea carrier
+psa_dine_pizza,Pizza order
+psa_dine_tea,Milk tea order
+psa_dine_cup,Milk tea
+psa_dine_drink,Soft drink or Red Devil
+psa_dine_runner,By courier
+psa_dine_self,In person
+psa_dine_runner_name,Runner
+psa_dine_hello_many,Hi. I'm here for my orders.
+psa_dine_hello_pie,Hi. Is my pizza ready?
+psa_dine_hello_tea,I'm here for my milk tea.
+psa_dine_run_one,Hi. Someone asked me to pick up their order.
+psa_dine_run_many,I'm picking up a few orders. Leave the slips in so I don't mix them up.
+psa_dine_run_none,A wasted trip then.
+psa_dine_run_partial,All right. I'll take these back.
+psa_dine_run_ok,That's everything? Thanks.
+psa_dine_self_none,Still not ready? Forget it.
+psa_dine_self_partial,All right. I'll take what you've got.
+psa_dine_self_good,This looks even better than I expected!
+psa_dine_self_ok,"Great, thanks."
+psa_dine_self_bad,Well… better than nothing.
+psa_dine_quote,Quoted price
+psa_dine_fee,Service fee
+psa_dine_tip,"One slip per package. Fresh food, good heat and extras improve satisfaction. Only matching items in this package are handed over."
+psa_dine_any_pie,Any toppings
+psa_dine_any_tea,Any flavor
+psa_dine_no,Exclude —
+psa_dine_ticket,Order slip
+psa_dine_deliver,Deliver order
+psa_dine_insert,Insert order slip
+psa_dine_wrong,Check order and collector
+psa_dine_missing,Missing
+psa_dine_mismatch,Mismatch
+psa_dine_pie,Pizza
+psa_dine_side,Drink
+psa_dine_score,Satisfaction
+psa_dine_paid,Paid
+psa_dine_receipt,Order receipt
+psa_dine_breakdown,Satisfaction · Quote + service fee = paid
+debug_dine_category,Food orders
+debug_dine_title,"Tea, pizza and collection"
+debug_dine_goal,Make both products and deliver a batch on a test save.
+debug_dine_expect,Payment is per item. Unaccepted food is returned.
+debug_dine_tea,"Open the packs, mix a drink and seal with toppings."
+debug_dine_pie,Take the baked crusts or bake your own in a pizza pan.
+debug_dine_pack,Display signs before opening. Pack one slip in each box or bag.
+debug_action_teaKit,"Tea equipment, supplies and sign"
+debug_action_pizzaKit,"Pizza pans, toppings and sign"
+psa_dine_faction_total,Total reputation
+psa_dine_size,Wrong size
+psa_dine_drink_type,Wrong drink
+psa_dine_empty_pie,No toppings
+psa_dine_unsafe,Impure or too strong
+psa_dine_hello_combo,I'm here for my pizza. Don't forget the drink.
+psa_dine_self_pie_only,"No drink? Fine, the pizza will do."
+psa_dine_self_drink_only,I'll just take the drink then.
+psa_dine_self_one_cup,I'll take this one then.
+psa_dine_self_some_cups,I'll take these drinks then.
+psa_dine_cup_count,Cups ×{0}
+psa_dine_missing_pie,Missing pizza
+psa_dine_missing_cup,Missing cup
+psa_dine_missing_drink,Missing drink
+psa_dine_need,Still need {0}
+psa_dine_pie_size,Wrong size. Swap pizza.
+psa_dine_cup_size,Wrong size. Swap cup.
+psa_dine_excluded,Contains {0}. Swap pizza.
+psa_dine_add,Missing {0}
+psa_dine_replace_pie,No room. Swap pizza.
+psa_dine_replace_cup,Need {0}. Swap cup.
+psa_dine_space,Please make room. Pizza boxes need 2×2 cells and tea bags need 2×3.
+psa_tea_blend_0_0_None,Fruit drink / unsweetened
+psa_tea_blend_0_0_Light,Light milk / unsweetened
+psa_tea_blend_0_0_Rich,Rich milk / unsweetened
+psa_tea_blend_0_0_Yogurt,Yogurt / unsweetened
+psa_tea_blend_0_0_Foam,Cream foam drink / unsweetened
+psa_tea_blend_0_1_None,Fruit drink / light sugar
+psa_tea_blend_0_1_Light,Light milk / light sugar
+psa_tea_blend_0_1_Rich,Rich milk / light sugar
+psa_tea_blend_0_1_Yogurt,Yogurt / light sugar
+psa_tea_blend_0_1_Foam,Cream foam drink / light sugar
+psa_tea_blend_0_2_None,Fruit drink / full sugar
+psa_tea_blend_0_2_Light,Light milk / full sugar
+psa_tea_blend_0_2_Rich,Rich milk / full sugar
+psa_tea_blend_0_2_Yogurt,Yogurt / full sugar
+psa_tea_blend_0_2_Foam,Cream foam drink / full sugar
+psa_tea_blend_1_0_None,Weak tea / unsweetened
+psa_tea_blend_1_0_Light,Weak tea with light milk / unsweetened
+psa_tea_blend_1_0_Rich,Weak tea with rich milk / unsweetened
+psa_tea_blend_1_0_Yogurt,Weak yogurt tea / unsweetened
+psa_tea_blend_1_0_Foam,Weak tea with cream foam / unsweetened
+psa_tea_blend_1_1_None,Weak tea / light sugar
+psa_tea_blend_1_1_Light,Weak tea with light milk / light sugar
+psa_tea_blend_1_1_Rich,Weak tea with rich milk / light sugar
+psa_tea_blend_1_1_Yogurt,Weak yogurt tea / light sugar
+psa_tea_blend_1_1_Foam,Weak tea with cream foam / light sugar
+psa_tea_blend_1_2_None,Weak tea / full sugar
+psa_tea_blend_1_2_Light,Weak tea with light milk / full sugar
+psa_tea_blend_1_2_Rich,Weak tea with rich milk / full sugar
+psa_tea_blend_1_2_Yogurt,Weak yogurt tea / full sugar
+psa_tea_blend_1_2_Foam,Weak tea with cream foam / full sugar
+psa_tea_blend_2_0_None,Strong tea / unsweetened
+psa_tea_blend_2_0_Light,Strong tea with light milk / unsweetened
+psa_tea_blend_2_0_Rich,Strong tea with rich milk / unsweetened
+psa_tea_blend_2_0_Yogurt,Strong yogurt tea / unsweetened
+psa_tea_blend_2_0_Foam,Strong tea with cream foam / unsweetened
+psa_tea_blend_2_1_None,Strong tea / light sugar
+psa_tea_blend_2_1_Light,Strong tea with light milk / light sugar
+psa_tea_blend_2_1_Rich,Strong tea with rich milk / light sugar
+psa_tea_blend_2_1_Yogurt,Strong yogurt tea / light sugar
+psa_tea_blend_2_1_Foam,Strong tea with cream foam / light sugar
+psa_tea_blend_2_2_None,Strong tea / full sugar
+psa_tea_blend_2_2_Light,Strong tea with light milk / full sugar
+psa_tea_blend_2_2_Rich,Strong tea with rich milk / full sugar
+psa_tea_blend_2_2_Yogurt,Strong yogurt tea / full sugar
+psa_tea_blend_2_2_Foam,Strong tea with cream foam / full sugar
+psa_tea_extract_desc,Three parts tea polyphenols to two parts tannic acid. {0} ml left.
+psa_tea_syrup_desc,96% sugar. The remainder is organic waste. {0} ml left.
+psa_tea_creamer_desc,Three parts light milk to one part rich milk. {0} ml left.
+psa_tea_film_desc,Seals 30 cups per roll.
+psa_pizza_pan_desc,Takes 300 ml of batter for a small crust or 600 ml for a large one.
+psa_pizza_crust_desc,Toppings may be repeated but cannot be removed.
+psa_pizza_prep_cheese_desc,One cheese yields two servings.
+psa_pizza_prep_veg_desc,One fillerweed plant yields one serving.
+psa_pizza_prep_cap_desc,One dream cap yields one serving.
+psa_pizza_prep_fruit_desc,"Small, regular, large and extra large nutrifruit yield 1, 2, 4 and 6 servings respectively."
+psa_pizza_whole_desc,A small pizza yields 6 slices and a large one yields 8.
+psa_pizza_slice_desc,No further toppings can be added after slicing.
+psa_tea_cup_desc,Cannot be poured out once sealed.
+book_tea_medium_cup,Medium 200 ml
+book_tea_large_cup,Large 400 ml
+book_tea_xl_cup,XL 600 ml
+book_tea_large_regular,2
+book_tea_large_strong,4
+book_tea_large_blend,2 each
+book_tea_xl_regular,3
+book_tea_xl_strong,6
+book_tea_xl_blend,3 each
+book_tea_component,Ingredient
+book_tea_minimum,Minimum
+book_tea_result,Result
+book_tea_strong_tea,Strong tea
+book_tea_full_sugar,Full sugar
+book_tea_five,5%
+book_tea_ten,10%
+book_tea_twenty,20%
+book_tea_basis,Use the volume of each component in the finished drink. Include sugar already in the ingredients.
+book_tea_dairy_tag,Drink label
+
+psa_piping_bag,Piping bag
+psa_piping_bag_desc,A pastry bag with five tips. The selected pattern uses {0} ml of cream per cake.
+psa_dine_put_ticket,Insert order
+psa_dine_drink_slot,Drink
+psa_dine_no_ticket,No available order slip for this pickup
+debug_action_teaStock,Tea ingredients (all flavors and toppings)
+debug_action_teaSupplier,Call the milk tea wholesaler
+debug_action_pizzaBaked,Baked pizza crusts (one of each size)
+debug_tea_here,The milk tea wholesaler is already here.
+psa_tea_film_slot,Packaging
+psa_tea_topping_slot,Toppings
+psa_dine_sold_count,{0}/{1} sold
+psa_dine_subtotal,Subtotal
+psa_dine_remaining,Still waiting for {0} more.

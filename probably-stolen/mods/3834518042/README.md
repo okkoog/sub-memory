@@ -24,15 +24,16 @@ Better Merchants adds 11 night shops to Probably Stolen, run by the game's retir
 - A setting lets Dr. Jackson keep selling his full stock
 - Settings let a trip to the night shops, or to Dr. Jackson, cost none of your trips for the night
 - Prices follow your difficulty's markups
+- Settings for each shop: which days it opens, a few random days a week, and how often each event happens
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 2.3.1:
+### What's new in 2.4.0:
+- Open days and event chances for each shop
 - Mix & Matter trades count toward Lower Levels reputation
 - New Salvage Sale shop: salvage, 3D printing and Ruined Machines
 - Night Market: order shop goods from a tablet, for pickup or delivery
 - Updated for version 1.0.1.5
-- The Greenhouse sells the hatchet
 
 ## Mod compatibility
 Should work with these mods:

@@ -12,12 +12,12 @@ no_battery,Insert battery
 low_power,Not enough energy for the whole batch
 ready,Cooking. Ready when the next customer arrives or overnight.
 bread_name,Bread
-bread_desc,Add toppings first or combine with grilled sausage to make a hot dog. Size: 1x2.
+bread_desc,Add toppings first or combine with boiled or grilled sausage to make a hot dog. Size: 1x2.
 hotdog_name,Hot Dog
 chicken_mushroom_name,Chicken and Mushroom Stew
-hotdog_desc,"A grilled sausage in bread. Add your favourite sauces, cheese or greens."
+hotdog_desc,"A boiled or grilled sausage in bread. Add your favourite sauces, cheese or greens."
 ketchup_name,Ketchup
-sauce_desc,"Goes on hot dogs and pocket potatoes. One squeeze of each sauce, and all three is worth more. Select a row and click the bottle to sauce them all at once."
+sauce_desc,"Goes on hot dogs and pocket potatoes. One squeeze of each sauce, and both together are worth more. Select several hot dogs or pocket potatoes, then click a sauce bottle to give each one a squeeze."
 uses_left,Portions remaining: {0}/{1}
 ingredient_line,Ingredients: {0}
 sauce_line,Sauces: {0}
@@ -53,6 +53,7 @@ maker_add_pair_octopus,Add 25 g of minced octopus. Load the 25 g octopus portion
 maker_no_battery,Insert a battery
 maker_no_energy,This batch needs {0} kJ.
 maker_full,This batch won't fit. Take some sausages out or use less filling.
+feed_dispenser_empty_container,Empty the container before putting it in the feed dispenser.
 maker_unavailable,These ingredients cannot be processed
 maker_ready,Ready to fill the casings.
 maker_done,Made {0} sausages
@@ -101,6 +102,7 @@ maker_upgrade_hint,Each ring of expansion takes 1 piece of scrap metal.
 maker_upgrade_max,The hopper is fully expanded.
 maker_upgrade_done,Input expanded to {0}x{0}
 juice_liquid_name,BloomBerry juice
+berry_slush_name,BloomBerry slush
 berry_fruit_matter_name,BloomBerry fruit matter
 juice_mortar_name,Hand mortar
 juice_mortar_desc,"Grinds wheat, minces meat and crushes berries for juice."
@@ -141,20 +143,20 @@ gourmet_recipe_pocket_potato,Baked Nutrifruit and Pocket Potato
 gourmet_recipe_grilled_sausage,Grilled Sausage
 gourmet_recipe_berry_juice,BloomBerry juice
 gourmet_combo_double_cheese,Double Cheese
-gourmet_combo_triple_sauce,Three Sauces
+gourmet_combo_triple_sauce,Two Sauces
 gourmet_combo_with_greens,With Greens
 grain_rice_seed_name,Rice Seeds
 grain_wheat_seed_name,Wheat Seeds
 grain_seed_desc,Seeds for the hydroponic grow box.
 grain_rice_name,Rice
 rice_cultivar_name,{0} {1}
-grain_rice_desc,"Steam the rice for cooked rice, or dry-fry it in the wok for toasted rice."
+grain_rice_desc,Steam the rice for cooked rice.
 grain_wheat_name,Wheat
 grain_wheat_desc,A 100 g portion of wheat kernels. Grind it into flour with the mortar.
 grain_flour_name,Flour
 grain_flour_desc,"Fine wheat flour. Drag a raw egg onto it to make dough, or use 50 mL of water, raw liquid egg or a mix of both."
 grain_dough_name,Dough
-grain_dough_desc,"Cut into noodles, wrap dumplings or add yeast to make risen dough."
+grain_dough_desc,Wrap dumplings or add yeast to make risen dough.
 merchant_supplier_name,Ellis Reed
 merchant_seafood_name,"Nagi, the Seafood Trader"
 merchant_supplier_intro,Just in from the docks. I've brought a few things for the kitchen. See anything you could use?
@@ -164,8 +166,8 @@ voyager_imitation_greeting,You can buy my goods. You can also sell goods to me.
 voyager_imitation_reply,Please place the goods you wish to trade on the counter.
 merchant_seafood_intro,I always taste the first slice when I cut the morning's fish. I saved these fillets for you. There's octopus too.
 merchant_seafood_eel,Eel today. I've saved you some fillets. The other parcel's octopus. I like a few pieces of each on the same sushi plate.
-chef_order_sushi,"For sushi made with an ordinary octopus arm and two portions of rice, Nagi pays at least {0} apiece. Each visit, Nagi takes up to {1} at that price."
-chef_order_rice,Chef Chen pays at least {0} a plate for golden egg fried rice. He'll buy up to {1} plates at that price each visit.
+chef_order_sushi,Octopus sushi · {0} × {1}
+chef_order_rice,Golden fried rice · {0} × {1}
 merchant_both_directions,I've got a few ports to call at on the way back. Got anything that might sell? Seems a shame to sail with an empty hold.
 oden_pot_name,Cooking Pot
 oden_pot_desc,"Boil eggs and dumplings, or simmer a batch of oden."
@@ -173,9 +175,9 @@ oden_meat_name,Oden Meat Skewer
 oden_fish_name,Oden Fish Skewer
 oden_veg_name,Oden Vegetable Skewer
 oden_skewer_desc,Everything on the skewer has soaked up the broth.
-oden_input,Raw ingredients (4x4)
+oden_input,Ingredients
 oden_output,Cooked food
-oden_broth,Water or broth
+oden_broth,Liquid
 oden_timing,Allow 20 mL of broth per 50 g skewer. It cooks when the next customer arrives or overnight.
 oden_no_input,The pot is empty.
 oden_no_broth,Add a bottle of water or broth.
@@ -308,9 +310,9 @@ market_plate_name,Serving Plate
 market_plate_desc,Add three kinds of finished sushi or three servings of sashimi to make a platter. You can take the pieces out individually.
 kit_section_night_market,12 Food Shop ingredients and plates
 boiled_name,Boiled Sausage
-boiled_desc,A sausage cooked in broth.
+boiled_desc,A sausage cooked in broth. Tuck it straight into bread.
 plate_pack_name,Stack of Plates (5)
-plate_pack_desc,Double-click to unpack. Each plate needs a free 2×2 space.
+plate_pack_desc,A stack of plates.
 plate_pack_no_room,Clear a 2×2 space in the main warehouse and double-click again.
 culinary_faction,Culinary Circle
 culinary_record_name,Culinary sales record
@@ -405,7 +407,7 @@ farm_claim_done,We've dropped off {0} portions. We'll bring the rest when there'
 farm_claim_all,All {0} portions are on your counter. That's the whole lot.
 farm_claim_wait,We couldn't drop it off this time. Make a little room on the counter and we'll bring it round.
 farm_redeem_choice,End the contract (refund {0})
-farm_redeem_desc,"When you close the account, up to 200 comes off your refund for meat allocated to you. Leave room for the remaining cuts. A new farm takes calls three days later."
+farm_redeem_desc,"You get your refund right away. Call for the remaining cuts when you have room. The new farm will still honor the order after the change in three days."
 farm_redeem_done,That's {0} back to you and our contract settled. The new outfit will take calls in three days.
 farm_action_failed,I couldn't put that through. I'll leave the ledger as it stands while you check.
 farm_unavailable,I can't arrange that just now. Could you ring back later?
@@ -497,8 +499,8 @@ farm_representative_welcome_done,The farm has given you your first cut of beef a
 farm_representative_welcome_retry,There is no room for the welcome parcel. The representative will bring it on a later visit.
 farm_waiting_representative,I've spoken to Ray. He'll stop by your shop. You can ask him about the cattle then.
 steamed_vessel_name,Food Steamer
-steamed_vessel_desc,"Good for steaming food. Makes a nice bowl, too."
-steamed_input,Ingredients (2x2)
+steamed_vessel_desc,Set the steamer in a tabletop electric oven or cooking pot to steam ingredients or reheat cooked food.
+steamed_input,Ingredients
 steamed_water,Steaming water
 steamed_raw_bun_name,Uncooked Bun
 raw_dumpling_name,Raw Dumpling
@@ -510,6 +512,7 @@ steamed_food_desc,Fresh out of the steamer and still steaming.
 whole_meat_beef_name,Roast Beef
 whole_meat_steak_name,Baked Steak
 whole_meat_fillet_name,Baked Beef Fillet
+sauced_fillet_name,Beef fillet with mushroom and berry wine sauce
 whole_meat_desc,"Browned and crisp outside, still juicy inside."
 sushi_alfonsino_name,Alfonsino sushi
 sushi_caviar_name,Caviar sushi
@@ -517,7 +520,7 @@ sushi_alfonsino_roe_name,Alfonsino roe sushi
 sushi_eel_name,Eel sushi
 sushi_fish_name,Fish sushi
 sushi_octopus_name,Octopus sushi
-sushi_desc,"Slice fish or octopus, then add two portions of cooked rice, one at a time, to finish the sushi."
+sushi_desc,"Slice fish or octopus, then add one portion of cooked rice to finish the sushi."
 egg_baked_name,Baked Egg
 egg_boiled_name,Boiled Egg
 egg_baked_desc,"A whole baked egg, just right for stuffing a sweet potato."
@@ -542,8 +545,9 @@ vessel_food_not_owned,Buy the ingredients inside before cooking them.
 vessel_water_not_owned,Buy this water container before using its contents.
 vessel_single_portions,Separate the stack into single portions first.
 vessel_invalid_contents,An ingredient has an invalid position or data. Check it and place it again.
-steamer_empty_input,Add water or food to steam.
-steamer_take_finished,Remove the steamed food before adding more raw ingredients.
+steamer_empty_input,The steamer is empty.
+steamer_take_finished,The food in this basket is already hot.
+reheat_already_hot,The food is already hot.
 steamed_dumpling_name,Steamed Dumpling
 steamed_dumpling_desc,A thin wrapper with the pleats still showing.
 gourmet_recipe_steamed_dumpling,Steamed Dumpling
@@ -607,7 +611,7 @@ diner_aug_greeting_2_0,"Taste first, then give an opinion. I remember the order.
 diner_aug_greeting_2_1,Guests take their seats. The adviser tastes the food. I have taken my seat. It is time to taste.
 diner_aug_greeting_2_2,"Smell the aroma, then taste the flavour. Bring it here. I will do both in order."
 diner_intro_1,[{1}] I want finished cuisine rather than raw ingredients. My budget is {0}.
-diner_intro_2,"[{1}] I value a well-prepared dish. Raw and cooked mixtures affect my review, except sushi. My budget is {0}."
+diner_intro_2,"[{1}] I value a well-prepared dish. My budget is {0}."
 gourmet_ending_title,A culinary reckoning
 gourmet_ending_desc,Your culinary reputation has fallen to -100. Those you offended have finally found you.
 gourmet_food_report,The buyer reported your contraband food; crime accumulated from this trade was doubled.
@@ -632,7 +636,7 @@ culinary_tier_100_name,A renowned kitchen
 culinary_tier_100_desc,Each eligible food buyer has a 50% chance to visit as usual and a 50% chance to become a high-tier diner.
 culinary_tier_100_flavor,I hear this kitchen is worth a special journey.
 culinary_tier_minus_20_name,A Bad Name
-culinary_tier_minus_20_desc,Selling illegal food draws an immediate report and doubles the crime points from that sale.
+culinary_tier_minus_20_desc,Selling contraband food doubles the crime points from that sale.
 culinary_tier_minus_20_flavor,I won’t keep this one to myself.
 culinary_tier_minus_40_name,An Empty Counter
 culinary_tier_minus_40_desc,One in four ordinary food customers will shop elsewhere.
@@ -669,13 +673,13 @@ chef_pan_output,Ready to serve
 chef_sear,Sear
 chef_stir_fry,Stir-fry
 chef_skillet_recipe,Add beef and an egg.
-chef_wok_recipe,"Add rice, fresh noodles or an egg."
+chef_wok_recipe,Add cooked rice or an egg.
 chef_pan_done,Ready to serve.
 chef_pan_blocked,These ingredients do not make a dish together. Take them out and follow a recipe for this pan.
 chef_pan_retry,The dish could not be served. Check the output tray and try again.
 chef_pan_ready,Ready to cook.
 fresh_noodles_name,Fresh noodles
-fresh_noodles_desc,Noodles cut from dough with a knife. Stir-fry with an egg in an electric wok.
+fresh_noodles_desc,Fresh noodles.
 egg_fried_rice_name,Egg fried rice
 egg_fried_rice_desc,Cooked rice stir-fried with a real egg.
 egg_fried_noodles_name,Egg fried noodles
@@ -732,6 +736,7 @@ animal_growth_elder,In old age this animal may gradually lose weight.
 guide_smuggler_title,Ingredient smuggling
 expansion_kit,Culinary expansion kit
 pressure_accessory_name,Pressure accessory
+pressure_accessory_desc,An accessory for a tank's filter slot. A tank fitted with it cannot keep any creature other than alfonsino.
 pressure_tank_name,Pressure aquarium
 pressure_tank_desc,"This old unit migrates to a recirculating system with a pressure accessory when there is enough space. Its original bottle, excess water and remaining items stay here. After migration, this shell serves only as storage."
 pressure_egg_name,Alfonsino breeding egg
@@ -785,11 +790,11 @@ egg_dough_name,Egg dough
 egg_custard_name,Steamed egg
 water_custard_name,Steamed egg custard
 egg_liquid_summary,Contains {0} mL of liquid egg.
-custard_ratio_blocker,"Use at least 50 mL of egg. Steam it plain, or mix one part egg with one to two parts water. Add separate water for steaming."
+custard_ratio_blocker,"Steam at least 50 mL of liquid egg. You can leave it plain or add up to twice its volume in water. Fill the steamer separately."
 sashimi_name,Sliced sashimi
 sashimi_desc,A freshly cut piece of sashimi. Add rice and it becomes sushi.
-sushi_one_rice,Rice: 1/2. This partial serving may be sold at its actual ingredient value but earns no positive culinary reputation. Add one more cooked rice.
-sushi_two_rice,Rice: 2/2. Complete sushi. Its value is the actual sum of both rice portions and the topping.
+sushi_one_rice,Rice: one portion
+sushi_two_rice,Rice: two portions
 farm090_mixed_news,The farm has {0} portions for your front counter in the morning.
 farm090_account_opened,"You've got a page in the new ledger. The welcome gift came from the old outfit, so I haven't brought another."
 farm_quality_0,regular
@@ -802,7 +807,7 @@ farm090_contract_summary,Thinking of pulling out? Let me get the ledger. What wo
 farm090_contract_cash_label,Gift and refund deduction
 farm090_contract_risk_label,Supply and additional investment
 farm090_contract_cash,"Gift shares can't be cashed. Your set-aside meat comes off the refund at base price, up to 200."
-farm090_contract_exit,"Once refunded, you get any meat we owe and the deal ends. Talk to the new owners in three days."
+farm090_contract_exit,"The refund ends the contract. We'll keep any cuts you haven't collected. Talk to the new owners in three days."
 farm090_contract_stable,We divide up the beef once a week. With a bigger share you might find steak or fillet in your parcel.
 farm090_contract_risk,Want better meat on the plate? Our feed room takes [red_beer] and eggs. Send those over separately.
 farm090_book_feed_choice,Arrange extra feed collection
@@ -821,7 +826,7 @@ dough_egg_unleavened_name,Unleavened egg dough
 dough_egg_pending_name,Fermenting egg dough
 dough_egg_ready_name,Leavened egg dough
 dough_egg_invalid_name,Faulty egg dough
-dough_unleavened_desc,"Cut it into noodles or wrap dumplings. For bread, add yeast and let it rise for four customer arrivals or overnight."
+dough_unleavened_desc,"Wrap dumplings. For bread, add yeast and let it rise for four customer arrivals or overnight."
 dough_pending_desc,"The dough is rising. You've had {0} customers since kneading it. It'll be ready after {1}, or by morning."
 dough_ready_desc,Ready for bread or filled buns. Also works as a reusable starter.
 dough_invalid_desc,"Something went wrong with this dough's rising, so it can't be used for now."
@@ -836,7 +841,7 @@ golden_rice_name,Golden egg fried rice
 golden_rice_desc,"Rice fried with egg, finished with scrambled egg and one last toss in the wok."
 gourmet_recipe_golden_egg_fried_rice,Golden egg fried rice
 golden_rice_chef_hint,"Chef Chen: Coat cooked rice in egg and fry it first, then add scrambled egg. You could eat it already, but fry it once more to finish golden egg fried rice."
-chef_hint_0,"Use your knife to cut the fish into sashimi, then press it onto the rice. One portion of rice will do for a quick bite. I'd use a second to make a proper piece of sushi."
+chef_hint_0,"Use your knife to cut the fish into sashimi, then press it onto the rice."
 chef_hint_1,Our house special used to be Kobe fillet. Nobody can say what Kobe was anymore. Only that it was the best.
 chef_hint_1_1,"The meat roasts slowly in the temperature-controlled oven, with a spoonful of cooked nutrifruit mash. The sauce is the soul of the dish. The mushroom and berry-wine sauce goes in a little bottle by the plate. Guests pour as much as they like."
 chef_hint_2,You like golden egg fried rice too? Your everyday wok will do. Stir a raw egg into cooked rice and fry it. Then fold in scrambled egg and give the lot one more turn in the wok.
@@ -903,8 +908,8 @@ precision_mode_meat,Whole meat
 precision_mode_oil,Render oil
 precision_mode_sauce,Cook sauce
 precision_hint,Each batch uses {0} kJ.
-precision_input,Solid input 4x4
-precision_output,Cooked meat 6x6
+precision_input,Ingredients 4x4
+precision_output,Products 6x6
 precision_receiver,Oil or sauce receiver
 precision_control,Mode and temperature
 precision_temperature,Oven band: {0}
@@ -934,7 +939,7 @@ kitchen_sauce_cooked,Cooked mushroom berry-wine sauce
 kitchen_sauce_cooked_note,"Mushroom and berry-wine sauce, ready to serve with fillet."
 kitchen_sauce_already_cooked,This sauce is already cooked; no repeat processing is needed.
 kitchen_sauce_need_cook_container,Insert a liquid container holding mushroom berry-wine sauce.
-kitchen_sauce_need_cook_mushroom,Use pulp made from meal caps or dream caps for this sauce.
+kitchen_sauce_need_cook_mushroom,Use an empty bottle for whole mushrooms. A premix needs mushroom pulp.
 kitchen_sauce_mixed_carriers,This bottle contains juice or egg and won't work for mushroom sauce.
 identity_type_grand_sushi_platter,Endgame cuisine
 sweet_crop_name,Sweet potato
@@ -973,9 +978,9 @@ sweet_stall_open,Open stove
 sweet_stall_refresh,Refresh
 sweet_stall_missing,Culinary Apprentices start with a stove. Other shopkeepers can ask Wild to install one.
 sweet_stall_unavailable,The stove status could not be read. Select Refresh to try again.
-culinary_wanted_name,Culinary Wanted Board
+culinary_wanted_name,Wanted Board
 culinary_wanted_desc,Identify wanted suspects by their portraits. Collect the listed bounty when the police confirm your report.
-culinary_wanted_disabled,The Culinary Wanted Board is disabled; no warrant or reward is determined.
+culinary_wanted_disabled,The Wanted Board is disabled; no warrant or reward is determined.
 culinary_wanted_empty,No available profiles
 culinary_wanted_previous,Previous
 culinary_wanted_next,Next
@@ -991,10 +996,10 @@ culinary_wanted_page,{0}/{1}
 culinary_wanted_bounty,Active bounty: {0}
 culinary_wanted_bounty_none,No active reward
 culinary_wanted_bounty_unknown,Reward unconfirmed
-culinary_wanted_researcher_summary,"Simon Vale, a rice researcher. Has been looking for someone in the Lower Levels to grow his seeds."
-culinary_wanted_french_summary,"Hélène, a French chef. Carries the tools of her trade."
-culinary_wanted_japanese_summary,"Nagi, a seafood merchant. Known to call on shops with seafood and a wave-patterned knife."
-culinary_wanted_chinese_summary,Known as Chef Chen. Cooks Chinese food and travels with a wok.
+culinary_wanted_researcher_summary,Simon Vale. Suspected of illegal genetic modification experiments.
+culinary_wanted_french_summary,Hélène. Suspected of illegal entry. Possibly seen around restaurants.
+culinary_wanted_japanese_summary,Nagi. Suspected of smuggling seafood.
+culinary_wanted_chinese_summary,Chef Chen. Evading penalties from Security. At large.
 culinary_wanted_state_wanted,Wanted
 culinary_wanted_state_detained,Arrested
 culinary_wanted_state_released,Released
@@ -1015,7 +1020,7 @@ premium_octopus_progress,Quality feeding: {0}/{1} healthy nights; {2}
 premium_octopus_meal_pending,extra meal eaten; awaiting a healthy night
 premium_octopus_meal_none,no extra meal awaiting credit
 grand_sushi_platter_name,Deep-sea four-flavour sushi selection
-grand_sushi_platter_desc,"Four complete pieces, each with two portions of rice: alfonsino fillet, alfonsino roe, eel and Kraken sushi."
+grand_sushi_platter_desc,"Four complete pieces: alfonsino fillet, alfonsino roe, eel and Kraken sushi."
 grand_sushi_platter_status,"All four are on the plate: alfonsino fillet, alfonsino roe, eel and Kraken sushi."
 gourmet_combo_grand_sushi_platter,Deep-sea four-flavour selection
 culinary_apprentice_name,Culinary Apprentice
@@ -1062,6 +1067,9 @@ chef_milestone_0_1,"Here, take this. Where I come from, families give these to p
 spring_couplet_name,Spring Couplets
 omamori_name,Omamori
 pressed_lily_name,Pressed lily of the valley
+pressed_lily_desc,"A sprig of lily of the valley from Hélène, pressed flat and sealed in plastic. Back home, people give one to those close to them on the first of May, for luck."
+omamori_desc,"An omamori from Nagi. It reads 商売繁盛, a wish for a thriving business. The little fox is a messenger of Inari, the god of trade."
+spring_couplet_desc,"Spring couplets from Chef Chen. ""Buying and selling is a trade as old as time; greeting and seeing off wins the hearts of all."""
 chef_story_intro_0,"That knife's yours now. When I was an apprentice I read a story about another cook. Funny enough, it all started with a roasted sweet potato."
 chef_story_0_0,"There was once a tempura chef who thought sweet potato came out badly in the fryer, so he left it off the menu. Then he had a roasted sweet potato, and it bothered him. If it tasted this good roasted, why could he not get it right in the oil?"
 chef_story_0_1,He started cutting the potato really thick and frying it slowly. Even out of the oil it wasn't ready. He wrapped it in paper and let the heat work its way right to the middle.
@@ -1112,6 +1120,7 @@ deepsea_live_egg_desc,An alfonsino egg. It can only hatch in a tank fitted with 
 deepsea_live_dead_name,Dead alfonsino
 deepsea_live_adult_name,Adult alfonsino
 deepsea_live_baby_name,Juvenile alfonsino
+deepsea_juvenile_no_cut,This fish is too young to fillet.
 deepsea_live_fish_desc,Red scales and large eyes. It can only survive in a tank fitted with a pressure accessory.
 deepsea_live_legacy,The old breeding record lacks enough information to migrate safely. The equipment and original items have been retained.
 deepsea_live_status,Pressure: {0}; fish: {1}; fertilized eggs: {2}
@@ -1160,15 +1169,15 @@ mash_meat_small_desc,Made from {0} g of meat. One portion fills one sweet potato
 mash_meat_desc,One portion fills a split sweet potato. Wrap it in dough for a dumpling or a steamed bun.
 mash_fish_desc,The fish is finely mashed. Stuff a sweet potato with it or put it in the sausage maker.
 mash_octopus_desc,One portion of minced octopus fills a sweet potato. It also makes a good dumpling filling.
-mash_nutrifruit_desc,Soft fruit mash to serve with roast beef. The fillet platter takes mash from a whole 2×2 cooked nutrifruit.
+mash_nutrifruit_desc,Soft fruit mash to serve with roast beef.
 raw_dumpling_desc,Simmer in the cooking pot with water or broth. Lift out once cooked.
 boiled_dumpling_desc,Boiled in broth until the wrapper and filling are cooked. Ready to serve.
 steamed_bun_desc,The filling is cooked inside its soft wrapper. Ready to sell straight from the steamer.
 steamed_rice_desc,Freshly steamed rice. Fry it with an egg or pair it with sashimi for sushi.
 chicken_mushroom_desc,"Chicken and mushrooms, together in a dish ready to serve."
 skillet_desc,Sear a steak and top it with an egg.
-wok_desc,Scramble an egg or toss it through rice or noodles.
-quick_guide_item_desc,"Open for settings, recipes, equipment and wanted portraits. Drop an ingredient onto the book to find recipes."
+wok_desc,"Scramble an egg or toss it through cooked rice. Stir-fry a whole stack of cooked rice. Egg dishes use one egg per portion. If eggs or power run short, the rest stays in the wok."
+quick_guide_item_desc,Open the book and drag an ingredient into the slot at the top of the page to find recipes that use it.
 native_chicken_species,Chicken
 cage_chicken_meat_name,Chicken meat
 cage_fertile_egg_name,Fertile chicken egg
@@ -1183,7 +1192,7 @@ cage_hen_lay,She can lay a kitchen egg tonight if she stays at least three-quart
 cage_chicken_meat_desc,Grind the chicken for filling or pair it with a meal cap or dream cap.
 cage_dead_chicken_desc,This chicken is dead.
 cage_adult_chicken_desc,"Fully feathered, and heavy in your arms."
-fixed_stove_desc,The fitted stove runs on shop power and can use a battery during an outage. Put sweet potatoes or nutrifruit on the rack. They're ready when the next customer arrives or after a night.
+fixed_stove_desc,The fitted stove runs on shop power and can use a battery during an outage. Put sweet potatoes or nutrifruit on the rack.
 fixed_stove_network_name,Install a sweet potato stove
 fixed_stove_network_desc,"Wild will fit a stove by the counter and give you {0} sweet potatoes. It roasts sweet potatoes and nutrifruit on shop power. A battery works during outages. Once it's fitted, Ahe will visit regularly to sell sweet potatoes."
 fixed_stove_network_installed,Your stove is in. Look beside your counter.
@@ -1196,7 +1205,7 @@ warehouse_make_room_pick,Click an item to put it in your main inventory. Right-c
 warehouse_make_room_unowned,You can only put away items you own. Pay for goods at the counter first.
 warehouse_make_room_done,{0} is in your main inventory at row {1} and column {2}.
 warehouse_make_room_failed,The item could not be stored. Everything is back in place.
-fixed_stove_layer_title,Rack {0} · 6×6
+fixed_stove_layer_title,Rack {0}
 fixed_stove_layer_full,All racks fitted
 fixed_stove_layer_scrap,Add rack · 2 pieces of scrap metal
 fixed_stove_layer_ore,Add rack · 2 ore
@@ -1324,9 +1333,9 @@ quick_kitchenref_tip,Place a tool or ingredient in the book's lookup slot to fin
 quick_broth_heading,Broth for skewers
 quick_broth_body,"Each skewer needs 50 g of ingredients and 20 mL of water or broth. Put the bottle in the broth slot, check the batch total and wait for a customer or a night."
 quick_sushirice_heading,Completing sushi
-quick_sushirice_body,Steam raw rice in a steamer. One portion of cooked rice starts a sushi piece. Add a second portion to make the sale eligible for Culinary Reputation.
+quick_sushirice_body,Steam raw rice in a steamer. One portion of cooked rice makes one piece of sushi.
 quick_plated_heading,Assemble a platter
-quick_plated_body,"A regular sushi platter takes three kinds of sushi. A sashimi platter takes three slices, which may be alike. Use separate plates. You can remove pieces. Leave room for all five plates before opening a pack."
+quick_plated_body,"A regular sushi platter takes three kinds of sushi. A sashimi platter takes three slices, which may be alike. Use separate plates. You can remove pieces."
 quick_husbandry_title,Crops and livestock
 quick_husbandry_lead,"Crops, chickens and aquatic stock progress overnight, with different care requirements."
 quick_husbandry_tip,Table eggs from Food Shop are for cooking. Hatch chicks from fertile eggs laid by a hen with a rooster.
@@ -1370,11 +1379,11 @@ quick_stuff_body,"Drag raw mince onto a whole medium or larger sweet potato and 
 quick_stuff_pic1,Mince
 quick_stuff_pic2,Uncooked bun
 quick_link_heading,Make a hot dog
-quick_link_body,Meat and greens both work in the sausage maker. Roast the link in the tabletop oven and slip it into bread.
+quick_link_body,Meat and greens both work in the sausage maker. Boil or grill the link and slip it into bread.
 quick_link_pic1,Grilled sausage
 quick_link_pic2,Hot dog
 quick_plate_heading,Put a plate together
-quick_plate_body,Double-click a plate to arrange a few dishes together. Some combinations become platters.
+quick_plate_body,You can remove pieces.
 quick_plate_pic1,Serving plate
 quick_steam_title,From grain to steamer
 quick_steam_lead,A handful of wheat can become a loaf or a basket of buns.
@@ -1411,8 +1420,8 @@ quick_trade_tip,Serve a dish a chef cares about and you may hear about a house s
 quick_street_heading,Visit Dottie's Food Shop
 quick_street_body,"Visit the Food Shop after closing. Start with a hand mortar for mince, then a countertop oven for bread and sausages. Add a sausage maker when you have mince to spare."
 quick_street_pic1,"Dottie, Food Shop proprietor"
-quick_chef_heading,Set one aside
-quick_chef_body,Chef Chen orders golden fried rice. Nagi brings seafood and pays well for the octopus sushi he asks for.
+quick_chef_heading,Chefs
+quick_chef_body,Chefs do not buy dishes. Nagi brings seafood.
 quick_chef_pic1,Golden fried rice
 quick_chef_pic2,Octopus sushi
 quick_farm_heading,Hear out the farm
@@ -1425,8 +1434,8 @@ guide_assist_demand_off,Highlight requested goods and their containers: Off
 guide_assist_remote_array_on,Automatic battery charging: On
 guide_assist_remote_array_off,Automatic battery charging: Off
 remote_array_active,"Remote charging on. Each powered night, this array gives up to 8 of your rechargeable cells 2 energy each."
-chef_sample_0,Try this eel sushi. It is one of the four pieces on my deep-sea platter. You can see the other three in the recipe guide.
-chef_sample_1,"Taste my fillet. Slow-roasted in the temperature-controlled oven, with cooked nutrifruit mash on the side. The little bottle is mushroom and berry-wine sauce. Take a bite of the meat first, then decide how much to pour. Bon appétit."
+chef_sample_0,Try this eel sushi. It is one of the four pieces on my deep-sea platter.
+chef_sample_1,Try the fillet. I put a little berry wine in the sauce. Best while it’s hot. Bon appétit!
 chef_sample_2,This bowl is yours. Coat cooked rice in raw egg and fry it loose. Fold in scrambled egg and give it one last turn in the wok. Eat up while it is hot!
 chef_sample_full,I'll save you a taste of my house special. I'll bring it next time you've got room.
 chef_keepsake_full,The keepsake will have to wait. Leave a space in the stockroom for the chef’s next visit.
@@ -1499,7 +1508,7 @@ option_lens,Double-click to inspect with the magnifying glass
 option_persistent,Keep Aug visits active
 cook_notice_pot,Ready in the pot: {0}.
 culinary_wanted_no_cash,No bounty
-culinary_wanted_smuggler_summary,Rook delivers the smuggled ingredients you order by phone. Ring the counter alarm when you identify him.
+culinary_wanted_smuggler_summary,Rook. Suspected of inciting theft and of bribery.
 guide_faction_notices_on,Faction reputation notices: On
 guide_faction_notices_off,Faction reputation notices: Off
 guide_cooking_notices_on,Cooking notices: On
@@ -1567,9 +1576,9 @@ quick_uvtip_heading,UV and purifiers
 quick_uvtip_body,UV treats microbes. A purifier treats a limited amount per cycle. Machine quality affects its purity limit.
 quick_aromaref_title,Aroma and walk-in diners
 quick_aromaref_lead,Put finished food on display to draw diners in by its aroma.
-quick_aromaref_tip,"Each aroma diner buys one item. Budgets start at 40–60 and rise by 15 each week, up to 130–150."
+quick_aromaref_tip,"Each aroma diner buys one item. Budgets start at 40–60 and rise by 15 each week."
 quick_aromapoints_heading,What adds aroma
-quick_aromapoints_body,Aroma comes from finished food on display. Higher-calorie items add more. Up to three servings per stack count.
+quick_aromapoints_body,Cooked food on display gives off aroma. Higher-calorie dishes give off more. Each square a stack occupies counts for up to one serving.
 quick_aromaodds_heading,What more aroma does
 quick_aromaodds_body,"At normal reputation, an eligible arrival has a 40% chance at 20 aroma, 50% at 40 and 55% at 80. Further gains taper off."
 quick_aromavisit_heading,How often they visit
@@ -1577,9 +1586,9 @@ quick_aromavisit_body,"You need a sweet potato stove. Up to two aroma diners can
 handbook_2_title,Starting out
 handbook_2_intro,"The Culinary Apprentice starts in the trade. Other shopkeepers join by installing the fixed stove, visiting the Food Shop for the first time or completing a qualifying culinary sale."
 handbook_2_1_title,The apprentice
-handbook_2_1_body,"Your counter has a fitted stove. Storage holds a hydroponic with nutrient water, a full battery, six sweet potatoes, two seedlings and this guide. You start with 100 fewer credits and pay 40 more in starting rent."
+handbook_2_1_body,"Your counter has a fitted stove. Storage holds a hydroponic unit with nutrient water, a full battery, two sweet-potato seeds and this guide. Six sweet potatoes are on the back counter. You start with 100 fewer credits and pay 40 more in starting rent."
 handbook_2_2_title,Ask Wild to fit a stove
-handbook_2_2_body,"The stove runs on shop power. Its six free sweet potatoes go onto the racks first, then into storage. A failed installation costs neither money nor a favour. Ahe visits the day after installation."
+handbook_2_2_body,The stove runs on shop power. The six free regular sweet potatoes are on the back counter. A failed installation costs neither money nor a favour. Ahe visits the day after installation.
 handbook_2_3_title,Finding your way
 handbook_2_3_body,"Once you join, diners take the place of some food buyers. Open Wanted at the top of the book for portraits and bounties."
 handbook_3_title,Your first roast
@@ -1627,7 +1636,7 @@ handbook_8_1_body,Qualifying dishes earn reputation based on the sale or purchas
 handbook_8_2_title,Check your standing
 handbook_8_2_body,Check the reputation panel for your current standing. The morning report shows how much it changed yesterday.
 handbook_8_3_title,Combination bonuses
-handbook_8_3_body,"Double cheese, three sauces, platters and certain signature chef tools can earn extra reputation on a sale. Each qualifying bonus counts once."
+handbook_8_3_body,"Double cheese, three sauces, platters and certain signature chef tools can earn extra reputation on a sale."
 handbook_9_title,Food Shop
 handbook_9_intro,"Visit the Food Shop from the map after closing. An outing costs one customer the next day. Buy beef here in a pinch. For regular batches of mince, ordering from the slaughterhouse costs less."
 handbook_9_1_title,Get a quote
@@ -1673,7 +1682,7 @@ handbook_14_intro,Power the tabletop electric oven and leave room in its output.
 handbook_14_1_title,Grill a sausage
 handbook_14_1_body,"Roast a raw link in the oven. A boiled sausage can also be grilled. Make raw links yourself, buy them from Ellis or check the scavenger's stock."
 handbook_14_2_title,Make a hot dog
-handbook_14_2_body,"Put one grilled sausage in bread. Bake risen dough for bread, or buy bread from Ellis or at the Food Shop."
+handbook_14_2_body,"Put one boiled or grilled sausage in bread. Bake risen dough for bread, or buy bread from Ellis or at the Food Shop."
 handbook_14_3_title,Cheese and greens
 handbook_14_3_body,"Add them to bread or a hot dog. If the oven reports insufficient power for the batch, recharge before roasting."
 handbook_15_title,Three sauces
@@ -1699,29 +1708,29 @@ handbook_17_1_body,"Drag a raw egg onto flour for one portion of egg dough. You 
 handbook_17_2_title,Let it rise
 handbook_17_2_body,Drag yeast or risen dough onto fresh dough. It rises after four customers or one night. The starter can be reused. Egg dough works too.
 handbook_17_3_title,Choose the dough
-handbook_17_3_body,Cut unleavened dough into noodles or use it for dumplings. Risen dough is for bread and steamed buns. Dough with unreadable fermentation data cannot be used.
-handbook_18_title,"Bread, noodles, dumplings and buns"
+handbook_17_3_body,Use unleavened dough for dumplings. Risen dough is for bread and steamed buns. Dough with unreadable fermentation data cannot be used.
+handbook_18_title,"Bread, dumplings and buns"
 handbook_18_intro,"Use meat, fish or octopus mince as filling. It may be raw or cooked."
 handbook_18_1_title,Bread
-handbook_18_1_body,Bake risen dough in the tabletop oven. Add a grilled sausage for a hot dog.
+handbook_18_1_body,Bake risen dough in the tabletop oven. Add a boiled or grilled sausage for a hot dog.
 handbook_18_2_title,Noodles
 handbook_18_2_body,"Cut unleavened dough with a knife for fresh noodles, or cut egg dough for fresh egg noodles. Cook them in the electric wok."
 handbook_18_3_title,Dumplings and buns
 handbook_18_3_body,"Wrap filling in plain dough for dumplings. Steam or boil them for +0.20 reputation per serving. Risen dough makes steamed buns worth +0.25 per serving, before difficulty."
 handbook_19_title,The steamer and rice
-handbook_19_intro,Each batch uses 50 mL of water. The steamer has a 2×2 food tray. Put a bottle containing at least half water in the water slot.
+handbook_19_intro,The steamer has a 2×2 tray. Use a regular bottle. At least half the liquid must be water. Each basket that cooks or reheats food uses 50 mL per round. All baskets in the same appliance share 1 kJ that round.
 handbook_19_1_title,Load the steamer
 handbook_19_1_body,"Steam raw rice, bun blanks, raw dumplings or liquid egg. Set the whole loaded steamer on a regular pot or in the tabletop oven."
-handbook_19_2_title,Collect the batch
-handbook_19_2_body,The batch cooks at the next customer or overnight. Take cooked food out before reloading.
+handbook_19_2_title,Collect the batch and reheat leftovers
+handbook_19_2_body,Food cooks when the next customer arrives or overnight. Collect it on the right of the oven or pot. The steamer and bottle stay in place for the next batch.
 handbook_19_3_title,If water is low
-handbook_19_3_body,The message gives the available and required mL. Switch to a fuller bottle. Split stacked ingredients into single portions.
+handbook_19_3_body,A basket with less than 50 mL waits. Hover over the highlighted water slot or its bottle to see why. Uncooked ingredients stay in the basket.
 handbook_20_title,"Cooking pot, skewers and MSG"
 handbook_20_intro,The regular pot has a 4×4 input and a slot for bottled water or broth. Cooking finishes at the next customer or overnight.
 handbook_20_1_title,Oden skewers
 handbook_20_1_body,"Each skewer takes 50 g of food and 20 mL of broth. Try meat, fish, greens, sweet potato or nutrifruit. The panel shows how many servings fit and the broth needed. Each batch has a serving limit."
 handbook_20_2_title,Other uses
-handbook_20_2_body,"Boil whole sausages, raw dumplings, eggs or a whole young octopus. A boiled sausage can be grilled later."
+handbook_20_2_body,"Boil whole sausages, raw dumplings, eggs or a whole young octopus. A boiled sausage can go straight into bread or be grilled later."
 handbook_20_3_title,MSG broth
 handbook_20_3_body,"Add MSG seasoning to a broth bottle, 1 mL at a time. Leave space in the bottle. Food cooked in this broth gains a single 5% value bonus. Dumplings also accept MSG broth. MSG in both the filling and broth still gives only one 5% bonus."
 handbook_21_title,Eggs
@@ -1733,9 +1742,9 @@ handbook_21_2_body,"Drag a raw egg onto a bottle with at least 50 mL free to add
 handbook_21_3_title,Steamed egg
 handbook_21_3_body,"Use at least 50 mL of liquid egg. Steam as is for egg custard, or mix one part egg with one to two parts water. Put the container in a watered steamer. Once set, it cannot accept more liquid."
 handbook_22_title,The wok and skillet
-handbook_22_intro,Power the electric wok or skillet. Stir-frying uses 1 kJ. Leave a space for the cooked food.
+handbook_22_intro,Power the wok or skillet to use it. The wok uses 1 kJ per portion. Leave room for the cooked food.
 handbook_22_1_title,Electric wok
-handbook_22_1_body,"Scramble eggs or dry-fry raw rice for toasted rice. Stir-fry cooked rice or fresh noodles on their own, or add an egg for egg fried rice or egg noodles."
+handbook_22_1_body,"Scramble eggs. Stir-fry cooked rice on its own or add an egg for egg fried rice. Stir-fry a whole stack of cooked rice. Egg dishes use one egg per portion. If eggs or power run short, the rest stays in the wok."
 handbook_22_2_title,Electric skillet
 handbook_22_2_body,Use one whole beef cut and an egg to make French-style steak and egg.
 handbook_22_3_title,If it will not cook
@@ -1751,19 +1760,17 @@ handbook_23_3_body,"Check the fridge has power, then wait one cycle."
 handbook_24_title,Sashimi and sushi
 handbook_24_intro,"Use a knife on a full fish fillet, eel fillet, alfonsino cut or octopus tentacle for one 1×2 piece of sashimi. Grilled pieces can also be sliced."
 handbook_24_1_title,Shape the sushi
-handbook_24_1_body,"Steam rice or buy it from Chef Chen. Enter the trade on the first story day and Chen aims for day four, or day five if it is busy. Otherwise he visits on your third to fifth day in the trade. Top a portion with sashimi or a whole boiled young octopus or caviar. Caviar sushi with two portions of rice counts toward a regular platter. Rice and greens vary each visit. Chen brings 4–8 portions of rice and 2 eggs at first, 6–10 and 3 eggs from day 20, and 8–12 and 4 eggs from day 40."
-handbook_24_2_title,Two portions of rice
-handbook_24_2_body,One-rice sushi sells for its ingredient value and earns no culinary reputation. A second portion makes a complete piece worth 1.5 times the combined value of the topping and both portions of rice. Selling it can earn culinary reputation.
-handbook_24_3_title,Sell to Nagi
-handbook_24_3_body,Nagi buys sushi made with a regular octopus tentacle and two portions of rice at base value. He sets a limit each visit; check his quote.
+handbook_24_1_body,"Steam rice or buy it from Chef Chen. Enter the trade on the first story day and Chen aims for day four, or day five if it is busy. Otherwise he visits on your third to fifth day in the trade. Top a portion with sashimi or a whole boiled young octopus or caviar. Caviar sushi counts toward a regular platter. Rice and greens vary each visit. Chen brings 4–8 portions of rice and 2 eggs at first, 6–10 and 3 eggs from day 20, and 8–12 and 4 eggs from day 40."
+handbook_24_2_title,One portion per piece
+handbook_24_2_body,A piece is worth 1.5 times the combined value of the topping and one portion of cooked rice. Selling it can earn culinary reputation.
+handbook_24_3_title,Nagi
+handbook_24_3_body,Nagi no longer buys octopus sushi.
 handbook_25_title,Plates and platters
-handbook_25_intro,A plate holds 2×4 cells of food and is reusable. Double-click a stack of five plates to unpack it.
+handbook_25_intro,"Combine sushi or sashimi directly, then take the pieces apart."
 handbook_25_1_title,Sushi platter
-handbook_25_1_body,"Use three different kinds of sushi, each made with two portions of rice. Completed platters are worth 25% more than the combined value of the food on the plate."
+handbook_25_1_body,"Use three different kinds of sushi, each made with one portion of rice. Completed platters are worth 25% more than the combined value of the food on the plate."
 handbook_25_2_title,Sashimi platter
-handbook_25_2_body,Use three pieces of sashimi. They can be the same kind. Keep each platter to one food family. Individual pieces can be removed; the display changes back as you empty it.
-handbook_25_3_title,Unpacking plates
-handbook_25_3_body,Make space for all five plates before double-clicking. If there is too little room the stack stays intact.
+handbook_25_2_body,Use three pieces of sashimi. They can be the same kind. Keep each platter to one food family. Individual pieces can be removed.
 handbook_26_title,The food processor
 handbook_26_intro,"Buy the machine first. It mills flour, minces meat, kneads dough, juices fruit and pulps mushrooms. Its panel lists the power needed for each batch."
 handbook_26_1_title,Input order
@@ -1777,7 +1784,7 @@ handbook_27_1_body,"Ellis brings raw sausages, bread, condiments and crop seeds 
 handbook_27_2_title,"Ahe, Nagi and the aquatics trader"
 handbook_27_2_body,Ahe sells roots and seedlings and buys ordinary home-grown roots. Nagi brings fish or eel fillets and octopus tentacles; after 400 in trade he brings live octopus. The aquatics trader alternates octopus and alfonsino eggs.
 handbook_27_3_title,Selling stock back
-handbook_27_3_body,"Buy-and-sell merchants such as Ahe and Nagi refuse their own unaltered stock. Ahe accepts eligible home-grown roots. Before buying wholesale, make room for the goods."
+handbook_27_3_body,"Buy-and-sell merchants such as Ahe refuse their own unaltered stock. Ahe accepts eligible home-grown roots. Before buying wholesale, make room for the goods."
 handbook_28_title,Ordering slaughterhouse meat
 handbook_28_intro,"After Wild's referral, use Owen Pike's contact card to call the slaughterhouse."
 handbook_28_1_title,Place an order
@@ -1805,7 +1812,7 @@ handbook_30_3_body,The beer and both eggs must be yours. Gather a complete ratio
 handbook_31_title,Doing business with Rook
 handbook_31_intro,Choose a faction for your welcome gift on your first call. Each gift or service starts a shared one-to-four-day cooldown.
 handbook_31_1_title,Buy standing
-handbook_31_1_body,"Call after Wild introduces you. For Black Market, Lower Levels or Upper Levels reputation, the phone shows the cost and actual gain. Ingredient orders require the price, runner fee and culinary reputation upfront. Only one ingredient order can be outstanding."
+handbook_31_1_body,"Call after Wild introduces you. For Black Market, Lower Levels or Upper Levels reputation, the phone shows the cost and actual gain. Rook lets you trade reputation and some money for a variety of foods."
 handbook_31_2_title,District contacts
 handbook_31_2_body,"Spend 2 Lower Levels reputation for keycards, crates or modules, or 2 Upper Levels reputation for one item from up there. It arrives the next day. Rook refuses a deal if the reputation cost would trigger lethal retaliation."
 handbook_31_3_title,Risk
@@ -1856,8 +1863,8 @@ handbook_37_1_title,When chefs visit
 handbook_37_1_body,Nagi starts on store day 2–3 and returns after 3–5 days. Chen starts on culinary day 3–5 and returns after 4–6. Hélène starts on culinary day 12–16 and returns after 6–8. Only one visits per day; clashes carry over.
 handbook_37_2_title,Signature equipment
 handbook_37_2_body,"Look for the wave-pattern knife, Chef Chen's electric wok and Hélène's temperature-controlled oven. Dishes record the tool or knife work and can earn extra reputation when sold."
-handbook_37_3_title,Special orders
-handbook_37_3_body,"Some chefs buy particular dishes at base value up to a per-visit limit. At −60 culinary reputation or below, wanted chefs stop visiting of their own accord."
+handbook_37_3_title,Chef visits
+handbook_37_3_body,"At −60 culinary reputation or below, wanted chefs stop visiting of their own accord."
 handbook_38_title,Temperature-controlled oven
 handbook_38_intro,Buy and power Hélène's oven. Choose a mode before setting the temperature.
 handbook_38_1_title,Three modes
@@ -1871,7 +1878,7 @@ handbook_39_intro,Reach 20 once to earn chef recognition. Each visiting chef who
 handbook_39_1_title,Positive tiers
 handbook_39_1_body,"20: chef recognition. 40: +20% to preparation, combination and equipment reputation bonuses. 60: a diner waits at opening. 80: Food Shop discount of 20%. 100: renowned kitchen."
 handbook_39_2_title,Negative tiers
-handbook_39_2_body,−20: selling contraband food triggers a report with double crime for the trade. −40: each eligible ordinary food buyer has a 25% chance to go elsewhere. −60: wanted chefs stop visiting. −80: special suppliers stop and Rook refuses new orders. Prepaid orders are still delivered.
+handbook_39_2_body,−20: selling contraband food doubles the crime points from that sale. −40: each eligible ordinary food buyer has a 25% chance to go elsewhere. −60: wanted chefs stop visiting. −80: special suppliers stop and Rook refuses new orders. Prepaid orders are still delivered.
 handbook_39_3_title,At −100
 handbook_39_3_body,This triggers a death ending. Rook charges culinary reputation as well as cash. Check the quote before ordering.
 handbook_40_title,Contraband food and Dream Dust
@@ -1881,7 +1888,7 @@ handbook_40_1_body,Drag a portion of your own Dream Dust onto a solid food you o
 handbook_40_2_title,Price
 handbook_40_2_body,A contraband modifier applies only when the buyer accepts the food and the market effect is eligible. Read the trade tablet for the actual buyer's quote.
 handbook_40_3_title,Searches and reports
-handbook_40_3_body,"The dish counts as contraband during searches. At −20 culinary reputation or below the buyer reports a contraband food sale, doubling crime for that trade."
+handbook_40_3_body,"The dish counts as contraband during searches. At −20 culinary reputation or below, selling contraband food doubles the crime points from that sale."
 handbook_41_title,Culinary Wanted Board
 handbook_41_intro,"Open Wanted at the top of this book for portraits, current status and bounties. Select a portrait for details."
 handbook_41_1_title,Identify a visitor
@@ -1904,7 +1911,7 @@ handbook_44_2_title,Collecting gifts
 handbook_44_2_body,"Clear storage for pending gifts, or use the right-click option to make room for gifts. Chef gifts and samples, the farm welcome gift and remaining meat, and Rook's packages can be delivered later if full."
 handbook_44_3_title,Full machines
 handbook_44_3_body,"Empty the output area first. The mortar, processor, sausage maker, oven and wok wait if their products cannot fit."
-guide_wanted_tab,Wanted
+guide_wanted_tab,Wanted Board
 guide_chapter_1,1. Your first sweet potatoes
 guide_chapter_2,2. Sausages and hot dogs
 guide_chapter_3,"3. Rice, cooking and chickens"
@@ -1973,7 +1980,7 @@ rook_food_loses_80,After this order you lose your 20% food shop discount.
 rook_food_loses_100,After this order fewer high-end diners will visit.
 farm_return_add,Add {0} credits to my stake
 farm_return_skip,Keep my current stake
-farm_return_more,"That puts your stake at {0} credits, boss! After seven nights at that stake, your beef will be worth {1} credits. That's {2} more. Thanks for backing us, boss. You keep this ranch going!"
+farm_return_more,"That puts your stake at {0} credits, boss! After seven nights at that stake, your share of regular-grade beef is worth {1} credits on average. That's {2} more. Thanks for backing us, boss. You keep this ranch going!"
 farm_return_same,"Your stake is now {0} credits, boss! That's still in the same band, so after seven nights you still get {1} credits' worth of beef."
 farm_return_skip_reply,Fair enough. I'll keep your share as it stands. Have a look at what I brought today.
 farm_return_offer,"Care to take a bigger stake in the herd, boss? Another hundred credits, three hundred, or shall we keep things as they are?"
@@ -2000,6 +2007,7 @@ phone_order_place,Pick slot
 wine_pour_value_warning,Pouring this out will greatly reduce its value.
 octopus_dead_arm_status,Dead. Arms left to harvest: {0}.
 octopus_arm_gone,Arm {0}: no meat left
+pressure_migration_no_space,"Clear space for one aquarium in this cabinet. After you reopen the shop or reload, the old pressure aquarium will turn into an aquarium with a pressure accessory."
 cut_no_space,Not enough room for the cut food.
 ground_caffeine_name,Ground caffeine
 ground_caffeine_desc,Add to one dish for a pick-me-up. Adds 10 value once per dish.
@@ -2043,7 +2051,7 @@ culinary_tier_40_desc,"Earn 20% more bonus culinary reputation from preparation,
 culinary_tier_40_flavor,They have to try this.
 rep_line_process,Preparation: reputation +{0}%
 rep_line_double_cheese,Double cheese: reputation +{0}%
-rep_line_triple_sauce,Three sauces: reputation +{0}%
+rep_line_triple_sauce,Two sauces  Reputation +{0}%
 rep_line_great_wave_knife,Wave knife: reputation +{0}%
 rep_line_master_wok,Master wok: reputation +{0}%
 rep_line_precision_oven,Precision oven: reputation +{0}%
@@ -2063,16 +2071,17 @@ plate_pack_left,Plate pack ({0} left)
 equipment_incomplete_load,Some kitchen equipment could not be loaded. The previous save is protected. Exit and reload a complete save. You can copy diagnostics in Assist Settings.
 merchant_owned_no_room,Your {0} is still inside the merchant's goods and there is no room for it. Dismiss again to leave it behind.
 market_take_home,Your purchases will be sent to the shop counter or storage. Leave now?
+market_counter_restore_retry,Some items couldn’t go back on the counter. Return to the shop and try again next time.
 market_finish_drag,Put down the item you are dragging before leaving.
 food_hot,Heated
 food_degrees,Temperature {0} °C
 pot_mode,Change heat setting
-pot_heat_once,Heat once (1 kJ)
+pot_heat_once,Heat
 pot_boil,Boil
 pot_medium,Medium-high
 pot_fry,Fry
 pot_owned,Buy this pot to use it.
-pot_heat_empty_tray,Remove the ingredients to heat the liquid on its own.
+pot_heat_empty_tray,"No need to press this while there's food in the pot; it cooks when the next customer walks in or overnight. To heat the broth first, take the food out."
 pot_need_oil,Use pure cooking oil for frying.
 pot_need_liquid,Insert a bottle of liquid.
 pot_medium_hint,Insert liquid and select Heat once.
@@ -2137,15 +2146,15 @@ catalog_oven_sashimi_eel_body,Slice the eel before baking for a bite-sized rice 
 catalog_oven_sashimi_alfonsino_title,Baked alfonsino slices
 catalog_oven_sashimi_alfonsino_body,Bake the thin slices cut from an alfonsino.
 catalog_oven_greens_title,Roasted greens
-catalog_oven_greens_body,Roast a bunch of greens. Leftover leaves can go into a green sausage.
+catalog_oven_greens_body,Roast greens in the oven. Add them to bread or use them in vegetable sausages.
 catalog_oven_mushroom_title,Roasted mushroom
 catalog_oven_mushroom_body,"Roast meal caps or dream caps, or use them for sauce. Dream caps work with or without the edible module; their components and contraband status are retained."
 catalog_oven_berry_title,Baked BloomBerries
 catalog_oven_berry_body,Eat the baked berries or crush them for juice.
 catalog_oven_cheese_title,Baked cheese
-catalog_oven_cheese_body,Warm the cheese in the countertop oven until soft.
-catalog_oven_snack_title,Warmed snack
-catalog_oven_snack_body,Warm the snack in the oven and serve.
+catalog_oven_cheese_body,Soften cheese in the oven and add it to bread or a hot dog.
+catalog_oven_snack_title,Warm a snack bar
+catalog_oven_snack_body,Warm a snack bar in the oven. Serve it on its own or use it as a filling for a stuffed sweet potato.
 catalog_drink_processed_juice,Puice
 catalog_drink_soda_red,Soda
 catalog_drink_processed_milk,Pilk
@@ -2180,15 +2189,15 @@ catalog_bake_small_fruit_body,Roast the little fruit until soft. Eat it whole or
 catalog_bake_huge_fruit_title,Roast a giant nutrifruit
 catalog_bake_huge_fruit_body,Give the giant fruit enough room in the oven and roast it whole.
 catalog_cut_pocket_title,Slit a pocket
-catalog_cut_pocket_body,Slit a raw sweet potato or nutrifruit with a blade.\nFillings go in without it.
-catalog_fill_pocket_title,Potato pocket with raw filling
-catalog_fill_pocket_body,"Tuck one raw filling into a sweet potato or nutrifruit, then roast them together.\nFilling: raw mince, fish or octopus mash, or a raw egg\nRaw: drag the filling straight on. No slit needed\nRoasted: fill it the same way\nSize: medium or larger sweet potato or nutrifruit"
+catalog_cut_pocket_body,Drag a blade onto a sweet potato or Nutrifruit to slit it. You can also add filling directly.
+catalog_fill_pocket_title,Stuff a sweet potato or Nutrifruit
+catalog_fill_pocket_body,"Drag raw meat, fish or octopus mash, or an egg, onto a sweet potato or Nutrifruit and roast it. Regular sizes hold one filling. A giant Nutrifruit can take one or two."
 catalog_stuff_raw_cooked_title,Fill a raw tuber with cooked filling
 catalog_stuff_raw_cooked_body,"A raw sweet potato or nutrifruit takes cooked fillings too. Fill it, then roast.\nCooked fillings: boiled, baked, fried or scrambled egg, or cooked mash.\nSweet: a chocolate bar or an energy bar"
 catalog_stuff_baked_cooked_title,Ready-to-eat stuffed potato
 catalog_stuff_baked_cooked_body,"A roasted sweet potato or nutrifruit is ready to eat once it has a cooked filling.\nCooked fillings: boiled, baked, fried or scrambled egg, or cooked mash.\nSweet: a chocolate bar or an energy bar"
-catalog_finish_pocket_title,Bake the stuffed potato
-catalog_finish_pocket_body,Bake the whole pocket to cook the tuber and its filling through.
+catalog_finish_pocket_title,Roast a stuffed sweet potato or Nutrifruit
+catalog_finish_pocket_body,Roast the stuffed sweet potato or Nutrifruit whole. Use the tabletop oven for a giant Nutrifruit.
 catalog_make_greens_sausage_title,Make leafy-green sausages
 catalog_make_greens_sausage_body,Greens on their own make a green sausage in a powered sausage maker.\nSmall bunch (100 g): 1 link\nLarge bunch: 2 links
 catalog_make_veg_sausage_title,Make vegetable sausages
@@ -2204,11 +2213,11 @@ catalog_make_mixed_example_body,"Fillings are used in the order you load them. T
 catalog_grill_sausage_title,Oven-roasted sausage
 catalog_grill_sausage_body,Brown a raw sausage in the countertop oven.\nSimmered ones work too: yesterday's link from the pot can be grilled for bread today
 catalog_boil_sausage_title,Broth-simmered sausage
-catalog_boil_sausage_body,Simmer a whole link in a pot of broth and lift it out intact.
+catalog_boil_sausage_body,Simmer a whole link in a pot of broth and lift it out intact. It can go straight into bread.
 catalog_hotdog_title,Hot dog
-catalog_hotdog_body,Tuck a grilled sausage into bread.\nEach hot dog earns 0.10 base reputation. Two extras add more:\n　Double cheese\n　All three sauces\nEach adds 0.05 base reputation per serving. They stack
+catalog_hotdog_body,Tuck a boiled or grilled sausage into bread.\nEach hot dog earns 0.10 base reputation. Two extras add more:\n　Double cheese\n　Ketchup and hot sauce\nEach adds 0.05 base reputation per serving. They stack
 catalog_garnish_title,Dress a snack
-catalog_garnish_body,"Add cheese or greens to bread. Once the sausage is in the bun, you can add ketchup, mustard or hot sauce. Baked potato and sweet potato pockets take all three too."
+catalog_garnish_body,"Add cheese or greens to bread. Once the sausage is in the bun, you can add ketchup and hot sauce. Baked potato and sweet potato pockets take both too."
 catalog_mash_title,"Meat, fish and octopus mash"
 catalog_mash_body,"Grind meat, fish fillets or octopus into filling.\nMeat: 1 scoop per 100 g\nFish and octopus: 1 scoop per 50 g\nAnything left over: 1 smaller scoop"
 catalog_cut_chicken_title,Cut up a chicken
@@ -2219,8 +2228,8 @@ catalog_mash_processed_title,Mash processed meat
 catalog_mash_processed_body,Grind processed meat in the mortar and tuck it into a roasted potato.\nOne 400 g block: four 100 g portions
 catalog_bake_mash_title,Bake a portion of mash
 catalog_bake_mash_body,"Roast a scoop of meat, fish or octopus mash for a ready-cooked potato filling."
-catalog_fruit_mash_title,Mash nutrifruit for plating
-catalog_fruit_mash_body,Mash a whole 2×2 roasted nutrifruit.\nUse: the right size to plate with the precision-roasted fillet
+catalog_fruit_mash_title,Cooked Nutrifruit mash
+catalog_fruit_mash_body,Grind a regular roasted Nutrifruit in a mortar or food processor.
 catalog_other_fruit_mash_title,Mash a roasted tuber
 catalog_other_fruit_mash_body,Any roasted sweet potato or nutrifruit can be ground into mash.\nMortar: fits 2×2 only\nLarger pieces: use the food processor
 catalog_oden_title,Oden skewers
@@ -2232,7 +2241,7 @@ catalog_chicken_mushroom_body,Simmer the prepared chicken and mushrooms in water
 catalog_steam_mantou_title,Steam mantou
 catalog_steam_mantou_body,Steam risen dough without a filling.
 catalog_roast_meat_title,Whole roast beef
-catalog_roast_meat_body,"Roast a whole cut of beef, steak or fillet.\nThen: serve it as it is, or finish it in the skillet with an egg"
+catalog_roast_meat_body,Roast the beef or steak whole in the tabletop oven. Serve it as it is or put it in a skillet with an egg.
 catalog_steak_egg_title,Steak à cheval
 catalog_steak_egg_body,Put a whole cut of beef and an egg in the electric skillet and fry them together.
 catalog_flour_title,Mill flour
@@ -2242,7 +2251,7 @@ catalog_dough_body,Work liquid into flour to make dough.\nPlain dough: 50 mL of 
 catalog_leaven_title,Let dough rise
 catalog_leaven_body,"Dough has to rise before it becomes bread or steamed buns.\nAdd yeast or use risen dough as a reusable starter.\nWait: 4 customers, or overnight"
 catalog_bread_title,Bake bread
-catalog_bread_body,"Bake the risen dough into bread, ready for a grilled sausage."
+catalog_bread_body,"Bake the risen dough into bread, ready for a boiled or grilled sausage."
 catalog_noodles_title,Cut fresh noodles
 catalog_noodles_body,Slice unleavened dough into noodles. Both plain and egg dough work.
 catalog_dumpling_title,Fold a dumpling
@@ -2256,7 +2265,7 @@ catalog_bun_body,"Wrap risen dough around one filling and pinch it shut, ready f
 catalog_steam_bun_title,Steamed bun
 catalog_steam_bun_body,Steam raw buns in the steamer.\nWater: put a bottle of water in the steamer's water slot\nHeat: set the steamer on the cooking pot or in the oven
 catalog_steam_rice_title,Steamed rice
-catalog_steam_rice_body,Steam rice and water together in the steamer.\nHeat: set the steamer on the cooking pot or in the oven\nCook a few extra servings for sushi
+catalog_steam_rice_body,Load the rice and a water bottle into the steamer and place it in the pot or oven. Each basket uses 50 mL. Freshly cooked rice shares 30 mL of that water.
 catalog_bake_egg_title,Baked egg
 catalog_bake_egg_body,"Bake a whole egg in the oven, then use it to fill a potato pocket."
 catalog_fry_egg_title,Fried egg
@@ -2266,9 +2275,9 @@ catalog_scramble_egg_body,Crack an egg into the wok and stir until softly set. E
 catalog_boil_egg_title,Boiled egg
 catalog_boil_egg_body,Simmer the egg in a pot of broth and take it out whole.
 catalog_egg_liquid_title,Beat an egg
-catalog_egg_liquid_body,Beat an egg. Set a container underneath first.\nYield: 50 mL per egg
+catalog_egg_liquid_body,"Put eggs in the food processor, fit a collecting bottle and start processing. Each egg yields 50 mL of beaten egg."
 catalog_set_egg_title,Set egg
-catalog_set_egg_body,Steam undiluted beaten egg in its own small container until set.\nEgg: no water added\nThe steamer needs water first
+catalog_set_egg_body,Use at least 50 mL of beaten egg. Steam it plain or add up to twice its volume in water. Place the container in the steamer and supply the basket with another 50 mL of water.
 catalog_custard_title,Steamed egg custard
 catalog_custard_body,Thin beaten egg with water and steam it in its container.\nRatio: 1 part egg to 1–2 parts water\nThe steamer needs water first
 catalog_toast_rice_title,Toast rice grains
@@ -2287,10 +2296,10 @@ catalog_fried_noodles_title,Egg fried noodles
 catalog_fried_noodles_body,Stir-fry fresh noodles with an egg in the wok.
 catalog_coat_rice_title,Coat rice in egg
 catalog_coat_rice_body,"Stir a raw egg into cooked rice so every grain is coated.\nEgg: 1 raw egg, or 50 mL of beaten egg"
-catalog_first_fry_title,First fry for golden rice
+catalog_first_fry_title,Egg-coated fried rice
 catalog_first_fry_body,Fry the egg-coated rice on its own until the grains separate.
 catalog_add_egg_title,Fold in scrambled egg
-catalog_add_egg_body,"After the first stir-fry, fold one serving of scrambled egg into the rice."
+catalog_add_egg_body,Stir one serving of scrambled egg into egg-coated fried rice and fry it again.
 catalog_golden_title,Golden egg fried rice
 catalog_golden_body,Return the rice and scrambled egg to the wok for a final stir-fry.
 catalog_octopus_hatch_title,Hatch a baby octopus
@@ -2340,9 +2349,9 @@ catalog_slice_baked_eel_body,Slice the roasted eel thinly and save a serving for
 catalog_slice_baked_alfonsino_title,Slice baked alfonsino
 catalog_slice_baked_alfonsino_body,Slice the baked alfonsino for a platter or a sushi topping.
 catalog_whole_octopus_title,Whole simmered baby octopus
-catalog_whole_octopus_body,Simmer a baby octopus whole in the pot.\nFor Kraken sushi: choose a premium baby\n　and add MSG to the broth with the seasoning shaker first
+catalog_whole_octopus_body,Simmer a whole ordinary baby octopus in the pot. Water and MSG broth both produce whole simmered baby octopus.
 catalog_sushi_title,Shape a piece of sushi
-catalog_sushi_body,One serving of rice carries a slice of sashimi or a whole cooked baby octopus.\nFor a platter: add 1 more serving of rice
+catalog_sushi_body,One serving of rice carries a slice of sashimi or a whole cooked baby octopus.
 catalog_complete_sushi_title,Complete the sushi
 catalog_complete_sushi_body,Add another serving of rice. A few different varieties will make a platter.
 catalog_cut_eel_title,Eel sashimi
@@ -2350,13 +2359,13 @@ catalog_cut_eel_body,Cut an eel fillet into sashimi for an eel sushi topping.
 catalog_cut_alfonsino_title,Alfonsino sashimi
 catalog_cut_alfonsino_body,Slice the alfonsino fillet into sashimi and serve it bright side up.
 catalog_fine_adult_octopus_title,Feed an adult octopus
-catalog_fine_adult_octopus_body,"Extra meals turn an adult octopus into a premium one.\n1 a day: prime farm beef or alfonsino fillet\n　at least 100 kcal\nHow long: 8 healthy nights\nKeep one live octopus in the tank, then drag its meal onto the tank"
+catalog_fine_adult_octopus_body,"Extra meals turn an adult octopus into a premium one.\nOnce a day: one portion of fish fillet or beef worth at least 100 kcal\nHow long: 8 healthy nights\nKeep one live octopus in the tank, then drag its meal onto the tank"
 catalog_fine_baby_title,Raise a premium baby octopus
-catalog_fine_baby_body,"Feed a baby octopus well and it becomes a premium one.\nEach meal: alfonsino fillet or prime farm beef, at least 100 kcal\nHow long: 8 healthy nights\nPremium octopuses also produce premium young"
+catalog_fine_baby_body,Feed a baby octopus well and it becomes a premium one.\nOnce a day: one portion of fish fillet or beef worth at least 100 kcal\nHow long: 8 healthy nights\nPremium octopuses also produce premium young
 catalog_season_broth_title,Season the broth with MSG
 catalog_season_broth_body,"Shake MSG from the MSG seasoning shaker into a bottle of water to make seasoned broth.\n1 mL each time. Leave space in the bottle\nThen: place the bottle in the cooking pot's broth slot\nFood cooked in this broth takes on the MSG\n+5% value, counted once"
 catalog_msg_baby_title,Premium baby octopus in MSG broth
-catalog_msg_baby_body,"Add MSG to the broth with the seasoning shaker, then simmer the premium baby whole.\nUse: keep it for Kraken sushi"
+catalog_msg_baby_body,"Season the broth with MSG, then simmer a whole premium baby octopus in it. Use the finished octopus for Kraken sushi if it contains MSG."
 catalog_eel_roll_title,Shape eel sushi
 catalog_eel_roll_body,Press eel sashimi onto a portion of rice.
 catalog_alfonsino_roll_title,Shape alfonsino sushi
@@ -2367,8 +2376,8 @@ catalog_finish_caviar_title,Complete caviar sushi
 catalog_finish_caviar_body,Add a second serving of cooked rice to use this variety in a sushi platter.
 catalog_roe_roll_title,Shape alfonsino roe sushi
 catalog_roe_roll_body,Lay the alfonsino roe directly on a serving of cooked rice.
-catalog_kraken_roll_title,Shape whole cooked premium baby octopus sushi
-catalog_kraken_roll_body,Seat the whole premium baby octopus from the seasoned broth on one portion of rice.
+catalog_kraken_roll_title,Kraken sushi
+catalog_kraken_roll_body,Place one premium baby octopus in MSG broth on one serving of rice.
 catalog_finish_eel_title,Complete eel sushi
 catalog_finish_eel_body,Add a second serving of rice to the eel sushi so it can share a platter with alfonsino.
 catalog_finish_alfonsino_title,Complete alfonsino sushi
@@ -2378,33 +2387,33 @@ catalog_finish_roe_body,Add a second serving of rice to the alfonsino roe sushi.
 catalog_finish_kraken_title,Kraken sushi
 catalog_finish_kraken_body,Add another serving of rice to the whole cooked premium baby octopus sushi to finish the Kraken.
 catalog_sashimi_plate_title,Sashimi platter
-catalog_sashimi_plate_body,Arrange 3 servings of sashimi on a plate.\nOne variety throughout works. So does a mix with eel or octopus
+catalog_sashimi_plate_body,Combine 3 servings of sashimi.\nOne variety throughout works. So does a mix with eel or octopus
 catalog_sushi_plate_title,Sushi platter
-catalog_sushi_plate_body,Plate 3 sushi with different toppings together.\nEach piece needs 2 servings of rice
+catalog_sushi_plate_body,Plate 3 different kinds of sushi together.\nEach piece needs 1 serving of rice
 catalog_grand_sushi_title,Deep-sea four-flavour sushi platter
-catalog_grand_sushi_body,"Nagi's platter puts four pieces on one plate.\nOne piece each: alfonsino, alfonsino roe\n　eel, Kraken octopus\nRice: 2 servings per piece"
+catalog_grand_sushi_body,"Nagi's platter combines four pieces.\nOne piece each: alfonsino, alfonsino roe\n　eel, Kraken octopus\nRice: 1 serving per piece"
 catalog_juice_title,Fresh berry juice
-catalog_juice_body,Crush BloomBerries and catch the juice in a bottle.\nChill for one powered fridge cycle in either zone for +20% value.
+catalog_juice_body,Grind BloomBerries in the mortar or food processor with a collecting bottle in place. Each yields 225 mL. Leave the juice in either compartment of a powered fridge overnight to chill.
 catalog_render_fat_title,Render animal fat
-catalog_render_fat_body,Render fatty meat in the precision oven.\nReceiving container: at least 450 mL of free space per piece
+catalog_render_fat_body,Load fatty meat and fit an oil bottle in the precision oven. Cook on high heat. Allow 450 mL of space per piece.
 catalog_mushroom_pulp_title,Mushroom pulp
 catalog_mushroom_pulp_body,Pulp meal caps or dream caps in the food processor.\nPlace a bottle in the liquid slot first. Dream caps work with or without the edible module; their components and contraband status are retained.
 catalog_mix_sauce_title,Mushroom and berry-wine sauce
-catalog_mix_sauce_body,"Mix three things in one container: mushroom pulp, berry wine and rendered animal oil.\nFor the fillet platter, one bottle needs at least:\n　50 mL of sauce in total\n　5 mL of mushroom\n　2 mL of oil\n　1% wine extract"
+catalog_mix_sauce_body,"Mix mushroom pulp, berry wine and animal oil in one bottle. Cook on low heat in Hélène's oven."
 catalog_cook_sauce_title,Cooked mushroom and berry-wine sauce
-catalog_cook_sauce_body,Put the mixed sauce in the precision oven's liquid slot and cook the mushroom through.\nMode: sauce\nTarget band: Sauce. Check that the hint confirms the target is in range.
-catalog_precision_fillet_title,Precision-roasted fillet
-catalog_precision_fillet_body,Hélène makes this with top-grade Kobe fillet.\nHow: place it whole in the precision oven\nMode: whole cuts\nTarget band: Roast / render. Check that the hint confirms the target is in range.
-catalog_grand_fillet_title,Fillet with mushroom and berry-wine sauce
-catalog_grand_fillet_body,"Three things share one 2×4 plate.\n1 precision-roasted fillet\n1 serving of cooked nutrifruit mash (2×2)\nA mini bottle with at least 50 mL of sauce\nThe sauce needs: 5 mL cooked mushroom, 2 mL oil\n　and at least 1% wine extract"
+catalog_cook_sauce_body,Place the premixed sauce in the sauce slot of the precision oven. Cook on low heat. The sauce cooks in its own bottle and food in the input stays in place.
+catalog_precision_fillet_title,Precision-roasted Kobe fillet
+catalog_precision_fillet_body,Cook a Kobe fillet on high heat in Hélène's oven. Collect the roasted fillet on the right. Add 50 mL of cooked mushroom and berry-wine sauce to make her signature dish.
+catalog_grand_fillet_title,Precision-roasted Kobe fillet with mushroom and berry-wine sauce
+catalog_grand_fillet_body,Drag cooked mushroom and berry-wine sauce onto a precision-roasted Kobe fillet. Each fillet takes 50 mL. The rest stays in the bottle.
 catalog_buy_bread_title,Buy ready-made bread
-catalog_buy_bread_body,Pick up ready-made bread at the Food Shop for your grilled sausages.
+catalog_buy_bread_body,Pick up ready-made bread at the Food Shop for your boiled or grilled sausages.
 catalog_buy_voyage_sausage_title,Buy raw sausages from the travelling merchant
-catalog_buy_voyage_sausage_body,"Ellis brings raw sausages back from his trips. Roast a link for a hot dog, or slip it into the soup pot."
+catalog_buy_voyage_sausage_body,"Ellis brings raw sausages back from his trips. Boil or grill a link for a hot dog."
 catalog_buy_scav_sausage_title,Find a raw sausage among a scavenger’s wares
 catalog_buy_scav_sausage_body,A scavenger selling food will sometimes have a raw sausage among the day’s finds.
 catalog_buy_voyage_bread_title,Buy bread from the travelling merchant
-catalog_buy_voyage_bread_body,"Ellis brings bread in on his ship, too. Add a grilled link and you have a hot dog."
+catalog_buy_voyage_bread_body,"Ellis brings bread in on his ship, too. Add a boiled or grilled link and you have a hot dog."
 catalog_buy_scav_bread_title,Find bread among a scavenger’s wares
 catalog_buy_scav_bread_body,Food-selling scavengers sometimes turn up with bread. Pick up a roll when you see one.
 catalog_buy_sweet_title,Buy sweet potatoes
@@ -2444,17 +2453,17 @@ catalog_buy_beef_body,Pick up beef at the Food Shop if you need it before the ne
 catalog_buy_chick_title,Buy a chick at the Food Shop
 catalog_buy_chick_body,The Food Shop sells chicks. You can buy an empty cage there separately.
 catalog_buy_helene_steak_title,Find steak at Hélène’s counter
-catalog_buy_helene_steak_body,Hélène brings a cut of beef when she visits. It can be steak or fillet.
+catalog_buy_helene_steak_body,Hélène brings several steaks on every visit.
 catalog_buy_helene_fillet_title,Find fillet at Hélène’s counter
-catalog_buy_helene_fillet_body,Check which cut Hélène has brought. Some visits she has fillet.
+catalog_buy_helene_fillet_body,"Once Hélène recognizes your cooking skills, she’ll bring a fillet as well."
 catalog_order_fillet_title,Order fillet from the slaughterhouse
 catalog_order_fillet_body,"Once you're a regular at the slaughterhouse, Owen will set fillets aside for you.\nHow: call to order, 2 at a time"
 catalog_buy_egg_title,Buy eggs
 catalog_buy_egg_body,The Food Shop sells table eggs for potato pockets and fried rice.\nTo hatch a chick: you need a fertile egg from a rooster and a hen
 catalog_buy_cheese_title,Buy cheese
-catalog_buy_cheese_body,The Food Shop sells it. Put it in a hot dog. Two portions earn extra culinary reputation.
+catalog_buy_cheese_body,The Food Shop sells it. Each block lasts for two uses. Add it once to a hot dog for double cheese.
 catalog_buy_sauce_title,Pick up a sauce
-catalog_buy_sauce_body,"Pick up a bottle at the Food Shop: ketchup, mustard or hot sauce.\nOne bottle lasts several servings"
+catalog_buy_sauce_body,Buy ketchup or hot sauce at the Food Shop. Each adds 8 to the base price of a hot dog or potato pocket. Add both for another 20%.
 catalog_ingredient_sweet,Sweet potato
 catalog_ingredient_small_sweet,Baby sweet potato
 catalog_ingredient_sweet_seed,Sweet potato seedling
@@ -2470,8 +2479,8 @@ catalog_ingredient_roasted_sweet,Roasted sweet potato
 catalog_ingredient_roasted_fruit,Roasted nutrifruit
 catalog_ingredient_small_roasted_fruit,Small roasted nutrifruit
 catalog_ingredient_pocket_cut,Slit potato pocket
-catalog_ingredient_filled_pocket,Stuffed potato ready to bake
-catalog_ingredient_cooked_pocket,Cooked stuffed potato
+catalog_ingredient_filled_pocket,Stuffed sweet potato or Nutrifruit ready to roast
+catalog_ingredient_cooked_pocket,Sweet potato or Nutrifruit pocket
 catalog_ingredient_egg,Raw egg
 catalog_ingredient_fertile_chicken_egg,Fertile chicken egg
 catalog_ingredient_fried_egg,Fried egg
@@ -2481,11 +2490,11 @@ catalog_ingredient_mash,"Meat, fish or octopus mash"
 catalog_ingredient_cooked_mash,"Cooked meat, fish or octopus mash"
 catalog_ingredient_processed_meat,Processed meat
 catalog_ingredient_meat,Meat
-catalog_ingredient_beef,Beef or steak
+catalog_ingredient_beef,Beef
 catalog_ingredient_quality_beef,High-grade farm beef
 catalog_ingredient_fat,Fatty meat
 catalog_ingredient_fillet,Fillet
-catalog_ingredient_premium_fillet,Top-grade Kobe fillet
+catalog_ingredient_premium_fillet,Kobe Fillet
 catalog_ingredient_roast_beef,Roast beef
 catalog_ingredient_fine_fillet,Precision-roasted Kobe fillet
 catalog_ingredient_chicken,Chicken
@@ -2502,9 +2511,9 @@ catalog_ingredient_broth,MSG-seasoned broth
 catalog_ingredient_bread,Bread
 catalog_ingredient_hotdog,Hot dog
 catalog_ingredient_cheese,Cheese
-catalog_ingredient_sauce,"Hot sauce, ketchup or mustard"
+catalog_ingredient_sauce,Ketchup or hot sauce
 catalog_ingredient_fruit_mash,Mashed nutrifruit
-catalog_ingredient_mushroom,Mushroom (meal cap or dream cap)
+catalog_ingredient_mushroom,"Meal cap, dream cap or nightmare cap"
 catalog_ingredient_wheat_seed,Wheat seed
 catalog_ingredient_wheat,Wheat
 catalog_ingredient_flour,Flour
@@ -2522,7 +2531,7 @@ catalog_ingredient_cooked_rice,Cooked rice
 catalog_ingredient_water,Water
 catalog_ingredient_egg_liquid,Beaten egg
 catalog_ingredient_coated_rice,Egg-coated rice
-catalog_ingredient_first_fry,First-fried egg-coated rice
+catalog_ingredient_first_fry,Egg-coated fried rice
 catalog_ingredient_golden_ready,Rice ready for its second fry
 catalog_ingredient_octopus_egg,Fertilised octopus egg
 catalog_ingredient_baby_octopus,Baby octopus
@@ -2536,7 +2545,7 @@ catalog_ingredient_roe,Alfonsino roe
 catalog_ingredient_sushi_one,One-portion sushi
 catalog_ingredient_sushi_full,Complete sushi
 catalog_ingredient_berry,BloomBerry
-catalog_ingredient_juice,Berry juice
+catalog_ingredient_juice,BloomBerry juice
 catalog_ingredient_ice,Ice
 catalog_ingredient_oil,Rendered animal oil
 catalog_ingredient_mushroom_pulp,Mushroom pulp
@@ -2555,12 +2564,12 @@ catalog_ingredient_sashimi_eel,Eel sashimi
 catalog_ingredient_sashimi_octopus,Octopus sashimi
 catalog_ingredient_sashimi_premium_octopus,Premium octopus sashimi
 catalog_ingredient_sashimi_alfonsino,Alfonsino sashimi
-catalog_ingredient_sushi_eel,Complete eel sushi
-catalog_ingredient_sushi_alfonsino,Complete alfonsino sushi
+catalog_ingredient_sushi_eel,Eel sushi
+catalog_ingredient_sushi_alfonsino,Alfonsino sushi
 catalog_ingredient_caviar,Caviar
-catalog_ingredient_sushi_caviar,Complete caviar sushi
+catalog_ingredient_sushi_caviar,Caviar sushi
 catalog_ingredient_sushi_caviar_one,One-portion caviar sushi
-catalog_ingredient_sushi_roe,Complete alfonsino roe sushi
+catalog_ingredient_sushi_roe,Alfonsino roe sushi
 catalog_ingredient_sushi_kraken,Kraken sushi
 catalog_ingredient_sushi_eel_one,One-portion eel sushi
 catalog_ingredient_sushi_alfonsino_one,One-portion alfonsino sushi
@@ -2582,7 +2591,7 @@ catalog_ingredient_fried_noodles,Egg fried noodles
 catalog_ingredient_golden,Golden egg fried rice
 catalog_ingredient_sashimi_plate,Sashimi platter
 catalog_ingredient_sushi_plate,Sushi platter
-catalog_ingredient_grand_fillet,Fillet with mushroom and berry-wine sauce
+catalog_ingredient_grand_fillet,Precision-roasted Kobe fillet with mushroom and berry-wine sauce
 catalog_ingredient_sushi_grand,Deep-sea four-flavour sushi platter
 catalog_ingredient_iced_drink,Iced drink
 catalog_tool_hand,By hand
@@ -2627,7 +2636,7 @@ catalog_icons_sweet_potato_stove,Sweet potato stove
 catalog_icons_steamer,Steamer
 catalog_icons_serving_plate,Serving plate
 catalog_icons_ice_mould,Ice mould
-catalog_icons_wild_can_fit_one_by_your_counter_culinary,Wild can fit one by your counter. Culinary Apprentices start with one.
+catalog_icons_wild_can_fit_one_by_your_counter_culinary,Culinary apprentices start with one. Other owners can call Wild for installation.
 catalog_icons_look_under_kitchen_equipment_at_dottie_s_food,Look under Kitchen Equipment at Dottie’s Food Shop.
 catalog_icons_dottie_stocks_nagi_s_great_wave_knife_three,Dottie stocks Nagi’s Great Wave knife three weeks after his case closes.
 catalog_icons_dottie_stocks_h_l_ne_s_precision_oven,Dottie stocks Hélène’s precision oven three weeks after her case closes.
@@ -2671,6 +2680,20 @@ diagnostic_context_disabled_for_compatibility,Disabled for compatibility:
 diagnostic_context_unknown,unknown
 diagnostic_context_unidentified_owners,unidentified owners
 diagnostic_context_none_found,none found
+food_index_group_0,Seeds & seedlings
+food_index_group_1,"Fruit, veg & fungi"
+food_index_group_2,"Meat, eggs & dairy"
+food_index_group_3,Seafood
+food_index_group_4,Rice & wheat
+food_index_group_5,Dishes & snacks
+food_index_group_6,Sushi & platters
+food_index_group_7,"Seasonings, drinks & medicine"
+food_index_column_0,Seasonings
+food_index_column_1,Drinks
+food_index_column_2,Medicine
+food_index_source,Sources
+food_index_uses,Next steps
+food_index_cooked,Cooked {0}
 recipe_browser_recipes,Recipes
 recipe_browser_equipment,Equipment
 recipe_browser_drop_an_ingredient_here,Drop an ingredient here
@@ -2826,7 +2849,7 @@ assist_intent_default,Default
 assist_intent_choice,Chosen
 assist_intent_history,Inherited
 assist_invalid_choice,An unreadable option record uses the default ({0}).
-art_intro_1_0,Put sweet potatoes on the stove and wait.
+art_intro_1_0,Roast sweet potatoes. Ready when the next customer arrives.
 art_intro_1_1,Add minced meat first to make a pocket sweet potato.
 art_intro_1_2,Sweet potato
 art_intro_1_3,Meat
@@ -2836,7 +2859,7 @@ art_intro_1_6,Stuffed sweet potato
 art_intro_1_7,Sweet-potato stove
 art_intro_1_8,Roasted sweet potato
 art_intro_1_9,Pocket sweet potato
-art_intro_2_0,"Make sausages, cook them, then add bread."
+art_intro_2_0,"Boil or grill a sausage, then tuck it into bread."
 art_intro_2_1,Add sauces to hot dogs or pocket sweet potatoes.
 art_intro_2_2,Minced Meat
 art_intro_2_3,Sausage Maker
@@ -2845,9 +2868,9 @@ art_intro_2_5,Tabletop Electric Oven
 art_intro_2_6,Grilled Sausage
 art_intro_2_7,Bread
 art_intro_2_8,Hot dog
-art_intro_2_9,Ketchup / Mustard / Hot sauce
+art_intro_2_9,Ketchup / Hot sauce
 art_intro_2_10,Pocket sweet potato
-art_intro_3_0,Combine two portions of rice with fish for sushi.
+art_intro_3_0,Combine one portion of rice with fish for sushi.
 art_intro_3_1,Bake or steam leavened dough.
 art_intro_3_2,Food Steamer
 art_intro_3_3,Rice
@@ -2855,7 +2878,7 @@ art_intro_3_4,Flour
 art_intro_3_5,Dough
 art_intro_3_6,Yeast
 art_intro_3_7,Leavened dough
-art_intro_3_8,Two portions of rice
+art_intro_3_8,One portion of rice
 art_intro_3_9,Steamed bun
 art_intro_3_10,Fish sashimi
 art_intro_3_11,Fish sushi
@@ -2910,6 +2933,8 @@ precision_adjust_raise,Target too low. Press + to raise it.
 precision_adjust_lower,Target too high. Press − to lower it.
 precision_adjust_ok,Target is in range for this mode.
 staple_no_room,No room here.
+staple_steam_short,Short on water or power. The rest is still in the steamer.
+staple_wok_short,Short on ingredients or power. The rest is still in the wok.
 rook_food_dream,Dream Cap
 rook_food_nightmare,Nightmare Cap
 rook_food_sturgeon,Live sturgeon
@@ -2926,3 +2951,79 @@ save_degraded_notice,"Game saved, but {0} did not update this time. After loadin
 save_degraded_fixed_stove,the contents of the fixed stove
 save_degraded_doorway,the items stored at the door
 save_degraded_farm_counter,the unclaimed farm meat at the counter
+guide_steak,Steak
+guide_roast_steak,Roast steak
+guide_roast_fillet,Roast fillet
+guide_sauced_fillet,Fillet with mushroom and berry-wine sauce
+guide_pill,Caffeine pill
+guide_clear_octopus,Premium baby octopus simmered in water
+guide_clear_octopus_body,Simmer a whole premium baby octopus in plain water. Place it on one serving of rice to make whole premium baby octopus sushi.
+guide_baby_roll,Place one whole simmered baby octopus on one serving of rice.
+guide_premium_baby_roll,Place one premium baby octopus simmered in water on one serving of rice.
+guide_meat_high,Place the whole cut in Hélène's oven. Select high heat and cook. Collect the meat on the right.
+guide_roast_fillet_body,Roast an ordinary or Kobe fillet in the tabletop oven. It cooks when the next customer arrives or overnight. Pour 50 mL of cooked mushroom and berry-wine sauce over it to finish.
+guide_ordinary_fillet_body,Put an ordinary fillet in Hélène's oven and cook on high heat. Pour 50 mL of cooked mushroom and berry-wine sauce over the roast.
+guide_sauced_fillet_body,Drag a bottle of cooked mushroom and berry-wine sauce onto a roast fillet. Each fillet takes 50 mL. The rest stays in the bottle.
+guide_whole_sauce,Mushroom sauce from whole mushrooms
+guide_whole_sauce_body,"Put a whole mushroom, berry wine and animal oil in the food area. Place an empty bottle in the sauce slot and cook on low heat.\nSmall, regular and large mushrooms yield 1, 2 and 4 portions. Each takes 30 mL of wine and 5 mL of oil and yields 50 mL of sauce."
+guide_buy_sauce,Buy sauce from Hélène
+guide_buy_sauce_body,Hélène's cooked mushroom and berry-wine sauce is ready to pour over roast fillet.
+guide_slush_body,Freeze a BloomBerry overnight in a powered freezer. Grind it in the mortar or food processor. Collect one serving per berry from the solids tray. No bottle is needed.
+guide_caffeine_body,Grind a caffeine pill in the mortar or food processor. Collect the powder from the solids tray.
+guide_ice_body,Fill the mould with water and select the cube size. Leave it in the freezer compartment of a powered fridge overnight.
+guide_iced_drink_body,Drag an ice cube onto a drink with room in the bottle.
+guide_bake,Roasting
+guide_boil,Boiling and steaming
+guide_cold,Chilling
+guide_fry,Frying
+guide_process,Processing
+guide_farm,Growing and raising
+guide_manual,By hand
+guide_baby_group,Whole baby octopus
+guide_basket,Steam a full basket
+guide_cooked_mash,Cooked filling
+guide_baked_egg,Baked egg
+guide_helene,Hélène
+guide_nagi,Nagi
+guide_tool_results,What to make
+guide_tool_how,How to use
+guide_how_stove,"Place food on the rack. The stove runs when the next customer arrives or overnight. Take cooked food off the same rack.\n\nThe shop supplies power. During a blackout, use an energy cell. Each batch costs 1 energy.\n\nThe second rack takes 2 scrap metal and the third takes 2 metal ore. Extra racks use no additional energy."
+guide_how_oven,Put food or a loaded steamer in the middle. The oven runs when the next customer arrives or overnight. Take baked food from the right and steamed food from the basket.\n\nEach batch costs 1 energy. Drag 2 metal ingots onto the oven one at a time to expand its input from 4×4 to 6×6.
+guide_how_precision,"Cook meat on high heat. Fit a collecting bottle to render fat. Take the meat from the right.\n\nUse low heat for sauce. Put a whole mushroom, berry wine and animal oil in the food area and an empty bottle in the slot. For premixed sauce, put its bottle directly in the slot.\n\nEach batch costs 2 energy."
+guide_how_pot,"Add food and water or broth. The pot selects the heat automatically. Choose a method when several are available. Collect the food on the right when the next customer arrives or after the night.\n\nTo heat liquid alone, place the bottle in the liquid slot and press Heat once. It takes effect immediately and costs 1 energy."
+guide_how_steamer,"Load food and a water bottle, then put the basket in the pot or tabletop oven. Take food from the basket when the next customer arrives or after the night.\n\nEach basket uses 50 mL of water, including for reheating. The appliance uses 1 energy per batch.\n\nFreshly steamed rice shares 30 mL of water. Reheated rice absorbs none."
+guide_how_fridge,Leave drinks or BloomBerry juice in either compartment of a powered fridge overnight to chill them. Freeze whole BloomBerries overnight to make slush.
+guide_how_ice_mould,Fill the mould with water and choose a cube size. Leave the mould in a powered freezer overnight. Take the cubes from the mould.
+guide_how_wok,Put food in the middle and cook. Collect it on the right. Fried rice takes cooked rice. You can load a whole stack. Each batch costs 1 energy.
+guide_how_skillet,"Put eggs in the skillet. For steak à cheval, add a whole cut of beef. Cook and collect the food on the right. Each batch costs 1 energy."
+guide_how_mortar,"Place food on the left. Hold the pestle and move it once around the rim to grind the batch. For juice, fit a bottle at the lower right. Collect solids above it.\n\nAfter grinding, change the bottle or clear space to finish the batch. No energy cell is needed."
+guide_how_processor,"Load the 6×6 input and start processing. Use a bottle for liquids and take solids from the output. Each batch costs 1 energy.\n\nIf the bottle fills up, the processor continues with solids. Change the bottle and start processing again."
+guide_how_maker,"Load ingredients and start making sausages. Collect them on the right. Each link takes 100 g and costs 1 energy by default. Leftovers go first. If power or space runs out, unprocessed ingredients stay in place.\n\nDrag 1 scrap metal onto the machine to expand the input from 2×2 to 4×4."
+guide_how_hydro,Plant seeds or seedlings and provide nutrient water and an energy cell. Harvest mature crops from the planting area.
+guide_how_cage,Put chickens in the cage and provide feed. Leave space in the cage and collect the eggs there.
+guide_how_tank,"Add water, feed and an energy cell. Use an ordinary aquarium for octopuses and leave room for hatchlings and eggs."
+guide_how_pressure_tank,"Fit the Aquarium Pressure Attachment in a filter slot of an ordinary aquarium. Add water, feed and an energy cell.\n\nRemoving the attachment immediately kills all alfonsino in the tank, including juveniles."
+guide_how_knife,Drag the knife onto an ingredient. Fish fillets and octopus arms can be sliced.
+guide_how_wave,Drag the Great Wave knife onto a fish fillet or octopus arm to slice it. You can also slit a sweet potato or Nutrifruit.
+guide_how_hand,Drag one ingredient onto another to combine them. Select a result to see the quantities.
+guide_how_plate,Combine sushi or sashimi to make a platter. A regular sushi platter needs at least three different kinds of sushi.
+guide_how_master,Put food in the middle and cook. Collect it on the right. Fried rice takes cooked rice. You can load a whole stack. Each batch costs 1 energy.
+stack_coated_first,Egg-coated fried rice
+stack_mixed_first,Fried rice and egg-coated fried rice
+stack_dumpling_bowl,Large bowl of {0}
+precision_make,Make
+precision_oil_slot,Oil bottle
+precision_sauce_slot,Sauce bottle
+mortar_hold_turn,Hold and turn once
+precision_sauce_receiver,Insert an empty bottle or a bottle of uncooked sauce.
+precision_sauce_wine,You need at least {0} mL of berry wine.
+precision_sauce_oil,You need at least {0} mL of animal oil.
+precision_sauce_space,The bottle needs room for at least {0} mL.
+sauce_batch_hint,"Select several, then click a sauce bottle to sauce them all."
+guide_ranch,Ranch
+guide_ranch_fillet,Kobe fillet from the ranch
+guide_ranch_fillet_body,"Adopt cattle at the ranch to receive meat every seven nights. At the highest meat quality, any fillet you receive is Kobe fillet."
+guide_chill_juice,Chilled BloomBerry juice
+guide_freeze_berry,Freeze a BloomBerry
+guide_freeze_berry_body,Leave whole BloomBerries in the freezer overnight with the power on. Grind the frozen berries in the mortar or food processor to make slush.
+chef_chen_starter_gift,"Here, have a bit of my starter. Knead it into your next batch. Once it rises, save a piece for yourself."

@@ -1,7 +1,7 @@
 # Probably Spaceship - English strings. UTF-8, no BOM; one key,value per line; '#' starts a comment.
 # mod_ keys describe the mod itself; item_<id>_name keys name items.
 mod_deep_space_name,Probably Spaceship (Preview)
-mod_deep_space_desc,"An in-development space expansion for the pawnshop. Outfit a ship, mine and salvage, trade, and build and repair ship parts."
+mod_deep_space_desc,"Pilot and upgrade your ship, explore planets and nebulae, farm and refine gases. Visit Thursday's auction or investigate the outbreak on Qinglan."
 item_cuprite_ore_name,Cuprite Ore
 item_galena_ore_name,Galena Ore
 item_ilmenite_ore_name,Ilmenite Ore
@@ -84,7 +84,7 @@ ui_cabin_thruster,Plasma thruster
 ui_cabin_bay,General bay
 ui_cabin_sleep,Sleep
 ui_cabin_nav_offline,The chart table is missing or unpowered.
-ui_cabin_status,Day {0}  ·  {1}  ·  Fuel {2}  ·  {3}
+ui_cabin_status,Day {0}  {4}  ·  {1}  ·  Fuel {2}  ·  {3}
 ui_cabin_docked,Docked at home port
 ui_cabin_away,Under way
 ui_cabin_state_failed,The journey could not be read. Original data was retained.
@@ -95,7 +95,7 @@ ui_space_return_home,Homeward
 ui_space_close,Cabin
 ui_space_instruments,{0}    Fuel {1}    Return reserve {2}
 ui_space_map_expand,M Expand · Radar {0}
-ui_space_map_collapse,M Collapse · Radar {0}
+ui_space_map_collapse,"M Collapse  ·  Radar {0}  ·  North up, east right"
 ui_space_port_short,Home port · {0}
 ui_space_unidentified_short,Unidentified signal · {0}
 ui_space_controls,W/S thrust · A/D turn · Q/E strafe · Shift boost · Double-click lock · F main · Space secondary · Click a mineral asteroid to select it
@@ -106,6 +106,7 @@ ui_berth_debug_available,The berth slip is available on the after-hours map.
 ui_ship_none,No ship is bound to this save.
 ui_ship_load_failed,The ship inventory failed to load. Original ship data was retained.
 ui_ship_summary,Hull {0}/{1} · Load {2}/{3} · Power {4}/{5} · Fuel {6}
+ui_ship_equipment_cost,When installed · Load {0} · Power draw {1}
 ui_ship_offline," · Offline, insufficient power: {0}"
 ui_ship_slot_SYSTEM_TAG_HULL,Hull slot
 ui_ship_slot_SYSTEM_TAG_PROPULSION,Thruster slot
@@ -151,7 +152,7 @@ item_hold_module_mk2_desc,A medium 17×10 modular cargo bay that installs in the
 item_hold_module_mk3_name,Cargo Hold III
 item_hold_module_mk3_desc,A large 21×12 modular cargo bay that installs in the general bay.
 item_general_bay_name,General Bay
-item_general_bay_desc,"A versatile utility bay for optional equipment, extra cargo holds, and spare fuel canisters."
+item_general_bay_desc,"Holds equipment, machines and cargo. Stored weapons cannot fire. Excludes backpacks and base-game storage and machine bays."
 item_superconducting_coil_name,Superconducting Coil
 item_superconducting_coil_desc,A tightly wound cryogenic superconducting coil. Drag onto the general bay to expand its height.
 item_sensor_array_name,Sensor Array
@@ -172,7 +173,6 @@ site_wreck_belt,Wreck Field
 site_derelict_hauler,Derelict Hauler
 site_ice_field,Ice Field
 site_mineral_asteroid,Mineral Asteroid
-site_void_anomaly,Lost Survey Station
 site_raider_patrol,Pirate Patrol
 site_high_asteroid,Fast Asteroid
 site_raider_wreck,Pirate Wreck
@@ -183,19 +183,17 @@ site_region_sw,Southwest
 site_desc_red_shelf,"Weathered mesas and ice caps rim the equator. Faults cut through untouched bedrock, exposing veins, geodes, and native ice."
 site_desc_tidal_film,"Tides sweep across unspoiled shallows and skerries, uncovering luminous moss, salt pools, and colonies of simple organisms."
 site_desc_glass_nebula,The nebula masks local signals. Survey it to mark the sites inside.
-site_desc_silent_relay,The terminal contains an expedition bearing and a locker of survey supplies.
+site_desc_silent_relay,Civilian traffic relay. Trace a ship from its last handshake or decode Glaze Nebula charts.
 site_desc_wreck_belt,Inspect hull fragments for wiring and removable panels.
 site_desc_derelict_hauler,Recover the repair locker or use a salvage rig to strip the deep cargo bay.
 site_desc_ice_field,Ice chunks of several sizes remain in the drift.
 site_desc_mineral_asteroid,Survey the asteroid for loose fragments and a vein you can drill in place.
-site_desc_void_anomaly,The abandoned observation bay contains equipment and survey supplies.
 site_desc_raider_wreck,The wreck still has a fuel rack and maintenance storage.
 work_ds_red_shelf_quarry,Work quarry
 work_ds_red_shelf_icecap,Collect ice cap
 work_ds_red_shelf_core,Recover shaft core
 work_ds_tidal_film_outpost,Recover outpost supplies
 work_ds_silent_relay_terminal,Decode and recover locker
-work_ds_lost_survey_station_salvage,Salvage observation bay
 item_hull_seal_patch_name,Hull Seal Patch
 item_hull_seal_patch_desc,An emergency hull repair patch. Double-click to restore up to 20 hull points on your ship.
 item_core_assay_plate_name,Core Assay Plate
@@ -208,7 +206,7 @@ ui_site_follow,Follow / Stop
 ui_site_marker,Mark / Clear
 ui_site_unknown,Unknown signal
 ui_site_distance,{0} · {1} units
-ui_site_thursday_forecast,Daybreak forecast · Thursday · {0} · In development
+ui_site_thursday_forecast,Thursday Market Ship · Cruising in {0} tomorrow
 ui_site_following,Followed {0} units · {1} return fuel
 ui_site_no_intercept,No usable rendezvous route.
 ui_site_pending,Items awaiting pickup {0}
@@ -219,7 +217,7 @@ ui_site_survey,Survey · {0} min
 ui_site_survey_tool,Survey with cartridge · {0} min
 ui_site_work,{0} · {1} min
 ui_site_requires,Requires {0} · 
-ui_site_nebula_report,Local signals recorded. Return to the map to locate the survey station.
+ui_site_nebula_report,Nebula logged. Decode gas pocket charts at Silent Relay.
 ui_site_missing_tool,The required tool or supply is missing from cargo.
 ui_site_bad_table,The reward or stock is unavailable.
 ui_site_no_room,Not enough space in a compatible hold or slot.
@@ -240,6 +238,7 @@ ui_loot_destination,Receiving · {0}
 ui_loot_drag,Drag to cargo. Fuel canisters go to the thruster or utility bay.
 ui_site_route,Route {0} units · minimum {1} min · {2} return fuel
 ui_site_route_fuel,Insufficient fuel for the route or return to home port.
+ui_flight_range_fuel,Not enough fuel to complete this leg.
 ui_site_signal_lost,Signal lost. Automatic navigation stopped.
 ui_site_last_seen,{0} · Last position ({1} / {2}) · Day {3} at {4}s
 ui_site_reward_preview,Guaranteed {0} · One roll from {1}
@@ -318,11 +317,11 @@ gas_chemist_referral,Gas Chemist Referral
 gas_chemist_referral_desc,"Wilde will introduce a gas chemist. She visits tomorrow and every week thereafter with gas equipment, cylinders and supplies. Receive a gas chemistry manual and one empty cylinder of each size immediately."
 gas_chemist_referred,Introduced. The gas chemist visits weekly.
 gas_chemist_name,Gas Chemist
-gas_chemist_greeting,Wilde said you had room for a workbench. I brought some equipment and a batch of empty cylinders. What do you need?
+gas_chemist_greeting,Wilde says you’ve got room for a workbench out back?
 gas_fuel_buyer_name,Fuel Buyer
-gas_fuel_buyer_greeting,"I buy plasma fuel canisters at face value, by grade and fuel left. A full standard can pays 170. I also take empty cans for 50."
+gas_fuel_buyer_greeting,Buying plasma fuel cells. Cash on the spot for quality and fill.
 gas_collector_name,Upper-Level Collector
-gas_collector_greeting,"Your display caught my eye. I collect glaze and prism lumina tubes, as well as biocatalyst ampoules."
+gas_collector_greeting,I’ve had my eye on those tubes in your window for days.
 gas_collector_budget,I can spend up to {0} today.
 ui_nebula_prev_pump,Previous gas scoop
 ui_nebula_next_pump,Next gas scoop
@@ -503,7 +502,7 @@ ui_flight_guide_body,"Open the star map table from the cabin to fly.\nW / S thru
 ui_flight_guide_done,Got it
 story_jackson_1,Hello! How have things been at the shop?
 story_jackson_2,I had a bit of luck the other day. Found something rather unusual!
-story_jackson_3,"A light keel in need of repair, with the whole ship frame still around it!"
+story_jackson_3,"A light ship. Busted keel, intact frame."
 story_jackson_4,It's an impressive thing. I tend to work on smaller devices myself…
 story_jackson_5,I haven't got much use for a contraption that big.
 story_jackson_6,Then I thought you might be interested!
@@ -520,7 +519,7 @@ story_wilde_6,"The station keeps a tight grip on its lanes. Without proper paper
 story_wilde_7,"Lucky for you, you know me!"
 story_wilde_8,"For the right price, I can get you a <i>flight license</i>."
 story_wilde_9,"There's more to ships than that. Repairs, fuel, routes. You'll want to know people."
-story_wilde_10,I can put you in touch with a couple of brokers who deal in that sort of thing.
+story_wilde_10,Need a deal on repairs or fuel? I know a few people.
 story_wilde_11,I've added a few new contacts to your list. Let's see what I can do for you…
 ui_starter_refill,Refill canister · {0}
 ui_starter_refill_title,Refuel
@@ -692,12 +691,11 @@ ui_trade_hull_1,Medium freighter
 ui_trade_hull_2,Large freighter
 ui_flight_sleep_countdown,Rest in {0} min
 ui_trade_supplier_markup,Supplier markup +{0}%
-ui_trade_thursday_pricing,Ore / electronics −15% · Sealed crates +40%
 ui_meridian_directory_title,Meridian trading directory
 ui_meridian_directory,"General Market\nDaily water, a small supply of regular batteries, bandages, salve, processed food, electronics and printer plastic. Legal medicine, snacks, self-charging batteries and tools rotate. Buys supplies and consumer goods.\n\nIndustry\nDaily presses, repair benches, precision fabricators, cuprite ingots, structural glass and electronics. Metals, plates and precision parts rotate. Buys ore, ingots, plate and industrial goods.\n\nShipyard\nOne fuel canister daily, plus assemblers, drills, recovery equipment and hull patches. Legal parts rotate. Buys intact legal parts.\n\nResearch is in development. Each counter buys within its cash reserve."
 ui_meridian_directory_close,Close
-weekly_rent_anger,Where the hell were you? I knocked until my hand hurt. Closing the shop doesn't cancel your rent.
-weekly_player_reply,I was out on the ship and couldn't make it back. I'll settle what I owe.
+weekly_rent_anger,Where the hell were you? I nearly knocked your door down!
+weekly_player_reply,Long trip. I missed the deadline. I’ll settle up now.
 weekly_rent_advance,"Settle this one. Next time you leave, pay a week in advance. It covers one collection."
 weekly_cartel_anger,Your shop was locked at the agreed time. Our shipment cannot vanish with your ship.
 weekly_cartel_advance,"Hand over this shipment now. Before you leave again, leave a full batch at the required purity. That covers the next pickup."
@@ -720,7 +718,7 @@ paper_flight_manual_2_heading,2. Outfitting & Launch Check
 paper_flight_manual_2_s1_title,<b>Launch Requirements</b>
 paper_flight_manual_2_s1_body,"Verify all four items at the Berth Slip before launching:\n- Valid Flight License and an intact keel\n- Keel, thruster, reactor, star map table, and main hold fitted\n- At least one usable fuel canister loaded <b>inside</b> the thruster\n- Enough reactor power for the thruster and star map table"
 paper_flight_manual_2_s2_title,<b>General Bay & Parts Locker</b>
-paper_flight_manual_2_s2_body,"The General Bay holds extra holds, shields, sensors, field gear, or spare fuel. Drag a <b>Titanium-Glass Laminate</b> or <b>Superconducting Coil</b> onto it to widen or heighten it.\n\nUse Transfer Shop Parts to pull ship parts from your shop into the parts locker."
+paper_flight_manual_2_s2_body,"The General Bay excludes backpacks and base-game storage and machine bays. Weapons only fire from matching weapon slots. Drag a <b>Titanium-Glass Laminate</b> or <b>Superconducting Coil</b> onto it to widen or heighten it.\n\nUse Transfer Shop Parts to pull ship parts from your shop into the parts locker."
 paper_flight_manual_3_heading,3. Piloting & Docking
 paper_flight_manual_3_s1_title,<b>Flight Controls</b>
 paper_flight_manual_3_s1_body,"Open the Star Map Table in your cabin to fly:\n- <b>W / S</b>: Thrust / Reverse    <b>A / D</b>: Turn\n- <b>Q / E</b>: Strafe    <b>Shift</b>: Boost\n- <b>M</b>: Expand or collapse star map\n- <b>F</b>: Primary    <b>Space</b>: Secondary    <b>Double-click</b>: Lock"
@@ -759,7 +757,7 @@ paper_industry_manual_1_heading,1. Acquiring Machines & Modules
 paper_industry_manual_1_s1_title,<b>Where to Buy Machines</b>
 paper_industry_manual_1_s1_body,"- <b>Furnace</b>: Dr. Jackson's after-hours workshop.\n- <b>Ship Materials Press</b>: Jackson's workshop or Meridian Industry.\n- <b>Parts Repair Bench & Precision Fabricator</b>: Fixed stock in Meridian Industry.\n- <b>Ship Component Assembler</b>: Fixed stock in Meridian Ship Services."
 paper_industry_manual_1_s2_title,<b>Specialty Furnace Modules</b>
-paper_industry_manual_1_s2_body,"A stock Furnace smelts scrap, common ore, cuprite, galena, and silica sand.\n\nSmelting <b>ilmenite and teralite</b> needs an <b>Alloy Smelting Module</b>; smelting <b>aurum ore</b> needs a <b>Precious Smelting Module</b>. Both can be found inside sealed Ship Service Crates."
+paper_industry_manual_1_s2_body,"A basic furnace takes scrap, common ore, cuprite, galena and silica sand.\nBuy the <b>Precious Smelting Module</b> for aurum ore and the <b>Alloy Smelting Module</b> for ilmenite and teralite at Jackson’s workshop. Both rotate into Meridian Industry stock.\nThe <b>Refining Module</b> doubles output. Look for it at Thursday’s auction or in intact Rare Goods Trade Crates.\nIntact <b>Ship Service Crates</b> can yield any of the three.\nRaw ore and sand have no purity. Pure ore or sand yields High Purity ingots or glass. Each 100 Quality adds one grade. Blast lowers it by one.\nFlux raises purity to at least Very High. Reusable advanced flux takes priority. Regular flux costs one per batch only when it helps. Plates retain purity grades."
 paper_industry_manual_2_heading,"2. Power, Work & Modules"
 paper_industry_manual_2_s1_title,<b>How Machines Run</b>
 paper_industry_manual_2_s1_body,"1. Fit a charged battery and load the recipe's ingredients into Materials.\n2. Leave space in Output and use the buttons to pick a recipe.\n3. Machines advance <b>Work</b> each night; heavier recipes accumulate over several nights until finished."
@@ -783,10 +781,10 @@ item_deep_space_black_gold_card_desc,An unmarked black-and-gold card that grants
 item_deep_space_wilde_reward_note_name,A Note from Joe Wild
 item_deep_space_wilde_reward_note_desc,A hastily folded note bearing Joe Wild's handwriting.
 smuggling_wilde_1,"Hey, neighbor! Can I borrow you for a minute?"
-smuggling_wilde_2,"I hear your ship's up and running. Just in time, too. I've got an urgent shipment that needs to go off the books."
-smuggling_wilde_3,Take this parcel and deliver it yourself for me.
+smuggling_wilde_2,Heard your ship’s flying. Good timing. I’ve got a rush job best kept quiet.
+smuggling_wilde_3,Take the parcel outside the shutter. Deliver it in person for me.
 smuggling_wilde_4,Your destination is <u>Meridian Trade Center</u>. It's <u>northwest</u> of our station.
-smuggling_wilde_5,"When you get there, skip the main freight entrance and the registration desk. Look for the <u>hidden door</u> at the back of the docking area."
+smuggling_wilde_5,Skip the depot and the paperwork. Find the <u>hidden door</u> behind the docks.
 smuggling_wilde_6,Pass it through the door and someone will be there to take it.
 smuggling_wilde_7,"Before you go, I need to make one thing clear."
 smuggling_wilde_8,<u>There's something very important inside that parcel.</u>
@@ -796,7 +794,7 @@ smuggling_wilde_11,"If someone finds that seal broken, even I won't be able to p
 smuggling_wilde_12,"Get it there safe and I'll make it worth your while. Safe travels, neighbor!"
 smuggling_reward_message,"Nicely done, neighbor! They got back to me. You didn't ask questions, you kept the seal intact, and you got the goods to the hidden door. That's why I like working with smart people. Here's the payment I promised. Next time a job like this comes up, you'll be the first I think of!"
 smuggling_counter_delivery,Job delivery
-smuggling_delivered,The hidden counter accepted the parcel. Return to the pawnshop for Wild's note and payment.
+smuggling_delivered,Parcel delivered. The Thursday Auction Pass is now available under Ship Services. Look for Wild’s note and payment after returning.
 smuggling_pick_up_parcel,Wild's parcel is still here. Take it with you or hand it over at the hidden counter.
 smuggling_market_markup,Black-market supplier markup
 
@@ -952,27 +950,22 @@ planet_surface_takeoff_title,Return to orbit
 planet_surface_takeoff_loot,Items remain on the surface. Anything left behind will be lost when the sites refresh {0} days after departure. Take off now?
 planet_surface_takeoff_confirm,Take off
 
-bio_jackson_discovery,"Just got back from Azure Tide—orbit scans lit up with living signals. With the protection law hanging over my neck I'm not touching down blind. Know anyone who knows what to make of it?"
-bio_jackson_referral,"Living signals? Heh, you came to the right alley. Old classmate of mine, Helen Cole, makes a living poking around alien mud for things like that. I'll send word tonight—she'll be at your counter tomorrow."
 bio_cole_jackson_unavailable,"Jackson's clinic isn't exactly rolling out the welcome mat for you right now. Word still got around, though—Dr. Cole will stop by your shop directly about Azure Tide."
 bio_cole_name,Dr. Cole
-bio_cole_intro,"Morning. Helen Cole—Jackson sent me over. I looked over your orbital readings, and I'd bet my boots that's a primitive tidal colony. Lucky for both of us, I've got a field-sampling exemption that'll keep patrol off our backs."
-bio_cole_invitation,"So, what do you say, boss—up for ferrying me out to Azure Tide? Won't take long; logging two distinct organisms on the ground is plenty. Once you've got the fuel and gear sorted, swing by the berth at night and we'll head out together."
 bio_cole_roundtrip_fuel,"A round trip to Azure Tide takes at least {0} units of plasma fuel, and you've only got {1} aboard. I'd rather not drift halfway back."
 bio_cole_launch_title,Launch with Dr. Cole
 bio_cole_launch_confirm,"You'll lift off with Dr. Cole tomorrow at 08:00, turning in for the night and running the daily settlement. This run is chartered strictly for Azure Tide."
 bio_cole_launch_accept,Set for morning
-bio_cole_surface_arrival,"Solid ground at last—so this is {0}. Come on, let's work outward from the ship and track down two different living species."
-bio_cole_surface_observation,"Might as well log the terrain while we're here... {0}"
-bio_cole_first_organism,"Hey, look at this—{0}! Fresh as anything. That's one in the log; find me one more distinct species and we're golden."
-bio_cole_samples_complete,"That's two—clean readings on both! Poke around for salvage as long as you want; whenever you've had your fill, head back to the ship and we'll lift off."
-bio_cole_samples_incomplete,"Still short—we haven't logged two species yet. We can drop back down while we're in orbit, or if you need to head home, just flag me down at the berth next time."
-bio_cole_head_home,"Data's sealed up tight. Soon as we dock back at home port, I'll write everything up."
-bio_cole_retry_expedition,"Came up short of two species this time—shame. Whenever you're stocked up again, find Dr. Cole at the berth at night for another run."
-bio_cole_return_thanks,"Busy day, boss? Thanks again for the lift out to Azure Tide—I've finished writing up both field samples."
-bio_cole_manual_delivered,The Habitat Record explains how to grow all three crops. I've also arranged your long-term permit. You can now land on Azure Tide on your own.
-bio_cole_manual_retry,There's no room for the Habitat Record. I'll bring it back the next time you open.
-bio_cole_foreshadow,"Oh, one last thing before I head out... one of the samples has been acting strange in culture—nothing like how docile it was out in the field. I'll keep an eye on it and see what turns up."
+bio_cole_surface_arrival,Solid ground at last... This is {0}. Let’s look around.
+bio_cole_surface_observation,Let me note the terrain. {0}
+bio_cole_first_organism,"Hold still! Over there, {0}! One more species to go."
+bio_cole_samples_complete,Got both! Scrounge around if you like. We can lift off whenever you’re ready.
+bio_cole_samples_incomplete,One more species to go. Land again before heading home or we can try another day.
+bio_cole_head_home,Samples secured. Dock at Home Port and I’ll sort the data.
+bio_cole_retry_expedition,You didn’t find both species. Resupply and meet Dr. Cole at the berth after closing.
+bio_cole_manual_delivered,This Habitat Record explains how to grow three Azure Tide crops in hydroponics. Keep it.
+bio_cole_manual_replacement,I brought you another copy of the Habitat Record. Your original permit is still valid.
+bio_cole_manual_retry,No room outside the shutter for the Habitat Record. I'll try again next time you open.
 bio_cole_choice_trigger,"Alright. (Triggers unknown crisis)"
 bio_cole_choice_no_trigger,"Alright. (Does not trigger unknown crisis)"
 ui_berth_cole_launch,Launch with Dr. Cole
@@ -1239,5 +1232,259 @@ ui_nebula_pump_off,Gas scoop offline. Check ship power.
 ui_gas_mode_on,On
 ui_gas_machine_filter,Filter
 ui_gas_split_rate,{0}°C · {1} per night
-bio_cole_manual_owned,You already have the Habitat Record with all three crops' growing instructions. Your permit is ready too. You can now land on Azure Tide on your own.
-deep_space_save_failed,Ship snapshot failed. No save was written. Keep the game open and retry saving.
+auc_door,Board the Thursday
+auc_lobby,Concourse
+auc_boutique,Boutique
+auc_boutique_only,Sales only · Consign at auction
+auc_hall,Auction Hall
+auc_available,{0} lots tonight · {1} listings available
+auc_collect,Collect your purchases before leaving the counter.
+auc_space,No room here. Switch holds or make space and return to collect.
+auc_overflow,"Credit limit exceeded. Lot withdrawn, item retained."
+auc_missing,The consignment was moved or changed. Sale cancelled.
+auc_credit,Insufficient credits
+auc_save_failed,Ship snapshot failed. No save was written. Keep the game open and retry saving.
+auc_closed,Tonight’s auction has closed
+auc_resume,Auction in progress · Resume at your seat
+auc_you,You
+auc_guest0,Lane
+auc_guest1,Arlo
+auc_guest2,Siv
+auc_guest3,Venn
+auc_guest4,Milo
+auc_guest5,Clay
+auc_guest6,Saff
+auc_guest7,Norn
+auc_guest8,Vera
+auc_guest9,Dane
+auc_guest10,Cora
+auc_guest11,Ivan
+auc_sealed_own,Consignment · Under seal
+auc_finale,The grand finale (???)
+auc_military,Sealed military case
+auc_stone,Rare mineral specimen
+auc_cold,Climate-controlled case
+auc_industry,Pressure-sealed industrial freight
+auc_tech,Shockproof precision case
+auc_now,{0} Live
+auc_done,{0} Done
+auc_own,Own {0}
+auc_exit,Leave
+auc_catalogue,Thursday / Lot book
+auc_receipt,Your statement
+auc_totals,Purchases {0}  ·  Net consignment income {1}
+auc_farewell,That’s the last lot of the evening. See you next Thursday.
+auc_terms,Admission takes {0} minutes and closes consignment.
+auc_join,Take a seat
+auc_consign,Consignment desk  /  {0} slots left
+auc_full,All three consignments are registered. Please take your seat.
+auc_empty,"No eligible lots. Legal, undamaged singles you own must be worth 250+ or listed in the pool. Gas products require top grade, full volume and accurate labels."
+auc_fee,Base {0}  ·  Listing fee 5% ({1})
+auc_net,"Reserve {0}, minimum net {1}. Pay {2} now. Unsold items stay in place. No fee refund or reputation penalty."
+auc_list,Register
+auc_purity,Purity {0}%
+auc_value,Estimate {0}–{1}   ·   Opening {2}
+auc_high,Highest bid
+auc_log,Bid history  /  Latest first
+auc_pending,{0} Queued
+auc_seal_note,Labels show a category only. Each lot is revealed in turn.
+auc_floor,Reserve {0}
+auc_item_index,Eligible item  {0} / {1}
+auc_reserve,Set reserve    /    Base value {0}
+auc_fee_due,Listing fee  5%  ·  {0}
+auc_take_home,Minimum net  {0}
+auc_pass_note,Unsold lots stay with you. The fee is final.
+auc_after_fee,Credits after listing  {0}
+auc_main_hold,Main hold
+auc_switch,{0} / Switch
+auc_opening,Open  {0}
+auc_spread,Above opening  +{0}
+auc_seconds,{0} s
+auc_my_bid,My bid  {0}     /     Balance if won  {1}
+auc_bid_summary,Minimum {0}  ·  Raise by 5% or more  ·  Balance after typed bid  {1}
+auc_to,Deliver to
+auc_pack,Pack
+auc_hold,Bay {0}
+auc_seller,Seller’s seat
+auc_paddle,Paddle  #05
+auc_side,Keep it down… Take it for {0} credits and we never met.
+auc_collect_bid,Choose a destination and pay {0} credits to collect.
+auc_price,{0} credits
+auc_buy,Take the deal
+auc_pay,Pay & collect
+auc_decline,Smile & pass
+auc_fast,Fast-forward
+auc_skip,Skip lot
+auc_sealed,Breaking the seal…
+auc_custom,Custom bid
+auc_raise,Bid
+auc_sold,Sold {0} · Fee {1} · Net {2}
+auc_pass,"Unsold, item retained · Fee paid {0}"
+auc_unsold,No bids · Passed
+auc_bought,Collected · {0}
+auc_hammer,"Going, gone! {0} credits"
+auc_out,Passed
+auc_wait,Awaiting first bid
+auc_leader,Leading · {0}
+auc_flush,Funds · Ample
+auc_ok,Funds · Fair
+auc_low,Funds · Tight
+auc_bluff,"Oh no! I was paid to bid it up, not to buy it…"
+auc_tell,(Glances at the auctioneer.) Nobody else? Really?!
+auc_call0,One more bid.
+auc_call1,I’ll take it.
+auc_call2,I’m still in.
+auc_reveal,Unveiling lot {0}…
+auc_once,Going once…
+auc_twice,Going twice…
+auc_last,Last call…
+auc_whisper,A folded note slips into your hand…
+auc_won,Sold to you! Please collect your lot.
+auc_estimate,Reserve {0}  ·  Fee {1}  ·  Estimated net {2}
+auc_ahead,You’re in the lead · Waiting for the hammer
+auc_too_low,Raise by at least 5% (minimum {0})
+auc_min,Minimum bid {0}  ·  Raise by at least 5%
+cr_status,Tide alert  {0} / 100   ·   Tonight +{1}
+cr_patient,Strange Patient
+cr_symptom0,"Please... help me, quick!"
+cr_symptom1,Keep back... I don’t want you catching it.
+cr_symptom2,Cough... It’s boiling out and I’m shivering through three layers...
+cr_moran,Dr. Moran
+site_moran_medical_ship,Moran Medical Ship
+cr_contact,Moran here. Something keeps it in check back home. Try the <u>Luminous Mycelium Plain</u>. I’ll follow. Resupply at port if needed. Call me on the surface.
+cr_agree,"All right, follow me"
+cr_follow,Medical ship following. Land on the Luminous Mycelium Plain.
+cr_field,See the blue ring on the map? Spore spots everywhere except that circle. Take a look.
+cr_elsewhere,I’ll stay in orbit. Try landing on the Luminous Mycelium Plain.
+cr_marker,Sample site
+cr_patch,Unidentified colony
+cr_found,"That’s it! Take the live culture at the edge, roots and all. Your hydroponics can grow it."
+cr_harvested,Start growing it. I’ll test the extract aboard ship and bring the formula in three days.
+cr_due,Pack the spores. Moran will visit from day {0}.
+cr_received,Three ampoules and the formula are outside the shutter. Recipe unlocked.
+cr_gift_full,Not enough room outside the shutter for the full set. Moran will return next time you open.
+cr_cured,The blue spots are fading. The crisis is over.
+cr_over,Tide crisis
+cr_loss,The last clinic closed. The port is sealed. No one comes to the shop anymore.
+cr_essence,Blue Ring Essence
+cr_essence_mush,Blue Ring Mush
+cr_recipe,Spore-Clear Ampoule
+item_blue_ring_spore_name,Blue Ring Spores
+item_blue_ring_spore_desc,From the Luminous Mycelium Plain. Grow in hydroponics and keep the spores.
+item_blue_ring_fungus_name,Blue Ring Fungus
+item_blue_ring_fungus_desc,Blend for Blue Ring Mush and impurities. Larger caps yield more of both.
+item_spore_clear_ampoule_name,Spore-Clear Ampoule
+item_spore_clear_ampoule_desc,Moran's targeted medicine. Sell to customers buying medical supplies.
+item_spore_antidote_manual_name,Spore-Clear Formula
+item_spore_antidote_manual_desc,Dr. Moran's notes and formula.
+paper_spore_antidote_manual_1_heading,Blue rings on Tide
+paper_spore_antidote_manual_1_body,"Inside the ring the moss was clear. I took the readings to the ship. You can grow the spores in hydroponics. Keep some for later. If lost, search the glowing moss and wild plants on Tide."
+paper_spore_antidote_manual_2_heading,Spore-Clear
+paper_spore_antidote_manual_2_body,"Blend blue ring caps into a liquid container to get Blue Ring Mush. Add alcohol and heat at 40–54°C on a heating plate to extract Blue Ring Essence (best yield at 2:1 alcohol to mush or higher; mush degrades at 55°C+ and essence at 65°C+). Protein can be precipitated with acid or base. Filter impurities in a purifier, then evaporate water and alcohol. The chem finisher uses 5 mL of dry concentrate per ampoule. Starch and junk grades have no effect. Cut product prevents the overnight increase. Street, near-pharma, pharma and lab-pure grades also lower progress immediately by 2, 4, 6 and 8."
+cr_paused,"Crisis paused. Check the biome, crop and recipe book files."
+cr_legacy,No handbook date in this save. The crisis begins on day {0}.
+bio_cole_manual_owned,Your Habitat Record covers hydroponics for three Azure Tide crops. Take a look.
+auc_host,Auctioneer
+auc_log_short,Bid ledger
+cr_relay_search,Locate Moran’s ship (12 min)
+cr_relay_found,The relay located Moran’s medical ship. Its position is now on your chart.
+ui_relay_charts,Decode pocket charts (16 min)
+ui_relay_charts_done,Charts decoded. Gas pockets marked.
+cr_contact_report,You transmit the blue-spot cases and Cole’s notes. Ordinary drugs only buy time. Cases are spreading.
+
+bio_jackson_1,"Doc, got a minute?"
+bio_jackson_2,I was out at Azure Tide. The scanner picked up something alive.
+bio_jackson_3,Alive?
+bio_jackson_4,Something actually grows on that miserable rock?
+bio_jackson_5,"Well, you came to the right man."
+bio_jackson_6,"An old classmate of mine, Helen Cole..."
+bio_jackson_7,She pokes around puddles all over the system. Loves that slimy stuff.
+bio_jackson_8,I’ll drop her a line tonight.
+bio_jackson_9,She’ll be on your doorstep tomorrow.
+bio_intro_1,"Hi, I’m Helen Cole."
+bio_intro_2,Jackson sent me your way.
+bio_intro_3,I took a peek at your orbital readings from Azure Tide.
+bio_intro_4,That pattern’s far too regular for geological noise.
+bio_intro_5,I’d bet on primitive colonies in the intertidal zone!
+bio_intro_6,I could get hauled into court for landing there without clearance.
+bio_intro_7,Relax. I came prepared.
+bio_intro_8,Official research waiver. The patrol can’t stop us taking samples.
+bio_intro_9,Can you give me a lift to Azure Tide?
+bio_intro_10,Won’t take long. Two distinct species on the ground will do.
+bio_intro_11,Fuel up and meet me at the berth after closing. We’ll leave in the morning.
+bio_cole_samples_none,We still need both species. Land again before heading home or we can try another day.
+bio_return_1,Keeping busy?
+bio_return_2,Thanks again for flying me to Azure Tide.
+bio_return_3,I filed the records for both species and put together a little booklet.
+bio_return_5,"I got your long-term collection permit stamped, too."
+bio_return_6,You can land on Azure Tide without me whenever you like.
+bio_return_7,Before I go... something strange happened.
+bio_return_8,The samples in my lab fridge sprouted fresh filaments overnight.
+bio_return_9,They’re alarmingly active. Nothing like our field readings...
+bio_return_10,I’ll keep looking into it. We could be in real trouble.
+bio_return_11,Keep this quiet until I know more.
+cr_detail0,My teeth were chattering last night. This blue patch on my hand’s getting bigger...
+cr_request0,"I need medicine! Last time I used {0}, it stopped spreading for a night."
+cr_detail1,The whole dock crew’s got it. Even their nails are blue!
+cr_request1,Any real medicine? Even {0} will do. I’ll pay!
+cr_detail2,Every clinic’s full. Can’t get a foot in the door.
+cr_request2,"Please, sell me something medical. Something that works, like {0}!"
+cr_immunivax,Immunivax Injector
+cr_warning_1,We’ve got a problem!
+cr_warning_2,I think the Azure Tide cultures leaked in transit storage!
+cr_warning_3,Those dockworkers with blue spots probably handled the samples.
+cr_warning_4,I’ve had people in here too. Ordinary medicine won’t cure it.
+cr_warning_5,"At best, proper medication buys them a night."
+cr_warning_6,It’s a new strain. Nobody has a formula for it.
+cr_warning_7,But I know someone. Dr. Moran.
+cr_warning_8,"Outer Rim ecotoxicologist. Terrible temper, brilliant doctor."
+cr_warning_9,Head southeast from Home Port to Silent Relay. Get his ship’s coordinates there.
+cr_warning_10,Then go find him before they seal off the whole port!
+cr_gift_1,The Blue Ring extract works. It breaks down the mutant spores’ cell walls.
+cr_gift_2,"As promised, three Spore-Clear Ampoules and the formula."
+cr_gift_3,Can I make more here in the shop?
+cr_gift_4,Yes. Extract Blue Ring Essence from your crop and use the chemical finisher out back.
+cr_gift_5,Watch the purity. Weak doses won’t keep it in check.
+cr_gift_6,Sell the ampoules to the blue-spot patients. That should turn things around.
+cr_gift_7,I'll leave the formula and ampoules outside the shutter.
+cr_gift_8,Make room out there for all four items.
+cr_gift_9,The rest depends on how long this shop can hold out.
+gas_chemist_offer,I brought gas equipment and empty cylinders. See what you need.
+gas_fuel_buyer_offer,170 for a standard full cell. I’ll take empties for 50.
+gas_collector_offer,"Glaze tubes, prism tubes, catalyst ampoules... Let’s see what you’ve got."
+weekly_rent_door,Think pulling down the shutter gets you out of this week’s rent?
+cr_warning_unseen,"If someone comes in for help, will ordinary medicine cure them?"
+ui_map_ship,Ship  {0}
+ui_map_cursor,Cursor  {0}
+ui_map_target,Target  {0}
+ui_map_waypoint,Waypoint  {0}
+ui_comms_relay,Civilian relay  /  Uplink
+ui_comms_report,Sent  /  Home Port case files
+ui_comms_destination,Luminous Mycelium Plain
+ui_comms_beacon,Medical beacon
+ui_comms_charts,Glaze Nebula
+ui_comms_idle,No pending requests
+ui_comms_fixed,Located  ·  {0}
+ui_comms_online,{0}  /  Relay online
+cr_thanks_1,"...Morning, boss."
+cr_thanks_2,I just left the quarantine office at the main port.
+cr_thanks_3,They've lifted the cordon. People can finally come and go at the docks.
+cr_thanks_4,"Before Dr. Moran left, he asked me to pass on a message—"
+cr_thanks_5,He said this pawnshop did more good than all those white coats uptown put together.
+cr_thanks_6,That's kind of him. I just wanted to keep the shop open.
+cr_thanks_7,Don't sell yourself short... My lab got us into this mess.
+cr_thanks_8,"If you hadn't gone out to the Rim and kept the shop open to get medicine to people, I don't know what I'd have done."
+cr_thanks_9,I'm a field researcher. I don't have many strings to pull...
+cr_thanks_10,"Here. A little thank-you, and something to help cover what you lost these past few days."
+cr_thanks_11,"Next time I get a sample like that... I'll make sure it's properly isolated first. Take care, boss!"
+cr_thanks_retry,"Boss, I brought your thank-you gift back. Got room this time?"
+cr_thanks_full,No room outside the shutter. I’ll keep it safe until you open again.
+auc_first_low,First bid must meet the opening price of {0}
+auc_first_summary,Opening bid {0}  ·  Balance if you win at this bid {1}
+auc_cancelled,Withdrawn · Fee paid {0}
+smuggling_parcel_full,Leave a 5x3 space outside the shutter. Wilde will retry the delivery when you open again.
+auc_service,Thursday Auction Pass
+auc_service_desc,Wild arranges permanent access to the Thursday auction hall for bidding and consignment. The boutique remains open to everyone.
+auc_admitted,Permanent Thursday auction access granted.
+auc_need_pass,Buy the auction pass under Ship Services on Wild’s network.
+auc_need_parcel,Invitation only. Deliver Wild’s parcel first.

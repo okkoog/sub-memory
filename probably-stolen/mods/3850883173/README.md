@@ -24,7 +24,7 @@ Welcome to the Thieves Guild, a new night location expansion mod that adds a hei
 
 A visit to the den is a normal trip. Put the items in a backpack and pick that backpack when you go out.
 
-### What's new in 1.1.1:
+### What's new in 1.1.2:
 - Guild Peddler stall and the Thieves Ledger
 - Updated for version 1.0.1.5
 

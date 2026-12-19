@@ -81,7 +81,7 @@ care_chat_start_4,"Just between us… do you ever come up with secret nicknames 
 care_medicine_taken,"Mmm, down the hatch."
 care_medicine_declined,"I’m feeling fine right now—I’ll put this right back for you."
 encounter_ration_name,"Nutrition Ration"
-encounter_ration_description,"A high-calorie ration for assistants. It tastes awful and lowers mood."
+encounter_ration_description,"Each serving gives 750 calories and normally costs 8 mood. Two assistants sharing it at a dining table split both effects."
 encounter_suppressant_name,"Mood Suppressant"
 encounter_suppressant_description,"For assistants. Halves both gains and losses in mood for two day changes."
 encounter_stimulant_name,"Stimulant"
@@ -374,7 +374,7 @@ encounter_liaison_reunion,"We've known each other all this time, and I just real
 encounter_liaison_intro,"My name is {0}. I handle external affairs at the Sapience Institute."
 encounter_researcher,Sapience Institute Researcher
 encounter_researcher_chip_name,Damaged Chip
-encounter_researcher_chip_description,"Put it in the display case and the Sapience Institute Researcher may stop by."
+encounter_researcher_chip_description,"Place it in a display frame for a chance of a visit from the researcher while Lab visits are available."
 encounter_researcher_chip_intro,"Keep your voice down, boss, word is you have an Institute signal generator. I work warehouse shifts and sneak out retired early humanoids cheap, since my regular pay barely covers rent."
 encounter_researcher_chip_gift,"Take this scrap chip as our signal. Put it in a display frame whenever you want cheap stock, and if the coast is clear when I pass by, I will slip right in."
 encounter_researcher_chip_no_space,"Clear one slot on the outer counter. The researcher will bring the chip again on the next visit."
@@ -391,7 +391,7 @@ mutual_aid_perk_commissions_delivered,"The commission drive has arrived. Drag it
 mutual_aid_perk_commissions_installed,"Commissions is installed on your Smart Terminal."
 mutual_aid_perk_commissions_hint,"Open your Smart Terminal to browse jobs and dispatch eligible assistants."
 lab_sales_sign,"Sapience Institute order sign"
-lab_sales_sign_hint,"Display this sign when the day’s customers are scheduled to draw 1–3 additional upper-district customers looking to buy an assistant."
+lab_sales_sign_hint,"While orders are available, place this sign in a display frame to attract 1–3 extra Upper District customers looking for assistants."
 lab_showcase_buyer,"{0}: {1} (buyer, {2}%)"
 lab_showcase_buyers,"{0}: {1} ({3}–{4} buyers, {2}%)"
 lab_showcase_seller,"{0}: {1} (seller, {2}%)"
@@ -462,7 +462,7 @@ encounter_experimental_box_description,The seal bears only an experiment number.
 encounter_kl1_box_name,KL1 Intelligent Humanoid
 encounter_kl1_box_description,An early-production KL1 intelligent humanoid.
 encounter_damaged_humanoid_name,Damaged Intelligent Humanoid
-encounter_damaged_humanoid_description,The casing is intact. The control unit has burned out. The Midnight Mutual Aid collects these “remains.”
+encounter_damaged_humanoid_description,"The shell is intact, but the controller has burnt out. When the Mutual Aid plaza is open, you can donate it at the supply collection box."
 encounter_kl2_box_name,KL2 Intelligent Humanoid
 encounter_kl2_box_description,A KL2 intelligent humanoid equipped with the updated control protocol.
 encounter_gifts_no_space,Clear some space on the front counter. Any gifts that didn’t fit will arrive next time you open the shop.
@@ -751,6 +751,11 @@ logistics_native_tab,Page {0}
 # profiles
 assistant_generic_name,Little Assistant
 profile_editor_title,Assistant Profile Editor
+profile_workshop_copy,Appearance Workshop (Windows) · Copy Folder Path
+profile_workshop_copied,Workshop folder path copied
+profile_workshop_steps,"Win+R, paste and press Enter. Run DesktopMaid.AssetEditor.exe"
+profile_workshop_install,Missing? Extract DesktopMaid.Workshop to Mods.
+profile_workshop_error,Open DesktopMaid.Workshop in Mods manually.
 profile_local_profiles,Local Profiles
 profile_list_entry,{0} · {1}
 profile_save_or_revert,Save your changes or select Revert Changes first.
@@ -1045,7 +1050,7 @@ encounter_debug_signal_busy,"Finish the current lab visit before staging another
 encounter_debug_signal_shop,"Assistant: Stage a lab sale"
 encounter_debug_signal_shop_unavailable,"Receive the Sapience Institute Member's gift before staging a sale."
 signal_name,"Signal Generator"
-signal_description,"A reusable lab device that sends control signals to an assistant."
+signal_description,"Reusable. Select it and click an assistant with a control core. Available commands depend on the installed protocol and whether the core is running."
 signal_update,"Update control protocol and restart..."
 signal_disable,"Shut down the control center"
 signal_restart_core,"Restart the control core"
@@ -1114,13 +1119,13 @@ augmentation_footpad_advanced_description,"Reduces the chance of tripping by 75%
 augmentation_climb_improved_description,"Moves 1.3× as fast during climbing motion. Fits either leg."
 augmentation_climb_advanced_description,"Moves 1.6× as fast during climbing motion. Fits either leg."
 augmentation_chip_name,"{0} Specialization Chip"
-augmentation_chip_description,"Full control only. Grants level {1} {0} and restricts work to installed specializations."
-augmentation_chip_no_jobs,"No jobs use this skill yet. With only this chip installed, the assistant also stops taking regular hauling jobs and workflows. Remove all specialization chips to resume regular work."
+augmentation_chip_description,"For fully controlled assistants. Equip up to one chip per assistant in a general slot for Lv. {1} {0}. The assistant only takes matching jobs and stops routine hauling and workflows."
+augmentation_chip_no_jobs,"There are no jobs for this skill yet. The assistant will stand by until you remove the chip to restore normal assignments."
 item_unfinished,"[Unfinished]"
 augmentation_fault_full,"No room for delivery · {0}"
 augmentation_fault_route,"Cannot reach work position · {0}"
 used_surgery_kit_name,"Used Surgical Tools"
-used_surgery_kit_description,"Drag a container onto these tools to sterilize them. It needs at least 100 mL of liquid with an alcohol concentration of 70% or higher."
+used_surgery_kit_description,"Drag a container with at least 100 ml of liquid at 70% alcohol or higher onto the kit. Sterilization uses 100 ml and restores the kit for reuse."
 used_surgery_kit_insufficient_volume,"Sterilization requires at least 100 mL of liquid."
 used_surgery_kit_diluted_alcohol,"Sterilization requires an alcohol concentration of at least 70%."
 used_surgery_kit_replace_failed,"Move the tools to a storage area with room and try again."
@@ -1176,7 +1181,7 @@ guide_skills_growth,"She’s such a quick learner! Check the Skills tab after re
 guide_skills_growth_original,"Let her pick whatever book catches her eye—she doesn’t have to read only manuals."
 guide_skills_growth_revised,"<b>Reading allocations must prioritize direct job-skill optimization.</b>"
 guide_skills_negotiation,"Chatting builds her Negotiation. Assign one assistant per customer in the watch's Skills tab, where you can set a default or switch for the current customer. Success earns better prices while a critical fumble hurts them; higher levels bring stronger results.\nObservation and practice sharpen Appraisal. A profession magnifier boosts her odds, and you can authorize her to act on findings in her info panel."
-guide_skills_writing,"She adores keeping notes! Reading or watching a colleague builds Writing progress with a usable Book and Quill. Each gain consumes one use.\nShe can start one reading session and one observation per time segment. Books you hand her do not count toward the reading limit. Every 100 points produces a skill book covering up to three skills. Use the watch to set whether she replaces her Book and Quill automatically."
+guide_skills_writing,"She loves taking notes! Reading or watching a colleague builds Writing progress with a usable Book and Quill. Each gain costs one use, with a 20% chance to save it at a Scribe's Desk.\nShe can start one reading session and one observation per time segment. Books you hand her do not count toward the reading limit. Every 100 points produces a skill book covering up to three skills. Set automatic Book and Quill replacement on the watch."
 guide_skills_scavenging,"A scavenger’s pack adds 6 carry slots. Under the right conditions, she’ll head out after closing to forage—higher Scavenging brings more searches and better finds.\n<redact>Check for her parcel and handwritten note the next morning, and don’t forget to praise her! Click the parcel to unpack items one by one.</redact>"
 guide_catalog_mutual_aid,"Midnight Mutual Aid"
 guide_aid_enter,"(Mutual Aid Patch) If you’re reading this, the old USB drive we slipped you unlocked the terminal.\nOnce you have a lead, pick Midnight Mutual Aid after closing to visit. Say hi to familiar faces in the square, click buildings to step inside, and confirm Return to Shop when heading back."
@@ -1194,7 +1199,7 @@ guide_housing_rooms,"Think the Institute’s shipping box is cramped? We stock S
 guide_housing_rooms_original,"Carve out a cozy corner your shopmates can actually enjoy."
 guide_housing_rooms_revised,"(Mutual Aid Patch — A comfy home makes everyone happier.)"
 guide_housing_rest,"Working all day takes it out of anyone—put down a Button Rocking Chair or Window Bench so assistants can kick back between tasks.\nBenches slowly restore energy; if all seats are taken, leave an open perch somewhere else."
-guide_housing_storage,"The Tin Coat Rack gives you an 8×8 grid for assistant tools and spare gear.\nStock the Two-Seat Dining Table with food and idle assistants below 80% fullness may sit down—if a friend joins within a minute they split the meal; otherwise the first diner finishes it solo."
+guide_housing_storage,"The Tin Coat Rack has a 10×8 grid for assistant tools and gear.\nAll food in the Table for Two's 10×6 tray counts as one meal. Assistants below 80% fullness wait a minute for company. They share the entire meal if a friend joins, or eat it alone."
 
 # recording debug
 recording_title,"Gameplay recording setup"
@@ -1480,13 +1485,18 @@ mutual_aid_venue_unavailable,"Not open yet..."
 mutual_aid_base_description,"The smell of supper drifts from the cafeteria."
 mutual_aid_ground_bag,"Ground and bag"
 mutual_aid_collection_box,"Supply Collection Box"
-mutual_aid_collection_hint,"Drag to donate · 1000 value = 10 rep"
+mutual_aid_collection_hint,"Drag here · {0} value = +1 rep"
+mutual_aid_collection_hint_funding,"Max rep · Donate to recruit"
+mutual_aid_collection_hint_support,"Max rep · Donate supplies"
 mutual_aid_collection_received,"Donated supplies worth {0}. Mutual Aid reputation +{1}."
 mutual_aid_collection_accrued,"Donated supplies worth {0}. Donate {1} more in value for +1 reputation."
 mutual_aid_collection_ineligible,"Donate items you own and can move."
 mutual_aid_collection_empty_first,"Empty the container before donating it."
 mutual_aid_collection_no_value,"The collection box only accepts items with value."
-mutual_aid_collection_full,"Mutual Aid reputation is at its maximum. You kept the item."
+mutual_aid_collection_funded,"Reputation is at maximum. Your donation added {0} to the treasury, now at {1}. Recruitment is settled overnight."
+mutual_aid_collection_support,"Reputation is at maximum. Your donation added {0} to the Mutual Aid treasury."
+mutual_aid_collection_protected,"This key item can't be donated."
+mutual_aid_collection_treasury_full,"The treasury can't hold this donation. You kept the item."
 mutual_aid_base_residents,"You run into {0} here."
 mutual_aid_liberated_thanks,"I want to stay here—not because of that watch, but because I want to keep tending the shop with you."
 mutual_aid_return,"Return to the Pawnshop"
@@ -2010,7 +2020,7 @@ equipment_slot_profession,"Profession Tool Slot"
 profession_loupe_name,"Assistant's Magnifier"
 profession_loupe_description,"Grants +1 Appraisal while equipped and raises the success chance by 20 percentage points."
 writing_tool_name,"Book and Quill"
-writing_tool_description,"Grants +1 Writing while equipped. Reading or observing a colleague advances Writing progress. Each gain consumes one use."
+writing_tool_description,"Grants +1 Writing. Taking notes after reading or watching a colleague uses one charge. At a Scribe's Desk, there is a 20% chance to save the charge."
 writing_progress,"Writing progress"
 writing_progress_amount,"{0}/100"
 writing_book_skill_level,"{0} · Level {1}"
@@ -2127,6 +2137,12 @@ journal_outcome_target_unavailable,"Target unavailable"
 journal_outcome_failed,"Failed"
 journal_outcome_interrupted,"Interrupted"
 journal_outcome_started,"Started"
+journal_action_handoff_pickup,"Picked up an item for handoff"
+journal_action_handoff_receive,"Received an item"
+journal_action_handoff_put_away,"Put away the received item"
+journal_action_loop,"Workflow loop"
+journal_outcome_no_progress,"Stopped after no progress"
+journal_outcome_waiting_next_day,"Suspended while waiting"
 journal_outcome_completed,"Completed"
 journal_outcome_occupied,"Occupied"
 journal_outcome_refused,"Declined"
@@ -2152,19 +2168,19 @@ scavenging_note_empty_2,"Came back empty-handed this round… don’t laugh—ne
 journal_action_scavenge_depart,"Went scavenging"
 journal_action_scavenge_return,"Returned from scavenging"
 furniture_matchbox_nightstand_name,"Matchbox Nightstand"
-furniture_matchbox_nightstand_description,"4x3 drawer for small items. Placed within 2 cells of a bed, boosts resting energy recovery by 15% and adds +2 mood on the first wake-up each day."
+furniture_matchbox_nightstand_description,"A 10×6 drawer for small items up to 2×2. Within 2 cells of a bed, it boosts energy recovery during sleep by 15% and gives +2 mood on the first nearby wake-up each day."
 furniture_tin_coat_rack_name,"Tin Coat Rack"
-furniture_tin_coat_rack_description,"An 8×8 storage grid for assistant augmentations and miniature tools."
+furniture_tin_coat_rack_description,"A 10×8 rack for assistant tools, profession tools, augments, specialization chips and control cores."
 furniture_folding_curtain_name,"Folding Curtain"
-furniture_folding_curtain_description,"A cloth screen that can be opened or folded. When open, blocks movement and grants nearby beds and grooming stations (within 3 cells) a privacy bonus (+1 mood)."
+furniture_folding_curtain_description,"Unfold to block passage. Beds and Tail Grooming Stations within 3 cells grant +1 mood for privacy, up to twice per assistant each day."
 furniture_button_rocking_chair_name,"Button Lounge Chair"
 furniture_button_rocking_chair_description,"A large button forms the backrest. One assistant can lie down and rest here."
 furniture_two_seat_dining_table_name,"Table for Two"
-furniture_two_seat_dining_table_description,"Stores food in a 3×2 grid. Two idle assistants below 80% fullness can sit down and split the meal."
+furniture_two_seat_dining_table_description,"The 10×6 tray holds one meal. Assistants below 80% fullness wait a minute for company. Two split all the food. If nobody joins, one eats it all."
 furniture_window_bench_name,"Bedside Bench"
 furniture_window_bench_description,"Seats up to three assistants. Sitting here slowly restores energy."
 furniture_grooming_station_name,"Tail Grooming Station"
-furniture_grooming_station_description,"A companion can wait here for up to a minute for someone to brush her tail."
+furniture_grooming_station_description,"Holds one comb. An assistant can wait on the station for up to a minute for a friend to groom her."
 furniture_bottle_cap_water_station_name,"Bottle Cap Water Stand"
 furniture_bottle_cap_water_station_description,"Holds up to 10 L. Pour liquids in or out as with any other container. Assistants will drink here if the water is clean enough."
 furniture_enclosed_water_dispenser_name,"Enclosed Water Dispenser"
@@ -2174,35 +2190,35 @@ furniture_dispenser_efficiency,"Filter Efficiency {0}/{1} · {2} durability per 
 furniture_dispenser_capacity,"Capacity Upgrade {0}/{1} · {2} L tank"
 furniture_dispenser_water_saver,"Trait · Water Saver. Assistants use {0}% less water when drinking here."
 furniture_tin_can_tea_table_name,"Tin Can Tea Table"
-furniture_tin_can_tea_table_description,"A two-seat tea table with a 2x1 refreshment slot. Two idle assistants can share tea to boost mood, with extra mood if drinks or snacks are placed on it."
+furniture_tin_can_tea_table_description,"A 10×6 tray for treats, juice, milk substitutes, small portions of food and small bottles of drinking water. Tea for two restores mood and energy. Sharing a serving gives both assistants extra mood."
 furniture_lost_property_cabinet_name,"Lost Property Cabinet"
-furniture_lost_property_cabinet_description,"Two-tier storage (two 10x6 cubbies). Idle assistants gather loose small items and overflow loot into the cabinet."
+furniture_lost_property_cabinet_description,"Two 10×6 compartments. Idle assistants can collect small items from house floors and put away eligible loose goods."
 furniture_tool_wall_name,"Tool Wall"
-furniture_tool_wall_description,"10x3 pegboard for profession and regular tools. Profession tools hung here can be auto-borrowed and returned by assistants, slightly speeding up work."
+furniture_tool_wall_description,"A 10×6 rack for profession tools and common tools. Assistants can borrow and return profession tools, with 10% faster preparation when borrowing here."
 furniture_drip_repair_bench_name,"Repair Bench with Drip Tray"
-furniture_drip_repair_bench_description,"Workstation with a 10×6 work area and 4×2 supply tray. Unlocks dent/rust removal, module repair, gun maintenance, and refurbishment by Crafting level, and boosts shop machine checks."
+furniture_drip_repair_bench_description,"Two 10×6 bins for repairs and supplies. Sterilizes used surgery kits. Crafting unlocks dent and rust removal, module repair, gun care and refurbishment. Boosts machine checks shopwide."
 furniture_backlit_appraisal_table_name,"Backlit Appraisal Table"
-furniture_backlit_appraisal_table_description,"6x4 backlit surface. During business hours, qualified idle assistants appraise items here with +10% success chance and bonus XP. Retrying a failed check requires a higher Appraisal level."
+furniture_backlit_appraisal_table_description,"A 10×6 surface. During business hours, qualified assistants gain extra XP for checking items and +10 percentage points to success. A failed check needs a higher Appraisal level to retry."
 furniture_assembly_workbench_name,"Assembly Workbench"
-furniture_assembly_workbench_description,"Workbench with an 8×4 material bin and 4×3 output tray. Assistants craft scrap and parts into tools, modules, and rare electronics by Crafting level."
+furniture_assembly_workbench_description,"Two 10×6 bins for materials and finished goods. Choose a recipe or use automatic selection. An assistant with enough Crafting skill assembles it."
 furniture_scribes_desk_name,"Scribe's Desk"
-furniture_scribes_desk_description,"4x2 desk for books and writing tools. Assistants writing here finish 20% faster, gain +25% XP, and have a 20% chance to preserve writing-tool uses."
+furniture_scribes_desk_description,"A 10×6 desk for reading material and a Book and Quill. Writing here takes 20% less time, grants 25% more XP on completing a book and has a 20% chance to save a use."
 furniture_salvaged_reading_rack_name,"Salvaged Reading Rack"
-furniture_salvaged_reading_rack_description,"Several old books lean on the upper shelf, above a slanted pocket for rolled newspapers."
+furniture_salvaged_reading_rack_description,"Two 16×6 shelves for books and documents. Assistants choose unpinned books and read each one at most once a day on their own."
 furniture_cork_notice_board_name,"Cork Notice Board"
 furniture_cork_notice_board_description,"The corners have worn pale. Scraps of old paper are pinned to the cork."
 furniture_scavenger_drop_rack_name,"Scavenger Drop Rack"
 furniture_scavenger_drop_rack_description,"Two-tier (10x6 each) drop rack. Returning scavengers unload and unpack loot here first, with a 10% chance to bring back an extra small find."
 furniture_mini_theatre_name,"Miniature Stage"
-furniture_mini_theatre_description,"A tiny stage for solo rehearsals or group shows. Group performances lift everyone's mood, while solo practice grants minor Negotiation or Writing XP."
+furniture_mini_theatre_description,"One group show a day restores mood and energy for the performer and the audience. Solo rehearsals improve mood and grant Negotiation or Writing XP."
 furniture_binocular_platform_name,"Binocular Lookout"
-furniture_binocular_platform_description,"Assistants can climb up to scout outside (up to twice daily), sharing neighborhood notes and boosting higher-value scavenging drops by +15% for the day."
+furniture_binocular_platform_description,"Scout up to twice a day. The first trip increases the weight of higher-value scavenging finds by 15% for the day. The bonus does not stack."
 furniture_keepsake_display_case_name,"Keepsake Display Case"
 furniture_keepsake_display_case_description,"10x6 velvet display case showing keepsakes under glass. Assistants gain mood when admiring it, with a stronger boost for valuables or their own gifts."
 wrapping_paper_name,"Wrapping Paper"
-wrapping_paper_description,"Drag this box of wrapping paper onto an item, or right-click to use or equip it and click the item. Each wrap costs one use."
+wrapping_paper_description,"Drag the paper onto an item, or select it and click the item. Each wrap costs one use. Key items, gifts and filled containers cannot be wrapped."
 wrapping_paper_remaining,"Wraps remaining: {0}/{1}"
-wrapping_paper_invalid_source,"Only removable items you own can be wrapped. Empty containers first."
+wrapping_paper_invalid_source,"Choose a removable item you own. Key items, gifts, wrapping paper and filled containers cannot be wrapped."
 wrapping_paper_no_space,"There is no free slot for the gift."
 wrapped_gift_name,"Gift"
 wrapped_gift_description,"Double-click to open, or drag onto a free assistant so she can open it herself."
@@ -2347,7 +2363,7 @@ item_type_augment_part,"Augmentation Part"
 negotiation_quote_supplier,"Bookseller supplier markup"
 negotiation_quote_assistant,"Assistant negotiation"
 negotiation_quote_no_adjustments,"No additional adjustments on this quote"
-workflow_water_template,"Water filtration draft"
+workflow_water_template,"Step-by-step filtration"
 workflow_water_name,"Filtered water replenishment"
 workflow_water_receiver,"Purifier reservoir"
 workflow_water_receiver_empty_space,"Reservoir has room?"
@@ -2389,7 +2405,7 @@ workflow_components_only,"Allows only"
 workflow_components_none,"Contains none"
 workflow_composition_summary,"{0} · {1} components"
 workflow_notice_text,"Notification text"
-workflow_water_no_filter,"No usable filter found"
+workflow_water_no_filter,"No suitable filter was found or the replacement failed. Check the filter supply and space for the old filter."
 workflow_water_1,"Start"
 workflow_water_2,"Filter pitcher"
 workflow_water_5,"Filtered water container"
@@ -2519,11 +2535,11 @@ workflow_port_second_vessel,"Second liquid source"
 workflow_port_stock_item,"Stock item"
 workflow_port_measured_value,"Measured value"
 workflow_port_numeric_threshold,"Numeric threshold"
-workflow_hint_timeout_branch,"Starts a timer here. If later steps exceed it, continue through this node's false exit."
+workflow_hint_timeout_branch,"Counts active execution time. Pauses between days and while suspended for output. On timeout follows the false branch."
 workflow_hint_wait_next_day,"Pause the run and release the assistant. Work resumes when an assistant is free on the next day."
 workflow_status_waiting_next_day,Waiting to resume on day {0}
 workflow_hint_measured_pour,"Measured transfers use regular vessels. Use a filtering node for a receiving pitcher with an active filter."
-workflow_hint_recipe_ready,"Set each ingredient, quantity and storage area."
+workflow_hint_recipe_ready,"Choose ingredients, quantities and areas. Each unit counts toward only one requirement."
 workflow_device_option,"{0} · #{1}"
 workflow_ingredient_add,"Add ingredient"
 workflow_error_node_configuration,"Complete the required node settings and check their values."
@@ -2569,10 +2585,10 @@ workflow_node_read_liquid_volume,"Read current liquid volume (ml)"
 workflow_node_read_free_volume,"Read free liquid capacity (ml)"
 workflow_node_read_component_volume,"Read component volume (ml)"
 workflow_node_read_filter_capacity,"Calculate remaining filter capacity (ml)"
-workflow_node_read_device_level,"Read device target liquid level (ml)"
+workflow_node_read_device_level,"Read full capacity (ml)"
 workflow_node_read_battery,"Read battery charge"
-workflow_node_read_device_recipe,"Read the device recipe"
-workflow_node_set_device_recipe,"Set the device recipe"
+workflow_node_read_device_recipe,"Read 3D printer recipe chip"
+workflow_node_set_device_recipe,"Install 3D printer recipe chip"
 workflow_node_start_device,"Start the device"
 workflow_node_stop_device,"Stop the device"
 workflow_node_read_assistant_skill,"Read assistant skill level"
@@ -2617,9 +2633,9 @@ workflow_failure_device_cannot_switch,"The native power switch cannot be toggled
 workflow_failure_player_declined,"The player declined or closed the prompt."
 workflow_failure_timeout,"The wait expired."
 workflow_hint_read_filter_capacity,"For a pitcher, select a contaminant to measure its remaining removal capacity. A sealed dispenser reports intake capacity, unlimited at maximum efficiency."
-workflow_hint_set_device_recipe,"Insert a recipe chip into the empty 3D printer recipe slot. Use Remove part to clear it first."
+workflow_hint_set_device_recipe,"Insert one chip into the 3D printer’s empty recipe slot. Use Remove part to clear it first."
 workflow_hint_read_device_level,"Read the full water level of a drinking station or an installed tank in a purifier or moisture farm."
-workflow_hint_device_switch,"Available for items that expose a native machine switch."
+workflow_hint_device_switch,"Use the power or heating switch. Starting a cold plate selects low heat. A running plate keeps its current setting. Use the separate option node for disk ejection or auto-blend."
 workflow_node_find_matching_item,"Find first matching item"
 workflow_node_read_grid_item,"Read item in cell"
 workflow_node_read_slot_item,"Read item in slot"
@@ -2632,7 +2648,7 @@ workflow_node_place_at_cell,"Place in specified cell"
 workflow_node_pin_exact_item,"Pin item"
 workflow_node_unpin_exact_item,"Unpin item"
 workflow_node_discard_exact_item,"Discard specified item"
-workflow_node_open_package,"Open package"
+workflow_node_open_package,"Open chemical supplies"
 workflow_node_use_scratcher,"Use scratcher"
 workflow_port_scratcher,"Scratcher"
 workflow_arg_auto_redeem,"Auto-redeem"
@@ -2646,18 +2662,18 @@ workflow_node_fund_reactor_upgrade,"Add a reactor upgrade point"
 workflow_node_restore_corrupt_module,"Restore damaged module with electronic component"
 workflow_node_charge_exact_item,"Charge specified item"
 workflow_node_list_container_items,"List items in container"
-workflow_node_read_operation_products,"Read previous operation's products"
+workflow_node_read_operation_products,"Read immediate products of previous step"
 workflow_node_get_list_item,"Read item at list index"
 workflow_node_fill_to_volume,"Fill to a target volume"
 workflow_node_drain_exact_volume,"Drain specified volume"
 workflow_node_feed_device_material,"Supply specified device material"
-workflow_node_read_missing_material,"Read missing device material"
-workflow_node_set_device_parameter,"Set one device parameter"
-workflow_node_wait_device_output,"Wait for device output"
+workflow_node_read_missing_material,"Read first missing 3D print material"
+workflow_node_set_device_parameter,"Set feeder target"
+workflow_node_wait_device_output,"Wait for output area changes"
 workflow_node_wait_calorie_increase,"Wait for calorie increase"
 workflow_node_read_device_fault,"Read device fault"
-workflow_node_submit_production,"Submit a production job"
-workflow_node_cancel_production,"Cancel a production job"
+workflow_node_submit_production,"Start one 3D print"
+workflow_node_cancel_production,"Confirm print or DNA cancellation"
 workflow_node_add_wine_culture,"Add fermentation culture"
 workflow_node_add_wine_ingredient,"Add one fermentation ingredient"
 workflow_node_read_wine_state,"Read fermentation state"
@@ -2672,7 +2688,7 @@ workflow_node_stock_fish,"Stock specified fish"
 workflow_node_feed_livestock,"Feed specified livestock machine"
 workflow_node_read_livestock_count,"Read livestock count"
 workflow_node_read_livestock_health,"Read livestock health"
-workflow_node_collect_livestock_product,"Collect specified livestock product"
+workflow_node_collect_livestock_product,"Collect auto-butcher output"
 workflow_group_item_use,"Item operations"
 workflow_group_production,"Production and fermentation"
 workflow_group_farm,"Cultivation and husbandry"
@@ -2686,7 +2702,7 @@ workflow_arg_list_index,"List index"
 workflow_arg_device_setting,"Parameter"
 workflow_arg_wait_days,"Maximum days to wait"
 workflow_arg_seed_trait,"Trait"
-workflow_choice_feed_ratio,"Feed target ratio"
+workflow_choice_feed_ratio,"Feeding target"
 workflow_choice_harvest_quantity,"Base harvest"
 workflow_choice_required_progress,"Required progress"
 workflow_choice_health,"Starting health"
@@ -2700,17 +2716,202 @@ workflow_fault_recipe,"A recipe chip is missing."
 workflow_fault_material,"The machine needs more material."
 workflow_fault_tank,"The water tank is missing."
 workflow_fault_none_detected,"No recognized fault was detected."
-workflow_hint_open_package,"Supports native chemical supply packages."
+workflow_hint_open_package,"Open chemical supplies using the game’s own action. Follow with Read immediate products of previous step to see the results."
 workflow_hint_repair_exact_item,"Connect the animal cage to Item Instance and the scrap metal to Tool or Material."
 workflow_hint_repair_nuclear_generator,"Connect the nuclear generator to Stock item and scrap metal to Tool or material. If integrity is below its maximum, spend one scrap metal to restore up to 60 integrity."
 workflow_hint_fund_reactor_upgrade,"Connect the reactor to Stock item and a common electronic component to Tool or material. Spend one component to gain one point for the reactor's upgrade graph."
-workflow_hint_restore_corrupt_module,"Connect the damaged module to Stock item and the electronic component to Tool or material. Use ‘Read previous operation's products’ to get the restored module."
+workflow_hint_restore_corrupt_module,"Connect the damaged module to Stock item and the electronic component to Tool or material. Use Read immediate products of previous step to get the restored module."
 workflow_hint_charge_exact_item,"Load a rechargeable item into the charger. The game charges it overnight."
-workflow_hint_submit_production,"Supports 3D printers with a recipe chip. Runs one native startup cycle."
-workflow_hint_cancel_production,"A native entry point for cancelling production is unavailable."
+workflow_hint_submit_production,"Run one native print cycle. Use Wait for this production job to follow this print."
+workflow_hint_cancel_production,"Asks for confirmation each time. Used print materials are lost. Cancelling a DNA operation unlocks the seed, disks and modules."
 workflow_hint_harvest_plant,"Move one harvested stack from the hydroponic output."
-workflow_status_waiting_output,"Waiting for device output"
+workflow_status_waiting_output,"Watching the output area"
 workflow_status_waiting_calorie_increase,"Waiting for item calories to increase"
+workflow_hint_add_wine_culture,"Put one culture in the bottle’s ingredient area. Fill a separate container first, then use it to top up the wine bottle to 750 ml."
+workflow_hint_add_wine_ingredient,"Put one ingredient in the bottle’s ingredient area. When the ingredients and water are ready, use Press device button on the wine bottle to start fermentation."
+workflow_button_status_ready,"The button is ready."
+workflow_button_status_busy,"The device is busy or inaccessible."
+workflow_button_status_unsupported,"This device does not support this button."
+workflow_button_status_selected,"This setting is already selected."
+workflow_button_status_disabled,"The button is disabled. Check the device and its modules."
+workflow_button_status_single,"Separate one wine bottle from the stack first."
+workflow_button_status_started,"The bottle is already fermenting or finished."
+workflow_button_status_water,"The wine bottle needs more water. Pour it in from another container."
+workflow_button_status_empty,"No suitable ingredients."
+workflow_button_status_power,"Insert a power source with enough energy."
+workflow_button_status_full,"No room for this bottle in the output area."
+workflow_button_status_locked,"This bottle size has not been unlocked."
+workflow_button_status_limit,"The temperature limit has been reached."
+workflow_button_status_container,"Insert a container with room to spare."
+workflow_button_status_changed,"Button pressed. The device state changed."
+workflow_button_status_unchanged,"Button pressed. The expected change was not detected."
+workflow_failure_destination_full,"No suitable space at the destination. The assistant tried to return the item."
+workflow_choice_print_small,"Print small bottle"
+workflow_choice_print_normal,"Print regular bottle"
+workflow_choice_print_large,"Print large bottle"
+workflow_choice_bottle_upgrades,"Bottle printer upgrades"
+workflow_choice_ferment,"Start fermentation"
+workflow_choice_ferment_days,"Fermentation days left"
+workflow_node_read_list_count,"Read list length"
+workflow_node_each_list_item,"For each list item"
+workflow_node_item_as_vessel,"Check and get liquid container"
+workflow_port_list_count,"List length"
+workflow_port_list_available,"Available entries"
+workflow_port_list_index,"Original index"
+workflow_hint_read_list_count,"Each stack is one entry. The original length preserves positions even after removal. Available entries counts only items that are still accessible."
+workflow_hint_each_list_item,"Read the list once before the loop. Follow True to process an item and link back to this node. Moved items are skipped without renumbering. False ends the loop."
+workflow_hint_get_list_item,"Positions start at 1. A removed item takes the failure branch. Later entries stay at their original positions."
+workflow_hint_item_as_vessel,"A single usable liquid container you own follows True and returns the same item as a vessel. Locked items, stacks and other objects follow False."
+workflow_failure_transfer_failed,"The filtration transfer stopped. Check the containers, cartridge and route."
+workflow_failure_remainder_unavailable,"The remaining liquid in the pitcher could not be poured into the buffer bottle."
+workflow_failure_drain_unavailable,"The pitcher still contains liquid and cannot be drained."
+workflow_failure_water_source_unavailable,"The buffer bottle cannot be filled from the selected source."
+workflow_failure_water_source_shortage,"The buffer bottle is still short of water. Check the available supply."
+workflow_failure_invalid_batch,"Fill the buffer bottle and empty the pitcher before filtering."
+workflow_failure_pitcher_unavailable,"The liquid in the buffer bottle could not be poured into the pitcher."
+workflow_failure_buffer_unavailable,"The filtered water could not be poured back into the buffer bottle."
+workflow_failure_buffer_capacity,"The buffer bottle could not hold the entire batch. The rest is still in the pitcher."
+workflow_failure_no_filtering_progress,"The last pass removed no unwanted contents. Check whether the cartridge can filter them."
+workflow_ratio_suggestion,"Nearby targets are {0}% and {1}%."
+workflow_water_21,"Only the allowed contents left in the pitcher?"
+workflow_failure_handoff_busy,"The recipient must be another assistant who is present and free."
+workflow_failure_handoff_declined,"The other assistant declined the handoff this time."
+workflow_failure_handoff_no_room,"The recipient has nowhere to put this item."
+workflow_failure_handoff_unreachable,"The assistant could not reach the recipient."
+workflow_port_durability,"Durability"
+workflow_port_removed_filter,"Removed filter"
+workflow_water_20,"Empty transfer bottle"
+workflow_hint_notify,"Show a shop notification. A wired message replaces this text. The workflow continues without waiting for a reply."
+workflow_notice_from,"{0} says “{1}”"
+workflow_hint_install_filter,"Install the selected working filter. Store the old one first or stop if no space is free. The removed filter is returned only after a successful swap."
+workflow_hint_refilter_vessel,"Pour into an empty bottle large enough for the entire batch and back through the installed filter once. No reduction in contaminants takes the failure branch."
+workflow_failure_invalid_vessels,"Choose a filter pitcher and a separate empty bottle with room for the whole batch."
+workflow_failure_filter_unavailable,"No usable filter is available."
+workflow_failure_filter_install_unavailable,"Couldn't install the selected filter."
+workflow_failure_spent_filter_return_unavailable,"No space to store the previous filter."
+workflow_failure_filter_in_buffer,"Couldn't return the whole batch. Check the bottle and pitcher."
+workflow_failure_filter_unchanged,"Contamination did not decrease. Check filter type and durability."
+workflow_failure_vessel_unavailable,"No usable vessel found."
+workflow_node_select_tap_source,"Select tap supply"
+workflow_arg_tap_source,"Tap supply"
+workflow_port_feed_target,"Feed to"
+workflow_choice_rustwater,"Rustwater"
+workflow_choice_gutterflow,"Gutterflow"
+workflow_hint_select_tap_source,"Changes the shop tap for everyone, including the player. Leaves the current selection alone if it already matches. A locked source takes the failure branch. Returns the actual supply and today's purity."
+workflow_failure_tap_unavailable,"That supply is locked or the tap cannot switch right now."
+workflow_variable_property,"Use preset"
+workflow_arg_feed_target,"Feed to"
+workflow_choice_heat_off,"Heat off"
+workflow_choice_heat_low,"Low heat"
+workflow_choice_heat_high,"High heat"
+workflow_choice_heat_mode,"Heat setting"
+workflow_choice_can_power,"Power available"
+workflow_power_available,"Sufficient"
+workflow_power_insufficient,"Insufficient"
+workflow_confirm_cancel_job,"Cancel job"
+workflow_confirm_keep_job,"Keep running"
+workflow_failure_integer,"A whole number is required. The step was stopped."
+workflow_arg_material_input,"Machine material input"
+workflow_arg_value_basis,"Unit value basis"
+workflow_arg_device_button,"Device button"
+workflow_arg_enabled,"Enable"
+workflow_arg_text_match,"Text to match"
+workflow_port_device,"Device item"
+workflow_port_text_match,"Text to match"
+workflow_port_reason_code,"Status code"
+workflow_port_checks,"Checks performed"
+workflow_choice_base_value,"Base value"
+workflow_choice_current_value,"Current estimate"
+workflow_choice_feed_calories,"Stored feed"
+workflow_choice_blend,"Start mixing"
+workflow_choice_heat_up,"Raise target temperature"
+workflow_choice_heat_down,"Lower target temperature"
+workflow_choice_power,"Power switch"
+workflow_choice_progress,"Production progress"
+workflow_choice_eject_disk,"Eject disk on completion"
+workflow_choice_auto_blend,"Auto-blend"
+workflow_choice_target_temperature,"Heating plate target"
+workflow_choice_liquid_temperature,"Liquid temperature on heating plate"
+workflow_choice_equals,"Equals"
+workflow_choice_contains,"Contains"
+workflow_choice_starts_with,"Starts with"
+workflow_choice_empty,"Is empty"
+workflow_option_on,"On"
+workflow_option_off,"Off"
+workflow_parameter_text,"{0} · {1}"
+workflow_cancel_print,"Cancel the print on {0} (#{1})? Used materials will be lost."
+workflow_cancel_gene,"Cancel the DNA operation on {0} (#{1})? Progress will be lost and the seed, disks and modules will be unlocked."
+workflow_failure_not_power,"Choose a device with a power switch. Disk ejection and auto-blend have a separate setting."
+workflow_failure_hands_full,"The held stack or quantity did not match this transfer. The assistant tried to return it."
+workflow_failure_transfer_busy,"Timed out waiting for a free hauler."
+workflow_failure_material_area,"Select a printer, furnace or deconstructor material input."
+workflow_failure_output_area,"Select a removable machine output or an installed output tray."
+workflow_failure_ratio,"The feeding target must be a multiple of 5 from 0 to 100."
+workflow_failure_no_production,"There is no job to track or cancel."
+workflow_failure_changed_job,"The machine or job changed. The operation was stopped."
+workflow_failure_production_cancelled,"This job was cancelled."
+workflow_failure_button_unavailable,"This device button is currently unavailable."
+workflow_failure_button_unchanged,"Button pressed with no confirmed change. Check ingredients and device state before retrying."
+workflow_fault_unsupported,"No diagnostics are available for this device."
+workflow_scope_power,"Power"
+workflow_scope_recipe,"Power and recipe chip"
+workflow_scope_material,"Power, recipe chip and materials"
+workflow_scope_tank,"Power and tank"
+workflow_scope_none,"No checks available"
+workflow_status_waiting_production,"Waiting for this job"
+workflow_status_output_ready,"Ready, waiting for an assistant"
+workflow_status_output_timeout,"Timed out, waiting to handle failure"
+workflow_status_output_unavailable,"Target lost or job cancelled, awaiting handling"
+workflow_error_graph_future_input,"An input cannot be produced before its first use. Reorder the steps or use an initialized variable."
+workflow_error_storage_required,"Select an area for each connected storage variable."
+workflow_error_feed_ratio,"Choose a feeding target from 0 to 100% in steps of 5."
+workflow_error_integer,"Counts, quantities, cells, slots and days must be whole numbers in range."
+workflow_binding_future,"[Out of order] {0}"
+workflow_binding_conditional,"[Branch-dependent] {0}"
+workflow_warning_future,"The result of {0} cannot be available on first use. Change the order or use an initialized variable."
+workflow_warning_conditional,"Some paths skip {0}. Initialize a variable first if a default is needed."
+workflow_library_drafts,"Draft nodes (disabled workflows only)"
+workflow_draft_disable_first,"This node is unfinished. Disable the workflow in settings before adding draft nodes."
+workflow_bound_item,"Restricted to {0}"
+workflow_clear_bound_item,"Clear item binding and keep filters"
+workflow_device_from_port,"Uses the connected device. Disconnect to restore the saved selection."
+workflow_alias_read_device_level,"Read device target liquid level (ml)"
+workflow_alias_read_device_recipe,"Read the device recipe"
+workflow_alias_set_device_recipe,"Set the device recipe"
+workflow_alias_submit_production,"Submit a production job"
+workflow_alias_read_missing_material,"Read missing device material"
+workflow_alias_set_device_parameter,"Set one device parameter"
+workflow_alias_wait_device_output,"Wait for device output"
+workflow_alias_read_operation_products,"Read previous operation's products"
+workflow_alias_open_package,"Open package"
+workflow_alias_collect_livestock_product,"Collect specified livestock product"
+workflow_node_set_device_option,"Set disk ejection or auto-blend"
+workflow_node_read_device_parameter,"Read device parameter"
+workflow_node_read_device_panel,"Read device panel text"
+workflow_node_check_device_button,"Check device button"
+workflow_node_press_device_button,"Press device button"
+workflow_node_compare_text,"Compare text or status code"
+workflow_node_read_tap_source,"Read tap source and purity"
+workflow_node_wait_own_production,"Wait for this production job"
+workflow_alias_remove_part,"Take out part"
+workflow_hint_read_missing_material,"Returns the first missing material for the installed chip and the shortfall. An empty name and 0 mean supplies are sufficient."
+workflow_hint_feed_device_material,"Move one unit to the material input of a 3D printer, furnace or deconstructor."
+workflow_hint_wait_device_output,"Watches the entire output, including manual deposits, growing stacks and pellet calorie gains. Use Wait for this production job to track a specific print or DNA operation."
+workflow_hint_wait_calorie_increase,"Only items in the area when the wait started count. New deposits do not trigger it."
+workflow_hint_wait_own_production,"Tracks the last print or DNA operation submitted in this run. Lists new or increased stacks and newly ejected disks. Disks kept in their working slots do not count. A finished DNA operation can still fail its genetic roll."
+workflow_hint_read_operation_products,"Place immediately after opening supplies, dismantling, restoring a module, printing a bottle or an instant job. Returns stacks created or increased during that step."
+workflow_hint_find_by_value,"Sort by unit value. Existing workflows use base value. Choose Current estimate to match Read estimated unit value."
+workflow_hint_read_item_value,"Reads the current estimate for one unit. Stack size and transaction terms can change the total sale price."
+workflow_hint_collect_livestock_product,"Moves one selected stack from the auto-butcher’s output."
+workflow_hint_read_device_fault,"Outputs a reason, code and checks performed. none_detected applies only to the reported checks. unsupported means no checks are available."
+workflow_hint_set_device_parameter,"Select 0–100% in steps of 5. A connected number overrides the selection. Returns the applied percentage."
+workflow_hint_set_device_option,"Enable to eject the disk after a DNA operation, or disable to keep it. Auto-blend on a mixer or feeder may consume ingredients immediately. Returns 1 for on and 0 for off."
+workflow_hint_read_device_parameter,"Returns a number and text. Power and switches use 1 or 0. Heat settings are off (0), low (1) and high (2). Progress and feed targets use percentages. Temperatures use °C. Days left is available only during fermentation. Missing readings follow Failure."
+workflow_hint_read_device_panel,"Reads current panel labels, text, buttons and readings without changing tabs or refreshing the machine. Use Read device parameter for numeric decisions."
+workflow_hint_check_device_button,"Returns 1 if ready and 0 otherwise. Connect the code to Compare text or status code and the explanation to Notify. Checking does not press the button or spend resources."
+workflow_hint_press_device_button,"Press once on arrival. Mixing and fermentation consume ingredients. Two chemical modules let a heating plate adjust by 5°C. Bottle printing needs power, space and an unlocked size. Use Read immediate products of previous step next to get the bottle. No change follows Failure."
+workflow_hint_compare_text,"Case-sensitive. Accepts text or a fault code. Use codes for workflows shared across languages."
+workflow_hint_read_tap_source,"Reads the selected tap name, code and the game’s daily purity value. Measured filling uses this same source."
 wiki_tip_visit,"Mysterious Visitor"
 wiki_tip_note_name,"A Mysterious Note"
 wiki_tip_note_text,"Hey! Here's some intel on the Sapience Institute and Midnight Mutual Aid. Keep it between us:"
@@ -2828,7 +3029,7 @@ item_type_comb,Comb
 comb_mat_empty,Comb missing. Insert any comb to use this grooming mat.
 comb_mat_current,Comb in slot: {0}
 comb_manual_unavailable,This assistant is unavailable for grooming.
-comb_peer_unavailable,Peer grooming requires an accessible comb or a stocked grooming mat and an available assistant.
+comb_peer_unavailable,"Grooming together requires a usable comb or a stocked Tail Grooming Station and an available assistant."
 journal_action_manual_grooming,Was groomed by the player
 info_stats_grooming,Grooming Care
 info_stats_grooming_remaining,Game time remaining
@@ -2848,10 +3049,13 @@ comb_brass_massage_name,Brass Massage Pin Brush
 comb_cedar_scented_name,Scented Cedarwood Comb
 comb_carbon_antistatic_name,Anti-Static Carbon Comb
 comb_amber_tortoise_name,Amber-Inlaid Grooming Comb
-comb_birch_description,"A smooth wide-tooth birch comb. Durable tool for companion grooming, grooming stations, or selecting and clicking an assistant to brush her manually."
-comb_boar_bristle_description,"A soft dense boar-bristle brush for gentle grooming. Adds +6 extra mood; when mood is below 50 or during tipsiness/withdrawal, adds another +4 mood and trims 1.5 hours of tipsiness."
+comb_manual_limit,"Manual grooming gives base rewards only {0} times per assistant each day, the second at half strength."
+comb_instant_limit,"Instant comb bonuses share a daily limit of {0} per assistant."
+comb_timed_limit,"Only the latest timed grooming effect stays active."
+comb_birch_description,"Unlimited uses. Assistants can groom each other with it. Place it in a Tail Grooming Station or select it and click an assistant to groom her."
+comb_boar_bristle_description,"Grooming gives +6 mood and shortens tipsiness by 1.5 hours. Mood gain rises to +10 when below 50 mood, tipsy or in withdrawal."
 comb_brass_massage_description,A ball-tipped brass pin brush that eases tension. Restores 35 energy and grants Acupressure Relief for 4 hours (-15% energy use).
-comb_cedar_scented_description,A cedarwood comb scented with dried lavender. Adds +6 extra NPC social tendency to both companions during peer grooming; doubles affection gain and boosts player social tendency when used manually.
+comb_cedar_scented_description,"Mutual grooming gives both assistants +6 extra social inclination toward companions. Manual grooming doubles affection and social inclination gains toward you."
 comb_carbon_antistatic_description,A lightweight anti-static carbon comb. Grants Sleek Coat for 4 hours after grooming (+12% movement speed and work speed).
 comb_amber_tortoise_description,A prized amber-inlaid grooming comb from the Mutual Aid. Adds +3 extra mood and grants Clear Mind for 6 hours (+20% skill experience gained).
 
@@ -2872,6 +3076,7 @@ craft_dismantle_legacy_hint,"Remove and reinsert old samples to queue them for d
 craft_dismantle_unavailable,The first item in the queue cannot be dismantled yet
 craft_dismantle_output_full,"Make room in the output tray to resume dismantling."
 craft_dismantle_nonempty,Empty the furniture before dismantling it
+craft_dismantle_assigned,"This bed is assigned. Unassign it before dismantling."
 craft_dismantle_occupied,Furniture is in use
 craft_dismantle_done,These parts can be reused.
 craft_category_all,All
@@ -2939,19 +3144,19 @@ mat_wood_description,Clean salvaged planks suited for framing and furniture carp
 mat_fabric_name,Salvaged Fabric
 mat_fabric_description,Washed cloth scraps and soft batting for cozy cushions and bedding.
 furniture_carpentry_bench_name,Carpentry Workbench
-furniture_carpentry_bench_description,"A woodworking bench for crafting furniture flat-packs and dismantling old furniture in the order added."
+furniture_carpentry_bench_description,"Three 10×6 bins for materials, dismantling and output. Make flat-packs or dismantle furniture in the order added. For the Large Scrapwood House, store extra materials in a Crafter's Supply Cabinet within 3 tiles."
 furniture_flatpack_name,Furniture Flat-Pack
 furniture_flatpack_description,A bundled set of furniture parts. Double-click on clear shop floor space to unpack.
 furniture_plush_bed_name,Plush Cushioned Bed
 furniture_plush_bed_description,A patchwork bed with 25% faster energy recovery during sleep and +3 mood on waking naturally.
 furniture_craft_cabinet_name,Crafter's Supply Cabinet
-furniture_craft_cabinet_description,A two-section workshop cabinet that automatically supplies benches within 3 tiles.
+furniture_craft_cabinet_description,"Two 10×6 bins for materials and tools. Benches within 3 cells in the same area can draw supplies from them."
 furniture_craft_lamp_name,Warm Craft Desk Lamp
 furniture_craft_lamp_description,Gives benches within 3 tiles 15% faster work and 10 percentage points more chance of higher quality.
 furniture_woven_nest_name,Handwoven Cozy Nest
 furniture_woven_nest_description,"A woven nest for one or two assistants to nap, lift their mood, and bond."
 furniture_showcase_cabinet_name,Artisan Showcase Cabinet
-furniture_showcase_cabinet_description,Display three crafted or Fine+ pieces to grant Workshop Pride across the shop once a day.
+furniture_showcase_cabinet_description,"Three bays, each for one non-furniture item. Fill all three with assistant-made goods to trigger Workshop Pride once a day across the shop."
 liberation_leave_trip,"Thanks! I'd like to explore on my own. I'll be back in two days."
 liberation_return_first,"I'm back! I found Midnight Mutual Aid. So many others like me live there! Let's go after closing."
 liberation_return_trip,"Two days out there showed me so much. It feels good to be back!"
@@ -2971,8 +3176,12 @@ war_article,"The Sapience Institute announced that all rogue cyborgs involved in
 war_note,One of our own in External Affairs left a route open for these supplies.
 war_blocked,Midnight Mutual Aid (No contact)
 war_silent,Contact lost. No new commissions.
-war_funding,Donations and weekly dues fund recruitment. Each new rescue fuels anger. Updated overnight.
-war_strength,Strength {0}   Funds {1} / {2}
+war_funding,"Donations and weekly dues fund recruitment. New rescues raise anger. A full clinic adds at least 1 each night. Both bars update overnight."
+war_funding_pending,"Last settled balance was {0}. Progress updates tonight."
+war_strength,"Strength {0}/{1}   {2} to next tier"
+war_strength_balance,"Treasury {0} / {1}"
+war_strength_ready,"Strength {0}/{1}   Funding met"
+war_strength_complete,Strength {0}   Recruitment complete
 war_anger,Anger   {0} / {1}
 war_supplies,Institute Supplies
 war_balance,Affinity <color=#FFD482>{0}</color> · Goods go on the ground and travel home with you.
@@ -2986,8 +3195,8 @@ war_full,No room on the ground. No affinity spent.
 clone_fuel,Stored calories {0} · {1} per use
 clone_short,Not enough calories. Drag food onto the chamber.
 clone_reward_full,Make space for the Institute reward. Delivery will be retried at opening.
-clone_reward,Institute reward delivered. You received a working cloning chamber.
-clone_perk,Receive a working cloning chamber at opening after reaching research level {0}. One per save.
+clone_reward,"Your research reward has arrived. You received an intact Cloning Device."
+clone_perk,"At research level {0}, an intact Cloning Device arrives on the back counter or in the shop when you open. One per save."
 war_sign_perk,The researcher will bring a custom order sign on a visit after research level 2.
 war_sign,Yours was the last shop on her list. Display this sign and the Upper District buyers will know where to come.
 war_signal,She circled this line in her handover notes. Replace the signal generator if yours is missing. Here.
@@ -3083,7 +3292,7 @@ ruins_note_36_text,"Don't weep in the ashes too long; dawn dew gets freezing. Wh
 ruins_location,Midnight Mutual Aid ruins
 journal_action_clone_chamber,Reshaped in the cloning chamber
 quantum_chamber_name,Quantum Chamber
-quantum_chamber_description,"A 20×12 floor with four rows of wall space. Saving shares the furniture, goods and assistants inside across local saves that have a chamber. Intact cloning devices and chamber blueprints cannot be stored."
+quantum_chamber_description,"20×12 floor and a 4-cell wall. Saves on this device that own a Quantum Chamber share its contents and assistants after saving. Chambers, their blueprints and intact cloning devices cannot go inside, even in containers."
 quantum_blueprint_name,Quantum Chamber Blueprint
 quantum_blueprint_description,Use to unlock six components and final assembly at the Assembly Workbench. Set each part aside until all six are ready. One chamber per save.
 quantum_frame_name,Superconducting Alloy Frame
@@ -3106,3 +3315,311 @@ quantum_learn,Learned the six component recipes and final assembly for the Quant
 quantum_error,"Quantum sync paused. The previous shared record is preserved. Stop transfers, check mod data and item dependencies, then reload."
 quantum_connected,Quantum Chamber connected. Assistants reunited: {0}.
 quantum_done,Already assembled in this save
+craft_category_Leisure,"Play"
+leisure_mood,"Finish a round    Mood +{0}"
+leisure_energy,"Energy +{0}"
+leisure_practice,"Once liberated, {0} XP +{1}"
+leisure_limit,"Each assistant benefits from {0} different games per day, once per kind."
+leisure_pair,"Play with a partner for {0} extra mood each."
+furniture_play_swing_name,"Ribbon Swing"
+furniture_play_swing_description,"Take a gentle ride on the cushioned swing."
+furniture_play_pony_name,"Spring Pony"
+furniture_play_pony_description,"Rock back and forth on a spring-mounted wooden pony."
+furniture_play_trampoline_name,"Canvas Trampoline"
+furniture_play_trampoline_description,"Time each jump to the bounce of the canvas."
+furniture_play_roller_name,"Roller Board"
+furniture_play_roller_description,"Shift your weight to keep the board balanced."
+furniture_play_dance_name,"Neon Dance Pad"
+furniture_play_dance_description,"Dance along with the beat on the light-up pads."
+furniture_play_rings_name,"Bottle Ring Toss"
+furniture_play_rings_description,"Toss a hoop from the mat and aim for a bottle."
+furniture_play_pinball_name,"Starlight Pinball"
+furniture_play_pinball_description,"Time the flippers to light the bumpers and rack up points."
+furniture_play_claw_name,"Plush Claw Machine"
+furniture_play_claw_description,"Steer the claw to pick up a plush and drop it back into the pile."
+furniture_play_train_name,"Clockwork Railway"
+furniture_play_train_description,"Wind the engine and watch it circle the tiny station."
+furniture_play_checkers_name,"Bottle Cap Checkers"
+furniture_play_checkers_description,"Take a seat and wait for a partner. Play together or practice alone."
+furniture_play_piano_name,"Salvaged Piano"
+furniture_play_piano_description,"Step up to the keyboard and play a short tune."
+furniture_play_drums_name,"Tin Can Drum Kit"
+furniture_play_drums_description,"Tap out a rhythm on the tin drums and brass cymbals."
+furniture_play_carousel_name,"Carousel Music Box"
+furniture_play_carousel_description,"Turn the crank to set the miniature horses dancing to the music."
+furniture_play_karaoke_name,"Karaoke Stage"
+furniture_play_karaoke_description,"Step up to the microphone and hum along with the backing track."
+furniture_play_xylophone_name,"Rainbow Xylophone"
+furniture_play_xylophone_description,"Play a bright melody with two small mallets."
+furniture_play_easel_name,"Patchwork Easel"
+furniture_play_easel_description,"Paint a landscape from the evening sky down to the flowers."
+furniture_play_pottery_name,"Pottery Wheel"
+furniture_play_pottery_description,"Spin the wheel and shape a practice lump of clay into a vase."
+furniture_play_aquarium_name,"Retro TV Aquarium"
+furniture_play_aquarium_description,"Watch the fish weave between the plants and study their habits."
+furniture_play_orrery_name,"Brass Orrery"
+furniture_play_orrery_description,"Follow the gears and predict when the planets will align."
+furniture_play_garden_name,"Pebble Garden"
+furniture_play_garden_description,"Rake the sand into ripples around a stack of pebbles."
+career_open,"Professional tasks  ·  {0}"
+career_edit,"Assigned  ·  {0}  ·  Edit tasks"
+career_title,"Professional tasks  /  {0}"
+career_active_area,"◆ {0}"
+career_workbench,"Guns and blueprints"
+career_link_hint,"Give this device or storage page its own tasks. Hauling rules stay unchanged."
+career_back,"Back"
+career_reset,"Clear tasks"
+career_none,"None"
+career_empty,"Empty"
+career_missing,"Unavailable — choose again"
+career_supply,"Supplies"
+career_output,"Deliver to"
+career_enabled,"Saved. Close the watch and device to allow work during shop hours."
+career_disabled,"No tasks yet. Enable a task to save it automatically."
+career_farm_reading,"Crop  {0}  ·  {1} mL left  ·  {2} to collect"
+career_crop_reading,"Health {0}%  ·  {1} mL/cycle  ·  Mineral target {2:0.##}±{3:0.##}%"
+career_crop,"Replant"
+career_no_resow,"No automatic sowing"
+career_harvest,"Store harvests and keep one matching seed"
+career_water,"Lv.2  Swap low bottles, preferring suitable minerals"
+career_edited,"Include edited seeds when sowing"
+career_trait,"Required trait"
+career_any_trait,"Any trait"
+career_remove_trait,"Scanner off. Clear the trait requirement"
+career_seed_hint,"Needs power and water. Turn on the gene scanner to select the highest rank of a trait."
+career_gene_plan,"{0}  ·  {1}  ·  {2}% success  ·  {3} progress"
+career_apply,"Apply"
+career_extract,"Extract"
+career_random,"Device selection"
+career_gene_loss,"Stabilizer fitted. Extraction still lowers the trait by one rank on success and adds heat."
+career_gene_destroy,"No stabilizer. Extraction destroys this seed even on failure!"
+career_gene_spend,"Writing adds heat. Success spends a disk use."
+career_gene_load,"Insert a seed and disk to assign the current operation once."
+career_submit_gene,"Lv.4  Confirm one operation with these inputs"
+career_disk_collect,"Collect ejected disks"
+career_stale,"Inputs changed. Task suspended. Cancel and assign again."
+career_cancel,"Cancel this one-time task"
+career_cage_reading,"Rats {0}  ·  Crowding {1}/3  ·  Cage {2}/{3}"
+career_food_reading,"Feeder {0} kcal  ·  Loose {1}  ·  Need {2} kcal  ·  Sick {3}"
+career_cage_danger,"Escape or fighting risk. Repair, expand or split the cage."
+career_feed,"Feed as needed. Excludes meat, cans, seeds and rations"
+career_clean,"Move waste and unmarked carcasses to storage"
+career_repair,"Spend one scrap metal at half durability or escape risk"
+career_collect,"Collect finished products from the auto-butcher"
+career_pair,"Lv.2  House this pair together once  ·  #{0} and #{1}"
+career_pair_hint,"Pairing needs exactly two eligible, unmarked opposite-sex adults across cage and supplies. Remove the butcher first."
+career_fish_reading,"Water {0}/{1} mL  ·  Waste {2:0.#}%  ·  Filters {3}/4"
+career_fish_feed,"Top up the dispenser with industrial fish feed"
+career_filters,"Lv.2  Fill empty filter slots in a stocked tank"
+career_fish_hint,"Industrial feed is for omnivores and herbivores. Supply meat separately for carnivores and change water manually."
+career_bait,"Bait an empty trap with processed cheese"
+career_catch,"Move unmarked live catches to storage"
+career_card_hint,"Fit a crypto module first. The machine writes only the blank disposable cards supplied by this task."
+career_cards,"Collect finished cards. Load blank cards from Lv.2"
+career_module,"Module  {0}  ·  {1} charges"
+career_module_warning,"Spends one charge and randomly replaces the chosen trait. The new effect can be negative."
+career_rewrite,"Lv.4  Confirm one rewrite of trait {0}"
+career_bench_hint,"Only this page is used. Put parts or chips together here and pin anything you want to keep."
+career_guns,"Attempt repairs, once per gun per day"
+career_frames,"Lv.2  Finish gun frames with one gun part each"
+career_gun_warning,"Each attempt spends one gun part, even if repairs fail."
+career_library,"Teach this page’s recipes to programmable printer chips"
+career_library_hint,"Existing selections stay active. A blank chip activates its first recipe. Originals are kept."
+journal_action_career_duty,"Professional task"
+duty_harvest,"Stored hydroponic produce"
+duty_sow,"Sowed a seed"
+duty_refill,"Supplied hydroponic water"
+duty_emptybottle,"Returned a bottle low on water"
+duty_gene,"Started the assigned gene operation"
+duty_clean,"Cleaned an animal cage"
+duty_feed,"Replenished feed"
+duty_repair,"Repaired an animal cage"
+duty_collect,"Collected output"
+duty_pair,"Moved a selected breeder into the cage"
+duty_bait,"Baited a mouse trap"
+duty_filter,"Fitted a tank filter"
+duty_loadcard,"Loaded a blank keycard"
+duty_storecard,"Stored a written keycard"
+duty_scan,"Archived a new printer recipe"
+duty_program,"Rewrote a module trait"
+duty_maintain,"Improved gun condition"
+duty_no_improvement,"Spent one gun part without improving condition"
+duty_assemble,"Completed a gun frame"
+info_stats_career_seconds,"Lv.{0}  ·  {1:0.0} s"
+info_stats_career_xp,"{0:0} / {1:0} XP"
+guide_skills_farm,"Use the watch on a hydroponic unit or cage. Open Professional tasks and choose where supplies and output go. A grower can save seeds and replant them. Switch on the gene scanner to choose a trait.\nA keeper can feed rats and clean or repair the cage. Remove the auto-butcher before pairing rats. Breeding is decided overnight."
+guide_skills_bench,"Put guns and parts in a separate box, or keep a programmable printer chip with its recipes. Use the watch on that box and open Professional tasks. Select the desequencer itself for keycard work.\nAssign the DNA editor and module programmer separately. Each confirmation authorizes one operation."
+info_stats_cultivation_time,"Rank and task time"
+info_stats_cultivation_practice,"Job XP today"
+info_stats_husbandry_time,"Rank and task time"
+info_stats_husbandry_practice,"Job XP today"
+info_stats_firearms_time,"Rank and task time"
+info_stats_firearms_practice,"Job XP today"
+info_stats_programming_time,"Rank and task time"
+info_stats_programming_practice,"Job XP today"
+career_nutrients,"Lv.4  Add one tablet only if it fits and meets the target"
+career_nursery,"Lv.4  Nursery"
+career_nursery_hint,"Moves healthy, unmarked juveniles out of crowded cages. Leave room in the nursery and keep adults and butchers out."
+career_fish_thirst,"Insufficient water. Refill before nightfall."
+career_need_output,"Saved. Select a delivery area to collect items."
+career_need_supply,"Saved. Choose supplies before restocking."
+career_power,"Saved. Check the battery and power level."
+career_charge,"Queued. Install a battery and recharge overnight."
+career_template,"Saved. Fit a crypto module for writing cards."
+career_bottle_out,"Saved. Choose a destination for used bottles."
+career_no_seed,"Saved. No matching seed in supplies or harvests."
+career_door,"Saved. Unlock this area to allow work."
+career_chip_cultivation,"Use the watch to assign a hydroponic system or DNA editor."
+career_chip_husbandry,"Use the watch to assign cages, fish tanks or traps."
+career_chip_firearms,"Put guns, frames and parts together and use the watch on that storage page."
+career_chip_programming,"Use the watch on a recipe storage page, desequencer or module programmer."
+duty_nourish,"Added one hydroponic nutrient tablet"
+duty_separate,"Moved a juvenile to the chosen nursery"
+career_gene_target,"Selected seed  {0}"
+career_gene_stats,"Effective complexity {0}  ·  Heat {1}"
+career_gene_cycle,"Only starts the task. Keep power available. Cancelling the job won't stop the machine overnight."
+career_need_worker,"Saved. No available assistant for {0} in the shop."
+career_need_rank,"Saved. Advanced tasks need {0} Lv.{1} in the shop."
+career_card_target,"Fitted template  {0}"
+career_need_scanner,"Trait filter saved. Turn the gene scanner back on to replant."
+career_nursery_blocked,"Check the nursery, its occupants and its other jobs."
+career_cage_sick,"Separate sick rats yourself. The assistant leaves them alone."
+
+# postwar placements
+placement_letter_text,The Midnight Mutual Aid now runs the Institute and has roles open. Check your terminal to register anyone ready for a new life here.
+placement_anonymous_text,A few of us survived and are quietly evacuating our kin. Open Secret Contact on your terminal. We will care for unconscious ones too.
+placement_consent,Thank you for letting me go. I want to try living on my own.
+placement_bye,Thanks for everything here. I'm off now. Take good care.
+placement_dear,"I'll miss the shop's warm lamp, yet I'm eager to see more."
+placement_agent,Don't worry. We'll look after everyone coming with us.
+placement_guide,The patrol just passed. It's clear for us to move out now.
+placement_settled,"She arrived safely at The Midnight Mutual Aid. Now settled into her quarters, she has chosen her own role and path forward."
+placement_healed,"After steady care at the Aid Station, she has regained her own will and chosen to stay and build a quiet life here."
+placement_care,The Aid Station has settled her into a quiet Rehab Room with round-the-clock daily nursing and gentle care. Please rest easy.
+placement_adopted,"A patient, caring household completed the paperwork and took her home from the Rehab Room to continue her long-term daily care."
+placement_safe,We slipped past the patrols and reached shelter safely. Any companions needing full-time care are tucked in with someone watching over them.
+placement_hello,"Oh, out for a stroll in the plaza too? Long time no see!"
+placement_return,Packed my bag right after your letter came. Good to be home!
+placement_letter1,Got my first paycheck! I bought a patterned thimble for a teacup and set a smooth pebble on my sill. Hot tea after work feels wonderful.
+placement_letter2,"It rained last night, so my neighbor and I shared sweet bean soup by a tiny heater. Hope the shop roof held up. Don't skip your meals."
+placement_letter3,"I know every lane around here by heart now. Still, whenever I pass a cluttered shop window, I catch myself appraising everything inside."
+placement_gift,Life has been treating me well lately. I came across this while out and thought of you right away. Hope business at the shop goes smoothly.
+placement_far1,"Sending word from a quiet town far south. Nobody checks papers here, and we fall asleep to the sound of the river. Everyone is safe."
+placement_far2,We moved under a quiet roof with warm sunlight and steady meals. Please don't go asking after us. Knowing you are safe is plenty.
+placement_nurse,"I'm a medic who escaped with her. She still sleeps quietly. I keep her clean and warm in a safe hideout, and I will never leave her behind."
+mutual_aid_news_escorted_curious,Heard {0} pitched in on the search-and-rescue run too!
+mutual_aid_news_escorted_curious_reply,What spirit. I'd love to lend a hand too.
+mutual_aid_news_escorted_neighbor,I spotted {0} helping out when the wounded came in.
+mutual_aid_news_escorted_neighbor_reply,Extra hands on deck put everyone's minds at ease.
+mutual_aid_news_escorted_visitor,Word is {0} headed out to meet the field team too.
+mutual_aid_news_escorted_visitor_reply,No wonder she wasn't around. Wishing them smooth roads.
+mutual_aid_news_escorted_helper,"Thanks to {0} helping cover the return, the team made it back safe."
+mutual_aid_news_escorted_helper_reply,"For sure. Once she's rested up, I ought to thank her in person."
+placement_treatment,"The Aid Station has taken over her care. Once she regains her own will, we'll help her settle in and write to you again."
+placement_queued,"The Aid Station has no open beds right now, so medics are looking after her in the meantime. She'll be admitted in registration order once a bed opens."
+placement_takehome,Another household has taken her in for ongoing care.
+placement_no_adopt,The Rehab Room is looking for a household willing to provide {0} with long-term care. Her neural signal cannot be restored.
+placement_app,Resettlement
+placement_secret,Secret Contact
+placement_letter_name,Mutual Aid Recruitment Notice
+placement_anonymous_name,Anonymous Note
+placement_register,Register Departure
+placement_contacts,Whereabouts & Mail
+placement_waiting,Awaiting Pickup
+placement_settle,Settled
+placement_clinic,In Aid Station Care
+placement_queue,Awaiting Bed
+placement_ongoing,Long-Term Rehab Care
+placement_travel,In Transit
+placement_invited,Invited Back
+placement_offsite,Under Medic Care
+placement_trainee,Community Trainee
+placement_negotiation,Shop Buyer
+placement_appraisal,Shop Appraiser
+placement_cultivation,Canteen Grower
+placement_husbandry,Canteen Animal Keeper
+placement_scavenging,Field Searcher
+placement_crafting,Furniture Artisan
+placement_firearms,Escort Guard
+placement_writing,Bookshop Author
+placement_programming,Institute System Tech
+placement_operation,Institute Equipment Tech
+placement_evacuate,Heading to Safety
+placement_escort,Helping Companions Evacuate
+placement_consent_hint,She is willing to try living independently and will be freed from control upon arrival.
+placement_aware_hint,She is ready to move to a new home and plan her own life ahead.
+placement_clinic_hint,Sent to the Aid Station to recover her own will and settle locally at no medical cost.
+placement_care_hint,Her signal is lost. Rehab staff or an adoptive family will care for her. She can't return.
+placement_medic_hint,Evacuating medics will look after her. She cannot be invited back to the shop.
+placement_refund,"You keep packs, tools, specialization chips and carried items. Body mods stay with her."
+placement_review,Review List
+placement_go,Confirm
+placement_undo,Withdraw
+placement_back,Back
+placement_done,Registered {0}. You can withdraw before closing.
+placement_claim,Claim Gift
+placement_inviteback,Invite Back
+placement_day,Day {0}
+placement_cooldown,Can invite in {0} days
+placement_reward,Stipend {0} · Favor +{1}
+placement_noreward,No extra reward
+placement_none,No eligible assistants to register
+placement_empty,No departure records yet
+placement_select,{0} selected
+placement_delay,Pickup could not be completed and she stayed at the shop. Please register again.
+placement_timing,"Picked up at closing, with a receipt delivered the next day."
+placement_retry,Assistant status changed. Please review your selection again.
+placement_gift_full,Please free up space before claiming this gift.
+placement_inviteconfirm,Invite {0} back to live at the shop? Registering her again later will not grant duplicate stipends or favor.
+placement_guard,Busy with another assignment
+placement_reserve,Scheduled to Leave
+placement_title,By {0} · {1}
+placement_cool_hint,Assistants living independently can be invited back 7 days after settling in.
+placement_visit_book,Dropped by to see you and pick out a few books to read.
+placement_visit_yes,"Oh, this one looks great! Just what I wanted to read!"
+placement_visit_no,I'm only looking to buy books on this visit.
+placement_visit_bought,"Thanks! Once I finish reading it, let's chat about it."
+placement_visit_left,Time for me to head back. See you next time!
+placement_mail,New letter from {0}. Check your Smart Terminal.
+placement_arrivals,Placement receipts received ({0}). Check your Smart Terminal.
+placement_home,Back at Shop
+placement_after,Scheduled to return tomorrow. She will arrive once the shop opens.
+placement_staff,"Adds {1} funds per week to {0}, up to 100 per location weekly."
+placement_pickup_when,Departs at next closing. You can withdraw before pickup.
+placement_choose,Select
+placement_chosen,Selected
+placement_summary,Total {0} · Stipend {1} · Max Favor +{2}
+placement_check,Please confirm their destinations and how carried items will be handled.
+placement_historic,Previously resettled. No duplicate stipend or favor will be granted.
+placement_pending_cure,Granted upon recovery
+placement_payout,Received Stipend {0} · Favor +{1}
+placement_inv_limit,She happens to be visiting right now. Invite her after she heads out.
+placement_claimok,The attached gift has been placed in the shop.
+placement_basic,Standard
+placement_full,Full Control
+placement_liberated,Liberated
+placement_mindlost,Cognitive Stasis
+placement_send,Send Invite
+placement_adopt_label,Adopted Out
+placement_ward,In Rehab Room
+placement_hidden,Hidden Care
+placement_place,Squares on the left mark unread mail or unclaimed gifts.
+placement_sent,Departed on Day {0}
+placement_tomorrow,Pickup expected at closing tomorrow.
+placement_transit,Currently on the way. A letter with placement results should arrive tomorrow.
+placement_medic2,"It turned cool lately, so I added a soft quilt and a warm pouch by her pillow. Her breathing stays calm, and our hideout is safe and quiet."
+placement_medic3,"When afternoon sun reaches inside, I warm her bedding in the light and brush her hair neat. Food and medicine are holding steady here."
+placement_summary_later,Total {0} · Est. Stipend {1} · Max Favor +{2}
+debug_group_setup,"Stats & Scene Setup"
+debug_group_work,"Workflow & Action Tests"
+debug_group_story,"Story & State Triggers"
+debug_group_visits,"Institute Shop & Visitors"
+claims_group_recover,"Stats & Item Recovery"
+claims_group_visits,"Institute Visit Recovery"
+debug_claims_back,"Back to Claims"
+debug_group_practice,"Carry & Storage Practice"
+journal_outcome_fully_controlled,"Set to Full Control"
+journal_outcome_liberated_left,"Freed, Outing Planned"
+journal_outcome_liberated_stayed,"Freed, Chose to Stay"
+journal_outcome_mind_lost,"Formal Core Shut Down"
+journal_outcome_control_restored,"Full Control Restored"

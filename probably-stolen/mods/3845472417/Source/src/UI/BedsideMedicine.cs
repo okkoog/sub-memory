@@ -157,7 +157,7 @@ namespace ProbablyStolenDoctor.UI
             if (_session.PrintSamples!=null) {
                 ModHelper.SetModData(DoctorMod.ModId,key+".strip",_session.PrintFinding);
                 ModHelper.SetModDataInt(DoctorMod.ModId,key+".strip-at",(int)_session.PrintedAt);
-                ClinicCareArchive.WriteLegacyPaper(key,ClinicSession.EncodeStrip(_session.PrintSamples));
+                ModHelper.SetModData(DoctorMod.ModId,key+".strip-samples",ClinicSession.EncodeStrip(_session.PrintSamples));
             }
             else if (_stripTime>=0)
             {
@@ -167,7 +167,7 @@ namespace ProbablyStolenDoctor.UI
                     var strip = strips[i];
                     if (strip.Kind != CareStripKind.Monitor) continue;
                     ModHelper.SetModDataInt(DoctorMod.ModId,key+".strip-at",(int)strip.Time);
-                    ClinicCareArchive.WriteLegacyPaper(key,strip.Paper);
+                    ModHelper.SetModData(DoctorMod.ModId,key+".strip-samples",strip.Paper);
                     break;
                 }
             }

@@ -1,4 +1,37 @@
 key	English	简体中文	context
+fre.core.repeat.three	3 per run	每局最多3个	src/AugCoreDraft.cs
+fre.tuning.earned	Newborn Core +{0} tuning	新生核心可调校次数 +{0}	src/CoreTradeTuning.cs
+fre.tuning.pool	Too few eligible effects. Your tuning is saved.	当前可用效果不足，已保留调校次数。	src/CoreTradeTuning.cs
+fre.tuning.total	Trade total	累计交易额	src/CoreTradeTuning.cs
+fre.tuning.next	Next unlock	下次解锁	src/CoreTradeTuning.cs
+fre.tuning.remaining	Earn {0} more in trade progress for another tuning	还差 {0} 交易额，增加 1 次调校	src/CoreTradeTuning.cs
+fre.tuning.round	Odds for tuning #{0}	第 {0} 次调校概率	src/CoreTradeTuning.cs
+fre.tuning.odds_hint	Odds include guarantees and rarity boosts	显示概率包含保底和稀有度加成	src/CoreTradeTuning.cs
+fre.tuning.rule	Sales count at 100% and purchases at 50%. Unused tunings carry over and cost nothing.	卖出计入实收的 100%，买入计入实付的 50%。调校免费，次数可累积。	src/CoreTradeTuning.cs
+fre.tuning.rarity_rule	The first tuning is prismatic. The odds rise after a streak without one. Two silvers guarantee at least gold next.	首次调校必出棱彩。连续未出棱彩时，棱彩概率会逐步提高。连续两次白银后，下次至少黄金。	src/CoreTradeTuning.cs
+fre.tuning.available	Available tunings  {0}	可调校 {0} 次	src/CoreTradeTuning.cs
+fre.tuning.start	Start tuning	开始调校	src/CoreTradeTuning.cs
+fre.tuning.locked	More trade needed	交易额不足	src/CoreTradeTuning.cs
+fre.tuning.single	{0} · Pick one of three. Reroll each card once or choose later.	{0} · 三选一，每张可刷新一次，可暂缓。	src/CoreTradeTuning.cs
+fre.tuning.double	{0} · Picked {1}/2. Reroll each card once or choose later.	{0} · 已选 {1}/2，每张可刷新一次，可暂缓。	src/CoreTradeTuning.cs
+fre.core.repeat.stack	Stacks	可重复叠加	src/AugCoreDraft.cs
+fre.core.repeat.fixed	Does not stack	同卡不叠加	src/AugCoreDraft.cs
+fre.core.repeat.refresh	Resets duration	刷新时长	src/AugCoreDraft.cs
+fre.core.repeat.extend	Extends duration	延长时长	src/AugCoreDraft.cs
+fre.core.repeat.reset	Resets uses	重置次数	src/AugCoreDraft.cs
+fre.core.repeat.charges	Adds uses	次数累加	src/AugCoreDraft.cs
+fre.core.repeat.faction	Once per faction	每势力一次	src/AugCoreDraft.cs
+fre.core.budget_growth	Budget Growth	预算加码	src/AugCoreDraft.cs
+fre.core.loyalty_active	{0}/{1} customers. Gain 1 tuning per {1} paying visits.	已成交 {0}/{1} 位，每满 {1} 位顾客多 1 次调校。	src/AugCoreDraft.cs
+fre.core.no_tunings	No tunings left	暂无可用次数	src/CoreTradeTuning.cs
+fre.core.loyalty	The Long Game	长期主义	src/AugCoreDraft.cs
+fre.core.loyalty_desc	Gain 1 extra tuning per {0} customers you trade with. Each visit counts once.	每与 {0} 位顾客成交，额外获得 1 次调校。每位顾客每次来店只计一次。	src/AugCoreDraft.cs
+fre.core.loyalty_progress	The Long Game · {0}/{1} customers	长期主义 · 成交 {0}/{1} 位	src/CoreTradeTuning.cs
+fre.core.aging	Better with Age	日久生金	src/AugCoreDraft.cs
+fre.core.aging_desc	Goods gain {0}% sale value per day held, up to {1}%. Starts when picked. Selling resets the bonus.	商品每持有满一天，售价提高 {0}%，最高 {1}%。从获得此效果起算，卖出后重置。	src/AugCoreDraft.cs
+fre.core.repeat.once	Once per run	每局限选一次	src/AugCoreDraft.cs
+fre.core.repeat.module	One per pick	每次获得一个	src/AugCoreDraft.cs
+fre.core.repeat.repeat	Repeatable	可再次选择	src/AugCoreDraft.cs
 fre.list.separator	, 	、	src/RevolutionShortage.cs
 fre.i_just_sold_you_that_stock_i_m_not_buying_it_0a9427fb	I just sold you that stock. I'm not buying it straight back.	这批货我刚卖给你，可不收回来兜圈子。	legacy shared text
 fre.the_portable_progress_backup_could_not_be_sa_5c6b34fa	The portable progress backup could not be saved. Keep your local side files and try saving again later.	本次未能写入随存档同步的扩展进度备份，请保留侧文件并稍后重试保存。	legacy shared text
@@ -25,7 +58,7 @@ fre.fre_pending_side_file_write_failed_a5486006	[FRE] Pending side-file write fa
 fre.fre_pending_side_file_recovery_failed_d26d42c1	[FRE] Pending side-file recovery failed: 	[FRE] 侧文件暂存恢复失败：	legacy shared text
 fre.fre_side_file_validation_failed_safe_mode_en_61eb0b07	[FRE] Side-file validation failed. Safe mode enabled; data retained: 	[FRE] 侧文件校验未通过，已进入保护模式并原样保留数据：	legacy shared text
 fre.fre_side_file_read_failed_safe_mode_enabled_585683c0	[FRE] Side-file read failed. Safe mode enabled: 	[FRE] 侧文件读取失败，已进入保护模式：	legacy shared text
-fre.fre_save_scope_initialization_failed_expansi_510ad745	[FRE] Save scope initialization failed; expansion handling skipped: 	[FRE] 保存作用域初始化失败，已跳过本模组处理并保证原生存档：	legacy shared text
+fre.fre_save_scope_initialization_failed_expansi_510ad745	[FRE] Could not prepare mod data for saving. The game may not have written this save.	[FRE] 准备保存模组数据时出错，本次存档可能未写入。	legacy shared text
 fre.fre_invalid_reputation_detected_during_save_b336403c	[FRE] Invalid reputation detected during save; reputation projection skipped, expansion stages and owned keys still filtered: 	[FRE] 保存时检测到声望数据损坏：本次不投影该势力声望，仍摘除扩展阶段并过滤自有键：	legacy shared text
 fre.fre_save_time_event_filtering_failed_fb331b85	[FRE] Save-time event filtering failed: 	[FRE] 保存期事件剥离失败（忽略）：	legacy shared text
 fre.fre_save_time_event_restoration_failed_00ea233e	[FRE] Save-time event restoration failed: 	[FRE] 保存期事件还原失败（忽略）：	legacy shared text
@@ -1152,7 +1185,7 @@ fre.core_scav_discovery_rolls	Each successful scavenging search gains extra loot
 fre.core_tip_per_visitor	The first sale to each visitor grants +{0} credits. Each visit tips only once.	每位顾客首次成交额外 +{0} 信用点；同次来访只给一次小费。	Core settlement and accessible LL160 quest
 fre.core_idle_paid	[Newborn Core] No items were sold on the promised business day. Received 500 credits.	[新生核心] 约定的营业日没有售出物品，获得开摆补偿500信用点。	Core settlement and accessible LL160 quest
 fre.core_sales_bet_paid	[Newborn Core] Sold {0} items during the agreed period. Received {1} credits.	[新生核心] 约定期间售出{0}件物品，获得勤奋奖励{1}信用点。	Core settlement and accessible LL160 quest
-fre.core_partial_draft_recovered	Unavailable remaining choices have been replaced with usable effects of the same rarity. Your selected effect is retained.	剩余候选已失去使用条件，已替换为同级可用效果。已选效果保留。	Core settlement and accessible LL160 quest
+fre.core_partial_draft_recovered	Unavailable cards replaced. Picks kept.	失效选项已换为同级卡，已选效果保留。	Core settlement and accessible LL160 quest
 fre.ll160_arthritis_description	Complete two Scavenger Union phone supply purchases, buying at least 2 items per visit. Degenerative osteoarthritis or maimed starts do not require personal trips to the dump.	完成两次拾荒者同盟电话进货，每次来访至少买2件物品。关节炎或肢体残缺开局无需亲自前往垃圾场。	Core settlement and accessible LL160 quest
 fre.ll160_arthritis_progress	Union phone purchases {0}/2 (at least 2 items per visit)	同盟电话进货 {0}/2（每次至少2件）	Core settlement and accessible LL160 quest
 fre.official_progress_protected	[FRE] This save's expansion progress is corrupt, belongs to another character, or uses a newer format. Protection mode preserves the original data.	[声望扩展] 本存档的扩展进度损坏、来自其他角色或由更新版本保存，已进入保护模式并保留原数据。	Official ModData save gate
@@ -1161,7 +1194,7 @@ fre.midas_choose_owned_item	Choose any item you own and multiply its value by 5.
 fre.midas_selection_title	Midas Hand: choose an owned item (value x5)	点金之手：选择持有的一件物品（价值 ×5）	Midas item picker
 fre.midas_selection_value	Current {0} · Sale price x5	当前 {0} · 售价 ×5	Midas item picker
 fre.midas_no_owned_items	No owned items are available. Your tuning choice is retained.	当前没有可选的持有物品，本次调校保留。	Midas item picker
-fre.core_boost_all_percentage_points	Add {0} percentage points of Newborn Core amplification to every module you currently own (e.g. 0% to 20%, 100% to 120%).	当前拥有的所有模组，新生核心增幅增加{0}个百分点（如0%→20%、100%→120%）。	Newborn Core P2 amplification reward
+fre.core_boost_all_percentage_points	Add {0} percentage points of Newborn Core amplification to your modules with a positive stat, self-learning modules and Destined Modules (e.g. 0% to 20%, 100% to 120%).	持有的模组只要有一项正属性，新生核心增幅就增加{0}个百分点（如0%→20%、100%→120%）。自学习模组和命定模组也可获得加成。	Newborn Core P2 amplification reward
 fre.alliance_surplus_preparing	Preparing stock	物资整理中	Alliance surplus hotline status
 fre.alliance_surplus_preparing_reply	Inventory indexing in progress. Please call again shortly.	正在整理库存目录。请稍后再拨。	Alliance surplus hotline preparation
 fre.alliance_surplus_pending	Visit pending	预约进行中	Alliance surplus hotline status

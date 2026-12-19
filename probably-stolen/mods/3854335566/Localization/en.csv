@@ -6,6 +6,8 @@ jr_damaged_name,Damaged Machine ({0})
 jr_damaged_desc,A damaged machine. It can be repaired with materials.
 jr_damaged_flavor,
 
+jr_security_alarm_replica_desc,This machine can only be sold as merchandise.
+
 jr_electronic_name,Burnt Circuit Board
 jr_electronic_desc,A burnt-out circuit board.
 jr_electronic_flavor,
@@ -21,6 +23,14 @@ jr_panel_flavor,
 jr_cable_name,Cable
 jr_cable_desc,A run of wire.
 jr_cable_flavor,
+
+jr_screw_name,Rusty Screw
+jr_screw_desc,A seized, rusted screw. A screwdriver or a Parts Organizer is needed to remove it, then a new screw goes in.
+jr_screw_flavor,
+
+jr_intact_screw_name,Screw
+jr_intact_screw_desc,A complete screw.
+jr_intact_screw_flavor,
 
 jr_intact_panel_name,Metal Panel
 jr_intact_panel_desc,A solid metal panel.
@@ -55,6 +65,8 @@ jr_tooltip_partial,Partially repaired.
 jr_tooltip_fixed,Repaired.
 jr_tooltip_need_electronic,Use an electronic component on it to repair it.
 jr_tooltip_need_wire,Use a length of cable on it to repair it.
+jr_tooltip_need_screwdriver,Use a screwdriver to remove it.
+jr_tooltip_need_screw,Use Metal Screws to install a new screw.
 jr_tooltip_need_scrap,Use scrap metal on it to prepare the weld.
 jr_tooltip_need_weld,Use a Plasma Cutter to finish the weld.
 jr_tooltip_need_ingot,Use a metal ingot on it to repair it.
@@ -81,3 +93,74 @@ config_machine_buyer_tip,With a machine standing in the display case, a customer
 # ---- Filter the scavenger's damaged machines by unlocks ----
 config_unlock_filter,Filter machines by unlocks
 config_unlock_filter_tip,The shelf only offers machines whose unlock the player already has - the network upgrade (or the starting profession) that can put that machine in their hands. The five that no unlock names (fridge, security alarm, furnace, recycler, deconstructor) are always offered. Turn it off and all 22 machines are equally likely.
+
+# ---- Repair commissions (the Machine Repair Neon Sign) ----
+config_repair_commission,Repair commission sign
+config_repair_commission_tip,Turn it off and Dr. Jefferson stops stocking the machine repair neon sign. A sign already bought, a showcase offer, an accepted commission and the next-day return keep working.
+
+config_commission_visit_chance,Commission visit chance (%)
+config_commission_visit_chance_tip,The daily percentage chance (0-100) that the machine repair neon sign in the display case brings a new repair-commission customer. 50 is the original behaviour; 0 never brings one and 100 always does. The next-day return visit is not affected.
+config_broken_machine_buy_price,Broken machine buy price (%)
+config_broken_machine_buy_price_tip,Percentage added to the price while you buy a damaged machine from the scavenger (-100 to 500, default 0). A non-zero value puts a temporary price tag on the shell; the tag is removed after the purchase.
+config_repaired_machine_price,Repaired machine price (%)
+config_repaired_machine_price_tip,Percentage added to the value of a damaged machine once it has been repaired into the vanilla machine (-100 to 500, default 0). A non-zero value puts a permanent price tag on the repaired machine.
+
+jr_price_broken_machine,Broken machine purchase price
+jr_price_repaired_machine,Repaired machine price
+jr_commission_sign_name,Machine Repair Neon Sign
+jr_commission_sign_desc,{0}% chance to bring a customer commissioning repair service each day while it stands in the display case.
+jr_commission_sign_flavor,
+
+jr_commission_broken_name,Damaged Commission Machine
+jr_commission_broken_desc,A machine with unknown functions, heavily damaged.
+jr_commission_broken_flavor,
+jr_commission_fixed_name,Repaired Commission Machine
+jr_commission_fixed_desc,A repaired machine, ready for deliver.
+jr_commission_fixed_flavor,
+
+ui_jr_commission_modules,Module bay
+ui_jr_commission_info,Commission conditions
+jr_commission_info_base,Base pay: {0} credits
+jr_commission_info_conditions,Additional conditions:
+jr_commission_info_met,Met: 
+jr_commission_info_unmet,Not met: 
+jr_commission_info_total,Current reward value: {0} credits
+jr_commission_info_rare_items,Rare items:
+jr_commission_info_separator, / 
+
+jr_commission_stat_performance,Performance
+jr_commission_stat_efficiency,Efficiency
+jr_commission_stat_quality,Quality
+jr_commission_stat_battery,Battery
+jr_commission_cond_credit,{0} ≥ {1}: extra {2} credits
+jr_commission_cond_rare,{0} ≥ {1}: {2}
+
+jr_commission_note_title,Machine Repair Commission
+jr_commission_note_sign,— The customer
+jr_commission_note_base,Base pay: {0} credits
+jr_commission_note_conditions,Additional conditions (paid on top when met):
+jr_commission_note_bullet,· 
+
+jr_commission_client_name,Customer
+
+jr_commission_offer_greeting,Hello. I have a broken machine. Can you repair it? I'll pay {0} credits, and more if you meet the additional demands. I will come back for it tomorrow.
+jr_commission_offer_choice_accept,[Accept]
+jr_commission_offer_accepted,Great. Here's the machine and the note. I'll come back tomorrow.
+jr_commission_offer_choice_reject,[Decline]
+jr_commission_offer_rejected,That's a shame. I'll ask elsewhere.
+
+jr_commission_return_ask,Hello. I'm here for my repaired machine. How did it go?
+jr_commission_return_choice_continue,[Deliver the commission]
+jr_commission_return_not_fixed,You never fixed it! Never mind - I'm not paying a cent, and I'm taking my machine back.
+jr_commission_return_fixed,Good, it's fixed. Here are the {0} credits we agreed on.
+jr_commission_return_items,And these are yours as well: {0}
+jr_commission_return_item_separator, / 
+jr_commission_return_lost,Where is my machine? You lost it? That's outrageous, I demand compensation!
+jr_commission_return_choice_pay,[Pay compensation (-{0} credits)]
+jr_commission_return_pay_reply,That's more like it.
+jr_commission_return_choice_reputation,[Refuse to pay (-{0} reputation)]
+jr_commission_return_reputation_reply,You will pay for this!
+
+jr_tooltip_commission_base,Commission base pay: {0} credits
+jr_tooltip_commission_current,Current theoretical reward: {0} credits
+jr_tooltip_commission_fixed,Repaired: Can be opened to adjust modules and battery.

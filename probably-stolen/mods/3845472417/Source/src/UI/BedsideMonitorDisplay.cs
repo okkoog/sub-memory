@@ -34,7 +34,6 @@ namespace ProbablyStolenDoctor.UI
 
         private void DrawBedsideMonitor(ClinicSession monitor,int model,Rect? bounds = null)
         {
-            if (Event.current.type != EventType.Repaint) return;
             Rect housing = bounds ?? ActiveMonitorBounds;
             if (model < 2)
             {

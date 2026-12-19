@@ -57,44 +57,7 @@ namespace ProbablyStolenDoctor.Host
             if (visible && bedsideSign == null) CreateBedsideSign(StoreUIManager.Instance);
             if (bedsideSign == null) return;
             if (bedsideSign.activeSelf != visible) bedsideSign.SetActive(visible);
-            if (!visible) return;
-            PlaceBedsideSign((RectTransform)bedsideSign.transform);
-            if (signLocale != Texts.Locale) SetSignText();
-        }
-
-        private static void PlaceBedsideSign(RectTransform sign)
-        {
-            var parent = (RectTransform)sign.parent;
-            bool sinkInstalled = EmporiumEntry.IsWaterTapUnlocked();
-            float left = sinkInstalled ? .098f : .126f;
-            float top = .463f;
-            var display = EmporiumEntry.Instance?.showcaseWindow?.rectTransform;
-            if (sinkInstalled)
-            {
-                // The sink fills the wall under the case. Use the space below it and left of the counter.
-                top = .359f;
-            }
-            else if (display != null && parent.rect.height > 0f)
-            {
-                var canvas = parent.GetComponentInParent<Canvas>();
-                Camera canvasCamera = canvas != null && canvas.renderMode != RenderMode.ScreenSpaceOverlay ?
-                    canvas.worldCamera : null;
-                var displayCanvas = display.GetComponentInParent<Canvas>();
-                Camera displayCamera = displayCanvas != null && displayCanvas.renderMode != RenderMode.ScreenSpaceOverlay ?
-                    displayCanvas.worldCamera : null;
-                var lowerEdge = RectTransformUtility.WorldToScreenPoint(displayCamera,
-                    display.TransformPoint(new Vector3(display.rect.center.x,display.rect.yMin,0f)));
-                if (RectTransformUtility.ScreenPointToLocalPointInRectangle(parent,lowerEdge,canvasCamera,out var local))
-                {
-                    float displayBottom = (local.y-parent.rect.yMin)/parent.rect.height;
-                    if (displayBottom > .40f && displayBottom < .76f)
-                        top = Mathf.Min(.558f,displayBottom-.022f);
-                }
-            }
-            var min = new Vector2(left,top-.036f);
-            var max = new Vector2(left+.092f,top);
-            if (sign.anchorMin != min) sign.anchorMin = min;
-            if (sign.anchorMax != max) sign.anchorMax = max;
+            if (visible && signLocale != Texts.Locale) SetSignText();
         }
 
         private void CreateBedsideSign(StoreUIManager ui)
@@ -105,8 +68,9 @@ namespace ProbablyStolenDoctor.Host
             var rect = (RectTransform)bedsideSign.transform;
             rect.SetParent(ui.inventoryCanvas.transform, false);
             rect.SetAsFirstSibling();
-            // Keep the sign clear of the showcase and sink upgrades.
-            PlaceBedsideSign(rect);
+            // Use the wall below the display window, above the fountain mount.
+            rect.anchorMin = new Vector2(.126f, .519f);
+            rect.anchorMax = new Vector2(.242f, .568f);
             rect.offsetMin = rect.offsetMax = Vector2.zero;
             Image plate = bedsideSign.GetComponent<Image>();
             plate.color = new Color32(49, 66, 66, 255);

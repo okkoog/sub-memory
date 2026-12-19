@@ -536,11 +536,7 @@ namespace ProbablyStolenDoctor.Host
             return count;
         }
 
-        public static bool Owns(PlayerStore store, string key)
-        {
-            return Ready(store) && KnownStock(key) &&
-                FindStockItem(item => item.identifier == key && item.unitCount > 0 && AccessibleStock(item)) != null;
-        }
+        public static bool Owns(PlayerStore store, string key) { return Count(store, key) > 0; }
 
         public static bool IsMounted(PlayerStore store, string key)
         {
@@ -550,14 +546,13 @@ namespace ProbablyStolenDoctor.Host
         internal static GameItem MountedItem(PlayerStore store, string key)
         {
             if (!Ready(store) || !IsMachine(key)) return null;
-            GameItem fitted = null;
-            FindStockItem(item =>
+            foreach (GameItem item in StockItems())
             {
-                if (item.identifier != Rack || !AccessibleStock(item)) return false;
-                fitted = FindFitted(item, key);
-                return fitted != null;
-            });
-            return fitted;
+                if (item.identifier != Rack) continue;
+                GameItem fitted = FindFitted(item, key);
+                if (fitted != null) return fitted;
+            }
+            return null;
         }
 
         public static bool Mount(PlayerStore store, string key)
@@ -684,18 +679,9 @@ namespace ProbablyStolenDoctor.Host
         {
             GameInventory slots = RackGrid(rack);
             if (slots == null) return null;
-            // Only immediate rack occupants can match. The full graph also walks their modules.
-            foreach (GameItem item in slots.childItems)
+            foreach (GameItem item in GraphUtils.FindAllChildrenType<GameItem>(slots))
                 if (item.parentInventory == slots && item.identifier == key && GeneralHelper.IsItemOwned(item)) return item;
             return null;
-        }
-
-        private static GameItem FindStockItem(Func<GameItem,bool> matches)
-        {
-            var shop = EmporiumEntry.Instance;
-            return GraphUtils.FindChildType(shop.invElement, matches, AccessibleStock) ??
-                GraphUtils.FindChildType(shop.backInvinvElement, matches, AccessibleStock) ??
-                GraphUtils.FindChildType(shop.backInvinvElementCounter, matches, AccessibleStock);
         }
 
         internal static IEnumerable<GameItem> StockItems()

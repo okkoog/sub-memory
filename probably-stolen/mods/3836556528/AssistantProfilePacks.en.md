@@ -1,5 +1,13 @@
 # Assistant Profile Packs
 
+## Use the Appearance Workshop on Windows
+
+Extract the `DesktopMaid` and `DesktopMaid.Workshop` folders side by side in the game’s `Mods` folder. If you already subscribe to the mod on Steam, extract only `DesktopMaid.Workshop` from the full ZIP. The game rejects mods containing standalone executable files.
+
+Double-click the Pocket Watch and open **Settings → Assistant Profile Editor**. Click **Appearance Workshop (Windows) · Copy Folder Path**. Press Win+R, paste the path and press Enter. Double-click `DesktopMaid.AssetEditor.exe`. You can also find it in the game’s `Mods/DesktopMaid.Workshop` folder. The workshop requires the .NET 9 Desktop Runtime (x64). The in-game editor works independently.
+
+The library shows built-in profiles, local profiles and add-ons found in the game and Steam Workshop folders. New standalone packs go to `ModData\desktopmaid\CompanionProfiles` under the data folder below. New add-ons go to the game's `Mods` folder. If the game is in another library, choose this folder manually. Follow the generated README to build the injector. Updates can overwrite edits to built-in or subscribed content.
+
 ## Create a profile in the game
 
 Double-click your Pocket Watch, then select **Assistant Profile Editor**. Select a local profile, click **Copy Profile Folder**, and paste the path into your file manager's address bar to find its `profile.xml` and textures.
@@ -20,6 +28,12 @@ Put each profile in its own folder. The folder name tells the mod where to look.
 CompanionProfiles/
   my_assistant/
     profile.xml
+    actions.xml
+    bindings.xml
+    dialogues.xml
+    naming.xml
+    activities.xml
+    Audio/
     Texture/
       stand.png
       flounder/
@@ -28,30 +42,53 @@ CompanionProfiles/
         03.png
 ```
 
+Move the entire folder together. Put the following metadata in `profile.xml`. Name, default name, description and persona accept an optional `en` attribute.
+
 ```xml
-<MaidProfile id="my_assistant">
+<MaidProfile format="2" id="studio:my_assistant">
   <Name>Profile Name</Name>
   <DefaultName>Default Assistant Name</DefaultName>
   <Author>Author</Author>
   <Description>A short description of this appearance.</Description>
   <Persona>The assistant's personality and background.</Persona>
-  <Activities>
-    <Solo key="idle_sweep" allowed="true" />
-    <Group key="grooming" allowed="false" />
-  </Activities>
-  <Poses>
-    <Pose key="stand" path="Texture/stand.png" />
-    <Pose key="lift" path="Texture/flounder" fps="10" />
-    <Pose key="lift_hold" path="Texture/lift_hold.png" />
-    <Pose key="head_nuzzle" path="Texture/head_nuzzle" fps="10" />
-    <Pose key="get_up" path="Texture/get_up" fps="10" />
-    <Pose key="eat" path="Texture/eat" fps="6" />
-    <Pose key="drink" path="Texture/drink" fps="6" />
-  </Poses>
 </MaidProfile>
 ```
 
-- An `id` can contain letters, numbers, hyphens, and underscores, up to 64 characters. Give every profile from the same source a unique ID.
+`activities.xml`
+
+```xml
+<Activities>
+  <Solo key="idle_sweep" allowed="true" />
+  <Group key="grooming" allowed="false" />
+</Activities>
+```
+
+`actions.xml`
+
+```xml
+<Poses>
+  <Pose key="stand" path="Texture/stand.png" />
+  <Pose key="lift" path="Texture/flounder" fps="10" />
+  <Pose key="lift_hold" path="Texture/lift_hold.png" />
+  <Pose key="head_nuzzle" path="Texture/head_nuzzle" fps="10" />
+  <Pose key="get_up" path="Texture/get_up" fps="10" />
+  <Pose key="eat" path="Texture/eat" fps="6" />
+  <Pose key="drink" path="Texture/drink" fps="6" />
+</Poses>
+```
+
+Use `bindings.xml` to map actions and events to text pools. Matching keys need no explicit mapping. Use a `Pose` here for captions and optional audio such as `Audio/hello.wav`.
+
+```xml
+<Bindings>
+  <Bind key="pose/stand" pool="pose/stand" />
+  <Pose key="stand" line-zh="在呢。" line-en="Here I am." />
+</Bindings>
+```
+
+Use `Dialogue` as the root of `dialogues.xml` and `Names` as the root of `naming.xml` with one `Naming` per language. Only metadata and a standing pose are required. Legacy single-file packs still load. When migrating one, keep its full old ID including its prefix, such as `local:my_assistant`. The first usable copy wins in built-in, add-on, then external order.
+
+- Use a globally unique `id` with one or two colon-separated parts. Each part accepts up to 64 letters, digits, hyphens or underscores.
 - A profile needs `stand` to be available when opening a box. The other standard pose keys are `carry`, `fall`, `cry`, `sleep`, `confused`, `operate`, `frightened`, `point`, `head_touch`, `look_front`, `prone`, and `lift`. If a standard pose is missing, the profile uses its standing sprite, with the specific fallbacks below.
 - `tired_stand` and `tired_carry` are optional when energy falls below 15%. Match the regular pose's canvas, feet, and carrying anchor. A missing tired pose falls back to the profile's regular pose.
 - The optional walking cycles are `walk` (regular), `walk_full_control` (fully controlled), `walk_carry` (carrying), `walk_tired` (tired), and `walk_tired_carry` (tired and carrying). Draw them facing right with the standing pose's canvas and foot baseline. The game mirrors them for leftward movement. Carrying cycles should keep the existing grip clear for the item drawn by the game. If a tired cycle is missing, the game uses that character's corresponding ordinary cycle. A missing carrying cycle uses the carrying pose. Stopping returns the character to the matching stationary pose.
@@ -83,7 +120,7 @@ Both profiles must allow a group activity. With `grooming` disabled, the assista
 
 ### Configure preset dialogue
 
-Add a `Dialogue` element under `MaidProfile` in `profile.xml`. Each `Pool` represents one pose or interaction. Add multiple bilingual `Line` entries to let the game pick a variant.
+Save the `Dialogue` element in `dialogues.xml`. Each `Pool` represents one pose or interaction. Add multiple bilingual `Line` entries to let the game pick a variant.
 
 ```xml
 <Dialogue>
@@ -99,11 +136,11 @@ Add a `Dialogue` element under `MaidProfile` in `profile.xml`. Each `Pool` repre
 </Dialogue>
 ```
 
-Use `pose/` followed by a pose key, such as `pose/idle_write`, for occasional pose captions. Use `event/` for interactions such as `carry_touch`, `wake`, `gift_receive`, `bed_accept`, and `negotiation_success`. For each key you author, provide an original-protocol pool with either no `state` or `state="initial"`. Add pools with `liberated` and `full_control` for the same key. The game prefers the current language and uses the original-protocol pool from the same appearance when that state's localized lines are absent. It checks English if the current language has no lines for the key. Missing interaction pools fall back to the shared presets. AI responses for interactions still take priority when available.
+Use `pose/` followed by a pose key, such as `pose/idle_write`, for occasional pose captions. Use `event/` for interactions such as `carry_touch`, `wake`, `gift_receive`, `bed_accept`, and `negotiation_success`. For each key you author, provide an original-protocol pool with either no `state` or `state="initial"`. Add pools with `liberated` and `full_control` for the same key. The game prefers the current language and uses the original-protocol pool from the same appearance when that state's localized lines are absent. It checks English if the current language has no lines for the key. Missing interaction pools fall back to the shared presets. With AI dialogue generation enabled, supported poses and interactions prefer lines prepared for the individual assistant. Pose captions still require the matching pool. Explicit caption overrides and suppressed captions in `bindings.xml` are respected. A head pat reserves the caption for its response, so the transition pose does not add a second line.
 
 ### Share a pack
 
-To share a profile directly with a friend, put the entire profile folder into their `ModData\desktopmaid\CompanionProfiles`. To share it as a separate mod, put the profile under `CompanionProfiles` at the root of that mod and put an `index.xml` next to the profile folders. Follow the game's mod format, include the required `IMod` assembly, and declare `desktopmaid` as a dependency in your manifest. Pawnshop Assistant loads the profile XML and PNG files. The separate mod's assembly only needs to meet the game's loading requirements. [Official modding guide](https://github.com/dragonpan2/probably-stolen-modding/blob/main/ModdingGuide.md#depending-on-another-mod)
+Place external packs under `ModData/desktopmaid/CompanionProfiles/<folder>`. An add-on declares a dependency on `desktopmaid` and supplies `CompanionProfiles/<folder>`. Call `DesktopMaid.ProfileRegistry.Register(modId, "folder")` from `IMod.OnEnable`, passing additional folder names as needed. Call `Unregister(modId)` on disable. Older add-on indexes remain supported.
 
 ```xml
 <CompanionProfiles>
@@ -129,7 +166,7 @@ Fill the second column of `Localization/ko.csv`. Use UTF-8 with no header. Leave
 ./tools/New-DesktopMaidTranslationMod.ps1 -Id my_desktopmaid_ko -Locale ko -OutputDirectory ./dist -GameDir 'Path to Probably Stolen'
 ```
 
-In `CompanionTranslations/index.xml`, add `<SkillBooks />` to translate skill books and `<Profile id="desktopmaid:winefox" />` for each profile. A profile ID joins the owner mod's ID and the `profile.xml` ID with a colon. To supply random names, add `<Naming locale="ko" minLength="2" maxLength="8"><Preset>Candidate name</Preset></Naming>` inside its `Profile` element. Use one `Preset` per name and an optional `AIGuidance` element. Profile authors can also use `Naming locale="ko"`, `Line ko="…"`, and `Pose line-ko="…"` in their own `profile.xml`.
+In `CompanionTranslations/index.xml`, add `<SkillBooks />` to translate skill books and `<Profile id="desktopmaid:winefox" />` for each profile. Use the full format 2 ID from `profile.xml`. To supply random names, add `<Naming locale="ko" minLength="2" maxLength="8"><Preset>Candidate name</Preset></Naming>` inside its `Profile` element. Use one `Preset` per name and an optional `AIGuidance` element. Profile authors can also use `Naming locale="ko"`, `Line ko="…"`, and `Pose line-ko="…"` in the naming, dialogue and binding files respectively.
 
 | Example CSV key | Value |
 | --- | --- |

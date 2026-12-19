@@ -1,8 +1,17 @@
-Pawnshop Assistant  0.38.5
+Pawnshop Assistant  0.43.4
+
+Professional tasks
+
+• Use the watch on a device or container and open Professional tasks. Choose supply and delivery areas, enable tasks, then close the watch and device. Permissions are separate from hauling rules. Use a dedicated box and pin items to keep. Assistants work during shop hours and perform tasks faster at higher levels.
+• Hydroponics can collect crops and save a matching seed. Choose a crop to replant with enough power and water. Lv.2 can exchange bottles holding less than one cycle of water. Lv.4 can add one nutrient tablet if it fits and reaches the right mineral range. Edited seeds require permission. Turn on the gene scanner to require a trait and prioritize its highest available rank. At Lv.4 the DNA editor accepts a one-time task with the current seed and disks. Extraction without a stabilizer destroys the seed. Keep the battery charged. Cancelling the job does not stop the machine from running overnight.
+• Animal cages support cleaning, repairs, feeding and collection. At Lv.2, place two healthy, eligible, unmarked adult rats of opposite sexes in supplies or one in the cage and one in supplies. Remove the auto-butcher to assign a single pairing. At Lv.4, designate a nursery to move healthy unmarked juveniles out of crowded cages. Traps support cheese and live catch collection. Fish tanks support industrial feed, collection and filters at Lv.2. Provide meat separately for carnivores and manage water manually.
+• Keep guns and parts on the same storage page. Each repair attempt uses one part and follows the game's repair odds, once per gun a day. Frame assembly requires Lv.2. The repair bench still uses Crafting.
+• Store programmable printer chips with regular recipe chips to learn missing recipes. A desequencer can deliver cards and load disposable blanks at Lv.2 with the installed template. Programming a selected module trait at Lv.4 costs a charge and produces a random result once.
+• Check Dynamic Data for task times and daily shop XP. Each assistant can earn up to 48 base XP a day per new skill from these tasks. Work continues after that. Specialization chips temporarily grant Lv.8 without permanent XP.
 
 Work and overnight care
 
-• Assistants tend to their needs first, then look for workflows, professional tasks, general jobs and leisure, in that order. With specialization chips installed, assistants wait for a job that matches a chip.
+• Assistants tend to their needs first, then look for workflows, professional tasks, general jobs and leisure, in that order. With a specialization chip installed, an assistant waits for work in that profession.
 • An assistant will not choose the same book twice in a day. Hand it to her yourself to study it again. When she finishes, the book loses one use. She earns at least 1 XP for each skill it teaches that she has yet to max out.
 • Browse commission pages on the terminal. Pay depends on skill requirements and duration. Assistants who can learn gain the relevant XP on return. Research counts residents present at the shop, including overnight scavengers.
 • At bedtime, select each patient to pay 200 credits for one night of treatment. Unpaid nights give no treatment or progress. After three consecutive missed nights, referred assistants return with progress reset. Sponsored patients revert to community care.
@@ -16,23 +25,37 @@ Quick Controls
 • Use "Allow assistant to work" in Assistant Info to decide whether she takes jobs. The shop-wide switch is in Pocket Watch Settings.
 • Turn on Command Mode in Assistant Info, then left-click a reachable spot. She resumes her previous work after waiting there for three seconds. Click another spot to redirect her, or exit Command Mode in the same panel.
 • Tap her head to pet her. She may wake if she's asleep. Hold to pick her up. The translucent preview shows where she will land.
+• Select a device directly or connect a Specific item instance to Device item. The port takes priority. If its target is unavailable the step fails. Use Read device parameter for numbers and connect Read device panel text to Compare text or status code, Notify, or Write workflow note.
+• When Check device button returns 1, try Press device button. Start mixing on blenders and feeders. Set heating plates to off, low or high. With two chemical modules installed, adjust the target in 5°C steps. Use Set disk ejection or auto-blend for DNA disks and automatic mixing. Feeder targets use 5% steps.
+• Use the ingredient and culture nodes to load the wine bottle. Pour water from a separate container to reach 750 ml, then press Start fermentation. Read the days left while it ferments. On a bottle printer, choose an unlocked size and follow the button press with Read immediate products of previous step to get the new bottle.
+• After starting a 3D print or DNA operation, use Wait for this production job to track that job. Wait for output area changes also responds to manual deposits. Cancelling a print or DNA operation requires confirmation each time. Materials already used for a cancelled print are lost.
+• Read list length returns both the original number of entries and the number still available. Each stack counts as one entry. Get the list once before the loop. Connect True on For each list item to your actions and link the last action back to the loop. Connect False to the next step after the loop. Removed items are skipped without renumbering. Use Check and get liquid container before handling liquids.
+• Read tap source and purity shows which supply is active. Measured filling uses that supply. Select tap supply changes the tap for the entire shop, including manual use.
+• Step-by-step filtration starts disabled. Assign the filter pitcher, storage vessel and empty transfer bottle to #2, #5 and #20. Select the filter supply area in #15. The transfer bottle must hold the batch set in #12 (500 ml by default). Review the allowed contents in #8 and #21 before enabling this workflow. It drains any liquid left in the pitcher that fails check #8.
+• Older workflows with fractional counts, invalid feed targets or inputs from later steps remain editable as disabled drafts. Correct the settings or links before enabling them again.
 • In Workflows, add Use scratcher under Item operations. Connect the item output of Find first matching item or Specific item instance to Scratcher. Each run scratches one ticket and keeps it by default. Auto-redeem exchanges winning tickets for credits and leaves losing tickets in place.
 • Double-click the Pocket Watch to open the main panel. The top-left tabs are Storage, Workflows, Assistants, Skills, and Settings. Review and edit configured areas in Storage, or create and manage tasks in Workflows. In Skills, choose a default negotiator or switch assistants for the current customer. The gear tab holds work, energy, and tripping options, along with AI Connection and the Assistant Profile Editor.
-• AI Connection lets you turn dialogue generation on or off. The assistant’s journal uses local templates in the background. Finished entries appear in the journal and are kept in the game save. Opening or closing Assistant Info creates no entry.
+• With AI dialogue generation enabled in AI Connection, the game requests lines for actions and interactions in batches from your configured AI service. Usage charges may apply. Each assistant has a distinct voice based on her name, personality and control state. For greetings and tea breaks, the service receives these details for both assistants to write a complete exchange. The game can use local lines when generation is off or a reply is late or incomplete.
+• The assistant’s journal uses local templates in the background. Finished entries appear in the journal and are kept in the game save. Opening or closing Assistant Info creates no entry.
 • Click the watch once, then click an item, container, or counter to open settings for that target. Right-click to cancel the selection. You can keep the watch in a toolbox.
-• Select the Signal Generator, then left-click an assistant while she is standing, walking, asleep, or collapsed. Choose a command and confirm. If you lose the generator, wait for the Sapience Institute member's next visit.
+• Select the Signal Generator, then click an idle, sleeping or collapsed assistant with a control core. Choose a command and confirm. Commands depend on the protocol and core status. The generator is reusable.
 • Once you learn about The Midnight Mutual Aid, visit its meeting place after closing. Check your standing in the Reputation screen. To leave, use Return to the Pawnshop in the bottom right and confirm.
+• Drag your items to the Supply Collection Box in the plaza. Each 100 in value adds 1 reputation, up to 200. You can keep donating at the cap. The treasury updates immediately. Recruitment and strength update overnight.
 • Click a passerby in the plaza or at the aid station to hear what's been happening at Mutual Aid. You can also stop and listen to the assistants talking to each other. Assistants who used to work for you show their names above their heads.
 • Click the Never Sleep Shop or the bookshop to enter. Drag goods from the stock on the right to the counter to buy them. Your inventory is below the counter. Use Back to return to the plaza. Click the building with a cross to enter the aid station. The training center and cafeteria are temporarily closed.
+• After the finale, open Resettlement or Secret Contact on the Smart Terminal to select multiple assistants, review their destinations, and confirm for pickup at closing. You can withdraw before pickup. Body modifications remain while tools, specialization chips and backpacks are returned to you.
+• Open Whereabouts & Mail to read receipts and claim attached gifts. Assistants living independently can be invited back to the shop 7 days after settling in. Sending them away again does not earn another stipend.
 
 Crafting and Care
 
 • Use the watch to mark a storage area as a room. Right-click to equip furniture and click in a house or marked room to install it. Equip it again and click an open space to pack it up.
 • Saves that have a Quantum Chamber share one room on this computer. Make sure assistants are inside when you save. Taking an item or assistant out and saving removes them from the room across all saves. Loading an older save alone will not rewind the shared room.
+• The Quantum Chamber, its blueprint and intact Cloning Devices cannot be stored in the chamber, even inside other containers. Empty containers before wrapping or donating them. Keep key items out of gifts and donations.
 • To back up or move your game, exit first and copy both your saves and ModData\desktopmaid\QuantumChamber from the local data folder. Include any custom appearance packs you use.
 • Choose a recipe at the Assembly Workbench or Carpentry Workbench. Furniture recipes unlock by Crafting level. Tool rolls do not unlock furniture early. Automatic mode favors the most valuable eligible product that fits. Place empty furniture in the dismantle slot to process it in order.
 • Right-click an assistant and open Live stats for craftable blueprints and quality chances. Idle assistants show base chances. During crafting, the current bench's lamp determines the bonus.
 • Dismantling homemade furniture made from one unit returns 60% over time, tracked per material. Using the Amber-Inlaid Grooming Comb grants Clear Mind. Each skill earns one extra point per five base XP gained while the effect is active.
+• All food on the Table for Two counts as one meal. Two diners split it, including the mood penalty from Nutrition Rations. If nobody joins within a minute, the first assistant eats everything.
 
 Installation and Your First Assistant
 
@@ -65,7 +88,7 @@ The Lab Member sells Improved and Advanced Mobility Units. Either unit fits eith
 
 The Lab Member also rotates body augments. They can improve appraisal, show work locations and obstructions, speed up operations and climbing, reduce trips, extend reach, carry more units per trip, or reuse borrowed tools across consecutive jobs.
 
-Fully controlled assistants can install specialization chips in general slots. Each chip has a base value of 1,000 and provides a fixed level 8 in one skill. Assistants with chips accept work only for their installed specializations. Duplicate chips cannot be installed. The original tool, material, and workstation requirements still apply. Negotiation, appraisal, writing, scavenging, and crafting currently have jobs. Other chips identify the skills that have no jobs yet.
+Fully controlled assistants can equip one specialization chip per assistant in a general slot. It provides level 8 in one skill and has a base value of 1,000. The assistant takes only matching professional work and waits when none is available. Remove the chip to resume hauling and workflows. Tools, materials and workstations are still required. All nine specializations have jobs. Set up Cultivation, Husbandry, Firearms and Programming jobs with the watch first.
 
 Every assistant has a control core slot. Hover over the core to see its program and status. To remove a core or another installed augment, drag a Surgery Toolset onto its occupied slot. Drag the replacement onto the empty slot.
 
@@ -102,6 +125,10 @@ Check "Enable AI" and click "Apply AI Settings". Right-click your assistant to s
 Optional Appearance Settings
 
 In the mod menu, select Pawnshop Assistant and open its settings gear. Choose Original, Female, or Beautified under "NPC Portrait Style", then click Apply. This setting changes both the Lab Member and the Lab Researcher. Your previous Alternate Portrait setting carries over as Original or Female.
+
+Extract the DesktopMaid and DesktopMaid.Workshop folders side by side in the game’s Mods folder. If you already subscribe to the mod on Steam, extract only DesktopMaid.Workshop from the full ZIP. The game rejects mods containing standalone executable files.
+
+Double-click the Pocket Watch, open Settings → Assistant Profile Editor and click Copy Folder Path. Press Win+R, paste the path and press Enter. Double-click DesktopMaid.AssetEditor.exe. Only the desktop tool requires the .NET 9 Desktop Runtime (x64).
 
 Press Win+R and enter %USERPROFILE%\AppData\LocalLow\Questing Goose Studio\Probably Stolen to open the local data folder. Put PNGs or folders containing numbered frames in ModData\desktopmaid\CompanionImport. Open "Assistant Profile Editor" from the watch’s Settings tab. Profiles are stored in ModData\desktopmaid\CompanionProfiles. A profile needs a standing sprite before you can receive it when opening a box.
 

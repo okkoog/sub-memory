@@ -28,7 +28,7 @@ Keep a collection of fish in your store for you and customers to view. Purchase 
 
 Prices, bonus and caps can be changed under the gear button in the Mods menu.
 
-### What's new in 3.0.1:
+### What's new in 3.0.3:
 - Pick where the tank goes and move it freely
 - A cupboard, small case or low case in the display case's place
 - Full Screen view of your tank

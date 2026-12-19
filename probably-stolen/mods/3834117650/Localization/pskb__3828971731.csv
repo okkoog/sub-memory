@@ -27,7 +27,7 @@ K|fre.fre_pending_side_file_write_failed_a5486006,[FRE] 보조 파일 임시 저
 K|fre.fre_pending_side_file_recovery_failed_d26d42c1,[FRE] 보조 파일 임시 사본 복구 실패: 
 K|fre.fre_side_file_validation_failed_safe_mode_en_61eb0b07,[FRE] 보조 파일 검증 실패. 보호 모드로 전환하고 원본 데이터를 유지했습니다: 
 K|fre.fre_side_file_read_failed_safe_mode_enabled_585683c0,[FRE] 보조 파일 읽기 실패. 보호 모드로 전환했습니다: 
-K|fre.fre_save_scope_initialization_failed_expansi_510ad745,[FRE] 저장 범위 초기화에 실패했습니다. 이 모드의 처리를 건너뛰고 기본 게임 저장은 그대로 진행합니다: 
+K|fre.fre_save_scope_initialization_failed_expansi_510ad745,"[FRE] 모드 데이터를 저장할 준비 중 오류가 발생했습니다. 이번 저장 내용이 기록되지 않았을 수 있습니다."
 K|fre.fre_invalid_reputation_detected_during_save_b336403c,[FRE] 저장 중 잘못된 평판을 발견했습니다. 해당 세력 평판 변환은 건너뛰되 확장 단계와 자체 키는 제거합니다: 
 K|fre.fre_save_time_event_filtering_failed_fb331b85,[FRE] 저장 중 이벤트 분리 실패(무시됨): 
 K|fre.fre_save_time_event_restoration_failed_00ea233e,[FRE] 저장 중 이벤트 복원 실패(무시됨): 
@@ -1151,14 +1151,14 @@ K|fre.core_scav_discovery_rolls,"폐품 수집 검색에 성공할 때마다 추
 K|fre.core_tip_per_visitor,"고객마다 첫 거래 시 크레딧 +{0}을 추가로 받습니다. 같은 방문 중에는 팁을 한 번만 받습니다."
 K|fre.core_idle_paid,"[신생 핵심] 약속한 영업일에 물건을 판매하지 않아 휴식 보상으로 500크레딧을 받았습니다."
 K|fre.core_sales_bet_paid,"[신생 핵심] 약속 기간에 물건 {0}개를 판매해 성실 보상으로 {1}크레딧을 받았습니다."
-K|fre.core_partial_draft_recovered,"나머지 후보가 사용 조건을 충족하지 못해 같은 등급의 사용 가능한 효과로 교체했습니다. 이미 선택한 효과는 유지됩니다."
+K|fre.core_partial_draft_recovered,"선택할 수 없는 카드를 같은 등급의 카드로 교체했습니다. 이미 선택한 효과는 유지됩니다."
 K|fre.ll160_arthritis_description,"폐품 수집꾼 연합의 전화 입고를 2회 완료하고, 매번 물건을 최소 2개 구매하세요. 퇴행성 관절염이나 사지 결손으로 시작했다면 쓰레기장에 직접 갈 필요는 없습니다."
 K|fre.ll160_arthritis_progress,"연합 전화 입고 {0}/2 (회당 최소 2개)"
 K|fre.midas_choose_owned_item,"보유한 물건 중 하나를 선택해 가치를 5배로 높입니다."
 K|fre.midas_selection_title,"미다스의 손: 보유 물건 1개 선택 (가치 ×5)"
 K|fre.midas_selection_value,"현재 가치 {0} · 판매가 ×5"
 K|fre.midas_no_owned_items,"현재 선택할 수 있는 보유 물건이 없습니다. 이번 조정 기회는 유지됩니다."
-K|fre.core_boost_all_percentage_points,"현재 보유한 모든 모듈의 신생 핵심 증폭량이 {0}%p 증가합니다 (예: 0%→20%, 100%→120%)."
+K|fre.core_boost_all_percentage_points,"보유 모듈에 양수인 능력치가 하나라도 있으면 신생 핵심 증폭량이 {0}%p 증가합니다(예: 0%→20%, 100%→120%). 자가 학습 모듈과 운명의 모듈에도 적용됩니다."
 K|fre.core_zero_negative_module_stats,"현재 보유한 모든 모듈의 성능·효율·품질 중 음수인 수치를 0으로 바꿉니다. 양수와 0은 그대로 유지됩니다."
 K|fre.official_progress_protected,"[세력 평판 확장] 이 저장 파일의 확장 진행도가 손상되었거나 다른 캐릭터의 데이터이거나, 더 높은 버전에서 저장되었습니다. 원본 데이터를 보존하기 위해 보호 모드로 전환합니다."
 K|fre.official_migration_required,[세력 평판 확장] 이 저장 파일은 아직 공식 모드 데이터 형식으로 변환되지 않았습니다. 추가 권한이 필요 없는 버전을 사용하기 전에 구버전 저장 데이터 이전용 모드로 한 번 불러와 정상적으로 저장해 주세요. 기존 진행도는 덮어쓰지 않습니다.
@@ -2037,3 +2037,38 @@ K|fre.save_not_ready_d673e37f,저장 데이터가 아직 준비되지 않았습�
 K|fre.commission_not_active_or_already_complete_4ce701b4,수락하지 않았거나 이미 완료한 의뢰입니다.
 K|fre.could_not_complete_commission_coins_refunded_523797d6,의뢰를 완료하지 못해 떳떳한 양심 코인을 돌려드렸습니다.
 K|fre.commission_0_1_completed_2_coins_1303ce08,의뢰 ‘{0} · {1}’ 완료(코인 -{2}개)
+K|fre.core.repeat.three,"플레이당 최대 3개"
+K|fre.tuning.earned,"신생 핵심 조정 횟수 +{0}"
+K|fre.tuning.pool,"선택 가능한 효과가 부족합니다. 조정 횟수는 유지됩니다."
+K|fre.tuning.total,"누적 거래액"
+K|fre.tuning.next,"다음 해금"
+K|fre.tuning.remaining,"거래액 {0}을 더 채우면 조정 횟수가 1회 늘어납니다."
+K|fre.tuning.round,"{0}번째 조정 확률"
+K|fre.tuning.pity,"은 등급 연속 {0}/2 · 무지개 등급 미등장 {1}/9"
+K|fre.tuning.rule,"판매로 받은 금액의 100%, 구매에 지불한 금액의 50%가 거래액에 반영됩니다. 조정은 무료이며 남은 횟수는 이월됩니다."
+K|fre.tuning.guarantee,"은 등급이 2회 연속 나오면 다음은 황금 등급 이상입니다. 무지개 등급이 9회 연속 나오지 않으면 다음은 무지개 등급입니다."
+K|fre.tuning.available,"조정 가능: {0}회"
+K|fre.tuning.start,"조정 시작"
+K|fre.tuning.locked,"거래액 부족"
+K|fre.tuning.single,"{0} · 카드 3장 중 1장을 고르세요. 카드마다 한 번씩 다시 뽑거나 선택을 미룰 수 있습니다."
+K|fre.tuning.double,"{0} · {1}/2장 선택. 카드마다 한 번씩 다시 뽑거나 선택을 미룰 수 있습니다."
+K|fre.core.repeat.stack,"중첩 가능"
+K|fre.core.repeat.fixed,"같은 카드는 중첩 불가"
+K|fre.core.repeat.refresh,"지속 시간 초기화"
+K|fre.core.repeat.extend,"지속 시간 연장"
+K|fre.core.repeat.reset,"사용 횟수 초기화"
+K|fre.core.repeat.charges,"사용 횟수 누적"
+K|fre.core.repeat.faction,"세력당 1회"
+K|fre.core.budget_growth,"예산 증액"
+K|fre.core.loyalty_active,"거래한 고객 {0}/{1}명 · 거래한 고객 {1}명마다 조정 횟수 +1"
+K|fre.core.no_tunings,"남은 조정 횟수 없음"
+K|fre.core.loyalty,"장기 거래"
+K|fre.core.loyalty_desc,"고객 {0}명과 거래할 때마다 조정 횟수가 1회 늘어납니다. 고객 한 명당 방문마다 한 번만 집계됩니다."
+K|fre.core.loyalty_progress,"장기 거래 · 거래한 고객 {0}/{1}명"
+K|fre.core.aging,"시간이 돈"
+K|fre.core.aging_desc,"이 효과를 고른 뒤 상품을 하루 보유할 때마다 판매가가 {0}% 오릅니다(최대 {1}%). 판매하면 보너스가 초기화됩니다."
+K|fre.core.repeat.once,"플레이당 1회"
+K|fre.core.repeat.module,"선택할 때마다 1개 획득"
+K|fre.core.repeat.repeat,"다시 선택 가능"
+K|fre.tuning.odds_hint,"표시된 확률에는 확정 보상과 희귀도 보정이 반영됩니다."
+K|fre.tuning.rarity_rule,"첫 조정에서는 무지개 등급이 확정됩니다. 무지개 등급이 연속으로 나오지 않으면 등장 확률이 점차 올라갑니다. 은 등급이 두 번 연속 나오면 다음에는 황금 등급 이상이 나옵니다."

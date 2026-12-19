@@ -6,6 +6,8 @@ jr_damaged_name,损坏机器（{0}）
 jr_damaged_desc,一台破损的机器，可以使用材料修复。
 jr_damaged_flavor,
 
+jr_security_alarm_replica_desc,这台机器只能作为商品出售。
+
 jr_electronic_name,烧毁电路板
 jr_electronic_desc,一块烧毁的电路板。
 jr_electronic_flavor,
@@ -21,6 +23,14 @@ jr_panel_flavor,
 jr_cable_name,线缆
 jr_cable_desc,一段电线。
 jr_cable_flavor,
+
+jr_screw_name,锈蚀螺丝
+jr_screw_desc,一颗锈死的螺丝，需要用螺丝刀或零件整理器拧下来，再换上新螺丝。
+jr_screw_flavor,
+
+jr_intact_screw_name,螺丝
+jr_intact_screw_desc,一颗完好的螺丝。
+jr_intact_screw_flavor,
 
 jr_intact_panel_name,金属面板
 jr_intact_panel_desc,一块结实的金属面板。
@@ -55,6 +65,8 @@ jr_tooltip_partial,当前部分修复。
 jr_tooltip_fixed,已修复。
 jr_tooltip_need_electronic,对其使用电子元件以修复。
 jr_tooltip_need_wire,对其使用线缆以修复。
+jr_tooltip_need_screwdriver,使用螺丝刀拧下它。
+jr_tooltip_need_screw,对其使用金属螺丝以安装新螺丝。
 jr_tooltip_need_scrap,对其使用废金属以准备焊接。
 jr_tooltip_need_weld,使用等离子切割器完成焊接。
 jr_tooltip_need_ingot,对其使用金属锭修复。
@@ -81,3 +93,74 @@ config_machine_buyer_tip,展示柜里摆着机器时会招来专收机器的客�
 # ---- 按解锁过滤（拾荒客货架上摆哪些损坏机器）----
 config_unlock_filter,按解锁过滤机器
 config_unlock_filter_tip,货架上只出现玩家已解锁对应途径的机器：需要某条人脉网络升级（或起始职业自带）才能拿到的机器，解锁后才会出现。没有任何解锁途径的 5 台（冰箱、警报器、熔炉、回收机、拆解机）始终保留。关掉后 22 台等权。
+
+# ---- 修机委托（机器修复霓虹灯）----
+config_repair_commission,修机委托
+config_repair_commission_tip,关掉后发明家不再上架机器修复霓虹灯。已经买到的灯、展示柜招客、已接的委托和第二天的回访仍照常运行。
+
+config_commission_visit_chance,委托顾客到访率（%）
+config_commission_visit_chance_tip,展示柜里的机器修复霓虹灯每天招来一名新修机委托顾客的百分比几率（0-100）。50 为原来的固定值；0 表示不会招来，100 表示必定招来。第二天固定上门验收的回访不受影响。
+config_broken_machine_buy_price,废旧机器购买价格倍率（%）
+config_broken_machine_buy_price_tip,向拾荒客购买损坏机器时在价格上增加的百分比（-100 到 500，默认 0）。非 0 时废旧机器会获得对应的临时价格标签，购买后标签会被移除。
+config_repaired_machine_price,维修后机器价格倍率（%）
+config_repaired_machine_price_tip,损坏机器修复成原版机器后，在其价值上增加的百分比（-100 到 500，默认 0）。非 0 时维修后的机器会获得对应的价格标签。
+
+jr_price_broken_machine,废旧机器购价
+jr_price_repaired_machine,维修后机器价格
+jr_commission_sign_name,机器修复霓虹灯
+jr_commission_sign_desc,放在展示台上时，每天有 {0}% 的几率招来一名委托机器修复服务的顾客。
+jr_commission_sign_flavor,
+
+jr_commission_broken_name,破损的委托机器
+jr_commission_broken_desc,不知道有什么功能的机器，受损严重。
+jr_commission_broken_flavor,
+jr_commission_fixed_name,修好的委托机器
+jr_commission_fixed_desc,已经修好的机器，等待明天交付。
+jr_commission_fixed_flavor,
+
+ui_jr_commission_modules,模组区
+ui_jr_commission_info,委托条件
+jr_commission_info_base,基本报酬：{0} 信用点
+jr_commission_info_conditions,附加条件：
+jr_commission_info_met,已满足：
+jr_commission_info_unmet,未满足：
+jr_commission_info_total,当前理论收获：{0} 信用点
+jr_commission_info_rare_items,稀有物品：
+jr_commission_info_separator,、
+
+jr_commission_stat_performance,性能
+jr_commission_stat_efficiency,效率
+jr_commission_stat_quality,质量
+jr_commission_stat_battery,电量
+jr_commission_cond_credit,{0} ≥ {1}：额外 {2} 信用点
+jr_commission_cond_rare,{0} ≥ {1}：{2}
+
+jr_commission_note_title,机器维修委托
+jr_commission_note_sign,—— 委托人
+jr_commission_note_base,基本报酬：{0} 信用点
+jr_commission_note_conditions,附加条件（满足时额外支付）：
+jr_commission_note_bullet,· 
+
+jr_commission_client_name,委托人
+
+jr_commission_offer_greeting,你好。我有一台机器坏了，你能修吗？基本报酬是 {0} 信用点，能满足附加条件的话我还愿意出更多。修好后我明天来取。
+jr_commission_offer_choice_accept,[接受委托]
+jr_commission_offer_accepted,太好了。机器和纸条就交给你了，我明天来验收。
+jr_commission_offer_choice_reject,[拒绝委托]
+jr_commission_offer_rejected,那真遗憾。我去别处问问。
+
+jr_commission_return_ask,你好，我来取修好的机器。修得怎么样了？
+jr_commission_return_choice_continue,[结算委托]
+jr_commission_return_not_fixed,你根本没把它修好！算了，机器我拿走，一分钱也不会给。
+jr_commission_return_fixed,不错，修好了。这是说好的 {0} 信用点。
+jr_commission_return_items,另外这是说好的：{0}
+jr_commission_return_item_separator,、
+jr_commission_return_lost,我的机器呢？你把它弄丢了？你这混蛋，我要赔偿！
+jr_commission_return_choice_pay,[赔偿（-{0}信用点）]
+jr_commission_return_pay_reply,算你识相。
+jr_commission_return_choice_reputation,[不赔偿（-{0}点声望）]
+jr_commission_return_reputation_reply,你等着，这事没完！
+
+jr_tooltip_commission_base,委托基本报酬：{0} 信用点
+jr_tooltip_commission_current,当前理论收获：{0} 信用点
+jr_tooltip_commission_fixed,已修好：可打开机器调整模组和电池

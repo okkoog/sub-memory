@@ -1,0 +1,197 @@
+item.cabinet.name,共享电池柜
+item.core.name,共享电池柜核心
+tooltip.battery_cabinet,共享电池柜
+item.cabinet.desc,为柜内电池充电，夜里把电卖出去。
+item.cabinet.flavor,只卖电量、不卖电池，咱们电池也是卖艺不卖身。
+mech.cabinet.take,全部转移
+mech.cabinet.panel.batteries,电池
+mech.cabinet.panel.control,控制
+mech.cabinet.panel.core,核心
+tooltip.cabinet.sell,共享电池柜会以加价后的固定价格出售电池。
+tooltip.cabinet.score,【今晚出售积分（每100分出售一颗，零头掷骰概率）：{0}】
+tooltip.cabinet.event,出售价格及出售概率受事件影响。
+tooltip.cabinet.upgrade,升级（设置里可调次数）
+tooltip.cabinet.storage,储藏（金属锭）: {0}/{1}
+tooltip.cabinet.charge,充电（电子元件）: {0}/{1}（充电 +{2}/{3}）
+upgrade.cabinet.name,共享电池柜
+upgrade.cabinet.desc,立即在店内安装一台共享充电柜，能够给电池充电，出售电池后会返还空电池，只出售电量。
+upgrade.autoreturn.name,共享电池柜-自动归还
+upgrade.autoreturn.desc,改进你的共享电池柜使其支持直接归还，顾客会直接将用完的电池归还到共享电池柜内。
+options.section,共享电池柜
+config.slider.label,{0}（{1}-{2}）
+config.full_score,满电电池每晚积分
+config.full_score.tip,每颗满电电池在夜间结算时计入的积分。
+config.partial_score,未满电电池每晚积分
+config.partial_score.tip,每颗未充满电池在夜间结算时计入的积分。
+config.capacity_upgrades,金属锭可用扩容次数
+config.capacity_upgrades.tip,"把金属锭拖到核心上扩容：每块消耗一次扩容次数，前 3 次每次加 1 行，第 4 次起加 1 列、加 1 行交替；这里限制最多能扩容几次。"
+config.max_charge_level,充电升级最大档位
+config.max_charge_level.tip,把电子元件拖到电池柜上升级充电能力：每 5 个 +1 档充电；这里设置充电加成的上限档位。
+log.core.init_done,v{0} 初始化完成
+log.core.init_failed,初始化失败：{0}
+log.core.enable_done,OnEnable 完成
+log.core.enable_failed,OnEnable 失败：{0}
+log.core.unpatch_failed,卸载补丁失败：{0}
+log.core.settings_flush_failed_disable,设置落盘失败（OnDisable）：{0}
+log.core.no_harmony,未取到加载器 Harmony 实例，跳过卸载
+log.core.unpatch_method_failed,Unpatch {0} 失败：{1}
+log.core.read_harmony_failed,读取加载器 Harmony 实例失败：{0}
+log.core.factories_registered,物品工厂已注册：mod_battery_cabinet / mod_battery_cabinet_core
+log.core.register_items_failed,注册物品失败：{0}
+log.core.settings_flush_failed_leaving,设置落盘失败（离店）：{0}
+log.core.rereg_upgrade_failed,补注册网络升级失败：{0}
+log.core.rereg_scene_failed,补注册后同步场景失败：{0}
+log.set.ready,设置已就绪：满电 {0} 分 / 未满 {1} 分 / 扩容上限 {2} 次 / 充电升级上限 {3} 档（+{4} 充电，需 {5} 个零件）
+log.set.registered,已注册游戏选项滑条
+log.set.register_failed,注册游戏选项失败：{0}
+log.set.register_slider_failed,注册选项滑条 {0} 失败：{1}
+log.set.load_failed,读取设置失败：{0}
+log.set.save_failed,保存设置失败：{0}
+log.item.ownership_core_failed,设置核心所有权失败：{0}
+log.item.source_core_failed,设置核心来源失败：{0}
+log.item.ownership_machine_failed,设置机器所有权失败：{0}
+log.item.shape_failed,设置机器形状失败：{0}
+log.item.tags_failed,设置机器标签失败：{0}
+log.item.init_machinery_failed,InitMachinery 失败：{0}
+log.item.attach_window_failed,装配电池柜窗口失败：{0}
+log.item.source_machine_failed,设置机器来源失败：{0}
+ex.item_no_directory,物品目录尚未初始化
+ex.item_empty_null,Empty() 返回 null
+log.cab.save_after_cash,收钱后保存失败：{0}
+log.cab.restore_capacity_failed,读档恢复容量失败：{0}
+log.cab.init_capacity_failed,初始化容量/现金失败：{0}
+log.cab.window_attached,窗口已装配：6 列电池格（初始 3 行）+ 控制面板 + 核心槽
+log.cab.consume_material_failed,消耗升级材料失败：{0}
+log.cab.night_no_day,夜间结算：取不到游戏日或存档标识，跳过本次（下次再试）
+log.cab.write_night_day_failed,写入夜间结算日期失败：{0}
+log.cab.write_night_run_failed,写入夜间结算存档标识失败：{0}
+log.cab.save_after_night_failed,夜间结算后保存失败：{0}
+log.cab.night_entry_failed,夜间结算入口失败：{0}
+log.cab.night_no_grid,夜间结算：找不到电池格
+log.cab.night_power_off,店铺断电，不充电也不售卖
+log.cab.charge_failed,夜间充电失败：{0}
+log.cab.credit_failed,电池结算入账失败，保留电池：{0}
+log.cab.sold_part,{0}（电量 {1}，售价 {2}）
+log.cab.mark_sold_failed,标记电池售出失败：{0}
+log.cab.destroy_sold_failed,销毁已售电池失败：{0}
+log.cab.night_failed,夜间结算失败：{0}
+log.cab.night_summary,今夜结算：充电 {0} 颗（速率 {1}/颗：基础+零件 {2}，反应堆 +{3}（{4} 台））；积分 {5} × {6} = {7}{8}；卖出 {9} 件{10}；收入 {11}。
+log.cab.bonus_hit,（命中）
+log.cab.list_sep,、
+log.cab.sold_list,：{0}
+log.cab.write_capacity_failed,写入容量失败：{0}
+log.cab.can_upgrade_failed,CanUpgrade 异常：{0}
+log.cab.capacity_full,扩容次数已满（{0} 次）
+log.cab.upgrade_write_failed,容量升级：写入容量失败，本次升级材料未消耗
+log.cab.set_grid_failed,升级后设置网格形状失败：{0}
+log.cab.capacity_upgraded,容量升级：{0} → {1} 行
+log.cab.capacity_upgraded_col,容量升级：{0} → {1} 列
+log.cab.capacity_upgrade_failed,容量升级失败：{0}
+log.cab.write_charge_failed,写入充电进度失败：{0}
+log.cab.charge_max,充电升级已到上限（{0} 档 / {1} 个零件）
+log.cab.charge_write_failed,充电升级：写入进度失败，本次升级材料未消耗
+log.cab.charge_save_failed,充电升级落盘失败：{0}
+log.cab.charge_upgraded,充电升级：{0}/{1} 个零件 → 充电 +{2}/{3}
+log.cab.charge_progress,投入电子元件：{0}/{1}（再 {2} 个 +1 档）
+log.cab.charge_upgrade_failed,充电升级失败：{0}
+log.cab.reactor_absent,未检测到「让反应堆再次伟大」
+log.cab.reactor_present,已检测到「让反应堆再次伟大」（功率全开={0}，升级上限={1}），数值取自其改写后的 GetChargePerNight
+log.cab.reactor_check_failed,反应堆 MOD 检测失败：{0}
+log.cab.save_before_save_failed,存档前保存电池柜失败：{0}
+log.cab.settings_before_save_failed,存档前保存设置失败：{0}
+log.cab.expand_children_failed,展开电池柜子树失败：{0}
+log.cab.owned_appended,GetAllOwnedItems 已追加电池柜及其子树
+log.cab.owned_append_failed,GetAllOwnedItems 追补电池柜失败：{0}
+log.cab.normalized,电池柜标签与风味文本已对齐售货机
+log.cab.normalize_failed,标签归一化失败：{0}
+log.cab.core_name_failed,本地化核心物品名失败：{0}
+log.cab.charge_no_machine,充电升级：找不到核心所属机器
+log.cab.set_parent_failed,设置核心父物品失败：{0}
+log.cab.core_placed,已给新机器配好核心
+log.cab.save_after_core_failed,核心放入后保存专属槽失败：{0}
+log.cab.core_place_failed,新机器核心放入失败
+log.cab.put_core_failed,配核心失败：{0}
+log.cab.sprite_update_failed,贴图更新失败：{0}
+log.cab.write_cash_failed,写入现金失败：{0}
+log.slot.created,专属槽已创建（自建透明窗口）
+log.slot.save_failed,保存专属槽失败：{0}
+log.slot.restored,专属槽已按存档恢复：{0}
+log.slot.restore_failed,恢复专属槽 JSON 失败（保留存档，不自动新建）：{0}
+log.slot.load_failed,恢复专属槽失败：{0}
+log.slot.leaving_save_failed,离店落盘失败：{0}
+log.slot.leaving_cleared,离店：已清空专属槽静态引用
+log.slot.decode_failed_skip,专属槽解码失败，跳过自动新建以免覆盖原存档
+log.slot.migrated,已把电池柜从旧容器迁入专属槽
+log.slot.migrate_failed,旧电池柜迁入专属槽失败
+log.slot.placed,已把电池柜放入专属槽
+log.slot.place_failed,电池柜放入专属槽失败
+log.slot.prepare_failed,准备专属槽失败：{0}
+log.state.clear_failed,清除旧档状态失败：{0}
+log.state.rebuild_failed,重建电池柜失败
+log.state.reclaim_machine_failed,回收放不下的重建机器失败：{0}
+log.state.machine_no_fit,重建的电池柜放不进专属槽
+log.state.grid_shape_failed,恢复网格形状失败：{0}
+log.state.energy_failed,恢复电池电量失败：{0}
+log.state.reclaim_battery_failed,回收放不下的旧档电池失败：{0}
+log.state.rebuilt,已按存档重建电池柜：容量 {0}，现金 {1}，电池 {2}/{3} 颗，图 {4}
+log.state.rebuild_state_failed,重建机器状态失败：{0}
+log.sold.recorded,售出记录：+{0} 颗（{1} 种）
+log.sold.record_failed,记录售出失败：{0}
+log.sold.store_not_ready,刷新空电池：店铺未就绪，延后
+log.sold.auto_return_no_machine,自动归还：柜内没有电池柜，本批空电池改走柜台
+log.sold.flush_plan_auto,刷新空电池：待生成 {0} 颗，本次最多 {1} 颗（自动归还入柜）
+log.sold.flush_plan_counter,刷新空电池：待生成 {0} 颗，本次最多 {1} 颗（柜台外）
+log.sold.spawn_failed,生成空电池失败：{0}
+log.sold.clear_energy_failed,清空空电池电量失败：{0}
+log.sold.reclaim_failed,回收放不下的空电池失败：{0}
+log.sold.no_room,空电池放不下，剩余保留到下次开门（{0}）
+log.sold.partial,没放完，已生成 {0} 颗，剩余 {1} 颗留到下次开门
+log.sold.flushed_auto,已生成 {0} 颗空电池（自动归还入柜）
+log.sold.flushed_counter,已生成 {0} 颗空电池（柜台外）
+log.sold.flush_failed,刷新空电池失败：{0}
+log.sold.put_into_machine_failed,自动归还放入电池格失败：{0}
+log.sold.put_counter_failed,放入柜台失败：{0}
+log.sold.put_counter_fallback_failed,回退放入柜台失败：{0}
+log.sold.save_failed,保存售出记录失败：{0}
+log.sprite.not_found,贴图未找到：{0}
+log.sprite.try_from_mod,TrySpriteFromMod：{0} folder={1} bytes={2}
+log.sprite.read_failed,读取贴图失败（{0}）：{1}
+log.scene.wait_store,等待店铺（EmporiumEntry 未就绪）
+log.scene.no_fountain,找不到售水机摆件 VendingFountain
+log.scene.node_attached_unlocked,摆件已挂到 {0}，当前已解锁
+log.scene.node_attached_locked,摆件已挂到 {0}，当前未解锁（隐藏）
+log.scene.visibility_unlocked,摆件显示状态同步为：已解锁
+log.scene.visibility_locked,摆件显示状态同步为：未解锁
+log.scene.ensure_failed,摆件创建失败：{0}
+log.scene.unlock_failed,解锁后处理失败：{0}
+log.scene.spawn_sprite,Spawn sprite={0} ppu={1}
+log.scene.outline_failed,复制描边失败：{0}
+log.scene.components,自建摆件组件：{0}
+log.scene.position,自建摆件坐标 {0}（固定值）
+log.scene.click_diag,点击诊断：
+log.scene.click_diag_failed,点击诊断失败：{0}
+log.scene.spawn_failed,摆件创建失败：{0}
+log.view.no_machine,店里没有共享电池柜（把它放进店铺即可点击）
+log.view.no_window,电池柜窗口为 null（机器未装配窗口），无法打开
+log.view.validate_failed,窗口 Validate 失败：{0}
+log.view.open_failed,打开窗口失败：{0}
+log.loc.bind_failed,tooltip 本地化引用设置失败：{0}
+log.loc.inject_failed,tooltip 本地化条目注入失败：{0}
+log.tip.core_failed,核心 tooltip 失败：{0}
+log.upg.icon_fixed,已修正运行时升级图标 key → {0}（{1}）
+log.upg.fix_icon_failed,修正运行时升级图标失败：{0}
+log.upg.cost_fixed,已修正运行时升级价格 → {0}
+log.upg.fix_cost_failed,修正运行时升级价格失败：{0}
+log.upg.registered,网络升级已注册：{0}（{1}）
+log.upg.register_failed,注册网络升级失败：{0}
+log.upg.register_autoreturn_failed,注册自动归还升级失败：{0}
+log.upg.unlocked,网络升级已购买：{0}
+log.upg.unlock_callback_failed,解锁回调失败：{0}
+log.upg.unlocked_autoreturn,网络升级已购买：{0}（空电池将直接归还柜内）
+log.cab.drop_ok,从摆件拖入电池：{0} × {1}
+log.cab.drop_rejected,从摆件拖入失败：电池格已满或该物品不符合准入
+log.cab.drop_failed,从摆件拖入异常：{0}
+log.cab.night_report,电池柜昨夜售出 {0} 颗电池，收入 {1}€
+log.cab.night_report_failed,写夜间报告失败：{0}
+log.cab.group_patch_missing,找不到原版框选拖拽处理器，批量拖入不可用
+log.cab.group_patch_failed,挂批量拖入补丁失败：{0}

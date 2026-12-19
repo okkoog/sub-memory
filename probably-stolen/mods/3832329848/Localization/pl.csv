@@ -1,0 +1,197 @@
+item.cabinet.name,Wspólna szafa na baterie
+item.core.name,Rdzeń wspólnej szafy na baterie
+tooltip.battery_cabinet,Wspólna szafa na baterie
+item.cabinet.desc,Ładuje baterie w środku i sprzedaje prąd w nocy.
+item.cabinet.flavor,"Sprzedajemy prąd, nie baterie. Nasze ogniwa występują, ale nigdy nie odchodzą."
+mech.cabinet.take,Przenieś wszystko
+mech.cabinet.panel.batteries,Baterie
+mech.cabinet.panel.control,Sterowanie
+mech.cabinet.panel.core,Rdzeń
+tooltip.cabinet.sell,Szafa sprzedaje naładowane baterie po stałej cenie z narzutem.
+tooltip.cabinet.score,[Punkty sprzedaży na dziś (1 bateria za 100 punktów; reszta to szansa rzutu): {0}]
+tooltip.cabinet.event,Cena i szansa sprzedaży zależą od wydarzeń.
+tooltip.cabinet.upgrade,Ulepszenie (liczbę można ustawić w ustawieniach)
+tooltip.cabinet.storage,Magazyn (sztaby): {0}/{1}
+tooltip.cabinet.charge,Ładowanie (części elektroniczne): {0}/{1} (ładowanie +{2}/{3})
+upgrade.cabinet.name,Wspólna szafa na baterie
+upgrade.cabinet.desc,"Natychmiast instaluje w sklepie wspólną szafę do ładowania. Ładuje baterie, po sprzedaży zwraca puste baterie i sprzedaje wyłącznie ładunek."
+upgrade.autoreturn.name,Wspólna szafa na baterie — automatyczny zwrot
+upgrade.autoreturn.desc,Ulepsza twoją wspólną szafę na baterie o bezpośredni zwrot: klienci odkładają zużyte baterie prosto do szafy.
+options.section,Wspólna szafa na baterie
+config.slider.label,{0} ({1}-{2})
+config.full_score,Punkty za pełną baterię
+config.full_score.tip,Punkty liczone za każdą w pełni naładowaną baterię przy nocnym rozliczeniu.
+config.partial_score,Punkty za częściowo naładowaną baterię
+config.partial_score.tip,Punkty liczone za każdą częściowo naładowaną baterię przy nocnym rozliczeniu.
+config.capacity_upgrades,Ulepszenia pojemności za sztaby
+config.capacity_upgrades.tip,"Przeciągnij metalowe sztaby na rdzeń, aby powiększyć szafkę: każda sztaba zużywa jedno ulepszenie; pierwsze 3 dodają po 1 rzędzie, a od 4. naprzemiennie 1 kolumnę i 1 rząd. Tutaj ograniczasz liczbę ulepszeń."
+config.max_charge_level,Maksymalny poziom ulepszenia ładowania
+config.max_charge_level.tip,"Przeciągnij zwykłe części elektroniczne na szafę, aby ulepszyć ładowanie: co 5 części daje +1 poziom (+1 ładowanie). Tutaj ustawiasz limit poziomu."
+log.core.init_done,v{0} initialized
+log.core.init_failed,Init failed: {0}
+log.core.enable_done,OnEnable complete
+log.core.enable_failed,OnEnable failed: {0}
+log.core.unpatch_failed,Failed to remove patches: {0}
+log.core.settings_flush_failed_disable,Failed to save settings (OnDisable): {0}
+log.core.no_harmony,"Loader Harmony instance not found, skipping unpatch"
+log.core.unpatch_method_failed,Unpatch {0} failed: {1}
+log.core.read_harmony_failed,Failed to read the loader Harmony instance: {0}
+log.core.factories_registered,Item factories registered: mod_battery_cabinet / mod_battery_cabinet_core
+log.core.register_items_failed,Failed to register items: {0}
+log.core.settings_flush_failed_leaving,Failed to save settings (leaving store): {0}
+log.core.rereg_upgrade_failed,Failed to re-register network upgrades: {0}
+log.core.rereg_scene_failed,Failed to sync the scene after re-registering: {0}
+log.set.ready,"Settings ready: full {0} / partial {1} / capacity upgrades {2} / charge levels {3} (+{4} charge, {5} parts)"
+log.set.registered,Game option sliders registered
+log.set.register_failed,Failed to register game options: {0}
+log.set.register_slider_failed,Failed to register slider {0}: {1}
+log.set.load_failed,Failed to read settings: {0}
+log.set.save_failed,Failed to save settings: {0}
+log.item.ownership_core_failed,Failed to set core ownership: {0}
+log.item.source_core_failed,Failed to set core source: {0}
+log.item.ownership_machine_failed,Failed to set machine ownership: {0}
+log.item.shape_failed,Failed to set machine shape: {0}
+log.item.tags_failed,Failed to set machine tags: {0}
+log.item.init_machinery_failed,InitMachinery failed: {0}
+log.item.attach_window_failed,Failed to attach the cabinet window: {0}
+log.item.source_machine_failed,Failed to set machine source: {0}
+ex.item_no_directory,Katalog przedmiotów nie został jeszcze zainicjowany
+ex.item_empty_null,Empty() zwróciło null
+log.cab.save_after_cash,Failed to save after taking cash: {0}
+log.cab.restore_capacity_failed,Failed to restore capacity on load: {0}
+log.cab.init_capacity_failed,Failed to initialize capacity/cash: {0}
+log.cab.window_attached,"Window attached: 6 battery columns (3 rows initially), control panel, core slot"
+log.cab.consume_material_failed,Failed to consume upgrade material: {0}
+log.cab.night_no_day,"Nightly settlement: game day or save id unavailable, skipping this night"
+log.cab.write_night_day_failed,Failed to write the settlement day: {0}
+log.cab.write_night_run_failed,Failed to write the settlement run id: {0}
+log.cab.save_after_night_failed,Failed to save after the nightly settlement: {0}
+log.cab.night_entry_failed,Nightly settlement entry failed: {0}
+log.cab.night_no_grid,Nightly settlement: battery grid not found
+log.cab.night_power_off,Store power is off: no charging or selling
+log.cab.charge_failed,Nightly charging failed: {0}
+log.cab.credit_failed,"Failed to credit the battery sale, battery kept: {0}"
+log.cab.sold_part,"{0} (energy {1}, price {2})"
+log.cab.mark_sold_failed,Failed to mark the battery as sold: {0}
+log.cab.destroy_sold_failed,Failed to destroy the sold battery: {0}
+log.cab.night_failed,Nightly settlement failed: {0}
+log.cab.night_summary,"Tonight: charged {0} at {1}/battery (base+parts {2}, reactor +{3} from {4}); points {5} x {6} = {7}{8}; sold {9} item(s){10}; income {11}."
+log.cab.bonus_hit, (bonus rolled)
+log.cab.list_sep,", "
+log.cab.sold_list,: {0}
+log.cab.write_capacity_failed,Failed to write capacity: {0}
+log.cab.can_upgrade_failed,CanUpgrade failed: {0}
+log.cab.capacity_full,Capacity is full ({0} upgrades)
+log.cab.upgrade_write_failed,"Capacity upgrade: failed to write capacity, material not consumed"
+log.cab.set_grid_failed,Failed to set the grid shape after the upgrade: {0}
+log.cab.capacity_upgraded,Capacity upgraded: {0} -> {1} rows
+log.cab.capacity_upgraded_col,Capacity upgraded: {0} -> {1} columns
+log.cab.capacity_upgrade_failed,Capacity upgrade failed: {0}
+log.cab.write_charge_failed,Failed to write charge progress: {0}
+log.cab.charge_max,Charging upgrade is at its cap ({0} levels / {1} parts)
+log.cab.charge_write_failed,"Charging upgrade: failed to write progress, material not consumed"
+log.cab.charge_save_failed,Failed to save the charging upgrade: {0}
+log.cab.charge_upgraded,Charging upgraded: {0}/{1} parts -> charge +{2}/{3}
+log.cab.charge_progress,Electronic part inserted: {0}/{1} ({2} more for +1 level)
+log.cab.charge_upgrade_failed,Charging upgrade failed: {0}
+log.cab.reactor_absent,"Reactor mod ""Make Reactors Great Again"" not detected"
+log.cab.reactor_present,"Reactor mod ""Make Reactors Great Again"" detected (all-out power={0}, max upgrades={1}); values come from its GetChargePerNight override"
+log.cab.reactor_check_failed,Reactor mod detection failed: {0}
+log.cab.save_before_save_failed,Failed to save the cabinet before saving the game: {0}
+log.cab.settings_before_save_failed,Failed to save settings before saving the game: {0}
+log.cab.expand_children_failed,Failed to expand the cabinet subtree: {0}
+log.cab.owned_appended,Cabinet and its subtree appended to GetAllOwnedItems
+log.cab.owned_append_failed,Failed to append the cabinet to GetAllOwnedItems: {0}
+log.cab.normalized,Cabinet tags and flavor text aligned with the vending machine
+log.cab.normalize_failed,Tag normalization failed: {0}
+log.cab.core_name_failed,Failed to localize the core item name: {0}
+log.cab.charge_no_machine,Charging upgrade: machine of this core not found
+log.cab.set_parent_failed,Failed to set the core parent item: {0}
+log.cab.core_placed,Core placed for the new machine
+log.cab.save_after_core_failed,Failed to save the slot after placing the core: {0}
+log.cab.core_place_failed,Failed to place the core into the new machine
+log.cab.put_core_failed,Failed to place the core: {0}
+log.cab.sprite_update_failed,Sprite update failed: {0}
+log.cab.write_cash_failed,Failed to write cash: {0}
+log.slot.created,Dedicated slot created (self-built transparent window)
+log.slot.save_failed,Failed to save the dedicated slot: {0}
+log.slot.restored,Dedicated slot restored from the save: {0}
+log.slot.restore_failed,"Failed to decode the dedicated slot (save kept, no auto rebuild): {0}"
+log.slot.load_failed,Failed to restore the dedicated slot: {0}
+log.slot.leaving_save_failed,Failed to save on leaving the store: {0}
+log.slot.leaving_cleared,Leaving store: dedicated slot static references cleared
+log.slot.decode_failed_skip,"Slot decode failed, skipping the auto rebuild to avoid overwriting the save"
+log.slot.migrated,Cabinet migrated from the legacy container into the dedicated slot
+log.slot.migrate_failed,Failed to migrate the legacy cabinet
+log.slot.placed,Cabinet placed into the dedicated slot
+log.slot.place_failed,Failed to place the cabinet into the dedicated slot
+log.slot.prepare_failed,Failed to prepare the dedicated slot: {0}
+log.state.clear_failed,Failed to clear the legacy state: {0}
+log.state.rebuild_failed,Failed to rebuild the cabinet
+log.state.reclaim_machine_failed,Failed to reclaim the rebuilt machine that did not fit: {0}
+log.state.machine_no_fit,The rebuilt cabinet does not fit into the dedicated slot
+log.state.grid_shape_failed,Failed to restore the grid shape: {0}
+log.state.energy_failed,Failed to restore battery energy: {0}
+log.state.reclaim_battery_failed,Failed to reclaim the legacy battery that did not fit: {0}
+log.state.rebuilt,"Cabinet rebuilt from the save: capacity {0}, cash {1}, batteries {2}/{3}, sprite {4}"
+log.state.rebuild_state_failed,Failed to rebuild the machine state: {0}
+log.sold.recorded,Sales recorded: +{0} ({1} kind(s))
+log.sold.record_failed,Failed to record sales: {0}
+log.sold.store_not_ready,"Empty battery refresh: store not ready, postponed"
+log.sold.auto_return_no_machine,"Auto return: no cabinet in the store, empties go to the counter"
+log.sold.flush_plan_auto,"Empty battery refresh: {0} pending, up to {1} this time (auto return into the cabinet)"
+log.sold.flush_plan_counter,"Empty battery refresh: {0} pending, up to {1} this time (to the counter)"
+log.sold.spawn_failed,Failed to spawn an empty battery: {0}
+log.sold.clear_energy_failed,Failed to clear the empty battery energy: {0}
+log.sold.reclaim_failed,Failed to reclaim the empty battery that did not fit: {0}
+log.sold.no_room,Empty battery does not fit; the rest is kept for the next opening ({0})
+log.sold.partial,"Not all placed: {0} generated, {1} left for the next opening"
+log.sold.flushed_auto,Generated {0} empty battery(ies) (auto return into the cabinet)
+log.sold.flushed_counter,Generated {0} empty battery(ies) (to the counter)
+log.sold.flush_failed,Empty battery refresh failed: {0}
+log.sold.put_into_machine_failed,Failed to put the empty battery into the grid: {0}
+log.sold.put_counter_failed,Failed to put the empty battery on the counter: {0}
+log.sold.put_counter_fallback_failed,Fallback counter placement failed: {0}
+log.sold.save_failed,Failed to save the sales ledger: {0}
+log.sprite.not_found,Sprite not found: {0}
+log.sprite.try_from_mod,TrySpriteFromMod: {0} folder={1} bytes={2}
+log.sprite.read_failed,Failed to read the sprite ({0}): {1}
+log.scene.wait_store,Waiting for the store (EmporiumEntry not ready)
+log.scene.no_fountain,VendingFountain prop not found
+log.scene.node_attached_unlocked,Prop attached to {0} (unlocked)
+log.scene.node_attached_locked,"Prop attached to {0} (locked, hidden)"
+log.scene.visibility_unlocked,Prop visibility synced: unlocked
+log.scene.visibility_locked,Prop visibility synced: locked
+log.scene.ensure_failed,Prop setup failed: {0}
+log.scene.unlock_failed,Post-unlock handling failed: {0}
+log.scene.spawn_sprite,Spawn sprite={0} ppu={1}
+log.scene.outline_failed,Failed to copy the outline: {0}
+log.scene.components,Self-built prop components: {0}
+log.scene.position,Self-built prop position {0} (fixed)
+log.scene.click_diag,Click diagnostics:
+log.scene.click_diag_failed,Click diagnostics failed: {0}
+log.scene.spawn_failed,Prop creation failed: {0}
+log.view.no_machine,No shared battery cabinet in the store (place it in the shop to click it)
+log.view.no_window,"Cabinet window is null (the machine has no window attached), cannot open"
+log.view.validate_failed,Window Validate failed: {0}
+log.view.open_failed,Failed to open the window: {0}
+log.loc.bind_failed,Failed to bind the tooltip localization entry: {0}
+log.loc.inject_failed,Failed to inject the tooltip localization entry: {0}
+log.tip.core_failed,Core tooltip failed: {0}
+log.upg.icon_fixed,Runtime upgrade icon key fixed -> {0} ({1})
+log.upg.fix_icon_failed,Failed to fix the runtime upgrade icon: {0}
+log.upg.cost_fixed,Runtime upgrade cost fixed -> {0}
+log.upg.fix_cost_failed,Failed to fix the runtime upgrade cost: {0}
+log.upg.registered,Network upgrade registered: {0} ({1})
+log.upg.register_failed,Failed to register a network upgrade: {0}
+log.upg.register_autoreturn_failed,Failed to register the auto-return upgrade: {0}
+log.upg.unlocked,Network upgrade purchased: {0}
+log.upg.unlock_callback_failed,Unlock callback failed: {0}
+log.upg.unlocked_autoreturn,Network upgrade purchased: {0} (empty batteries now return into the cabinet)
+log.cab.drop_ok,Dropped into cabinet: {0} x {1}
+log.cab.drop_rejected,Drop into cabinet rejected: battery grid is full or the item is not accepted
+log.cab.drop_failed,Drop into cabinet failed: {0}
+log.cab.night_report,Szafa na baterie sprzedała ostatniej nocy {0} szt. baterii za {1}€
+log.cab.night_report_failed,Failed to write night report: {0}
+log.cab.group_patch_missing,ItemMultiSelectHandler not found; group drag-in disabled
+log.cab.group_patch_failed,Failed to patch group drag-in: {0}

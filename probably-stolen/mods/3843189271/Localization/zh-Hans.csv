@@ -1,10 +1,10 @@
 faction_th_village,博丽神社
-faction_th_sdm,红魔馆
-faction_th_chireiden,地灵殿
+faction_th_sdm,雾之湖
+faction_th_chireiden,地灵殿（旧地狱）
 faction_th_eientei,永远亭
-faction_th_youkai_mtn,妖怪之山
-faction_th_hakugyokurou,白玉楼
-faction_th_moriya,守矢神社
+faction_th_youkai_mtn,妖怪之山·麓
+faction_th_hakugyokurou,彼岸
+faction_th_moriya,妖怪之山·顶
 th_client_ran_name,八云蓝
 th_client_rumia_name,露米娅
 th_client_mystia_name,米斯蒂娅
@@ -40,6 +40,7 @@ item_th_spell_machine_name,符卡制作机器
 item_th_spell_machine_desc,将植物纤维与符墨刻成符卡。放入三枚印版，过夜试制；成功后记住配方。
 th_client_rin_name,燐
 type_th_magic,魔法
+type_th_material,素材
 type_th_animal,动物
 item_th_sunflower_kernel_desc,太阳花田特殊向日葵结出的瓜子，蕴藏微弱的太阳之力，可在符墨转化机中转化为符墨。
 th_kernel_ink_per_unit,每颗基础符墨产量 {0} mL
@@ -95,7 +96,7 @@ th_spell_guide_ink_label0,瓜子
 th_spell_guide_ink_label1,符墨转化机
 th_spell_guide_ink_label2,制卡
 th_spell_guide_how_ink,放入瓜子、电池和空容器。通常两晚转好，基础耗电 4。魔法一级时，小瓜子出墨 60 mL，大瓜子出墨 240 mL。
-th_spell_guide_modules,两台机器的性能合计各达 +50% 时可一晚完工。节能减少耗电，品质增加墨量或卡价。
+th_spell_guide_modules,性能加快生产。单张符卡或一批符墨最快一晚，批量制卡需要更久。效率降低耗电，品质提高出墨量或成卡价格。
 th_spell_guide_containers,符墨可倒入兼容容器。空瓶先倒净水，符墨不能和水混装。看不见液面的储罐可用提示查看余量。
 th_spell_guide_section_4,配方线索与图鉴
 th_spell_guide_page_4,第 4/4 页
@@ -378,7 +379,7 @@ th_incident_reply_eiki,既有人举证，便须当面对质、查明是非。我
 book_th_brew_intro0_title,原版酒瓶发酵
 book_th_brew_intro0_body,将原版酒瓶加满 0.75 L 水，放入同种作物 1–2 份及一份酵母，开始发酵。各酒所需原料见《酿酒图鉴》。|模组作物按水质分、原料份数和酵母分相加，成酒按原版等级显示。莓果沿用原版发酵规则。
 book_th_brew_intro1_title,开通酿酒室与备料
-book_th_brew_intro1_body,拨打 5188，在女苑的人脉簿订阅酿酒室。首次订阅需付 7500 信用点。|山城高岭每周来店售卖佐料与无酒精饮料。秋姐妹供应作物与酿造原料。|玻璃罐容量 18 格，每格 125 mL。把瓶装液体直接拖到罐上。同一罐只收同种液体，蒸馏酒还需同度数。将罐拖到空的 1、2、3 或 4 格量杯上取液。只剩 125 mL 时，用一格量杯取尽。
+book_th_brew_intro1_body,拨打 5188，在女苑的人脉簿订阅酿酒室，首次需付 7500 信用点。|山城高岭每周售卖佐料和无酒精饮料。秋姐妹供应作物与酿酒原料。玻璃制瓶机默认做酒瓶，改选「大玻璃罐」后每 2 份玻璃做 1 个罐。|一罐装 18 格，每格 125 mL。把瓶拖到罐上倒入，液体须同种，蒸馏酒还须同度数。将罐拖到 1 至 4 格的空量杯上取液。只剩 125 mL 时用一格量杯。
 book_th_brew_intro2_title,河童蒸馏塔
 book_th_brew_intro2_body,最多放入 10 瓶合格基酒。基础一次蒸一瓶，质量 +100% 可同时蒸两瓶，每瓶耗电 2 kJ。|每瓶酒液减半。750 mL 基酒基础两晚，性能 +25% 可一晚完成。出酒区最多放 15 瓶。
 book_th_brew_intro3_title,摇壶调酒与装瓶
@@ -893,7 +894,7 @@ book_th_spell_step2_head1,投入转化原料
 book_th_spell_step2_body1,放入瓜子、电池与空容器。魔法一级时，小瓜子出墨 60 mL，大瓜子出墨 240 mL。
 book_th_spell_step2_caption2,符墨转化机
 book_th_spell_step2_head2,等候转化
-book_th_spell_step2_body2,基础耗电 4，通常两晚完成。该机性能加成合计达到 +50% 时可缩短为一晚。
+book_th_spell_step2_body2,基础耗电 4，通常两晚完成。装上性能模组后，一批符墨最快一晚。剩余晚数看机器面板。
 book_th_spell_step2_caption3,兼容容器
 book_th_spell_step2_head3,转移符墨
 book_th_spell_step2_body3,先倒净瓶中的水。符墨可以转入兼容容器，不能与水混装；无法直接看到液面的储罐可查看余量提示。
@@ -926,7 +927,7 @@ book_th_spell_step5_head2,检查三纹组合
 book_th_spell_step5_body2,配错三纹会得到破损符卡。核对三槽位置和印版名字，再尝试一次。
 book_th_spell_step5_caption3,设备模组
 book_th_spell_step5_head3,性能、节能、品质
-book_th_spell_step5_body3,每台机器单独计算。性能合计 +50% 可缩为一晚，节能降低耗电，品质增加出墨量或制成的卡价。
+book_th_spell_step5_body3,性能加快制卡，批量制卡要多花时间。效率降低耗电，品质提高出墨量或成卡价格。
 book_th_spell_step6_title,线索与符卡图鉴
 book_th_spell_step6_caption1,持有印版
 book_th_spell_step6_head1,寻找配方线索
@@ -1152,7 +1153,7 @@ book_th_fufu_step3_head2,夜间结算
 book_th_fufu_step3_body2,只有出勤毛玉参加生产。不同毛玉产毛、产 P 点或两者兼产。
 book_th_fufu_step3_caption3,毛球
 book_th_fufu_step3_head3,收取
-book_th_fufu_step3_body3,每 4 绒换 1 个毛球，每 36 绒换 1 枚 P 点。余数可留到次夜。
+book_th_fufu_step3_body3,每 4 绒换 1 个毛球，每 36 绒换 1 枚 P 点，余数留到次夜。毛球是素材，最多叠 99 份，商人不卖。
 book_th_fufu_step4_title,缝一个新的 Fumo
 book_th_fufu_step4_caption1,四份毛球
 book_th_fufu_step4_head1,投料
@@ -1174,7 +1175,7 @@ book_th_fufu_step5_caption3,并排互动
 book_th_fufu_step5_head3,分开仍能取回
 book_th_fufu_step5_body3,两只会换成互动图。分开后各自恢复，仍是两件玩偶。
 item_th_fufu_handbook_name,幻想乡毛玉说明书
-item_th_fufu_handbook_desc,招募、排班、喂食与收成。各角色的本领收录在《毛玉图鉴》。
+item_th_fufu_handbook_desc,招募、排班、喂食与收成。第 5 页起有六件窝具的用法与搭配。各角色本领见《毛玉图鉴》。
 th_pledge_alice_greet_0,爱丽丝！我在这边呀！你看，蝴蝶结丝带还系得整整齐齐的！
 th_pledge_alice_greet_1,隔着门就听见你的脚步声啦，爱丽丝！今天也是专程来看看我吗？
 th_kedama_cleaner_name,迷你清粪机器人
@@ -1237,13 +1238,13 @@ th_okuu_waste_offer,晚上打烊前勾一下就行，按桶算钱，有几桶我
 th_okuu_waste_repeat,搬桶的事别操心，晚上记得勾一下，我直接来扛！
 th_friend_decline,这回先不用。
 th_perk_otaku_name,二次元
-th_perk_otaku_desc,与八个幻想乡势力的顾客交易时，正声望收益增加33%。
+th_perk_otaku_desc,与十个幻想乡常规势力的顾客交易时，正声望收益增加33%。
 th_perk_believer_name,信徒
 th_perk_believer_desc,博丽神社初始声望增加15，后续正声望收益增加25%；神社顾客的买货预算增加10%。
 th_perk_kappa_regular_name,河童熟客
 th_perk_kappa_regular_desc,在河童工房购买商品时享受九折。
 th_perk_neighbors_name,乡里乡亲
-th_perk_neighbors_desc,八个幻想乡势力的初始声望各增加15。
+th_perk_neighbors_desc,十个幻想乡常规势力的初始声望各增加15。
 th_perk_card_collector_name,符卡藏家
 th_perk_card_collector_desc,卖给幻想乡顾客的成品符卡售价提高10%。
 th_perk_banquet_name,吧台见习
@@ -1281,7 +1282,7 @@ th_fufu_direct,定向生产
 th_fufu_pick,选择纸样
 th_kedama_butcher,归灵机
 th_kedama_power_point_name,P点
-th_kedama_power_point_desc,幻想乡随处可见的弹幕火力道具，毛玉归灵后会留下一枚，可以出售。也可供奉。每格最多叠放 32 枚。
+th_kedama_power_point_desc,幻想乡随处可见的弹幕火力道具，毛玉归灵后会留下一枚，可以出售。也可供奉。每格最多叠放 99 枚。
 th_kedama_meat_desc,旧式归灵机留下的 P点，可按原有热量混入饲料。
 th_lunar_terminal,月兔补给终端
 th_lunar_shop_name,月都·月兔补给站
@@ -1459,8 +1460,6 @@ th_kedama_shears_manage,剪毛机处置
 th_kedama_shears_discard,丢进垃圾桶
 th_kedama_shears_empty_first,先取下并清空机器
 th_kedama_shears_trash_unavailable,垃圾桶没有空位
-th_rift_peach_name,天桃
-th_rift_peach_desc,天界送来的桃。薄皮，脆肉，果香很淡。
 th_rift_lake_ice_name,雾湖冰晶
 th_rift_lake_ice_desc,琪露诺的能力制作的冰晶。里面封着一粒气泡。
 th_rift_tao_seal_name,神灵庙木印
@@ -1472,7 +1471,7 @@ th_rift_dream_paper_desc,梦境世界的薄纸。折痕每次醒来都在原处�
 th_rift_status,状态
 th_rift_loom_modules,模组
 book_th_rift_1_tip,间隙渡物每次消耗 1 根<b>注连绳</b>。到河童工坊买<b>编织机</b>，用 1 个大麻束或 2 个大麻小束织成。
-book_th_rift_2_tip,将电池和所需原材料放入编织机，给成品留出至少2×2的空格，过一晚即可取绳。每根绳的生产基础耗电为3kJ。
+book_th_rift_2_tip,装入电池和一大束或两小束大麻，给成品留出 2×2 格。无模组时，每根注连绳耗电 3 kJ，需 3 晚。
 book_th_rift_3_tip,将注连绳拖向裂缝处，蓝框亮起时松手便能打开间隙。
 th_rift_seal_slot,注连绳
 th_rift_unmatched,这批货暂未换到回礼。货和绳仍留在格内。
@@ -1591,7 +1590,7 @@ th_kw_group2,生产设备
 th_kw_group3,母机
 th_kw_group4,功能芯片
 th_kw_group5,成品
-th_kw_assembly_materials,材料
+th_kw_assembly_materials,素材
 th_kw_assembly_machines,机器
 th_kw_assembly_power,供电配件
 th_kw_assembly_goods,特色商品
@@ -1607,10 +1606,11 @@ th_kw_route_energy,能源废料场
 th_kw_fit_dock,仅可装入自动拾荒停靠站的芯片槽。履带车归站时带回分解后的原料。
 th_kw_fit_hydro,装入水培母机。完成当前栽培后可换芯。
 th_kw_fit_mine,仅可装入矿物母机的芯片槽。当前批次出料后可换芯。
-th_kw_dock_desc,无模组每 3 晚带回 3 份废料，正好供应一台每晚拆一份的分解机。性能缩短行程，品质按整批产量取整。换路线从下一趟生效。
-th_kw_recycler_desc,基础每晚拆一份建筑或能源垃圾，得到一份材料。品质按原版收成取整，面板 +100% 时每份拆出两件。同种材料连续未出会提高后续几率。
-th_kw_assembler_desc,选择配方，备齐材料并装入电池。无模组时每批 3 晚。
-th_kw_mine_desc,无模组时每批 3 晚，产出一份废金属和一份垃圾。分拣芯片可处理送入的废料，并与炼制芯片同时工作。
+th_kw_dock_desc,基础每晚出发 1 趟，耗电 4 kJ，带回 2 份废料。品质影响整趟收获，换路线从下一趟生效。
+th_kw_recycler_desc,基础每晚最多拆 2 份建筑或能源垃圾，每份耗电 3 kJ。面板品质 +100% 时每份拆出 2 件。某种材料连续未出时，后续出现的机会提高。
+th_kw_assembler_desc,选好配方，装入电池并备齐材料。所有配方基础工时均为 1 晚，每批耗电 3 kJ。性能加成可以累积，额外生产也要耗电和用料。
+th_kw_mine_desc,基础每 2 晚采矿 1 次，耗电 3 kJ，产出 1 份废金属和 1 份垃圾。分拣芯片可顺带处理 1 份废料，还可同时安装炼制芯片。
+th_kw_work_carry,下批已积累 {0}% 进度
 th_kw_refine_desc,装入矿物母机后，金属仓每攒够两份废金属可另付 8 kJ，基础一晚炼成一枚金属锭。
 th_kw_glass_chip_desc,仅适配分解机。能源垃圾每批固定出玻璃，品质增加玻璃数量。
 th_kw_hydro_desc,默认可用一个种植格，装双床种植芯片后开放第二格。自动连作芯片可在过夜时为已开放的空格补种。收成后的种子回种子栏，其他产物进收获栏。每个种植格每次生长基础耗电 8 点，实际用量受模组影响。母机电池供电不足时暂停生长。进水瓶可装水或预混营养液，也可由相邻净水器供水。种子栏的营养片会按作物需要补充，剩余剂量留待下次。种子扫描器可检查正在种植的作物。用短柄斧点种植格里的作物即可清除。只有一株时，也可直接对母机使用。
@@ -1649,15 +1649,15 @@ th_kw_brew_base_name,酿酒母机
 th_kw_culture_expand_name,培养扩容芯片
 th_kw_brew_yield_name,酿酒增产芯片
 th_kw_brew_distill_name,蒸馏芯片
-th_kw_glass_press_desc,每晚消耗一份玻璃，压制 3 个空酒瓶。装酿酒增产芯片后每份压制 6 瓶。
+th_kw_glass_press_desc,每批消耗 1 份玻璃制成 3 个酒瓶或 3 个空药瓶，或用 2 份玻璃制成 1 个大玻璃罐。切换工序从下一批生效。
 th_kw_yeast_culture_desc,无模组时每批 3 晚。每份母酵母产一份新酵母，母酵母留在培养室。
 th_kw_brew_base_desc,选酒谱并备齐作物、酵母、空酒瓶与水。无模组时普通酵母 3 晚，强力酵母 2 晚。蒸馏芯片会追加浓缩时间。
 th_kw_culture_expand_desc,仅适配酵母培养机。培养室从两份扩至五份。
-th_kw_brew_yield_desc,酵母培养机的基础产量翻倍，玻璃制瓶机每份玻璃产 6 瓶，酿酒母机一份酒谱材料酿两瓶。
+th_kw_brew_yield_desc,酵母培养机和玻璃制瓶机每批产量翻倍。酿酒母机用一份酒料和两个空酒瓶酿两瓶酒。
 th_kw_brew_distill_desc,仅适配酿酒母机。发酵后继续蒸馏，交付对应的蒸馏酒。
 th_kw_culture_room,培养室
 th_kw_culture_output,新酵母
-th_kw_empty_bottle_output,空酒瓶
+th_kw_empty_bottle_output,成品
 th_kw_brew_recipe,酒谱
 th_kw_brew_devices,酿酒设备
 th_kw_battery_name,河童密封电池
@@ -1769,9 +1769,9 @@ th_contacts_s50,花田来信
 th_contacts_d50,女苑替你给风见幽香递了张体面帖子。下个营业日起，幽香会亲自带着当季向日葵、大麻的种子和鲜收成登门。
 th_contacts_garden_note,幽香亲自供货
 th_contacts_unavailable,暂未开放引荐
-book_th_rift_3_closing,货物将在打烊后寄出。睡前还可以更换地址，也可以把货物取出来。
+book_th_rift_3_closing,货物在打烊后寄出。睡前可以改地址，也可以取回货物。若同时符合偏好和不喜，按不喜结算。
 book_th_rift_4_title,选址寄货
-book_th_rift_4_body,选好收货地址，把货物拖进渡物格。
+book_th_rift_4_body,选好收货地点，把货物拖进渡物格。部分地点在对应异变结束后开放。
 book_th_rift_4_tip,若想收到不同的回礼，可以在下次寄货时尝试不同的收货地址或寄出货物。
 book_th_rift_outgoing,寄出货物
 book_th_rift_next_morning,次晨回礼
@@ -1996,7 +1996,7 @@ th_cocktail_no_space,装瓶区需要 1×4 的成品空位。
 th_cocktail_finished_bottle,6 格（750 mL）鸡尾酒
 th_cocktail_age,陈酿 {0} 天
 th_cocktail_soft_bottle,3 格（375 mL）。可倒入同种液体的玻璃罐。
-th_cocktail_garnish,调酒佐料。按份使用，不占液体格。
+th_cocktail_garnish,调酒用素材。每次放入 1 份，不占液体格。
 th_brew_room_legacy,领取旧库物品
 th_brew_room_cabinet_second,第二柜 · 向女苑升级
 th_brew_room_cabinet_third,第三柜 · 向女苑升级
@@ -2007,17 +2007,17 @@ th_pixel_spell_cards,符卡像素化
 th_pixel_spell_cards_desc,打开与翻面只读小图。更改后重启游戏生效。
 th_kedama_house_desc,分三页收纳普通与角色毛玉。每页 10×8，每只占 2×2。屋内毛玉轮休并保留绒值。
 th_kedama_house_name,毛玉屋
-th_kedama_nest_grain_desc,放进牧场的窝具栏，供对应该窝具的能力使用。
+th_kedama_nest_grain_desc,装入牧场窝具栏。至少两只需进食时，穰子可省 24 kcal。搭配静叶还能帮邻居长绒。
 th_kedama_nest_grain_name,谷垫
-th_kedama_nest_ice_desc,放进牧场的窝具栏，供对应该窝具的能力使用。
+th_kedama_nest_ice_desc,装入牧场窝具栏。琪露诺可多长 4 绒，但会冻住一只未满绒的邻居。可让灵梦护住它。
 th_kedama_nest_ice_name,冰垫
-th_kedama_nest_lamp_desc,放进牧场的窝具栏，供对应该窝具的能力使用。
+th_kedama_nest_lamp_desc,装入牧场窝具栏。皮丝奇数夜帮左邻、偶数夜帮右邻多长 2 绒。留意芙兰闹窝。
 th_kedama_nest_lamp_name,夜灯
-th_kedama_nest_shade_desc,放进牧场的窝具栏，供对应该窝具的能力使用。
+th_kedama_nest_shade_desc,装入牧场窝具栏。露米娅恰好只有一个邻居时，两只吃饱各加 1 绒。铃仙还能减轻冻毛或闹窝。
 th_kedama_nest_shade_name,遮光帘
-th_kedama_nest_sun_desc,放进牧场的窝具栏，供对应该窝具的能力使用。
+th_kedama_nest_sun_desc,装入牧场窝具栏。最多两只出勤时，幽香加 3 绒。桑尼身旁留个空位还能帮另一侧长绒。
 th_kedama_nest_sun_name,晒垫
-th_kedama_nest_warm_desc,放进牧场的窝具栏，供对应该窝具的能力使用。
+th_kedama_nest_warm_desc,装入牧场窝具栏。灵乌路空多用 48 kcal，让前两只已吃饱且睡前不足 4 绒的毛玉各加 2 绒。
 th_kedama_nest_warm_name,暖垫
 th_kedama_v2_attendance,出勤位
 th_kedama_v2_back,返回引荐
@@ -2149,7 +2149,7 @@ th_guide_ferment_hop,原版酒瓶加满水，加入酒花 1–2 份与酵母 1 �
 th_guide_ferment_hemp,原版酒瓶加满水，加入大麻束或大麻小束 1–2 份与酵母 1 份。发酵完成后可倒出 6 格。
 th_guide_ferment_berry,酒瓶加满水（750 mL），放入至少 1 颗荧光莓，点击「发酵」。不放酵母需 4 晚，加普通酵母需 2 晚，加超级酵母需 1 晚。可饮用的成酒每瓶能倒入玻璃罐 6 格。
 th_prayer_shrine_name,祭拜神龛
-th_prayer_shrine_desc,放入 P 点，选择势力并祭拜。过夜后领取佐料或无酒精饮料。
+th_prayer_shrine_desc,放入 P 点，选择势力并祭拜。过夜后每点换一份佐料或无酒精饮料。所有神龛每晚合计最多增加 1 点势力声望。
 th_prayer_faction,祭拜势力
 th_prayer_offering,供奉
 th_prayer_gifts,回礼
@@ -2373,7 +2373,7 @@ th_daily_v9_mokou_48,林边泥地冒白烟先别慌，八成是昨夜炭坑的�
 th_daily_v9_mokou_49,酉时以后迷途竹林最容易绕回原地，外地客这时候往里闯，十个里有九个得我往外拎。
 th_daily_v9_mokou_50,刚砍的青竹留一截节口再扛，不然走上坡路直往肩后滑，砸脚疼得很。
 th_daily_v9_mokou_51,山雀精得很，爱叼我剥下来的竹皮筑窝，拖不动还会叫伴儿一起拽。
-th_daily_v9_mokou_52,博丽那只铃穿透力够强，夜里隔着几道山弯都能听见，替领路人省了不少嗓子。
+th_daily_v9_mokou_52,窗边那枚兔纹信物，隔着老远我就认出来了。怎么，今天也有人来问去永远亭的路？
 th_daily_v9_mokou_53,参道口柴垛底下新垫了石块，准是前阵子雨大泡坏过一回。早该这么垫。
 th_daily_v9_mokou_54,村里办祭典我懒得往前头凑，站后排给走散的客人指条近道，清静又实在。
 th_daily_v9_mokou_55,山下有人用竹片给铃编了层罩子，一晃少了铁锈味，倒闷得像隔层帘。
@@ -2399,9 +2399,9 @@ th_daily_v9_mokou_74,庙会的丸子串头削得尖，走路别叼嘴里跑。�
 th_daily_v9_mokou_75,神社后山那只大鸟精得很，听见摇铃就扑棱起飞，多半当成开饭钟了。
 th_daily_v9_mokou_76,你这火炉吃细柴，塞整根粗木头进去，火没着先闷一屋烟。斧子在哪儿，我顺手劈细两根。
 th_daily_v9_mokou_77,竹林岔口我拿木炭在石面上划过箭头，下过雨得趁早补，免得路一变反倒误人。
-th_daily_v9_mokou_78,新竹敲着发闷，老竹清脆。听这铃声也一样，火候到了音色才正。
+th_daily_v9_mokou_78,你看这兔纹，左耳尖上有道细印。别忙着磨，永远亭的老物件上常有这记号。
 th_daily_v9_mokou_79,竹林里笔直的竹子一万棵都长一个样，认路全靠记住歪脖子的那一棵。
-th_daily_v9_mokou_80,慧音托我把神社借的旧钟锤送回来，顺道看看你这铃——嗯，东西放柜台了，谢了。
+th_daily_v9_mokou_80,慧音问我，认准这兔纹就能走出竹林吗？我说，认准我，跟紧点。
 th_daily_v9_mokou_81,灶口往外倒烟别光顾着扇，拿根竹竿捅一捅烟道，多半是鸟在里头搭了窝。
 th_daily_v9_chen_1,站住！别靠过来！再往前一步，我真要挠人了！
 th_daily_v9_chen_2,少装好心！蓝大人交代的东西拿出来，拿完我就走，一个字也不想多听！
@@ -2454,23 +2454,23 @@ th_daily_v9_chen_48,我拿狗尾巴草去钓河虾，虾没钓上来，倒扯出
 th_daily_v9_chen_49,天上鹰影刚掠过池塘，池里的鱼跑得比见了我还快！明明我的爪子才更厉害！
 th_daily_v9_chen_50,哼，我会用脚趾夹小石子丢进水里！可惜蓝大人不许我光脚跑街，穿上鞋就没法露一手了！
 th_daily_v9_chen_51,门缝里钻进来的风坏死了！专吹我左耳朵，我猛一转头想抓它，它立马就不吹了！
-th_daily_v9_chen_52,哎！博丽的铃底下有东西在晃！……啊，原来是我自己的胡须映在玻璃上，吓我一跳！
+th_daily_v9_chen_52,哎！这枚取材信物里有根胡须在动！……啊，是我自己的。你擦得也太亮了吧！
 th_daily_v9_chen_53,蓝大人让我顺路去神社送东西，我蹲鸟居上瞧见大家吃团子，每串头一颗都消失得最快！
 th_daily_v9_chen_54,山道上有人拿粉笔画了个大「停」字，我一下就刹住了！后头那只胖花猫不认字，直直撞我屁股上！
 th_daily_v9_chen_55,神社石阶缝里钻出一棵倔强的小草，我踩了一脚它又弹起来了，挺有骨气嘛！
 th_daily_v9_chen_56,庙会摊子一收，挡天的布棚一掀，整片红通通的晚霞忽然冒出来，我差点从墙头惊得滑下去！
 th_daily_v9_chen_57,门口草垫底下鼓鼓的，我一翻——是只打瞌睡的大甲虫，吓得它脚朝天乱蹬！
-th_daily_v9_chen_58,轻弹一下架上的铃，耳朵贴紧柜柱听！嗡嗡的声儿会顺着木头钻进耳朵里，可好玩啦！
+th_daily_v9_chen_58,把取材信物往这边转一点点！瞧，光斑跳到墙上去啦！我扑！
 th_daily_v9_chen_59,我想教迷途之家的猫排成一列走神社石阶，刚摆好头一个，尾巴尖那只就窜去追麻雀了！
 th_daily_v9_chen_60,刚才包糖的竹叶掉水沟里了，我顺手一捞，折两下就成小船啦！可惜不敢下水去推。
 th_daily_v9_chen_61,神社后头有块石头晒得烫屁股！我一坐上去就弹起来，两条尾巴笔直竖成两根旗杆！
-th_daily_v9_chen_62,这串叫凤凰尾铃？我还当红穗是真大鸟的尾巴，凑近一闻，明明是纱线嘛！
+th_daily_v9_chen_62,天狗说取材得眼快。我刚才在山脚瞧见三只麻雀打架，连谁先动的嘴都看清了！
 th_daily_v9_chen_63,赛钱箱边飘着几片亮金纸，我扑一片它飘一片，害我绕着柱子白转了三大圈！
 th_daily_v9_chen_64,我把两只小竹篮扣一块儿想抓风给蓝大人看，跑回来一松手——里头空空的，风跑得比我还快！
 th_daily_v9_chen_65,门口石阶上有三只猫的爪印！最小那只老跟着大的印子踩，跟我小时候跟着蓝大人走一模一样！
 th_daily_v9_chen_66,哼，等我再长高一点，神社那两根高横梁我一跃就能过去！今天嘛……先从矮的那根练起！
 th_daily_v9_chen_67,庙会散场时有条大狗拖着破纸鸢狂奔，我以为它在追大飞鱼，冲上去拦住才发现上当了！
-th_daily_v9_chen_68,路过你店窗的人全停下来瞧那串博丽的铃，我踮脚也看了好几遍，红绳系得真神气！
+th_daily_v9_chen_68,我在窗外踮了半天脚，才看清这枚取材信物。下回能摆矮一点吗？就矮这么一点！
 th_daily_v9_chen_69,卖团子的婆婆捏了只猫耳团子给我！可惜两只耳朵都歪向一边，看着像在偷听隔壁说话。
 th_daily_v9_chen_70,蓝大人掉在草丛里的铃铛，我三两下就找着了！秘诀？看哪棵草被压弯了头就行！
 th_daily_v9_chen_71,神社石灯笼四面透风，我追只大飞蛾绕着它狂跑三圈，结果人家原地停着没动，把我转晕了！
@@ -2478,7 +2478,7 @@ th_daily_v9_chen_72,我闻着雨味赶紧躲到屋檐下，结果天上大晴天
 th_daily_v9_chen_73,刚啃完神社摊上的糯米团，竹签黏得要命，害我袖口沾了两粒米，差点被蓝大人发现我偷吃！
 th_daily_v9_chen_74,参道边那棵老树上有块白树疤，风一吹树影晃，每次我跑过都像冲我眨眼睛挑衅！
 th_daily_v9_chen_75,有人在神社练吹笛子，一吹破音我就跳出来「喵」他一声！结果他不生气，反而越吹越来劲！
-th_daily_v9_chen_76,窗边垂下来那根红铃绳晃啊晃的……我把两只手背在身后啦！真没伸爪子挠它！
+th_daily_v9_chen_76,取材信物上那对猫耳朵一动一动的……嘿嘿，我把耳朵一压，它们就没啦！
 th_daily_v9_chen_77,有只笨麻雀竟往香炉眼儿里塞干草，我跳上去大喊一声把它轰走了！那哪儿是筑巢的地方！
 th_daily_v9_chen_78,神社落叶看着软乎乎的，我一个猛扑——底下全是积水！气死了，赶紧帮我找块干布擦爪子！
 th_daily_v9_chen_79,刚才开锣声震天响，摊上的橘子滚下山坡，追橘子那小子跑得飞快，下次我要找他比一场！
@@ -5446,7 +5446,7 @@ th_daily_v9_rumia_48,路过的人一走进我的黑雾就原地转圈，急得�
 th_daily_v9_rumia_49,饿了……算了，先问你，这件东西能换几串肉？听不懂太绕的算法哦。
 th_daily_v9_rumia_50,莉格露领着一群虫子从我头顶飞过，闹哄哄的，吵得我都想打喷嚏了。
 th_daily_v9_rumia_51,他们说不能边飞边打瞌睡。才怪呢，我闭着眼飘过来，也就撞了一次墙！
-th_daily_v9_rumia_52,你这摆着的菌伞好大呀！下面又黑又凉快，是不是专门留给我躲太阳的？
+th_daily_v9_rumia_52,咦，博丽的铃怎么跑你这儿来了？怪不得我在黑里听了半天，还以为又绕回神社啦。
 th_daily_v9_rumia_53,魔法森林里的蘑菇花花绿绿的，真的不能随便嚼吗？看着明明像点心呀。
 th_daily_v9_rumia_54,林子里本来就够暗了，我再放一团黑，路过的家伙连自己鞋尖都找不着，哈哈！
 th_daily_v9_rumia_55,抓到一只肥嘟嘟的鸟，正想咬呢，它冲我叫得可响了。吵死了，放它飞吧。
@@ -5454,7 +5454,7 @@ th_daily_v9_rumia_56,灵梦说林子深处妖怪多，叫我别乱跑。奇怪�
 th_daily_v9_rumia_57,我对着树洞喊了一声，里头也回我一声。是里头住着另一只我吗？
 th_daily_v9_rumia_58,闻着林子边上有烤鳗鱼的香味，肯定是米斯蒂娅开摊啦！你闻见没有？
 th_daily_v9_rumia_59,有人举着火把闯进森林，我把光全吞黑，他吓得扭头就跑，跑得真快！
-th_daily_v9_rumia_60,菌伞底下湿漉漉的，要是真下雨了，撑它出门是不是就不用怕淋湿带子啦？
+th_daily_v9_rumia_60,这铃我闭着眼也找得到。你摇一下试试？……唔，柜角倒是没听出来。
 th_daily_v9_rumia_61,树梢上挂着个白白长长的东西，我等半天以为能吃，结果是别人晾的布条！
 th_daily_v9_rumia_62,我问莉格露萤火虫甜不甜，她瞪我瞪得可凶了。真小气，我就随便问问嘛。
 th_daily_v9_rumia_63,试着闭嘴飞过风口，结果半路一打哈欠，灌了满肚子冷风，好撑呀。
@@ -5463,7 +5463,7 @@ th_daily_v9_rumia_65,听说吃太胖会飞不起来，是这样吗？那我今�
 th_daily_v9_rumia_66,我把光藏起来的时候，那些光跑到哪儿去了？会不会躲在树叶背后偷看我？
 th_daily_v9_rumia_67,踩到一颗带刺的栗子壳，扎脚！里头明明是甜的，干嘛穿一身刺呀？
 th_daily_v9_rumia_68,有只松鼠抱着果子跑得飞快，我追了半条林子，最后它钻进洞里不出来了。小气鬼！
-th_daily_v9_rumia_69,你这柜台摆的菌伞能不能吃呀？……噢，是信物不是菜呀，那我就不舔了。
+th_daily_v9_rumia_69,这只铜铃里面有颗糖吗？一摇就响。……哦，不能拆呀。
 th_daily_v9_rumia_70,有个路人喊「救命啊好黑」，可我还没放黑呢，是他自己闭着眼跑的吧？
 th_daily_v9_rumia_71,林子里飘着股怪香，我循着找过去，原来是人家熬药的锅，苦得我舌头都麻了。
 th_daily_v9_rumia_72,太阳光好讨厌，照得眼睛睁不开。还是钻进魔法森林的树荫底下舒服。
@@ -5471,7 +5471,7 @@ th_daily_v9_rumia_73,在河边看见月亮掉水里了，我伸手一捞，满�
 th_daily_v9_rumia_74,米斯蒂娅让我帮她吓唬不给钱的醉汉，结果那人一进黑里倒头就睡，真没劲。
 th_daily_v9_rumia_75,他们说「夜长梦多」，是这样吗？可我夜里精神好得很，从来不做梦呀。
 th_daily_v9_rumia_76,一团黑刚飘过池塘，青蛙全闭嘴了。我还以为它们在跟我玩捉迷藏呢！
-th_daily_v9_rumia_77,菌伞这东西长得圆滚滚的，撑在头上是不是跟顶着一小片黑云一样？
+th_daily_v9_rumia_77,我把铃藏进黑里，你还能找到吗？……啊，不算不算，我刚才忘了捂住它！
 th_daily_v9_rumia_78,今天林子风好大，把我飘带吹得啪啪抽在后脑勺上，我还以为谁在背后拍我呢！
 th_daily_v9_rumia_79,你这儿天黑之后还开着门吗？要是关得早，我明天就早点把黑裹厚点过来。
 th_daily_v9_rumia_80,路过人里，听见小孩子说「天黑妖怪要来吃人啦」。哎，他们还挺懂事的嘛！
@@ -5481,7 +5481,7 @@ th_daily_v9_rumia_83,见灵梦气呼呼地扫落叶，我问她要不要帮忙�
 th_daily_v9_rumia_84,森林里有的蘑菇黑夜里自己会发光，我捂住它就不亮了，松手又亮，玩了好久呢。
 th_daily_v9_rumia_85,肚子又咕噜叫了。你这儿真不卖烤肉吗？哪怕给块干饼垫垫也行呀。
 th_daily_v9_rumia_86,听说人类怕黑是因为看不见里头有什么。那我一直待在黑里，岂不是最吓人的那个？
-th_daily_v9_rumia_87,菌伞边上的露水滴下来冰冰凉的，掉在我鼻尖上，吓得我差点把黑收没了！
+th_daily_v9_rumia_87,红白绳上挂了滴露水，我凑近听铃，啪嗒，正好落在鼻尖上！
 th_daily_v9_mystia_1,烤鳗没你的份，曲子更别想听。走开！
 th_daily_v9_mystia_2,少拿灵梦那种敷衍腔调打发我。不买不听，就请回吧。
 th_daily_v9_mystia_3,哼，我这炭火旺着呢，偏不给你烤。门在那边，不送！
@@ -5533,7 +5533,7 @@ th_daily_v9_mystia_48,刚才拦住个赶夜路的家伙想请他听歌，结果�
 th_daily_v9_mystia_49,有人说我这歌声太闹腾。哼，夜路黑漆漆的，没点像样的调子怎么行？
 th_daily_v9_mystia_50,露米娅刚才在摊边转了三圈，光闻味儿不掏钱，最后拿两颗亮石子想跟我换烤串，真拿她没办法！
 th_daily_v9_mystia_51,炉火一旺，烤鱼皮滋啦一响，再配上我的开嗓音——嘿，这才是幻想乡的夜晚嘛！
-th_daily_v9_mystia_52,你这柜台摆的菌伞真够气派！要是支在我夜摊顶上挡雨，客人怕不是要先问蘑菇卖不卖！
+th_daily_v9_mystia_52,你把博丽的铃再摇一下！刚才那声正好接上我昨晚没唱完的尾音。
 th_daily_v9_mystia_53,魔法森林夜里黑灯瞎火的，最适合我开嗓练歌啦，回音一荡出去，连树叶都在打拍子！
 th_daily_v9_mystia_54,今天林子边上撞见个迷路的人，我好心唱了首指路歌——结果他顺着香味直接摸到我鳗鱼摊前啦！
 th_daily_v9_mystia_55,在林子里挑了把干透的硬木柴，烧出来的炭又稳又香，烤八目鳗正合适！
@@ -5549,7 +5549,7 @@ th_daily_v9_mystia_64,这把破竹扇扇了三个月炭火，边都焦了。你�
 th_daily_v9_mystia_65,哼，上次跟八云紫搭话，她笑眯眯说得云山雾罩的，愣是一串也没买。下次见她我就唱跑调！
 th_daily_v9_mystia_66,在林子窄道里摆摊，喊「让一让」没人理，喊一句「刚出炉的烤八目鳗」立马让出条大路！
 th_daily_v9_mystia_67,昨天有位小客人专挑烤得最焦脆的鱼尾啃，眼光真毒，那可是我留给自己的压轴好肉！
-th_daily_v9_mystia_68,菌伞这信物摆在店里看着挺舒服，森林里的夜行妖怪一进来就觉得眼熟。
+th_daily_v9_mystia_68,从参道下来，听见你店里这声铃，我就知道该拐弯了。再走两步就是我的夜摊！
 th_daily_v9_mystia_69,秘制酱汁的配方我可是捂得严严实实，想偷师？先坐下来听完我整场夜曲再说！
 th_daily_v9_mystia_70,在村口捉弄了个吹牛的醉汉，两句歌声就把他绕回原地，气得他直跺脚，哈哈！
 th_daily_v9_mystia_71,新编了段叫卖歌，结果一边刷酱一边填词，十句里八句全是「刷一遍、翻一面」！
@@ -5620,13 +5620,13 @@ th_daily_v9_wriggle_48,夜里听见墙角吱吱叫，可别急着拿扫帚捅啊
 th_daily_v9_wriggle_49,刚给露米娅指回林子的路，派三只萤火虫飞在前头带队——结果她差点把萤火虫当点心追着跑！
 th_daily_v9_wriggle_50,谁把点心渣掉柜台缝里了？我一转头，蚂蚁小队都已经列队搬得热火朝天啦！
 th_daily_v9_wriggle_51,浅色衣裳在夜里最招飞虫，我刚才穿过一排晾衣绳，简直像在检阅整支大军！
-th_daily_v9_wriggle_52,你摆的这菌伞底下正好能遮风挡雨，虫群在魔法森林里遇上阵雨，最爱钻这种伞盖下面避一避！
+th_daily_v9_wriggle_52,你这只博丽铃里躲了只小甲虫。先别摇！等我拿片叶子把它接出来。
 th_daily_v9_wriggle_53,在魔法森林招手一喊，半片树林的萤火虫全扑棱棱亮起来了，那阵仗可神气了！
 th_daily_v9_wriggle_54,路过林子口时看见个家伙故意踩蚂蚁窝，我当场领着虫群把他追出二里地！活该！
 th_daily_v9_wriggle_55,魔法森林的夜路弯弯绕绕的，人类进来准迷糊，可我放两只萤火虫打头阵，闭着眼都走不错！
-th_daily_v9_wriggle_56,菌伞上头要是沾了露水，正好给路过的小甲虫解解渴，比水洼安全多了。
+th_daily_v9_wriggle_56,红白铃绳上停了只蜻蜓，翅膀还湿着呢。让它再晒会儿太阳吧。
 th_daily_v9_wriggle_57,昨晚领着虫群去挑衅林子深处的强者，虽然被打散了队形，不过下回换个包抄阵型准行！
-th_daily_v9_wriggle_58,萤火虫刚才围着柜台的菌伞转了两圈，看样子觉得这东西有森林的味道，喜欢着呢！
+th_daily_v9_wriggle_58,萤火虫绕着你这只铜铃飞，铃上也跟着一闪一闪的。害我点了两遍名！
 th_daily_v9_wriggle_59,我在找根吹得响的细草茎，以后集合虫队吹一声哨就行，省得一个个去喊。
 th_daily_v9_wriggle_60,谁敢在魔法森林里乱喷驱虫烟，我头一个不答应！那些家伙根本不懂虫子有多讲义气！
 th_daily_v9_wriggle_61,见着只大锹形虫跟独角仙顶角较劲，我蹲边上加油半天，打架就得这么堂堂正正嘛！
@@ -5652,7 +5652,7 @@ th_daily_v9_wriggle_80,夜里的虫鸣少了一位我都能听出来——哪位
 th_daily_v9_wriggle_81,你这儿有透气的小木盒不？有时候得帮受伤的小虫挪窝，闷着可不行。
 th_daily_v9_wriggle_82,林子里忽然刮起一阵怪风，吹得虫群七零八落，我赶紧挥手重新整队，照样稳稳飞过来了！
 th_daily_v9_wriggle_83,沙地走起来太滑脚，蚂蚁队送信我一般都叫它们改走栅栏顶，又快又不容易被人踩到。
-th_daily_v9_wriggle_84,菌伞这信物瞧着挺顺眼，摆在柜台边上，感觉连你这铺子都多了几分森林夜里的精神气！
+th_daily_v9_wriggle_84,昨晚你这铃一响，门口的蟋蟀就齐刷刷停了一拍。下回借我指挥虫队用用？
 th_daily_v9_wriggle_85,萤火虫在森林入口闪成一圈，准是又有不懂规矩的家伙乱闯进来了，等会儿我得去巡一圈！
 th_daily_v9_wriggle_86,有只花蛾子停在客人围巾上伪装得天衣无缝，要不是人家打喷嚏抖了一下，连我都差点看走眼！
 th_daily_v9_wriggle_87,以后路过落叶堆记得先拿树枝轻轻拨一下，底下睡着不少我手下的弟兄呢，别一脚踩实啦！
@@ -5765,36 +5765,35 @@ th_daily_v9_cirno_14,本小姐是最厉害的，这次不会数错数了，可�
 th_daily_v9_cirno_17,你问本小姐背后的翅膀能不能摸？Baka，怎么可能，而且你也会被咱冻伤的，大baka。
 th_daily_v9_cirno_18,本小姐为什么头发是蓝色的？衣服也是蓝色的？Baka，本小姐可是冰之妖精哦，蓝色可是冰的象征。
 th_daily_v9_cirno_19,本小姐刚才打败了一个强大的敌人......就是这个，一只青蛙，现在它被咱冻上了。
-th_daily_v9_cirno_20,上次你用数学题难住咱了！咱这次做好了准备。当然，本小姐也要顺便买卖东西。
+th_daily_v9_cirno_20,咱可不会被区区数学题难住哦，你问1+1=多少？当然是⑨了。
 th_daily_v9_cirno_21,冻符「Perfect Freeze」！嘿嘿，吓到你了吧，今天我也来玩了。
 th_daily_v9_cirno_22,妖精可是最强的种族哦！天生就拥有自然之力。
 th_daily_v9_cirno_23,如果你来幻想乡了可要小心三月精三个baka，她们特别喜欢做恶作剧。
 th_daily_v9_cirno_24,呐，真无聊啊，本小姐来找你玩了。
-th_daily_v9_cirno_25,本小姐的衣服？咱可是天天换衣服的哦，不过款式都差不多。
+th_daily_v9_cirno_25,咱的衣服？咱可是天天换衣服的哦，不过款式都差不多。
 th_daily_v9_cirno_26,本小姐的能力可不仅仅只是造冰块这么简单哦！下次再演示吧。
-th_daily_v9_cirno_27,来看看本小姐的其他本事！......一把冰剑！本小姐可是靠这招打飞过很多想从本小姐头上袭击的敌人哦。
-th_daily_v9_cirno_28,听说人类流行一种憋笑挑战，互相看着对方直到一方笑出来。......这次不算，是本小姐不熟练，失误了！
+th_daily_v9_cirno_27,来看看本小姐的其他本事！......一把冰剑！咱可是靠这招打飞过很多想从本小姐头上袭击的敌人哦。
 th_daily_v9_cirno_29,本小姐可是最强的妖精！而你以后就是本小姐的最好的玩伴了。
 th_daily_v9_cirno_30,今天有什么好玩的东西，统统拿出来吧！有空的时候也可以找本小姐来玩！
 th_daily_v9_cirno_31,告诉你哦！本小姐可是打败过很多其他强者的哦，这可不是本小姐再开玩笑哦，下次再跟你聊吧，给咱拿出你最强的东西看看。
-th_daily_v9_cirno_32,以后你如果到雾之湖找咱，有妖精找你麻烦的话，就报上咱的名号！
+th_daily_v9_cirno_32,在雾之湖咱可是无敌的存在哦，如果你有需要的话，本小姐一定会给予援手！
 th_daily_v9_cirno_33,咱之前在妖精的做迷藏大赛可是常常拿第一名，其他baka妖精只会躲在附近，而本小姐会躲在非常远的地方，那群baka也不可能找到咱。
 th_daily_v9_cirno_34,咱曾经尝试过把雾之湖冻起来，但是还是放弃了，这件秘密只告诉本小姐信任的人哦！
 th_daily_v9_cirno_35,要是有哪个不长眼的敢来你店里找茬，直接报本小姐名号！咱让TA知道什么叫最强妖精！
 th_daily_v9_cirno_36,不知道是那个baka给本小姐起了个⑨的外号，不过这样也好，因为以后的⑨月⑨日就是咱的节日了。
-th_daily_v9_cirno_37,你是我见到的第二个不会歧视咱的人类呢，其他妖怪和人类总会因为咱是个妖精而瞧不起咱，但咱可是最强的冰之妖精啊，从今往后你就是咱的同伴了
+th_daily_v9_cirno_37,你是我见到的第二个不会歧视咱的人类呢，其他妖怪和人类总会因为咱是个妖精而瞧不起咱，但咱可是最强的冰之妖精啊，从今往后你就是咱第一？二……三！，不管了，以后你就是本小姐永远的好朋友了！以后无论是有什么事情，有什么问题，一定要找本小姐啊！毕竟咱可是幻想乡最强的琪露诺啊！不接受反驳哦！（第一次满好感特殊对话，只出现一次）
 th_daily_v9_cirno_38,请咱喝茶？咱跟你说，幻想乡里有一个扫把付丧神，听说见到谁都要泡茶，而且咱也不知道TA是怎么做的随时随地掏出茶具的，莫非TA会间隙魔法？
 th_daily_v9_cirno_39,锵锵，这是本小姐的得意之作，永远不会化的冻青蛙，这可是非卖品，看在咱俩的关系上才给你看的。
 th_daily_v9_cirno_41,妖精是大自然的化身，自然不死妖精也是不死的，但是自然也会死亡吗，那到时候妖精会何去何从呢？不对不对，为什么本小姐会思考这些东西，还是让咱看看有什么好玩的吧。
 th_daily_v9_cirno_42,本小姐也是有冬装的，虽然咱也不需要，但是别人都有，身为最强的本小姐也要有别人有的。但是太厚的话咱也会融化的。
-th_daily_v9_cirno_43,咱虽然是冰之妖精，但是最适合咱的是夏天哦，一到夏天咱就变成了最受欢迎的妖精了，但是咱是冰之妖精，在高温下会融化，所以夏天咱又没有办法自由活动，真是可惜呢。
-th_daily_v9_cirno_44,冰精可是不怕冷的哦！
+th_daily_v9_cirno_43,咱虽然是冰之妖精，但是最适合咱的是夏天哦，一到夏天咱就变成了最受欢迎的妖精了，但是咱是冰之妖精，在高温下会融化，所以夏天咱又没有办法自由活动，真是可惜呢~。
+th_daily_v9_cirno_44,冰精可是不怕冷的哦~！
 th_daily_v9_cirno_45,你有在这里看见过其他妖精存在吗？
-th_daily_v9_cirno_46,幻想乡有日光星光月光妖精，那会不会存在太阳月亮星星妖精呢，真想和这样的妖精打一架呢。
+th_daily_v9_cirno_46,幻想乡有日光星光月光妖精，那会不会存在太阳月亮星星妖精呢，真想和这样的妖精打一架呢~。
 th_daily_v9_cirno_47,你有见过大妖精吗，她是本小姐最好的朋友。
-th_daily_v9_cirno_48,本小姐的翅膀可是真的冰块哦。
+th_daily_v9_cirno_48,本小姐的翅膀可是真的冰块哦~。
 th_daily_v9_cirno_49,本小姐是最强妖精！
-th_daily_v9_cirno_50,本小姐在幻存神签上是最凶哦！
+th_daily_v9_cirno_50,本小姐在幻存神签上是最凶哦~！
 th_daily_v9_cirno_51,本小姐可不是baka，不要把本小姐与幻想乡随处可见的其他妖精混为一谈了！
 th_daily_v9_cirno_101,毛玉牧场的宝贝我全扛来啦！先看这本册子，保证你成为幻想乡第二强毛玉养殖高手！
 th_daily_v9_cirno_102,看好了，这只喂食器得口朝上放！上次比划反了不算，这次绝对百分百正确！
@@ -6344,45 +6343,69 @@ th_daily_v9_yuuka_148,这株盆栽的侧枝被谁碰折了？……下回摆货�
 th_daily_v9_yuuka_149,我向来照着花期定自己的作息，最讨厌旁人打乱清净。当年在梦幻馆小憩正好，雾雨魔理沙为找我较量，在门外闹得我彻底合不上眼——她若是懂得顺手替我拉开窗帘透进些晨光，我出手兴许还能温和半分。
 th_daily_v9_yuuka_150,昔日博丽巫女摸到梦幻馆前，扬言要封了那处去处。我刚睡醒掀眼，瞧见门外贴满的符纸还不觉什么，倒是望见她那副兴师问罪的脸色，立刻便明白——这一觉，怕是没法安安稳稳续下去了。
 th_daily_v9_yuuka_151,虽说米斯蒂娅的唱词曾被我挑过毛病，但有一段小调实在顺耳，方才替向日葵浇完半畦水，才惊觉自己一直低声哼着。掌柜，你若哪晚去她摊上吃烤鳗，可千万别多嘴替我点那支曲子——懂了么？
-th_daily_v9_cirno_144,咱也会去找文文玩，但是文文天天喜欢说谎，还骗咱说她能报导咱是幸运。
-th_daily_v9_cirno_145,那个看大门的记性不错，可惜太弱了，不过是本小姐的手下败将罢了！上次咱去找大太法师时顺便跟她打了一架，最后她也是败在咱的手下了，不过最后还是靠问她才记起来要做什么。
+th_daily_v9_cirno_144,咱也会去找文文玩，文文虽然新闻写的不怎么样，但是速度和战斗能力都很强呢。
+th_daily_v9_cirno_145,不是所有的妖怪都是难以接近的呢，红魔馆的看门的就是这样的妖怪呢。
 th_daily_v9_cirno_146,幻想乡的巫女分咱分不清谁是谁，但是咱之前可是打赢过那个绿色巫女！
 th_daily_v9_cirno_147,地狱的阎魔太啰嗦了，本小姐就被她说教过，把咱都说抑郁了，不过最后咱还是逃出来了！
-th_daily_v9_cirno_148,三月精她们就是baka，拆掉过咱的房子，不过她们是咱的手下败将，咱之前把整个幻想乡的妖精都打了一遍，三月精最后耍赖，三个一起上，不过还是被咱打败了！
+th_daily_v9_cirno_148,博丽神社有一棵奇异的大树，住着三只每天就会干笨蛋事的baka妖精。
 th_daily_v9_cirno_149,红白真是baka，本小姐迟早有一天会打败她，让她知道咱才是幻想乡最强！
-th_daily_v9_cirno_150,黑白那家伙天天就知道欺负咱ZE！黑白那家伙之前骗咱进过一个大烤炉里。
-th_daily_v9_cirno_151,咱曾经获得过无敌的力量，在太阳底下也不会化，还打败了好多妖怪，最后打败了一个轮椅怪人！但那个怪人还想收咱当手下，但咱可不会给手下败将当手下。
+th_daily_v9_cirno_150,魔法森林住着一个奇怪的黑白呢，在人类中也是很能打了，之前咱也挑战过她。
 th_daily_v9_cirno_152,冰作为凶器可是胜于其他武器的哟！如果冰溶化的话证据就会直接消灭呢！
 th_daily_v9_cirno_153,奸商和你的破店，本小姐轻轻松松的就能全部冻成冰块！
 th_daily_v9_cirno_154,妖精生起气来也是很恐怖的！本小姐可是能一下子冻住一大片东西！
 th_daily_v9_cirno_155,不要小瞧本小姐哦，本小姐也是会做生意的！
 th_daily_v9_cirno_156,本小姐今天心情好，所以本小姐就过来了，感谢本小姐吧！
-th_daily_v9_cirno_157,说起来你是谁来着？本小姐只记得你是开店的来着，所以本小姐过来了。
-th_daily_v9_cirno_158,你的名字是什么来着？不重要了，就管你叫“你”吧！
-th_daily_v9_cirno_159,关店之后，要不要和本小姐一起去博丽神社偷走赛钱箱呢？
-th_daily_v9_cirno_160,下次要不要一起和本小姐去太阳花田去做恶作剧呢？
-th_daily_v9_cirno_161,你知道“卡灰”是什么吗？本小姐从别人那里听说的。
+th_daily_v9_cirno_157,那个，说起来你是谁来着？本小姐只记得你是开店的来着，所以本小姐过来了。
+th_daily_v9_cirno_158,啊，你的名字是什么来着？不重要了，就管你叫“你”吧！
+th_daily_v9_cirno_159,呐！之后要不要和本小姐一起去博丽神社偷走赛钱箱呢？当然是本小姐来打掩护了。
+th_daily_v9_cirno_160,下次要不要一起和咱去太阳花田去做恶作剧呢？
+th_daily_v9_cirno_161,啊，你知道“卡灰”是什么吗？咱从别人那里听说的。
 th_daily_v9_cirno_162,咱跟你说，咱不仅养毛玉，咱在幻想乡还有刨冰店，你来幻想乡作客的时候咱给你做刨冰吃。
-th_daily_v9_cirno_163,本小姐会通过冻青蛙来修行哦！
-th_daily_v9_cirno_164,本小姐平常的体温可是会把别人冻伤的哦！
+th_daily_v9_cirno_163,本小姐会通过冻青蛙来修行哦~！
+th_daily_v9_cirno_164,本小姐平常的体温可是会把别人冻伤的哦~！
 th_daily_v9_cirno_165,不能冻结的东西几乎不存在！额，激光除外！
-th_daily_v9_cirno_166,本小姐可是上了幻想乡缘起的大人物哦！
+th_daily_v9_cirno_166,本小姐可是上了幻想乡缘起的大人物哦~！
 th_daily_v9_cirno_167,快看看本小姐专门给你准备的东西！
 th_daily_v9_cirno_168,今天本小姐带过来了很多好东西，快看看吧！
-th_daily_v9_cirno_169,红白有时候会举办一些活动，本小姐这时候就会在博丽神社卖冰沙。
+th_daily_v9_cirno_169,说到幻想乡著名的人物，那肯定就是红白了，但是她很容易就“暴怒”啊。
 th_daily_v9_cirno_170,幻想乡有个叫正邪的通缉犯，本小姐还参与过对她的围剿呢！
 th_daily_v9_cirno_171,本小姐也做过黑市生意，就在那个彩虹神明发动异变的时候，黑白那个小偷还偷咱的钱。
 th_daily_v9_cirno_172,大妖精可是咱的好朋友呢，就是那个绿色的大妖精。
 th_daily_v9_cirno_173,红魔馆的女仆长好像会时停呢，但是她大部分时候都是用这个能力扫地。
-th_daily_v9_cirno_174,红魔馆的那个大小姐也很强，红雾异变就是她发起的。
-th_daily_v9_cirno_175,红魔馆有两位小姐哦，另一个听说大部分时候都在地下室。
+th_daily_v9_cirno_174,红魔馆的那个大小姐也很强，红雾异变就是她发起的，是个谜一样的人物呢。
+th_daily_v9_cirno_175,红魔馆有两位小姐，另一个听说大部分时候都在地下室，真想不到那个家伙还有妹妹呢。
 th_daily_v9_cirno_176,红魔馆有个身体弱弱的魔法使呢，天天都在图书馆里看书，咱可从来不看书！
-th_daily_v9_cirno_177,露米娅也是个baka，天天因为看不见路撞树，不过她在新月的时候就不展开黑暗了。
-th_daily_v9_cirno_178,夜雀老板做的食物可是很好吃哦，等咱赚大钱了带你去见见世面！
-th_daily_v9_cirno_179,莉格露这个虫王真小气，咱之前只是冻上了一个萤火虫就对咱发脾气！
+th_daily_v9_cirno_177,露米娅也是个baka呢，天天因为看不见路撞树，不过听说她以前是个暴躁的吃人妖怪呢。
+th_daily_v9_cirno_178,有些妖怪和妖精也会像你一样通过交易谋生呢，夜雀老板就是那样的妖怪呢。
+th_daily_v9_cirno_179,魔法森林住着一个奇怪名字的闪闪发光的虫妖呢，平时也和我们一起玩呢。
 th_daily_v9_cirno_180,皮丝那个家伙住在红白的神社地下，听说她跟红白，黑白在月球上打过架，她还吹嘘自己才是最强妖精，根本就是在骗人，本小姐才是最强妖精。
-th_daily_v9_cirno_181,拉尔瓦是只蝴蝶妖精，冬天还会冬眠，但轮椅怪人认为她是什么常夜神。
-th_daily_v9_cirno_182,人里的阿求也能复活呢，不过好像比起我们妖精慢了许多，现在的阿求是第一，二，三……第⑨代！
+th_daily_v9_cirno_181,拉尔瓦是只蝴蝶妖精，冬天还会冬眠，就不能和本小姐一起玩了。
+th_daily_v9_cirno_182,人里的阿求听说也能复活呢，不过好像比起我们妖精慢了许多，现在的阿求是第一，二，三……第⑨代！
+th_daily_v9_cirno_183,你这个人类，就该和英吉利牛一起冷冻保存！
+th_daily_v9_cirno_184,你们这些人类天天看不起妖精，但是像你这样的人类我还是第一次见！
+th_daily_v9_cirno_185,那个，我们好像是不是见过，算了，本小姐看到有这家店才过来的。
+th_daily_v9_cirno_186,本小姐可不是整天都在恶作剧的哦~。
+th_daily_v9_cirno_187,说起来，有叫计算器的东西了吧，那为什么还要学习数学呢？
+th_daily_v9_cirno_188,说起来你也是个奇怪的人类呢，居然会好好卖东西给妖精。
+th_daily_v9_cirno_189,身为妖精，本小姐还是更喜欢随心所欲的自由生活呢~
+th_daily_v9_cirno_190,回头让本小姐教你怎么发射弹幕吧，咱可是最强妖精！
+th_daily_v9_cirno_191,呐，回头和咱一起去偷文文的照片怎么样，肯定会吓她一大跳。
+th_daily_v9_cirno_192,啊，店主喜不喜欢玩做迷藏？关门后来幻想乡找咱一起玩吧。
+th_daily_v9_cirno_193,呐！咱今天要去找桑尼她们玩，店主关门后要不要和本小姐一起去玩啊？
+th_daily_v9_cirno_194,今天天气很好呢，咱今天要去找大酱和露米娅她们玩，你之后也来一起吗？
+th_daily_v9_cirno_195,最近咱能记住的事情变得更多了，咱现在可不是脑袋空空的baka哦~。
+th_daily_v9_cirno_196,其实咱并不是很喜欢冬天的呢，一到冬天周围的一切就全部自己冻起来了，不好玩。
+th_daily_v9_cirno_197,咱现在其实一直努力控制住自己不放冷气了哦~。
+th_daily_v9_cirno_198,妖精是很喜欢恶作剧的。
+th_daily_v9_cirno_199,呐，今天冻点什么好呢~。
+th_daily_v9_cirno_200,雾之湖好像有传说中的巨大的鱼呢~
+th_daily_v9_cirno_201,啊，最近发生了这样的事呢……
+th_daily_v9_cirno_202,呐，今天去那玩呢~
+th_daily_v9_cirno_203,幻想乡也有些诞生于季节能量的妖精呢，每年春天都会有一只到处乱飞并喊着“春天来了”之类的话的baka呢。
+th_daily_v9_cirno_204,魔法森林不止住着魔理沙一个奇怪的家伙，另外还有一个华丽的别墅在黑白家附近。
+th_daily_v9_cirno_205,慧音老师是住在人里的人与妖怪的结合体呢，但是慧音老师太严格了，头槌什么的太恐怖了啊啊……
+th_daily_v9_cirno_206,有时候也会看见一个身边飘着幽灵的人类，经常带着一大堆吃的回去。
+th_daily_v9_cirno_207,可不要小看本小姐，咱可是也解决过异变的，要说咱见过的最强的，肯定是那个轮椅怪人了吧。
 th_daily_v9_joon_144,老板，柜台正中那串手链真够闪，回头我带阔客来，引荐钱照老规矩算啊！上回我往紫苑腕上试戴过一串——她要是肯把破袖子熨平多好看，结果低头摸半天，先问我珠子断了能抵几顿饭，真煞风景！
 th_daily_v9_joon_145,啧，提起八云紫我就来气！那回她硬把我和紫苑的凭依位子倒了个个儿，局面脱手差点把我急疯——害我现在挑穿衣镜还得先伸左手确认左右！看什么看老板，这面雕金镜我要了，照得我这对钻石耳坠简直亮瞎满街！
 th_daily_v9_joon_146,哎呀老板，做买卖最怕碰上不按套路出牌的硬茬！上回我满嘴甜话跟红魔馆那个芙兰推销尖货首饰，她眼皮都不带抬一下；等我没耐性一捋袖子要走，她倒两眼放光站起来要动手——早知道我就穿件不用卷袖口的洋装出门啦！
@@ -6428,7 +6451,7 @@ th_play_flow_hold_steps,开店后用准备按钮选择顾客，按柜台铃接�
 th_play_flow_pawn,赎当协议 · 签约到赎回
 th_play_flow_pawn_steps,开店后选择顾客并接待。看抵押物、还款金额和期限，确认签约。\n保留封存物，按单据日期过夜，接待到期顾客。\n按实际结果完成赎回，或在失当后取出解封原物，检查夜报。
 th_play_flow_reputation,声望、好感与势力赠礼
-th_play_flow_reputation_steps,完成本地来访，在声望页查看势力档位，可用博丽奉纳恢复低声望。\n完成交易、个人请求和赠礼，观察个人好感与势力声望分别变化。\n外势力首次实际相遇及到声望 50 时领取印版，核对柜台交付与奖励记录。
+th_play_flow_reputation_steps,完成本地来访，在声望页查看势力档位，可用博丽奉纳恢复低声望。\n完成交易、个人请求和赠礼，观察个人好感与势力声望分别变化。\n原有七组赠礼势力在初遇和声望 50 时赠送印版，核对柜台交付与奖励记录。
 th_play_flow_news,文文。新闻 · 首刊、行情和订阅
 th_play_flow_news_steps,完成引荐后在下一次开店收免费首刊，双击读报和行情栏。\n在夜间服务中勾选文文。新闻，过夜核对扣费与送刊。\n对照日历和符卡、符墨报价。取消订阅，过夜确认不再扣费。
 th_play_flow_kappa,河童工坊 · 到店采购
@@ -6442,7 +6465,7 @@ th_play_flow_storage_steps,领取三种容器，在各自允许的格子里放�
 th_play_flow_ranch,毛玉牧场 · 喂养到收取
 th_play_flow_ranch_steps,把毛玉和分配器装进牧场，把营养果拖到分配器制饲料。\n摆好工作位置，检查出勤、生产标签与存料空间，再正常过夜。\n领取 P 点或毛球，使用剪具查看收取；保留一只继续养，毛球交给缝制机。
 th_play_flow_sewing,Fumo · 从毛球到成品
-th_play_flow_sewing_steps,给缝制机装电池和毛球。开机选一个样式，确认材料和空余位置。\n按剩余时间过夜，领取 Fumo，双击看纸样。\n可把成品卖给顾客，或在橱窗把兼容的两只按同方向并排摆放。
+th_play_flow_sewing_steps,给缝制机装电池和毛球，选择随机新款或已解锁的纸样。\n按剩余时间过夜，领取 Fumo。双击《Fumo 互动图鉴》查看组合。\n照图在同一网格内摆好玩偶，边缘紧贴，不要旋转或翻面。
 th_play_flow_ferment,酿酒 · 备料、发酵和装瓶
 th_play_flow_ferment_steps,取放设备后装电池、水和大麦；依次制芽、糖化和煮花，按工序逐次取出中间产物。\n把冷却麦汁、酵母和空瓶放入发酵罐，选淡色艾尔。\n过夜取成品，分装量杯或卖给收酒顾客。米酒路线可用碾米、制曲、发酵及压榨复走。
 th_play_flow_distill,蒸馏 · 酒醪到基酒
@@ -6458,14 +6481,14 @@ th_play_flow_lunar_steps,通过永远亭来访和交易攒到 100 声望。开�
 th_play_flow_waste,废料回收 · 预约到清运
 th_play_flow_waste_steps,领取废料桶放到仓库或后柜台。打开地灵殿回收服务查看费用和预约条件。\n按正常流程接待灵乌路空，然后在夜间服务勾选清运。\n过夜核查废料消失、费用和回执。取消后确认下一晚不再清运。
 th_play_flow_prayer,祭拜神龛 · 奉纳到回礼
-th_play_flow_prayer_steps,领取并打开神龛，把可奉纳物放进神龛，按神龛文案确认。\n按正常结算过夜，注意留出回礼空间。\n从回礼箱取出物品，对照声望页和夜报。
+th_play_flow_prayer_steps,打开神龛，放入 P 点，用左右箭头选择人里或畜生界，记下当前声望。\n按下祭拜，留出回礼空间后过夜。每个 P 点应换得一份回礼。\n核对所选势力的声望。所有神龛共用每晚 1 点的上限。
 th_play_flow_scarlet,第二次红雾 · 调查与终局
-th_play_flow_scarlet_steps,先走红雾异变，取得红魔馆信物并在橱窗过夜，将红魔馆声望升至 100。\n开店叫号接待咲夜，领取地图并在有效期内走访各地点。\n按调查结果进入终局，处理对决及后续来访，并领取路线对应回礼。
+th_play_flow_scarlet_steps,先走红雾异变，取得红魔馆信物并在橱窗过夜，将雾之湖声望升至 100。\n开店叫号接待咲夜，领取地图并在有效期内走访各地点。\n按调查结果进入终局，处理对决及后续来访，并领取路线对应回礼。
 th_play_flow_cassette,磁带 · 领取和播放
 th_play_flow_cassette_steps,按剧情领「深空綺想曲」磁带，在物品栏双击看带面。\n把它拖入原版播放设备，选曲播放。\n停止播放，取出磁带，读档后检查仍可使用。
 th_play_flow_shion,紫苑乞讨 · 掉款到赠带
 th_play_flow_shion_steps,开通人脉簿并保持页面打开，留意紫苑出现和每次实际扣款。\n按正常累计达到赠礼条件，继续到次日来访，接待紫苑。\n领取她的磁带并播放，检查重复开关人脉簿时不会重复赠礼。
-th_play_flow_incident_steps,先解锁外势力来访，再按准备按钮开启指定异变。报纸、通缉令和行情按正常规则刷新。\n开店接待当期势力客人。读通缉令，匹配目标时按住呼叫灵梦举报；也可等自然平息。\n过夜确认结案、行情恢复，核对赏金或回礼及各势力声望。
+th_play_flow_incident_steps,在店内按准备按钮即可测试，无需解锁其他势力来访，也没有声望要求。新闻、希望、兽灵也可从 F9 的独立按钮测试，再按同一按钮结束测试。\n仅可举报通缉令上列名的人物。希望异变期间，等秦心到柜台后按住神社呼叫钮举报她。\n过夜确认结案、行情恢复，核对赏金或回礼及各势力声望。
 th_test_flow_play_kit,流程起始物资
 th_test_flow_play_kit_space,仓库或后柜台空间不足，请腾出位置再领。
 th_test_flow_play_kit_placed,起始物资已放进仓库或后柜台。
@@ -6485,7 +6508,7 @@ th_reimu_first_card_offer,今天我难得带了些钱。挑张你舍得卖的放
 th_yukari_rune_shop_open,这是我从隙间带来的符文印版，每样一枚。你已经拥有的印版，我就没带来了。
 th_night_rin_cleanup,燐顺路清走了店门前的垃圾，垃圾量减少{0}点。
 th_night_chireiden_cart,地灵殿的清运车没有停下，门前又积下了一点垃圾。
-th_night_utsuho_battery,阿空为柜台上的一块电池补充了{0} kJ能量。
+th_night_utsuho_battery,阿空为店里的一块电池补充了 {0} kJ 电量。
 th_night_moriya_water,守矢神社送来清泉，柜台上的储水容器增加了{0} mL纯水。
 th_night_moriya_seeds,守矢神社送来向日葵种子和大麻种子各一枚，已放在柜台上。
 th_brew_ui_recipe_steam_rice,蒸米
@@ -6553,26 +6576,26 @@ th_machine_brew_quality,加工品质
 item_th_salvage_workshop_manual_name,拾荒工坊简易说明书
 item_th_salvage_workshop_manual_desc,翻阅拾荒、分解、组装、自动送料和酿酒的图解。
 book_th_salvage_first_part,从垃圾做出第一件零件
-book_th_salvage_dock,在人脉簿订阅「拾荒起步」（240 信用点）即可领取本册，三台机器随次日来访送到。装入电池，首趟选建筑废料场。基础每趟 3 晚，带回 3 份垃圾。
-book_th_salvage_recycler,装好电池，每批拆 1 份垃圾，基础用时 3 晚。建筑垃圾可能拆出铁、木、银。能源垃圾可能拆出铜、玻璃、金。
-book_th_salvage_assembler,打开「工序」选铁木机架，放入 1 份铁和 1 份木。电力与原料齐备就会自动开工。这里的基础工时按未装机器模组计算。
+book_th_salvage_dock,在人脉簿花 240 信用点订阅「拾荒起步」，先领手册，次日来访时收取三台机器。装好电池，选建筑废料场，基础每晚带回 2 份垃圾。
+book_th_salvage_recycler,基础每晚最多拆 2 份，每份耗电 3 kJ。每个存档最先拆的两份建筑垃圾依次出铁、木，之后可出铁、木、银。能源垃圾出铜、玻璃、金。
+book_th_salvage_assembler,在「工序」选择铁木机架，放入 1 份铁和 1 份木。装好电池后自动开工。零件、芯片和整机等所有配方，基础工时都是 1 晚。
 book_th_salvage_feed,让机器自动送料
 book_th_salvage_feed_labels,停靠站  →  分解机  →  组装机
-book_th_salvage_feed_body,把机器放进同一个物品栏，保持正向、不翻面，让侧边贴紧。看到接头后，上游就能把材料送给下游。|先在停靠站选路线，再在组装机选配方。选铁木机架时，分解机送出铁和木，银留在成品仓。
+book_th_salvage_feed_body,三台机器正向放进同一物品栏，不翻面，侧边贴紧，看到接头就连好了。夜里先生产再送料，下游下一晚开工。|首次选建筑废料场和铁木机架。第一晚收两份垃圾，第二晚拆出铁和木，第三晚做好机架。以后拆出的银会留在分解机里。
 book_th_salvage_brew,自动酿酒
 book_th_salvage_brew_body,供瓶 · 分解机装玻璃回收芯片，把能源垃圾拆成玻璃，再由玻璃制瓶机制成空酒瓶。|供料 · 酵母培养机送新酵母，水培母机送酒谱所需作物。|供水 · 相邻净水器供水，水质影响成酒评分。|在酿酒母机选好酒谱，装好电池。空瓶、酵母、作物和水送齐后自动开酿。
 book_th_salvage_chips,给机器装芯片
 book_th_salvage_chip_breaker,装入自动拾荒停靠站的专用槽。履带车归站时直接带回拆解好的原料。
 book_th_salvage_chip_sow,装在水培母机上，把种子放进种子栏。过夜时，空出的种植格会优先补种上一茬作物，缺种时再用其他种子。
 book_th_salvage_chip_twin,装在水培母机上，第二个种植格就能用了。想让两格收完都能补种，可在另一槽装自动连作芯片。
-book_th_salvage_chip_sort,装在矿物母机上，再往进料仓放废料。每批采矿时顺带处理一份，木和玻璃各进自己的仓。另一槽还能装炼制芯片。
+book_th_salvage_chip_sort,装在矿物母机上，往进料仓放废料。基础每 2 晚采矿时顺带处理 1 份，木和玻璃各进自己的仓。另一槽还能装炼制芯片。
 book_th_salvage_chip_refine,装在矿物母机上。金属仓攒够两份废金属就能炼出一枚金属锭。未装机器模组时，一批用 1 晚，耗电 8 kJ。
-book_th_salvage_chip_glass_chip,装在分解机上，再送入能源垃圾，每批就能稳定拆出玻璃。提高机器品质，一份垃圾还能多出玻璃。
+book_th_salvage_chip_glass_chip,装在分解机上，能源垃圾就能稳定拆出玻璃。基础每晚拆 2 份，做酒瓶或空药瓶时可接两台玻璃制瓶机。品质提高还会多出玻璃。
 book_th_salvage_chip_culture_expand,装在酵母培养机上，培养室就能从两份母酵母增至五份。把多出的格子放满，开一批就能一起培养。
-book_th_salvage_chip_brew_yield,装在酵母培养机上，每份母酵母可产两份新酵母。装在玻璃制瓶机上，一份玻璃可压六瓶。用在酿酒母机上，每批要备两个空瓶，同一份酒料能装两瓶酒。
+book_th_salvage_chip_brew_yield,酵母培养机和玻璃制瓶机的产量翻倍。制瓶机每批可产 6 个酒瓶、2 个大玻璃罐或 6 个空药瓶。酿酒母机用一份酒料和两个空酒瓶酿两瓶酒。
 book_th_salvage_chip_brew_distill,装在酿酒母机上，照常选酒谱、备料。发酵后机器会接着蒸馏，等这一道工序做完，再从成品仓取蒸馏酒。
 book_th_salvage_modules,机器模组与出货排查
-book_th_salvage_modules_body,基础配比为一座停靠站配一台分解机。走能源路线，分解机装玻璃回收芯片，再接一台制瓶机，稳定后平均每晚出三瓶。|性能影响工作速度。|效率影响电力消耗。|品质依设备影响产出数量或成品品质。
+book_th_salvage_modules_body,玻璃制瓶机默认做酒瓶，改选后从下一批沿用。1 份玻璃做 3 个酒瓶或空药瓶，2 份做 1 个大玻璃罐。|组装机性能 +25% 时，电和料充足可在 4 晚做 5 批。效率省电，品质影响产量或品级。
 book_th_salvage_expansion,使用「模组舱扩建套件」，依次开放到 31 格、35 格。
 book_th_salvage_troubleshooting,机器没出货？
 book_th_salvage_checklist,依次检查电量、配方和原料。使用自动送料时，确认接头还在。|检查成品仓是否有空位。做好的批次会暂存，腾出空位后自动交货。
@@ -6589,7 +6612,7 @@ item_th_brew_bottle_press_name,河童制瓶机
 item_th_brew_distillery_name,河童蒸馏塔
 item_th_brew_fermenter_name,河童发酵罐
 item_th_brew_flask_name,河童分装瓶
-item_th_brew_glass_bottle_name,玻璃酒瓶
+item_th_brew_glass_bottle_name,大玻璃罐
 item_th_brew_hop_rhizome_desc,可在水培系统中培育，多次收获酒花。
 item_th_brew_hop_rhizome_name,酒花雌株根茎
 item_th_brew_hopped_wort_name,煮沸酒花麦汁
@@ -6694,246 +6717,246 @@ item_th_underground_reactor_name,地底核反应堆
 item_wine_berry_name,酿酒莓果
 item_wine_bottle_name,空酒瓶
 item_wine_yeast_name,酿酒酵母
-rep_perk_th_chireiden_n100_desc,地灵殿只有零星几位顾客还会来店。
-rep_perk_th_chireiden_n100_flavor,“井口的铃铛还挂着。好久没听见它响了。”
-rep_perk_th_chireiden_n100_name,无人上井
-rep_perk_th_chireiden_n20_desc,地灵殿顾客收购符卡时，出价降低 5%。
-rep_perk_th_chireiden_n20_flavor,“你心里刚想的那个底价，我觉得就挺合适。”
-rep_perk_th_chireiden_n20_name,读心还价
-rep_perk_th_chireiden_n40_desc,地灵殿的顾客会减少来访。
-rep_perk_th_chireiden_n40_flavor,“车轮声到了街口，又渐渐远了。”
+rep_perk_th_chireiden_n100_desc,来访权重 10，符卡压价 15%。地灵殿预算降低 25%。
+rep_perk_th_chireiden_n100_flavor,“旧地狱前往店铺的通道渐渐被关闭了。”
+rep_perk_th_chireiden_n100_name,封锁通道
+rep_perk_th_chireiden_n20_desc,来访权重 25，符卡压价 5%。
+rep_perk_th_chireiden_n20_flavor,“地底似乎也不怎么需要来地面。”
+rep_perk_th_chireiden_n20_name,地底少客
+rep_perk_th_chireiden_n40_desc,来访权重 25，符卡压价 5%。
+rep_perk_th_chireiden_n40_flavor,“地底似乎也不怎么需要来地面。”
 rep_perk_th_chireiden_n40_name,地底少客
-rep_perk_th_chireiden_n60_desc,地灵殿顾客收购符卡时，出价降低 10%。
-rep_perk_th_chireiden_n60_flavor,“别急着换个说法。上一个理由我也听到了。”
-rep_perk_th_chireiden_n60_name,地底压价
-rep_perk_th_chireiden_n80_desc,如果当晚没请清洁服务，店里每七晚会多积一点垃圾。
-rep_perk_th_chireiden_n80_flavor,“阿燐推着空车走过，这回连脚步都没停。”
-rep_perk_th_chireiden_n80_name,门前的垃圾袋
-rep_perk_th_chireiden_p100_desc,每七天，阿空会给柜台上一块未充满的电池补充最多 16 kJ 能量。
-rep_perk_th_chireiden_p100_flavor,“才这么小一块？那我把火关小一点！”
-rep_perk_th_chireiden_p100_name,地底充电站
-rep_perk_th_chireiden_p20_desc,阿燐会来收工具、材料和医疗品。首次接待该势力成员时，对方会送上一份小礼物。
-rep_perk_th_chireiden_p20_flavor,“绷带搁上头，扳手搁底下。我的车跑起来可颠呢。”
-rep_perk_th_chireiden_p20_name,阿燐收货
-rep_perk_th_chireiden_p40_desc,每七晚，阿燐会推车过来，帮店里清掉一点垃圾。
-rep_perk_th_chireiden_p40_flavor,“袋口扎紧，地底的风一吹，追起来可累啦。”
-rep_perk_th_chireiden_p40_name,顺路收垃圾
-rep_perk_th_chireiden_p60_desc,阿空来采购时，会收材料、模组和弹药。
-rep_perk_th_chireiden_p60_flavor,“写着耐热的放左边。没写的……还是别靠炉口了。”
-rep_perk_th_chireiden_p60_name,炉边的采购单
-rep_perk_th_chireiden_p80_desc,阿燐每趟能清走两点垃圾，地灵殿的人也会更常来店。
-rep_perk_th_chireiden_p80_flavor,“再放一袋吧。今天推车上空得很。”
-rep_perk_th_chireiden_p80_name,阿燐的大板车
-rep_perk_th_eientei_n100_desc,永远亭只会偶尔派人来你的店。
-rep_perk_th_eientei_n100_flavor,“地址还抄在药房的旧簿子里。翻到那一页可要费点工夫。”
-rep_perk_th_eientei_n100_name,搁置的药单
-rep_perk_th_eientei_n20_desc,永远亭的人来店的次数会减少。
-rep_perk_th_eientei_n20_flavor,“昨天做记号的竹节，今天怎么跑到路对面了？”
-rep_perk_th_eientei_n20_name,竹林绕路
-rep_perk_th_eientei_n40_desc,永远亭顾客收购符卡时，出价降低 5%。
-rep_perk_th_eientei_n40_flavor,“永琳把符举到灯下看了看，又把价签翻了过去。”
-rep_perk_th_eientei_n40_name,药房验货
-rep_perk_th_eientei_n60_desc,永远亭顾客收购符卡时，出价降低 10%。
-rep_perk_th_eientei_n60_flavor,“药师用红笔改了个数字。跑腿的兔子可不敢替你改回去。”
-rep_perk_th_eientei_n60_name,药房核价
-rep_perk_th_eientei_n80_desc,永远亭派来采购的顾客会更少。
-rep_perk_th_eientei_n80_flavor,“先把药送完再去那家吧。要是还开着的话。”
-rep_perk_th_eientei_n80_name,末班跑腿
-rep_perk_th_eientei_p100_desc,辉夜收购永远亭成员的符卡时，会多付 12%。
-rep_perk_th_eientei_p100_flavor,“这张我要亲自收着。可别让因幡拿去和人打赌。”
-rep_perk_th_eientei_p100_name,公主的藏品
-rep_perk_th_eientei_p20_desc,永琳和铃仙会到店里收购医疗品。首次接待该势力成员时，对方会送上一份小礼物。
-rep_perk_th_eientei_p20_flavor,“师父列了两张单子。这张是药房的，那张还是药房的。”
-rep_perk_th_eientei_p20_name,永远亭的药单
-rep_perk_th_eientei_p40_desc,永琳和铃仙收购医疗品时，会多付 10%。
-rep_perk_th_eientei_p40_flavor,“瓶盖拧得紧，标签写得清。这家可以再订。”
-rep_perk_th_eientei_p40_name,药师补货
-rep_perk_th_eientei_p60_desc,永远亭的顾客会更常来店里买卖。
-rep_perk_th_eientei_p60_flavor,“看见打结的那根竹子就左转。今天帝总算说了真话。”
-rep_perk_th_eientei_p60_name,竹林里的近路
-rep_perk_th_eientei_p80_desc,永琳和铃仙收购医疗品时，会多付 20%。
-rep_perk_th_eientei_p80_flavor,“药柜第二层已经空了。铃仙，这一趟辛苦你。”
-rep_perk_th_eientei_p80_name,药房加急订单
-rep_perk_th_forest_n100_desc,魔法森林只偶尔有人来，收符卡时会少付 10%。
-rep_perk_th_forest_n100_flavor,“就算看得见屋顶，也得有人肯骑扫帚过来。”
-rep_perk_th_forest_n100_name,雾里的招牌
-rep_perk_th_forest_n20_desc,魔法森林的客人收符卡时，会少付 3%。
-rep_perk_th_forest_n20_flavor,“线条偏了一点。爱丽丝甚至没用尺。”
-rep_perk_th_forest_n20_name,挑剔的眼光
-rep_perk_th_forest_n40_desc,魔法森林的客人来店次数少了。
-rep_perk_th_forest_n40_flavor,“上回折断的蘑菇又长回来了。”
-rep_perk_th_forest_n40_name,长草的小径
-rep_perk_th_forest_n60_desc,魔法森林的客人买符卡时，会少付 6%。
-rep_perk_th_forest_n60_flavor,“借我研究一下？要付钱的话，就这个数。”
-rep_perk_th_forest_n60_name,魔女的估价
-rep_perk_th_forest_n80_desc,魔法森林的客人已经很少来店。
-rep_perk_th_forest_n80_flavor,“林里的指路牌被藤缠住了，只剩半个箭头。”
-rep_perk_th_forest_n80_name,岔路尽头
-rep_perk_th_forest_p100_desc,每七天做成的第一张符卡，只用 20 mL 符墨。
-rep_perk_th_forest_p100_flavor,“瓶底这点也够。看好了，我可只画一遍。”
-rep_perk_th_forest_p100_name,魔女的省墨诀窍
-rep_perk_th_forest_p20_desc,森林客人收购魔法森林成员的符卡时，会多付 5%。首次接待该势力成员时，对方会送上一份小礼物。
-rep_perk_th_forest_p20_flavor,“这笔尖拐弯的样子，一看就是熟人的手笔。”
-rep_perk_th_forest_p20_name,魔女的落款
-rep_perk_th_forest_p40_desc,魔理沙和爱丽丝都会来店里买材料。
-rep_perk_th_forest_p40_flavor,“一张写着用量，另一张只写了个「全要」。”
-rep_perk_th_forest_p40_name,两张材料单
-rep_perk_th_forest_p60_desc,魔法森林的客人更常来店。
-rep_perk_th_forest_p60_flavor,“顺着扫帚刮过的树枝走，就到你家屋顶了。”
-rep_perk_th_forest_p60_name,林间抄近路
-rep_perk_th_forest_p80_desc,每七天做成的第一张符卡，只用 25 mL 符墨。
-rep_perk_th_forest_p80_flavor,“上海，把最细的那支递给我。”
-rep_perk_th_forest_p80_name,人偶师的细笔
-rep_perk_th_hakugyokurou_n100_desc,白玉楼只偶尔有人来，收符卡时会少付 10%。
-rep_perk_th_hakugyokurou_n100_flavor,“席位倒是给你留了。请柬什么时候能到就难说了。”
-rep_perk_th_hakugyokurou_n100_name,冷清的宴席
-rep_perk_th_hakugyokurou_n20_desc,白玉楼的客人收符卡时，会少付 3%。
-rep_perk_th_hakugyokurou_n20_flavor,“这道水印看着很像茶杯底呢。”
-rep_perk_th_hakugyokurou_n20_name,压在盘下的符卡
-rep_perk_th_hakugyokurou_n40_desc,白玉楼派人来店的次数少了。
-rep_perk_th_hakugyokurou_n40_flavor,“妖梦已经扫过门前落樱，今天没人出门。”
-rep_perk_th_hakugyokurou_n40_name,改日登门
-rep_perk_th_hakugyokurou_n60_desc,白玉楼的客人买符卡时，会少付 6%。
-rep_perk_th_hakugyokurou_n60_flavor,“留点钱给晚饭吧。我可不敢空着菜篮回去。”
-rep_perk_th_hakugyokurou_n60_name,庭师还价
-rep_perk_th_hakugyokurou_n80_desc,白玉楼的客人已经很少光顾。
-rep_perk_th_hakugyokurou_n80_flavor,“新落的樱瓣在门槛上积了好几层。”
-rep_perk_th_hakugyokurou_n80_name,闭合的庭门
-rep_perk_th_hakugyokurou_p100_desc,白玉楼的客人来得更勤，幽幽子收食物时会多付 15%。
-rep_perk_th_hakugyokurou_p100_flavor,“菜单只写到甜点？那背面还空着呢。”
-rep_perk_th_hakugyokurou_p100_name,白玉楼的宴席
-rep_perk_th_hakugyokurou_p20_desc,幽幽子和妖梦都会来买食物和食材。首次接待该势力成员时，对方会送上一份小礼物。
-rep_perk_th_hakugyokurou_p20_flavor,“买回去还要做？那我在路上先尝另一份。”
-rep_perk_th_hakugyokurou_p20_name,冥界的菜篮
-rep_perk_th_hakugyokurou_p40_desc,白玉楼的客人更常来店。
-rep_perk_th_hakugyokurou_p40_flavor,“侧门留条缝吧。幽幽子大人还惦记着那碟东西。”
-rep_perk_th_hakugyokurou_p40_name,庭院侧门
-rep_perk_th_hakugyokurou_p60_desc,妖梦采买时，也会看店里的武器、食物和工具。
-rep_perk_th_hakugyokurou_p60_flavor,“修篱、备菜、练剑。今天一趟办齐。”
-rep_perk_th_hakugyokurou_p60_name,庭师出门
-rep_perk_th_hakugyokurou_p80_desc,幽幽子收食物、妖梦收武器时，都会多付 8%。
-rep_perk_th_hakugyokurou_p80_flavor,“两只钱袋得分清。上回磨刀的钱换了三屉点心。”
-rep_perk_th_hakugyokurou_p80_name,庭师的采买钱
-rep_perk_th_moriya_n100_desc,守矢神社只偶尔有人来，收符卡时会少付 10%。
-rep_perk_th_moriya_n100_flavor,“神社的灯还亮着。山门已经闩上了。”
-rep_perk_th_moriya_n100_name,山门谢客
-rep_perk_th_moriya_n20_desc,守矢神社的客人收符卡时，会少付 3%。
-rep_perk_th_moriya_n20_flavor,“今天带来的香火钱就这么多。”
-rep_perk_th_moriya_n20_name,巫女数零钱
-rep_perk_th_moriya_n40_desc,守矢神社的客人来店次数少了。
-rep_perk_th_moriya_n40_flavor,“早苗在路口立了块新牌子，箭头指向山上。”
-rep_perk_th_moriya_n40_name,另一条参道
-rep_perk_th_moriya_n60_desc,守矢神社的客人买符卡时，会少付 6%。
-rep_perk_th_moriya_n60_flavor,“这笔账我得拿回去给两位神明过目。”
-rep_perk_th_moriya_n60_name,神前议价
-rep_perk_th_moriya_n80_desc,守矢神社的客人已很少来店。
-rep_perk_th_moriya_n80_flavor,“绳上挂的纸垂一整天只被风碰过。”
-rep_perk_th_moriya_n80_name,寂静的参道
-rep_perk_th_moriya_p100_desc,守矢神社每七天可给柜台上的一只容器添最多 400 mL 纯水。神社客人买自家成员的符卡时，会多付 10%。
-rep_perk_th_moriya_p100_flavor,“早苗把壶放下，又回头问了一遍瓶盖在哪儿。”
-rep_perk_th_moriya_p100_name,山神的回礼
-rep_perk_th_moriya_p20_desc,守矢神社的客人买自家成员的符卡时，会多付 5%。首次接待该势力成员时，对方会送上一份小礼物。
-rep_perk_th_moriya_p20_flavor,“这个印我见过，神奈子大人的袖子上就有。”
-rep_perk_th_moriya_p20_name,山神的符样
-rep_perk_th_moriya_p40_desc,守矢神社的客人更常进店。
-rep_perk_th_moriya_p40_flavor,“参拜回来顺便逛逛，总不能算耽误正事吧？”
-rep_perk_th_moriya_p40_name,参道上的店铺
-rep_perk_th_moriya_p60_desc,神社每七天在开门时送来向日葵种子和大麻种子各一枚。柜台满了就改天再送。
-rep_perk_th_moriya_p60_flavor,“纸包上的小太阳是我画的，免得你种反了。”
-rep_perk_th_moriya_p60_name,神社的种袋
-rep_perk_th_moriya_p80_desc,守矢神社每七天给柜台上的一只储水容器添水，每次最多 250 mL 纯水。
-rep_perk_th_moriya_p80_flavor,“下次想多装一点，记得先把瓶子腾出来。”
-rep_perk_th_moriya_p80_name,一壶山泉
-rep_perk_th_sdm_n100_desc,红魔馆只会偶尔派人来你的店。
-rep_perk_th_sdm_n100_flavor,“咲夜还没划掉地址，不过那张单子压在抽屉最底下。”
-rep_perk_th_sdm_n100_name,最后一张采购单
-rep_perk_th_sdm_n20_desc,红魔馆来客的采购预算减少 10%。
-rep_perk_th_sdm_n20_flavor,“咲夜把清单对折了一次。背面那几样今天先不买。”
-rep_perk_th_sdm_n20_name,红魔馆节支
-rep_perk_th_sdm_n40_desc,红魔馆顾客收购符卡时，出价压低 5%。
-rep_perk_th_sdm_n40_flavor,“先把灰擦干净，我们再谈你写的这个价。”
-rep_perk_th_sdm_n40_name,馆里的还价
-rep_perk_th_sdm_n60_desc,红魔馆的人会减少来店采购的次数。
-rep_perk_th_sdm_n60_flavor,“送货的人还在等。女仆早从另一条街回去了。”
+rep_perk_th_chireiden_n60_desc,来访权重 25，符卡压价 15%。
+rep_perk_th_chireiden_n60_flavor,“符卡又不是稀罕物，没有必要一定来你这里购买。”
+rep_perk_th_chireiden_n60_name,压低价格
+rep_perk_th_chireiden_n80_desc,来访权重 25，符卡压价 15%。
+rep_perk_th_chireiden_n80_flavor,“符卡又不是稀罕物，没有必要一定来你这里购买。”
+rep_perk_th_chireiden_n80_name,压低价格
+rep_perk_th_chireiden_p100_desc,每周一，店里的随机一块电池补充 16 kJ 电量。
+rep_perk_th_chireiden_p100_flavor,“核聚变炉的存在就是为了提供能源。”
+rep_perk_th_chireiden_p100_name,地底的太阳
+rep_perk_th_chireiden_p20_desc,首次赠送狱火余矿 2 份。
+rep_perk_th_chireiden_p20_flavor,“旧地狱的特产矿石。”
+rep_perk_th_chireiden_p20_name,旧地狱特产
+rep_perk_th_chireiden_p40_desc,阿燐会定期收购你店里的“垃圾”。（每个星期日，类似于原版的同行，15%收购折扣）
+rep_perk_th_chireiden_p40_flavor,“阿空的炉子需要燃料来调节火力。”
+rep_perk_th_chireiden_p40_name,灼热地狱
+rep_perk_th_chireiden_p60_desc,首次赠送河童密封电池 1 块，地灵殿顾客预算+15%。
+rep_perk_th_chireiden_p60_flavor,“旧地狱愿意出更多的钱前来购买物品。”
+rep_perk_th_chireiden_p60_name,旧地狱合作伙伴
+rep_perk_th_chireiden_p80_desc,阿燐清理垃圾时会花更多钱（下降到5%的折扣）。
+rep_perk_th_chireiden_p80_flavor,“阿燐现在会花更多钱购买你店里的”垃圾“。”
+rep_perk_th_chireiden_p80_name,火车急送
+rep_perk_th_eientei_n100_desc,来访权重 5，符卡压价 10%。永琳、铃仙收购医疗品压价 25%。
+rep_perk_th_eientei_n100_flavor,“你基本上上了永远亭的黑名单。”
+rep_perk_th_eientei_n100_name,搁置的商单
+rep_perk_th_eientei_n20_desc,来访权重 30，符卡压价 5%。
+rep_perk_th_eientei_n20_flavor,“你的名声太差，永远亭将你当做劣迹商人。”
+rep_perk_th_eientei_n20_name,迷途竹林
+rep_perk_th_eientei_n40_desc,来访权重 30，符卡压价 5%。
+rep_perk_th_eientei_n40_flavor,“你的名声太差，永远亭将你当做劣迹商人。”
+rep_perk_th_eientei_n40_name,迷途竹林
+rep_perk_th_eientei_n60_desc,来访权重 15，符卡压价 10%。永琳、铃仙收购医疗品压价 15%。
+rep_perk_th_eientei_n60_flavor,“你被永远亭记作劣质的供货商。”
+rep_perk_th_eientei_n60_name,劣质供货商
+rep_perk_th_eientei_n80_desc,来访权重 15，符卡压价 10%。永琳、铃仙收购医疗品压价 15%。
+rep_perk_th_eientei_n80_flavor,“你被永远亭记作劣质的供货商。”
+rep_perk_th_eientei_n80_name,劣质供货商
+rep_perk_th_eientei_p100_desc,铃仙交付月兔补给站通行证。辉夜收本势力符卡加价 12%。
+rep_perk_th_eientei_p100_flavor,“你被授权在月兔补给站购买。”
+rep_perk_th_eientei_p100_name,永远亭之友
+rep_perk_th_eientei_p20_desc,首次赠送青铃簇菇 3 份，永琳、铃仙的预算+10%。
+rep_perk_th_eientei_p20_flavor,“即使是蓬莱药局也偶尔需要补充药品。”
+rep_perk_th_eientei_p20_name,蓬莱商单
+rep_perk_th_eientei_p40_desc,永琳、铃仙收购医疗品时加价 10%。
+rep_perk_th_eientei_p40_flavor,“你已经证明你的商品品质优良，现在蓬莱药局会花更多钱收购医疗品。”
+rep_perk_th_eientei_p40_name,优良供货商
+rep_perk_th_eientei_p60_desc,永远亭预算增加 25%。铃仙每天有 10%～35% 概率送来 2～5 件物品，至少有普通化学用品和炼药素材各 1 件。数量、品质和来访率随声望提升。
+rep_perk_th_eientei_p60_flavor,“永琳决定把你这里当做药品制作的分基地。”
+rep_perk_th_eientei_p60_name,蓬莱分局
+rep_perk_th_eientei_p80_desc,永琳、铃仙的医疗品加价提高到 20%。
+rep_perk_th_eientei_p80_flavor,“你可靠的医疗品供应帮助了一个又一个患者。”
+rep_perk_th_eientei_p80_name,悬壶济世
+rep_perk_th_forest_n100_desc,来访权重 5，符卡压价 25%。五位魔法使预算降低 25%，自制药水降价 15%。空间站各势力声望每天下降 0.5。
+rep_perk_th_forest_n100_flavor,“宇佐见堇子似乎是外界人，而你最近在社交平台上看到了关于你店铺的负面言论。”
+rep_perk_th_forest_n100_name,外界的负面言论
+rep_perk_th_forest_n20_desc,来访权重 35，符卡压价 3%。
+rep_perk_th_forest_n20_flavor,“林间的顾客开始犹豫。”
+rep_perk_th_forest_n20_name,林间流言
+rep_perk_th_forest_n40_desc,来访权重 25，符卡压价 3%。
+rep_perk_th_forest_n40_flavor,“林间的顾客开始犹豫。”
+rep_perk_th_forest_n40_name,林间流言
+rep_perk_th_forest_n60_desc,来访权重 25，符卡压价 25%。魔理沙、爱丽丝、帕秋莉、白莲、成美的预算降低 25%。自制药水对所有人降价 15%。
+rep_perk_th_forest_n60_flavor,“你的店铺在魔法使圈子里臭名昭著。”
+rep_perk_th_forest_n60_name,魔法使的敌人
+rep_perk_th_forest_n80_desc,来访权重 25，符卡压价 25%。魔理沙、爱丽丝、帕秋莉、白莲、成美的预算降低 25%。自制药水对所有人降价 15%。
+rep_perk_th_forest_n80_flavor,“你的店铺在魔法使圈子里臭名昭著。”
+rep_perk_th_forest_n80_name,魔法使的敌人
+rep_perk_th_forest_p100_desc,用有效配方制作的符卡只耗墨 20 mL。
+rep_perk_th_forest_p100_flavor,“这是魔法使的独家配方，一般不告诉外人。”
+rep_perk_th_forest_p100_name,进阶魔法课堂
+rep_perk_th_forest_p20_desc,森林来客收购本势力符卡时加价 5%，森林顾客预算+10%。
+rep_perk_th_forest_p20_flavor,“弹幕最重要的就是火力DA☆ZE。”
+rep_perk_th_forest_p20_name,符卡供应
+rep_perk_th_forest_p40_desc,首次赠送星屑伞菇和暮炭层菇各 2 份。订阅炼药室后，魔理沙来访时有 30% 概率出售 1～8 份蘑菇，数量随魔法森林声望提升。
+rep_perk_th_forest_p40_flavor,“魔法森林很适合各种各样的蘑菇生长DA☆ZE，是提升魔力，释放魔法的好材料。”
+rep_perk_th_forest_p40_name,蘑菇专家
+rep_perk_th_forest_p60_desc,每个星期四赠送小瓜子 1 到 3颗，可用于制作符墨。
+rep_perk_th_forest_p60_flavor,“这些神奇的瓜子可以用来制作符墨。”
+rep_perk_th_forest_p60_name,符墨供应
+rep_perk_th_forest_p80_desc,用有效配方制作的符卡只耗墨 25 mL。
+rep_perk_th_forest_p80_flavor,“魔法森林的魔法使告诉你了如何更加高效的利用符墨。”
+rep_perk_th_forest_p80_name,基础魔法课堂
+rep_perk_th_hakugyokurou_n100_desc,来访权重 0，符卡压价 25%。幽幽子将于次日来访，触发死亡结局。
+rep_perk_th_hakugyokurou_n100_flavor,“幽幽子对你很不满意。”
+rep_perk_th_hakugyokurou_n100_name,操纵死亡程度的能力
+rep_perk_th_hakugyokurou_n20_desc,来访权重 25，符卡压价 25%。预算降低 30%。
+rep_perk_th_hakugyokurou_n20_flavor,“地狱没有必要浪费紧张的资金在这里。”
+rep_perk_th_hakugyokurou_n20_name,资金紧张
+rep_perk_th_hakugyokurou_n40_desc,来访权重 25，符卡压价 25%。预算降低 30%。
+rep_perk_th_hakugyokurou_n40_flavor,“地狱没有必要浪费紧张的资金在这里。”
+rep_perk_th_hakugyokurou_n40_name,资金紧张
+rep_perk_th_hakugyokurou_n60_desc,来访权重 15，符卡压价 25%。预算降低 30%。每周一映姬最先到店检查，包括暗格。违禁品总值每满 100 信用点增加 10 犯罪值。
+rep_perk_th_hakugyokurou_n60_flavor,“四季映姬与其他阎魔开始着手调查你的罪行。”
+rep_perk_th_hakugyokurou_n60_name,有罪
+rep_perk_th_hakugyokurou_n80_desc,来访权重 15，符卡压价 25%。预算降低 30%。每周一映姬最先到店检查，包括暗格。违禁品总值每满 100 信用点增加 10 犯罪值。
+rep_perk_th_hakugyokurou_n80_flavor,“四季映姬与其他阎魔开始着手调查你的罪行。”
+rep_perk_th_hakugyokurou_n80_name,有罪
+rep_perk_th_hakugyokurou_p100_desc,幽幽子的预算加成提高到 30%，食品加价提高到 15%。她会提前 1 天告知即将发生的异变。
+rep_perk_th_hakugyokurou_p100_flavor,“表面看起来呆呆的大小姐，实际上知道许多不为人知的真相。”
+rep_perk_th_hakugyokurou_p100_name,华胥的亡灵
+rep_perk_th_hakugyokurou_p20_desc,首次赠送庭师樱饭盒 2 份，幽幽子的采购预算增加 5%。
+rep_perk_th_hakugyokurou_p20_flavor,“你良好的声誉吸引了幽幽子的注意。”
+rep_perk_th_hakugyokurou_p20_name,白玉楼食堂
+rep_perk_th_hakugyokurou_p40_desc,幽幽子的采购预算增加 15%。
+rep_perk_th_hakugyokurou_p40_flavor,“白玉楼的大小姐对你的店十分赞赏。”
+rep_perk_th_hakugyokurou_p40_name,幽幽子的大厨
+rep_perk_th_hakugyokurou_p60_desc,每个星期五赠送冥宴樱盐 1 到 2份。
+rep_perk_th_hakugyokurou_p60_flavor,“白玉楼现在会将多余的樱盐送给你。”
+rep_perk_th_hakugyokurou_p60_name,冥界特产
+rep_perk_th_hakugyokurou_p80_desc,幽幽子收购食品、妖梦收购武器时各加价 8%。
+rep_perk_th_hakugyokurou_p80_flavor,“你商品得到了白玉楼赞赏。”
+rep_perk_th_hakugyokurou_p80_name,白玉楼供货商
+rep_perk_th_moriya_n100_desc,来访权重 10，符卡压价 10%。预算降低 15%。天子停止常规来访。
+rep_perk_th_moriya_n100_flavor,“你的店铺在天界臭名昭著。”
+rep_perk_th_moriya_n100_name,天界的不满
+rep_perk_th_moriya_n20_desc,来访权重 15，符卡压价 10%。预算降低 15%。
+rep_perk_th_moriya_n20_flavor,“山上的顾客以山路陡峭为由，渐渐减少前来你的店铺。”
+rep_perk_th_moriya_n20_name,山路陡峭
+rep_perk_th_moriya_n40_desc,来访权重 15，符卡压价 10%。预算降低 15%。
+rep_perk_th_moriya_n40_flavor,“山上的顾客以山路陡峭为由，渐渐减少前来你的店铺。”
+rep_perk_th_moriya_n40_name,山路陡峭
+rep_perk_th_moriya_n60_desc,来访权重 10，符卡压价 10%。预算降低 15%。天子停止常规来访。
+rep_perk_th_moriya_n60_flavor,“你的店铺在天界臭名昭著。”
+rep_perk_th_moriya_n60_name,天界的不满
+rep_perk_th_moriya_n80_desc,来访权重 10，符卡压价 10%。预算降低 15%。天子停止常规来访。
+rep_perk_th_moriya_n80_flavor,“你的店铺在天界臭名昭著。”
+rep_perk_th_moriya_n80_name,天界的不满
+rep_perk_th_moriya_p100_desc,山顶来客的预算增加 25%。天子偶尔带来天界珍宝，批发便宜 5%。
+rep_perk_th_moriya_p100_flavor,“你良好的名声甚至传到了天人的耳中，虽然可能只有天子这样的天人才会关注。”
+rep_perk_th_moriya_p100_name,天人的回礼
+rep_perk_th_moriya_p20_desc,首次赠送向日葵种子、大麻种子各 1 枚。
+rep_perk_th_moriya_p20_flavor,“守矢神社为你提供了一些多余的种子。”
+rep_perk_th_moriya_p20_name,种子物资
+rep_perk_th_moriya_p40_desc,首次赠送自动连作芯片 1 枚，早苗拜访时偶尔会赠送守矢清酒（随声望增加，最低1%，最高15%）
+rep_perk_th_moriya_p40_flavor,“作为守矢神社名誉教友，你可以得到一些守矢神社发放的福利。”
+rep_perk_th_moriya_p40_name,守矢教友
+rep_perk_th_moriya_p60_desc,每个星期一赠送向日葵种子、大麻种子各 1 枚。
+rep_perk_th_moriya_p60_flavor,“这是神社的多余种子，收下吧。”
+rep_perk_th_moriya_p60_name,种子补充
+rep_perk_th_moriya_p80_desc,每周六，早苗送来 200～750 mL 纯水，有 1% 概率改送瓶装泉水。
+rep_perk_th_moriya_p80_flavor,“听说空间站缺少干净的水源，守矢神社开始定期送你来自山顶的泉水。”
+rep_perk_th_moriya_p80_name,山顶洁泉
+rep_perk_th_sdm_n100_desc,来访权重 0，符卡压价 10%。停止常规来访。次日咲夜奉命到店，触发死亡结局。
+rep_perk_th_sdm_n100_flavor,“大小姐把你视作眼中钉，而你又是不受保护的外界人。”
+rep_perk_th_sdm_n100_name,大小姐的眼中钉
+rep_perk_th_sdm_n20_desc,来访权重 35，符卡收购价不变。预算降低 10%。
+rep_perk_th_sdm_n20_flavor,“红魔馆不需要从你这里买太多东西，妖精们更不要说了。”
+rep_perk_th_sdm_n20_name,节省开支
+rep_perk_th_sdm_n40_desc,来访权重 35，符卡收购价不变。预算降低 10%。
+rep_perk_th_sdm_n40_flavor,“红魔馆不需要从你这里买太多东西，妖精们更不要说了。”
+rep_perk_th_sdm_n40_name,节省开支
+rep_perk_th_sdm_n60_desc,来访权重 20，符卡压价 10%。预算降低 10%。
+rep_perk_th_sdm_n60_flavor,“雾之湖的居民也不是非来你的店铺不可。”
 rep_perk_th_sdm_n60_name,改道采购
-rep_perk_th_sdm_n80_desc,红魔馆来客少带 25% 的采购款，收购符卡的出价也降低 10%。
-rep_perk_th_sdm_n80_flavor,“大小姐退回了账本，红笔圈住的正好是你家店名。”
-rep_perk_th_sdm_n80_name,退回的预算
-rep_perk_th_sdm_p100_desc,红魔馆来客收购自家成员的符卡时，愿意多付 15%。
-rep_perk_th_sdm_p100_flavor,“这张归馆藏。咲夜，给它挑个晒不到太阳的位置。”
-rep_perk_th_sdm_p100_name,红魔馆的收藏
-rep_perk_th_sdm_p20_desc,帕秋莉会上门收购日用品、材料和模组，尤其留意星屑伞菇。首次接待该势力成员时，对方会送上一份小礼物。
-rep_perk_th_sdm_p20_flavor,“带伞的那朵蘑菇请单独包。孢子夹进书页，很难清理。”
-rep_perk_th_sdm_p20_name,图书馆采购单
-rep_perk_th_sdm_p40_desc,红魔馆来客的采购预算增加 10%。
-rep_perk_th_sdm_p40_flavor,“账上多批了一笔。要不要先看看那件一直没舍得买的？”
-rep_perk_th_sdm_p40_name,管家的钱袋
-rep_perk_th_sdm_p60_desc,红魔馆的人会更常到你的店里采购。
-rep_perk_th_sdm_p60_flavor,“红茶、灯油，再去当铺。咲夜连回程要用几分钟都算好了。”
-rep_perk_th_sdm_p60_name,女仆的采购路线
-rep_perk_th_sdm_p80_desc,红魔馆来客带来的采购预算增加 20%。
-rep_perk_th_sdm_p80_flavor,“大小姐在账单末尾签了名。女仆长这才解开第二只钱袋。”
-rep_perk_th_sdm_p80_name,大小姐批账
-rep_perk_th_village_n100_desc,神社的寻常顾客将停止来访。夜里偶尔会丢一件货，成摞的只少一份。次晨报告会列出失物，报警器和保险都帮不上忙。
-rep_perk_th_village_n100_flavor,“昨晚门闩响过一声。往常那时候，早有一张符贴在门上了。”
-rep_perk_th_village_n100_name,巫女收手
-rep_perk_th_village_n20_desc,神社的人渐渐少来你的店了。
-rep_perk_th_village_n20_flavor,“从前下山总有人捎句话，这几天倒清静。”
-rep_perk_th_village_n20_name,神社少客
-rep_perk_th_village_n40_desc,神社顾客收购符卡时，出价压低 5%。
-rep_perk_th_village_n40_flavor,“这角上蹭掉了一点墨。你也瞧见了吧？”
-rep_perk_th_village_n40_name,巫女还价
-rep_perk_th_village_n60_desc,神社的人会更少来店里做生意。
-rep_perk_th_village_n60_flavor,“走另一条路回去吧。今天也没什么非买不可的东西。”
-rep_perk_th_village_n60_name,石阶上的岔路
-rep_perk_th_village_n80_desc,神社顾客收符卡时，只肯出平常九成的价钱。
-rep_perk_th_village_n80_flavor,“赛钱箱里有多少，你要不要自己去听听？”
+rep_perk_th_sdm_n80_desc,来访权重 20，符卡压价 10%。预算降低 10%。琪露诺、大妖精停止常规来访，琪露诺停售毛玉及用品。
+rep_perk_th_sdm_n80_flavor,“雾之湖的妖精们觉得你的店铺很无聊。”
+rep_perk_th_sdm_n80_name,无聊的店铺
+rep_perk_th_sdm_p100_desc,开放红魔馆地图委托。本势力符卡收购价提高 15%。
+rep_perk_th_sdm_p100_flavor,“大小姐给你开了委托特许令。”
+rep_perk_th_sdm_p100_name,红魔馆之友
+rep_perk_th_sdm_p20_desc,首次赠送红馆晚钟茶和门房桂花糕各 1 份。订阅炼药室后，帕秋莉来访时有 30% 概率出售 1～8 份生料，数量随雾之湖声望提升。
+rep_perk_th_sdm_p20_flavor,“你良好的名声吸引了红魔馆的注意，帕秋莉会把她用不到的素材出售给你。”
+rep_perk_th_sdm_p20_name,多余素材
+rep_perk_th_sdm_p40_desc,雾之湖来客的采购预算增加 15%。
+rep_perk_th_sdm_p40_flavor,“雾之湖的客人们愿意花更多的钱在你的店里。”
+rep_perk_th_sdm_p40_name,好评
+rep_perk_th_sdm_p60_desc,"首次赠送雾湖冰晶 3 份。琪露诺每次前来都带 1～3 份雾湖冰晶和 2,000 mL 纯水出售。"
+rep_perk_th_sdm_p60_flavor,“快来看看本小姐的好东西！。”
+rep_perk_th_sdm_p60_name,冰精之友
+rep_perk_th_sdm_p80_desc,雾之湖来客的采购预算加成提高到 25%。
+rep_perk_th_sdm_p80_flavor,“不管是红魔馆还是雾之湖的妖精，她们都愿意在你的店铺消费。”
+rep_perk_th_sdm_p80_name,大批采购
+rep_perk_th_village_n100_desc,来访权重 0，符卡压价 15%。停止常规来访。夜间失窃初始 20%，每晚增加 5 个百分点，失窃后重置。声望页可花 20 信用点奉纳至 −95，每 7 天一次。
+rep_perk_th_village_n100_flavor,“一些妖精把你当做绝佳的恶作剧对象，而巫女对此完全无视。”
+rep_perk_th_village_n100_name,神社的无视
+rep_perk_th_village_n20_desc,来访权重 25，符卡收购价不变。
+rep_perk_th_village_n20_flavor,“博丽神社的人渐渐的不再来访。”
+rep_perk_th_village_n20_name,来客渐稀
+rep_perk_th_village_n40_desc,来访权重 25，符卡压价 5%。
+rep_perk_th_village_n40_flavor,“神社的顾客对符卡品质更加挑剔。”
+rep_perk_th_village_n40_name,挑剔的顾客
+rep_perk_th_village_n60_desc,来访权重 15，符卡压价 5%。
+rep_perk_th_village_n60_flavor,“你的店铺对于幻想乡并不是必要。”
+rep_perk_th_village_n60_name,减少光顾
+rep_perk_th_village_n80_desc,来访权重 15，符卡压价 15%。奉纳恢复到 −95 时，符卡压价 10%。
+rep_perk_th_village_n80_flavor,“符卡并不是一定要在你这里购买，为了售出符卡，你只能出更低价格。”
 rep_perk_th_village_n80_name,神社的低价
-rep_perk_th_village_p100_desc,博丽神社的客人收购符卡时，会多付 10%。
-rep_perk_th_village_p100_flavor,“灵梦看了一眼符面，把刚收起来的零钱又摸了出来。”
-rep_perk_th_village_p100_name,博丽神社的老主顾
-rep_perk_th_village_p20_desc,等灵梦介绍过你的店，其他幻想乡势力的顾客就会陆续登门。
-rep_perk_th_village_p20_flavor,“遇到看不懂价签的，耐心点。有些人可是头一回见信用点。”
-rep_perk_th_village_p20_name,巫女的引见
-rep_perk_th_village_p40_desc,神社来客会更常到你的店里买卖。
-rep_perk_th_village_p40_flavor,“下了石阶往哪儿走？问第三个人，指的还是这家店。”
-rep_perk_th_village_p40_name,参拜客指路
-rep_perk_th_village_p60_desc,神社的客人愿意多付 5% 收购店里的符卡。
-rep_perk_th_village_p60_flavor,“这道线一笔就能画完。嗯，手还挺稳。”
-rep_perk_th_village_p60_name,神社收符
-rep_perk_th_village_p80_desc,神社每七天送来两份植物纤维，开门时放在柜台上。柜台满了，留到有空位再送。
-rep_perk_th_village_p80_flavor,“纸是给你做符的。拿去垫桌脚，我下回可看得出来。”
-rep_perk_th_village_p80_name,神社的纸料
-rep_perk_th_youkai_mtn_n100_desc,妖怪之山的客人只会偶尔来店，收符卡时会少付 10%。
-rep_perk_th_youkai_mtn_n100_flavor,“封条贴得很高，正好让飞过去的人都看得见。”
-rep_perk_th_youkai_mtn_n100_name,山路封条
-rep_perk_th_youkai_mtn_n20_desc,《文文新闻》的通常订阅价涨到每份 12 信用点。
-rep_perk_th_youkai_mtn_n20_flavor,“逆风一趟算不算路费？主编说算。”
-rep_perk_th_youkai_mtn_n20_name,偏远投递
-rep_perk_th_youkai_mtn_n40_desc,山上的客人开始绕路，来店的次数少了。
-rep_perk_th_youkai_mtn_n40_flavor,“巡山路线改了。椛把地图折好，没说改在了哪儿。”
-rep_perk_th_youkai_mtn_n40_name,绕过店门
-rep_perk_th_youkai_mtn_n60_desc,妖怪之山的客人收符卡时，会少付 5%。
-rep_perk_th_youkai_mtn_n60_flavor,“这一角是旧的。记者最擅长发现细节。”
-rep_perk_th_youkai_mtn_n60_name,折角的符卡
-rep_perk_th_youkai_mtn_n80_desc,山上的客人很少来店。《文文新闻》的通常订阅价涨到每份 14 信用点。
-rep_perk_th_youkai_mtn_n80_flavor,“报纸照送。至于送报的人愿不愿意进门，那是另一回事。”
-rep_perk_th_youkai_mtn_n80_name,额外邮资
-rep_perk_th_youkai_mtn_p100_desc,《文文新闻》每份通常收 6 信用点。文收工具、荷取收模组时，会多付 10%。
-rep_perk_th_youkai_mtn_p100_flavor,“订报这几年，最肯掏钱的读者倒是卖过我两把好扳手。”
-rep_perk_th_youkai_mtn_p100_name,山上的老订户
-rep_perk_th_youkai_mtn_p20_desc,《文文新闻》的通常订阅价降到每份 8 信用点。首次接待该势力成员时，对方会送上一份小礼物。
-rep_perk_th_youkai_mtn_p20_flavor,“你的地址我会背，省下来的油墨算你便宜。”
-rep_perk_th_youkai_mtn_p20_name,报摊熟面孔
-rep_perk_th_youkai_mtn_p40_desc,妖怪之山的客人更常顺路来你的店。
-rep_perk_th_youkai_mtn_p40_flavor,“从山顶看得见招牌。文说，俯冲下来用不了多久。”
-rep_perk_th_youkai_mtn_p40_name,天狗的近道
-rep_perk_th_youkai_mtn_p60_desc,文来店里收工具，荷取还会替工坊收工具和模组。
-rep_perk_th_youkai_mtn_p60_flavor,“相机摔过几回，记者就知道该上哪儿配螺丝了。”
-rep_perk_th_youkai_mtn_p60_name,山上的工具单
-rep_perk_th_youkai_mtn_p80_desc,纸墨要涨价还是跌价，《文文新闻》会提前一天登出来，还会写明行情持续几天。
-rep_perk_th_youkai_mtn_p80_flavor,“别问我消息哪来的。明天记得看今天的报。”
-rep_perk_th_youkai_mtn_p80_name,印刷所的耳目
+rep_perk_th_village_p100_desc,神社来客收购符卡加价 10%，每 7 天送注连绳 1 根。神社以外的幻想乡顾客预算增加 10%。
+rep_perk_th_village_p100_flavor,“你证明了自己是个可靠的商人，博丽神社开始为你做担保（虽然可能是用强的）。”
+rep_perk_th_village_p100_name,博丽之友
+rep_perk_th_village_p20_desc,完成灵梦引见后，开放其他势力的常规来访。
+rep_perk_th_village_p20_flavor,“看来你这里暂时不会引起新的异变，我会将你推荐给幻想乡其他势力。”
+rep_perk_th_village_p20_name,巫女的推荐信
+rep_perk_th_village_p40_desc,首次赠送注连绳 2 根。高丽野阿吽每天有 20% 概率前来采购。
+rep_perk_th_village_p40_flavor,“灵梦觉得你这里的商品很不错，所以偶尔会派阿吽来这里进行采购。”
+rep_perk_th_village_p40_name,神社常客
+rep_perk_th_village_p60_desc,神社来客收购任意符卡时加价 5%，三月精开始前来出售战利品（批发价33%折扣，每个星期二前来）。
+rep_perk_th_village_p60_flavor,“你的名气越来越大，就连幻想乡的妖精都知道了。”
+rep_perk_th_village_p60_name,名声远扬
+rep_perk_th_village_p80_desc,每个星期二赠送植物纤维 2 份。
+rep_perk_th_village_p80_flavor,“神社每隔一段时间都会为你提供符卡原料。”
+rep_perk_th_village_p80_name,符卡制造商
+rep_perk_th_youkai_mtn_n100_desc,来访权重 10，符卡压价 10%。报费 20 信用点。椛、文、果停止常规来访。河童商店加价 15%。声望增长 ×0.75、损失 ×2，证据增加 33%。
+rep_perk_th_youkai_mtn_n100_flavor,“大天狗们对你十分敌视，其他的妖怪也在避免前往你的店铺。”
+rep_perk_th_youkai_mtn_n100_name,封山
+rep_perk_th_youkai_mtn_n20_desc,来访权重 35，符卡收购价不变。常规报费涨至 15 信用点。
+rep_perk_th_youkai_mtn_n20_flavor,“很不幸，最近纸价涨价了，所以报纸价格也跟着涨了。”
+rep_perk_th_youkai_mtn_n20_name,报费涨价
+rep_perk_th_youkai_mtn_n40_desc,来访权重 35，符卡收购价不变。常规报费涨至 15 信用点。
+rep_perk_th_youkai_mtn_n40_flavor,“很不幸，最近纸价涨价了，所以报纸价格也跟着涨了。”
+rep_perk_th_youkai_mtn_n40_name,报费涨价
+rep_perk_th_youkai_mtn_n60_desc,来访权重 15，符卡压价 5%。报费 15 信用点。全幻想乡声望增长变为 0.75 倍，损失变为 2 倍。犯罪留下的证据增加 33%。
+rep_perk_th_youkai_mtn_n60_flavor,“你的一举一动都在鸦天狗的监视下，而且报纸上也都报导的是你的负面新闻。”
+rep_perk_th_youkai_mtn_n60_name,天狗的监视
+rep_perk_th_youkai_mtn_n80_desc,来访权重 15，符卡压价 5%。报费 15 信用点。全幻想乡声望增长变为 0.75 倍，损失变为 2 倍。犯罪留下的证据增加 33%。
+rep_perk_th_youkai_mtn_n80_flavor,“你的一举一动都在鸦天狗的监视下，而且报纸上也都报导的是你的负面新闻。”
+rep_perk_th_youkai_mtn_n80_name,天狗的监视
+rep_perk_th_youkai_mtn_p100_desc,常规报费降至每份 3 信用点。首次赠送自动分拣芯片 1 枚，妖怪之山·麓顾客预算现在为+25%。
+rep_perk_th_youkai_mtn_p100_flavor,“你的好名声使得妖怪山的居民更愿意花钱。”
+rep_perk_th_youkai_mtn_p100_name,妖怪山之友
+rep_perk_th_youkai_mtn_p20_desc,《文文新闻》常规报费降至每份 6 信用点。
+rep_perk_th_youkai_mtn_p20_flavor,“你的举动开始引起天狗的注意。”
+rep_perk_th_youkai_mtn_p20_name,文文报友
+rep_perk_th_youkai_mtn_p40_desc,首次赠送铜绕组 2 件。
+rep_perk_th_youkai_mtn_p40_flavor,“河童送了你一些多余的材料。”
+rep_perk_th_youkai_mtn_p40_name,河童的礼物
+rep_perk_th_youkai_mtn_p60_desc,首次赠送银纹控制板和双路触点各 1 件。山麓来客的预算增加 15%。幻想乡各势力声望的增加和减少均变为 1.5 倍。
+rep_perk_th_youkai_mtn_p60_flavor,“你的店铺的名声通过天狗的报纸快速传播，当然有利有弊。”
+rep_perk_th_youkai_mtn_p60_name,鸦天狗的报纸
+rep_perk_th_youkai_mtn_p80_desc,《文文新闻》提前 1 天预告符卡和符墨的价格涨跌。
+rep_perk_th_youkai_mtn_p80_flavor,“这可是我的独家新闻Ayaya。”
+rep_perk_th_youkai_mtn_p80_name,文文的独家新闻
 th_brewing_barley_malt,大麦芽
 th_brewing_berry,莓果
 th_brewing_broad_cut,宽取馏分
@@ -7235,24 +7258,24 @@ th_hakurei_perks_hakurei_shrine_s_protection_has_been_withdrawn,博丽神社的�
 th_incident_announcement,{0}：{1}
 th_incident_bounty_paid,赏金 {0} 信用点，收条拍你柜台上了，拿好。
 th_incident_bounty_pending,赏金 {0} 信用点。柜台乱成这样，赶紧腾个空放收条。
-th_incident_effects_dawn_is_late_and_shops_keep_their,天迟迟不亮，店铺得整夜点灯。能量电池行情上涨25%。
+th_incident_effects_dawn_is_late_and_shops_keep_their,能量电池 +25%、符卡 +10%。
 th_incident_effects_en,中
-th_incident_effects_festival_winds_bring_rain_water_prices_fall,祭风带来雨水，水价下跌25%；祈丰仪式带动农用品行情上涨20%。
+th_incident_effects_festival_winds_bring_rain_water_prices_fall,水和配给水 −25%、农用品 +20%、符卡 +10%。
 th_incident_effects_incident_market,异变行情：
-th_incident_effects_mountain_gales_damage_street_fixtures_repair_demand,山风损坏沿街设施，修缮材料紧俏。材料行情上涨30%。
-th_incident_effects_scarlet_mist_obscures_daylight_increasing_lighting_demand,红雾遮住天光，照明耗电增加。能量电池行情上涨33%。
-th_incident_effects_spore_clouds_increase_demand_for_antidotes_and,孢子飘入街巷，驱毒与护理用药紧俏。医疗品行情上涨50%。
-th_incident_effects_spring_s_absence_strains_food_supplies_food,春意迟迟不归，食物供应吃紧。食品行情上涨50%。
-th_incident_effects_underground_heat_and_spirit_flames_raise_demand,地热与游火涌入街巷，饮水需求增加。水与配给水行情上涨50%。
+th_incident_effects_mountain_gales_damage_street_fixtures_repair_demand,文档和艺术品 −10%、符卡 +15%。开门免费送异变版，订户也只收这一份。
+th_incident_effects_scarlet_mist_obscures_daylight_increasing_lighting_demand,能量电池 +33%、医疗品 +10%、符卡 +10%。
+th_incident_effects_spore_clouds_increase_demand_for_antidotes_and,医疗品 +50%。
+th_incident_effects_spring_s_absence_strains_food_supplies_food,食品 +50%、符卡 +10%。
+th_incident_effects_underground_heat_and_spirit_flames_raise_demand,水和配给水 +50%、符卡 +10%。
 th_incident_faith_storm_desc,守矢神社四处招募信众，柜台上每天都多出一叠邀约便条。
 th_incident_faith_storm_name,风祝异变
 th_incident_false_moon_desc,早过了开门的时辰，外头还黑着。只有几缕光从窗缝斜照进来。
 th_incident_false_moon_name,永夜异变
 th_incident_gift_token,来客留下了「{0}」，谢你没有把那件事交给神社。
 th_incident_gift_with_rune,来客留下了「{0}」与一枚「{1}」符文印版，谢你没有把那件事交给神社。
-th_incident_mountain_gale_desc,天狗的疾风把山中的枫叶卷到街上，取材的快门声混进了风里。
-th_incident_mountain_gale_name,山岚骚动
-th_incident_mushroom_mist_desc,魔法森林飘来发光的孢子，细小的魔光沿着货架打转。
+th_incident_mountain_gale_desc,射命丸文把号外塞进了每一家店。读完两版，连今天是晴是雨都没弄明白。
+th_incident_mountain_gale_name,文文新闻异变
+th_incident_mushroom_mist_desc,雾雨魔理沙的实验放出了大量致幻孢子。连当铺的货架都像在眼前打转。
 th_incident_mushroom_mist_name,迷菇异变
 th_incident_plate_blocked,先腾块空出来，好放这枚「{0}」印版。
 th_incident_plate_given,这枚「{0}」印版顺手归你了，收好。
@@ -7277,7 +7300,7 @@ th_incident_visuals_ends_tomorrow, · 明日平息
 th_incidents_hakurei_shrine_accepted_the_report_and_paid,博丽神社收下了线索，送来赏金 {0} 信用点。巫女将在明晨平息异变。神社声望增加，对方势力的声望降低。
 th_incidents_hakurei_shrine_bounty_receipt,博丽神社 · 赏金收条
 th_incidents_has_ended,{0}已经平息。
-th_incidents_incident_test_unlock_other_faction_visitors_first,异变测试：须先开放其他势力来访，且当前不能有另一场异变。
+th_incidents_incident_test_unlock_other_faction_visitors_first,异变测试未启动。已有异变时，请先平息该异变或结束当前测试。
 th_incidents_reimu_left_a_rune_plate_on_the,灵梦把一枚「{0}」印版留在了柜台上。
 th_incidents_wanted_paid_credits_the_incident_will_end,通缉人：{0}。\n已付赏金：{1} 信用点。\n线索已收，明日去把异变彻底平了。\n——博丽灵梦
 th_ink_manual_doc_000,符墨转化机使用说明
@@ -7748,11 +7771,11 @@ th_trade_chen_introduction,I'm Chen! Lady Ran drew me a map.
 th_trade_chen_sell,我抱着{0}一路跑来的！快看看，卖给你！
 th_trade_chen_window,蓝大人叫我别乱花钱……可我一眼就相中窗里那个{0}了！快帮我算算钱够不够！
 th_trade_cirno_accept,就这么定啦！
-th_trade_cirno_buy,把{0}统统拿出来给本小姐瞧瞧！
-th_trade_cirno_goodbye,买完啦！本小姐走了！
+th_trade_cirno_buy,本小姐最近赚了一笔钱，把{0}统统拿出来给本小姐瞧瞧！
+th_trade_cirno_goodbye,买完啦！我要回去玩去了。
 th_trade_cirno_introduction,Cirno! Strongest fairy on the lake!
 th_trade_cirno_sell,瞪大眼睛瞧瞧我的{0}！厉害吧，快说值多少钱！
-th_trade_cirno_window,橱窗里的{0}是本小姐先看上的！本小姐要了，多少钱？
+th_trade_cirno_window,橱窗里的{0}可是本小姐先看上的呦！咱要了，多少钱？
 th_trade_eiki_accept,来历清楚，作价公允，成交。
 th_trade_eiki_buy,买卖假货，危害他人，扰乱秩序统统都是罪孽，\n赚钱这件事，本身就是善行，但是，金钱的内涵在于，通过赚取和使用它从而达成善行，\n虽然我并不是管理外界的阎魔，但是对他人说教，减轻他人的罪孽是我的责任，{0}，请拿来过目。
 th_trade_eiki_goodbye,莫因追求利润而失去本心，法律是人类所定下的约束。\n法无法制裁的罪过由我们阎魔来制裁，所以店主平常也要多积攒善行，也顺便替我留意小町是否在此偷闲。
@@ -8429,226 +8452,6 @@ book_th_fumo_interaction_11,博丽灵梦 → 高丽野阿吽　扫落叶
 book_th_fumo_interaction_12,秦心 → 古明地恋　交换笑脸
 th_cassette_deep_space_rebels_name,深宇宙の反乱軍～Exiled Star
 th_cassette_deep_space_rebels_original,原曲：輝く針の小人族 ～ Little Princess（上海アリス幻樂団）
-th_five_rooms_title,第二次永夜 · 须臾五室
-th_five_rooms_hall,五件信物
-th_five_rooms_hall_scene,五件信物排在竹席上。窗外，同一轮月亮挂在五扇窗里。
-th_five_rooms_bowl,石钵水镜间
-th_five_rooms_branch,蓬莱玉枝竹庭
-th_five_rooms_pelt,火鼠裘灯火间
-th_five_rooms_pearl,龙首珠望月间
-th_five_rooms_shell,燕之子安贝月门间
-th_five_rooms_well,井台
-th_five_rooms_lattice,窗格
-th_five_rooms_bell,木钟
-th_five_rooms_trellis,花架
-th_five_rooms_planter,枝盆
-th_five_rooms_cabinet,石柜
-th_five_rooms_lamp,裘与灯
-th_five_rooms_furnace,炉膛
-th_five_rooms_mould,印台
-th_five_rooms_stars,镜阵
-th_five_rooms_left,左壁
-th_five_rooms_right,右壁
-th_five_rooms_nest,燕巢
-th_five_rooms_toolbox,绳匣
-th_five_rooms_doors,月门
-th_five_rooms_threshold,岔路
-th_five_rooms_clock0,翻转漏壶
-th_five_rooms_clock1,拨动枝盆漏壶
-th_five_rooms_clock2,开合炉门
-th_five_rooms_clock3,点珠一拍
-th_five_rooms_clock4,翻转子安贝漏壶
-th_five_rooms_phase0_0,早刻 · 井水初涨
-th_five_rooms_phase0_1,晚刻 · 月照窗棂
-th_five_rooms_phase1_0,幼枝
-th_five_rooms_phase1_1,成枝
-th_five_rooms_phase1_2,枯枝
-th_five_rooms_phase2_0,合门 · 无焰
-th_five_rooms_phase2_1,开门 · 进风
-th_five_rooms_phase3_0,静拍
-th_five_rooms_phase3_1,第一拍
-th_five_rooms_phase3_2,第二拍
-th_five_rooms_phase4_0,晚刻 · 门后
-th_five_rooms_phase4_1,前刻 · 门前
-th_five_rooms_scene_well,井轮少了一截绳。帘角的铁钩在井栏上敲出轻响。
-th_five_rooms_scene_lattice,窗框上沿留着三道磨痕，从左到右是 ／、＼、／。
-th_five_rooms_scene_bell,木钟底部空着一只铜环。钟脚有三圈水印。
-th_five_rooms_scene_trellis,两只导枝环夹着瓷板。墙上钉着一幅园艺图。
-th_five_rooms_scene_planter,盆底朝左、朝前、朝右各有一道旧辙。石柜在右。
-th_five_rooms_scene_cabinet,一只楔的铜头露在柜底，指尖只碰得到边。
-th_five_rooms_scene_lamp,黑裘一面有细密针眼。灯座脚下露着一截圆销。
-th_five_rooms_scene_furnace,风箱摇臂松脱。炉口有一片坯料，炉门被压杆挡住半边。
-th_five_rooms_scene_mould,两半印模合成一道沟。压杆掠过炉门顶，留下一道擦痕。
-th_five_rooms_scene_stars,灯臂的轴套松了。旁边的镜座有同样大小的缺口。
-th_five_rooms_scene_left,一只铜环会自己弹回。珠座周围刻着两道月牙和一格空白。
-th_five_rooms_scene_right,右环的影子只勾出半扇门。第二枚月牙下有两道交叠的指印。
-th_five_rooms_scene_nest,风吹动窗扇，扇叶正好扫过燕巢旁的绳。
-th_five_rooms_scene_toolbox,匣上三枚结扣盘，与窗钩上的旧绳一样粗细。
-th_five_rooms_scene_doors,月门的影子朝屋内延伸。门后有东西落在石地上。
-th_five_rooms_scene_threshold,门槛在这里一分为二。左扇有竹节，右扇挂着弯月。
-th_five_rooms_items,手边
-th_five_rooms_item_rope,短绳与窗扣
-th_five_rooms_item_hook,帘钩
-th_five_rooms_item_water,盛水的石钵
-th_five_rooms_item_clapper,钟舌
-th_five_rooms_item_wedged,柜底铜楔
-th_five_rooms_item_pin,圆销
-th_five_rooms_item_soft,留住的一瞬
-th_five_rooms_item_cast,封片
-th_five_rooms_item_axle,灯臂轴套
-th_five_rooms_item_track,动作回声
-th_five_rooms_item_kit,木销与新绳
-th_five_rooms_item_shell,子安贝
-th_five_rooms_item_bolt,铜闩
-th_five_rooms_item_sealed,定形封片
-th_five_rooms_drawer,拉木屉
-th_five_rooms_winch,摇井轮
-th_five_rooms_curtain,翻看帘角
-th_five_rooms_latch,拨窗扣
-th_five_rooms_slat0,左窗片
-th_five_rooms_slat1,中窗片
-th_five_rooms_slat2,右窗片
-th_five_rooms_reflection,照看水镜
-th_five_rooms_tongue,摸钟底
-th_five_rooms_strike,敲钟
-th_five_rooms_gardenplan,展开园艺图
-th_five_rooms_ring0,左枝环
-th_five_rooms_ring1,右枝环
-th_five_rooms_plate,抬瓷板
-th_five_rooms_root,俯看根盘
-th_five_rooms_turnpot,转盆座
-th_five_rooms_wedge,推柜底铜楔
-th_five_rooms_map,展开柜内旧图
-th_five_rooms_pin,拔灯座卡销
-th_five_rooms_lining,翻裘照灯
-th_five_rooms_bellows,扶正风箱
-th_five_rooms_blank,触碰封片
-th_five_rooms_still,让漏壶停在封片上
-th_five_rooms_rotate,转动右半印模
-th_five_rooms_press,压下杠杆
-th_five_rooms_reverse,翻封片比裘纹
-th_five_rooms_chart,翻开残星图
-th_five_rooms_sleeve,取灯轴嵌镜架
-th_five_rooms_mirror0,左镜
-th_five_rooms_mirror1,中镜
-th_five_rooms_mirror2,右镜
-th_five_rooms_leftgrip,握住／放开左环
-th_five_rooms_record,点入记影
-th_five_rooms_pulse,点珠
-th_five_rooms_replay,拨至重演
-th_five_rooms_rightgrip,压下右环
-th_five_rooms_model,掀门影
-th_five_rooms_support,翻看巢下木托
-th_five_rooms_cord,挪窗绳
-th_five_rooms_cup,挂回水盏
-th_five_rooms_inlay,嵌入漏壶
-th_five_rooms_knots,展开残绳
-th_five_rooms_dial0,第一扣
-th_five_rooms_dial1,第二扣
-th_five_rooms_dial2,第三扣
-th_five_rooms_openbox,启匣
-th_five_rooms_copper,摸索门后石地
-th_five_rooms_knock,等待一响
-th_five_rooms_echo,唤回珠中手影
-th_five_rooms_advance,敲珠推进一拍
-th_five_rooms_sync,按住右闩环
-th_five_rooms_slide,推铜闩
-th_five_rooms_seal,嵌定形封片
-th_five_rooms_doorsign,摸门饰
-th_five_rooms_escape,推竹节门
-th_five_rooms_moonpath,推弯月门
-th_five_rooms_rope_found,干木屉滑开。短绳和一枚窗扣都已收在石钵旁。
-th_five_rooms_swollen,木屉吸饱水，拉环晃动，屉面纹丝不动。
-th_five_rooms_hook_found,帘角的铁钩落进掌中，钩眼可穿绳。
-th_five_rooms_wheel_empty,绳端散开，提桶的钩眼也空着。
-th_five_rooms_water_up,绳钩咬住井桶。石钵盛满了早刻的井水。
-th_five_rooms_well_dry,井桶刮过湿石壁，落不到水面。
-th_five_rooms_latch_set,铜扣扣合，三片窗格松开了。
-th_five_rooms_latch_missing,扣槽里只余两枚旧铆眼。
-th_five_rooms_lattice_marks,窗纸上的三条影子随窗片偏转。
-th_five_rooms_no_reflection,窗下只见半圈干涸的钵印。
-th_five_rooms_broken_light,三道光各照一处，水中映不全井沿。
-th_five_rooms_found_clapper,三线合一。倒影照出井沿反面的扣，扣后落出一枚钟舌。
-th_five_rooms_fitted,钟舌挂上木钟，铜环慢慢垂直。
-th_five_rooms_silent,木壳传来一声闷响，水面没有变化。
-th_five_rooms_strike1,第一响。水里映着月纹，门还闭着。
-th_five_rooms_strike2,第二响。月门向内开启，外头站着一个人。
-th_five_rooms_strike3,第三响。左右内闩的两条槽在水纹中重叠成一线。
-th_five_rooms_garden_marks,图上左环的磨痕越过枝梢，右环的磨痕贴着枝腹：↑　↓。
-th_five_rooms_stiff,枝节坚硬，扳动时整只盆都在动。
-th_five_rooms_twigs,嫩梢顺着木环的另一面穿过。
-th_five_rooms_pointer,瓷板已经升起。盆沿露出箭头，石柜右侧凹槽与它同高。
-th_five_rooms_pressed,瓷板压着枝梢，贴在架上。
-th_five_rooms_bare_axle,枯根缩回，轴盘露在盆下。
-th_five_rooms_covered_axle,枝根或瓷板抵着盆座，转轴只响了一声。
-th_five_rooms_direction,盆底转过一道辙，指针换了方向。
-th_five_rooms_cabinet_open,铜楔从柜底抬起，卡进柜盖下。旧图露出一角。
-th_five_rooms_deep_wedge,铜楔还在根尖够不到的柜底。
-th_five_rooms_two_routes,竹节门的路折回地上。弯月门的路直通月都押送道。
-th_five_rooms_lid_shuts,一松手，石盖又合上了。
-th_five_rooms_pin_out,圆销从灯座滑出，表面有风箱摇臂的磨痕。
-th_five_rooms_seam_light,火光穿过裘里，两半缝线合成一个菱形 ◇。
-th_five_rooms_black_fur,裘里乌黑一片，针脚摸得出却看不全。
-th_five_rooms_breath,插销咬合，风箱能把风送到炉膛。
-th_five_rooms_leaks,摇臂空转，风从裂缝逸走。
-th_five_rooms_mould_join,印模转过一面，两道半纹在台上相接。
-th_five_rooms_warm_blank,封片边缘发红，指端压出浅痕。
-th_five_rooms_cold_blank,封片冷硬，压杆碰上去发出脆响。
-th_five_rooms_held_soft,漏壶封住这一瞬。火光晃动，封片上的指痕留着。
-th_five_rooms_flame_blocks,敞开的炉门顶住压杆。
-th_five_rooms_bad_cast,印纹错开，封片边缘卷了起来。
-th_five_rooms_cast_ok,软封片在两道印纹之间定了形。
-th_five_rooms_seal_fit,翻过封片，菱纹与裘里重合。平背贴槽，凸纹朝外。
-th_five_rooms_no_cast,台上只有左右两半冷印模。
-th_five_rooms_star_marks,残图上三颗星的长轴依次偏向 ＼、／、＼。
-th_five_rooms_axle_ready,灯臂轴套卡进中镜。镜沿稳稳落回黑线。
-th_five_rooms_no_axle,镜座摇晃，空轴孔中透过一束月光。
-th_five_rooms_pearl_lit,三道月光会于珠心。墙上浮出一对门环的影。
-th_five_rooms_rays,反光在星盘上滑动，珠心仍暗着。
-th_five_rooms_left_down,左环握紧。掌下的弹簧绷直。
-th_five_rooms_left_up,指端松开，左环弹回石面。
-th_five_rooms_record_on,珠心出现一道空影，等待一轮三拍。
-th_five_rooms_record_end,一轮终了。指影收进珠内，左环弹回。
-th_five_rooms_no_echo,珠面只有自己的倒影。
-th_five_rooms_replay_on,手影悬在左环上方，珠心等待起拍。
-th_five_rooms_beat_light,月光移到下一道刻痕。
-th_five_rooms_dark_pearl,龙珠深处灰暗，敲击只有一声空响。
-th_five_rooms_hand_shadow,这一拍，记下的手影压住了左环。
-th_five_rooms_both_rings,两环同压，墙上的月门模型从中分开。
-th_five_rooms_half_door,半扇门轻轻动了一下便弹回原位。
-th_five_rooms_crossbar,横闩穿过两环。第二拍的手影留在龙珠深处。
-th_five_rooms_cord_taut,窗绳绷在扇叶旁，结扣挤成一团。
-th_five_rooms_knots_seen,展开断绳，两头的双环还在，中段交叉成十字：∞ × ∞。
-th_five_rooms_knot_dials,结盘在指下转动一格，绳纹换了样。
-th_five_rooms_box_open,锁簧缩回。匣里压着一根木销和一团新绳。
-th_five_rooms_locked_box,匣盖顶住锁舌，三个结扣轻轻作响。
-th_five_rooms_support_ok,木托在梁下，销头还在原处。
-th_five_rooms_split_support,木托断口朝外，碎贝壳埋在巢底。
-th_five_rooms_peg_set,木销穿过梁与巢托，托脚定住了。
-th_five_rooms_loose_support,巢托轻轻摇晃，梁孔里少了一根销。
-th_five_rooms_cord_safe,新绳系在梁侧，离开了窗扇的弧线。
-th_five_rooms_snapped,断绳缠在窗挂钩上，断面带着窗漆。
-th_five_rooms_empty_nest,燕子绕梁一圈，水盏轻轻摇动。
-th_five_rooms_shell_back,晚风撞开窗，燕巢仍在梁上。燕子低头饮水，衔来一枚完整子安贝。
-th_five_rooms_shell_inlay,贝壳与漏壶合拢。门打开前后，两刻都留在了掌心。
-th_five_rooms_socket,漏壶底座空着一道贝形槽。
-th_five_rooms_two_doors,两扇门的花纹各磨损了一边。身后是燕巢和月门的门闩。
-th_five_rooms_five_sockets,门上五道刻印仍未一同发亮。闩环纹丝不动。
-th_five_rooms_junko_approach,五件信物一同震动。月门外第一次响起叩门声。
-th_five_rooms_junko,第二声敲响，纯狐踏过押送月路，一手扣住辉夜的腕。她要用这位公主换回嫦娥。
-th_five_rooms_empty_floor,开门之前的地面上只有一道细长的旧印。
-th_five_rooms_bolt_taken,弹出的铜闩沉在袖中，带着三道凹印。
-th_five_rooms_slot_true,第三声落下。内闩两槽恰好交叠，随时会再错开。
-th_five_rooms_door_knock,石壁传来一声闷响，门闩稍稍移动。
-th_five_rooms_slot_skew,闩槽一高一低，回声从缝中漏了出去。
-th_five_rooms_held_rings,左侧手影和右手在同一拍压住闩环。
-th_five_rooms_bolt_home,铜闩贯穿两个槽口，仍可来回滑动。
-th_five_rooms_bolt_slips,铜闩在槽边滑过，门环弹了回来。
-th_five_rooms_seal_home,封片平背入槽，凸纹咬住铜闩。月门停了下来。
-th_five_rooms_moon_open,月路还在门外牵扯衣袖，竹节门推不开。
-th_five_rooms_escort_road,月纹门后尽是押送车辙，纯狐的影子投在路心。
-th_five_rooms_dawn,辉夜抽回衣袖，从竹节门脱身。永琳在外侧截断月路，纯狐的手落了空。五扇窗一起迎来天亮。
-th_five_rooms_morning,窗外天已亮。昨夜留下的物件，仍在原处。
 th_trade_aunn_introduction,你好唷！我是守护博丽神社的狛犬，高丽野阿吽！早就听说人里有家热闹的当铺，趁着搭档在神社那边替我看着门，我头一回跑来敲门，好新鲜呀！
 th_trade_aunn_buy,神社参道上还等着我回去看门呢！你手边有{0}吗？我想趁这会儿赶紧挑好唷！
 th_trade_aunn_window,打门外一探头就瞧见橱窗里的{0}了！亮闪闪的真好看，摆在窗边这件得要多少钱才买得起呀？
@@ -9721,36 +9524,1026 @@ th_kedama_v2_effect_kosuzu,小铃每夜与第一邻居都吃饱时，读一页�
 item_th_kedama_role_daiyousei_name,大妖精毛玉
 th_kedama_v2_skill_daiyousei,晨露早餐
 th_kedama_v2_effect_daiyousei,收毛前，若大妖精吃饱，且至少一只吃饱的邻居当夜新长到 8 格绒，她为本栏存一滴晨露。次夜首只实际进食的毛玉少耗 1 份饲料，计入本栏两份减免上限。每栏只存一滴，次夜过后消散。
-th_five_rooms_key_name,须臾钥
-th_five_rooms_key_desc,这把旧须臾钥已失效。可用 F9 一次领取五件信物，或安排铃仙逐日送来。
-th_five_rooms_key_ready,须臾钥已在柜台。双击钥匙进入密室。
-th_five_rooms_key_full,柜台放不下须臾钥。留出一格后再从 F9 领取。
-th_five_rooms_return_shop,退回当铺
-th_five_rooms_return_room,回到房间
-th_five_rooms_inspect,点击房间里的物件查看。
-th_five_rooms_save_failed,这一步未能存档，请重试。
-th_five_rooms_daily_f9,第二次永夜 · 开启每日送信物
-th_five_rooms_relics_f9,第二次永夜 · 一次领取五件信物
-th_five_rooms_need_shop,请在当铺内收起手上物品，等当前对话结束后再试。
-th_five_rooms_legacy_key,这把旧须臾钥已失效。可用 F9 一次领取五件信物，或安排铃仙逐日送来。
-th_five_rooms_relics_start_first,先用 F9 启动第二次永夜异变。
-th_five_rooms_relics_complete,五件信物已全部发放。
-th_five_rooms_relics_ready,五件信物已全部发放。店内双击任一件可进入对应密室。
-th_five_rooms_relics_full,柜台和仓库放不下剩余信物。留出对应格位后，再从 F9 领取剩余信物。
-th_five_rooms_relics_storage,暂时无法核对酒窖存货，信物等待发放。
-th_five_rooms_relics_scheduled,铃仙将按五难的顺序，每个营业日来送一件信物。
-th_five_rooms_courier_greet,辉夜大人托我给你捎来一件东西。余下的，我会一天送一件。
-th_five_rooms_relic_received,铃仙送来一件信物。店内双击可进入它对应的密室。
-th_five_rooms_missing_scene,这间密室的画面未载入。请核对安装包。
-th_five_rooms_relic_bowl,佛御石钵
-th_five_rooms_relic_bowl_desc,辉夜五难之一。在店内双击可进入石钵水镜间。
-th_five_rooms_relic_branch,蓬莱玉枝
-th_five_rooms_relic_branch_desc,辉夜五难之一。在店内双击可进入蓬莱玉枝竹庭。
-th_five_rooms_relic_pelt,火鼠裘
-th_five_rooms_relic_pelt_desc,辉夜五难之一。在店内双击可进入火鼠裘灯火间。
-th_five_rooms_relic_pearl,龙首五色珠
-th_five_rooms_relic_pearl_desc,辉夜五难之一。在店内双击可进入龙首珠望月间。
-th_five_rooms_relic_shell,燕之子安贝
-th_five_rooms_relic_shell_desc,辉夜五难之一。在店内双击可进入燕之子安贝月门间。
 th_enable_signboard_keepsakes,灯牌兼容
 th_enable_signboard_keepsakes_desc,启用后，已挂出并点亮的东方信物计入橱窗来访和异变。需要启用「更合理的广告牌/灯牌」。
+th_rift_address_sdm,红魔馆
+th_rift_address_hakugyokurou,白玉楼
+th_rift_address_moriya,守矢神社
+th_rift_address_youkai_mtn,妖怪之山
+th_rift_address_chireiden,地灵殿
+faction_th_human,人里
+faction_th_beast,畜生界
+th_client_saki_name,骊驹早鬼
+th_shot_reply_saki,这笔买卖到此为止。改天再来！
+th_client_mayumi_name,杖刀偶磨弓
+th_shot_reply_mayumi,交接中止。我先回去复命。
+rep_perk_th_human_p100_name,杜康造酒
+rep_perk_th_human_p100_desc,首次赠送酿酒增产芯片 1 枚。
+rep_perk_th_human_p100_flavor,“人里送来了一枚辅助造酒的芯片。”
+rep_perk_th_human_p80_name,汗牛充栋
+rep_perk_th_human_p80_desc,阿求首次赠送《幻想乡缘起》一本，双击可翻阅来客目录和采购偏好。
+rep_perk_th_human_p80_flavor,“稗田阿求为你留了一本亲手整理的来客名录。”
+rep_perk_th_human_p60_name,琼浆玉液
+rep_perk_th_human_p60_desc,每个星期三赠送蒸米、清酒米曲各 1 到 3份。
+rep_perk_th_human_p60_flavor,“人里开始把一些多余的酿酒农产品送给你。”
+rep_perk_th_human_p40_name,铃奈庵
+rep_perk_th_human_p40_desc,首次赠送稻米种子 2 枚。小铃每周一、周五各有 50% 概率来采购，每周至少来一次。
+rep_perk_th_human_p40_flavor,“小铃来人里采买时，常顺道来你店里看看。”
+rep_perk_th_human_p20_name,名声渐起
+rep_perk_th_human_p20_desc,首次赠送精米 3 份。每天有 30% 概率多来一位人里买家，另有 20% 概率改来一位典当客。两者互斥，无人可典当时买家概率为 50%。
+rep_perk_th_human_p20_flavor,“人里的居民听说这里开了一家不错的店铺。”
+rep_perk_th_human_n20_name,黑心商铺
+rep_perk_th_human_n20_desc,来访权重 10，符卡收购价不变。预算降低 10%。
+rep_perk_th_human_n20_flavor,“人里的商铺已经够好了，为什么非来你这不可？。”
+rep_perk_th_human_n40_name,黑心商铺
+rep_perk_th_human_n40_desc,来访权重 10，符卡收购价不变。预算降低 10%。
+rep_perk_th_human_n40_flavor,“人里的商铺已经够好了，为什么非来你这不可？。”
+rep_perk_th_human_n60_name,黑心商铺
+rep_perk_th_human_n60_desc,来访权重 10，符卡收购价不变。预算降低 10%。
+rep_perk_th_human_n60_flavor,“人里的商铺已经够好了，为什么非来你这不可？。”
+rep_perk_th_human_n80_name,被遗忘的店铺
+rep_perk_th_human_n80_desc,来访权重 5，符卡压价 10%。预算降低 25%。
+rep_perk_th_human_n80_flavor,“你的店铺渐渐被人里所遗忘，偶尔可能还会有几个急需购买东西的顾客前来。”
+rep_perk_th_human_n100_name,被遗忘的店铺
+rep_perk_th_human_n100_desc,来访权重 5，符卡压价 10%。预算降低 25%。
+rep_perk_th_human_n100_flavor,“你的店铺渐渐被人里所遗忘，偶尔可能还会有几个急需购买东西的顾客前来。”
+rep_perk_th_beast_p100_name,后勤供应
+rep_perk_th_beast_p100_desc,首次赠送炼制芯片 1 枚。采购预算加成提高到 30%。
+rep_perk_th_beast_p100_flavor,“畜生界的发展需要源源不断的物资。”
+rep_perk_th_beast_p80_name,矿产出售
+rep_perk_th_beast_p80_desc,每周日赠送铁、铜各 2 份。尤魔来店时出售多种材料，批发便宜 15%。
+rep_perk_th_beast_p80_flavor,“刚欲同盟征服畜生界也需要资金的支持。”
+rep_perk_th_beast_p60_name,物资赠送
+rep_perk_th_beast_p60_desc,首次赠送铁木机架、铜绕组各 1 件。
+rep_perk_th_beast_p60_flavor,“这些是多余的物资，作为你为畜生界提供帮助的奖励吧。”
+rep_perk_th_beast_p40_name,畜生界后勤部
+rep_perk_th_beast_p40_desc,畜生界来客的采购预算增加 20%。
+rep_perk_th_beast_p40_flavor,“军阀混战的畜生界需要大量物资补充，而你的店铺正好可以提供部分物资补充。”
+rep_perk_th_beast_p20_name,畜生界的奖励
+rep_perk_th_beast_p20_desc,首次赠送铁、铜各 2 份。
+rep_perk_th_beast_p20_flavor,“畜生界送你了一些多余的材料，美名其曰为奖赏。”
+rep_perk_th_beast_n20_name,谨慎验货
+rep_perk_th_beast_n20_desc,来访权重 35，符卡压价 10%。预算降低 10%。
+rep_perk_th_beast_n20_flavor,“畜生界对你商品变得更加挑剔。”
+rep_perk_th_beast_n40_name,谨慎验货
+rep_perk_th_beast_n40_desc,来访权重 35，符卡压价 10%。预算降低 10%。
+rep_perk_th_beast_n40_flavor,“畜生界对你商品变得更加挑剔。”
+rep_perk_th_beast_n60_name,黑名单
+rep_perk_th_beast_n60_desc,来访权重 10，符卡压价 10%。预算降低 10%。八千慧、早鬼停止常规来访。尤魔加价 30%。每晚可能受损或失窃，初始概率分别为 15% 和 10%，每天各加 5 个百分点，事发后重置对应概率。
+rep_perk_th_beast_n60_flavor,“你的行为荣幸使你成为了畜生界黑名单上的一员。”
+rep_perk_th_beast_n80_name,黑名单
+rep_perk_th_beast_n80_desc,来访权重 10，符卡压价 10%。预算降低 10%。八千慧、早鬼停止常规来访。尤魔加价 30%。每晚可能受损或失窃，初始概率分别为 15% 和 10%，每天各加 5 个百分点，事发后重置对应概率。
+rep_perk_th_beast_n80_flavor,“你的行为荣幸使你成为了畜生界黑名单上的一员。”
+rep_perk_th_beast_n100_name,除名
+rep_perk_th_beast_n100_desc,来访权重 0，符卡压价 10%。停止常规来访。次日收到动物灵寄来的包裹，触发死亡结局。
+rep_perk_th_beast_n100_flavor,“动物灵们已经受够你了。”
+th_incident_lost_hope_name,希望异变
+th_incident_lost_hope_desc,秦心遗失了希望之面。人里弥漫着厌世的情绪，村民纵情享乐，各方宗教家争相传道。
+item_th_incident_token_human_name,人里祈愿面信物
+th_incident_beast_spirits_name,兽灵异变
+th_incident_beast_spirits_desc,畜生界的争斗波及幻想乡，兽灵成群越境。灵梦已动身调查埴安神袿姬与动物灵势力的冲突。
+item_th_incident_token_beast_name,畜生界陶兽信物
+th_beast_lead,主犯　埴安神袿姬　　相关人　吉吊八千慧\n请留意上列两名参与者的行踪。
+th_incident_reply_saki,行，先去神社。路上我再跟你说那群兽灵是怎么跑出来的。
+th_incident_reply_mayumi,我会如实禀明袿姬大人的命令。请带路。
+th_incident_market_lost_hope,奢侈品、烟草、酒类和食品 +25%。
+th_incident_market_beast_spirits,符卡和材料 +25%。
+th_client_kokoro_name,秦心
+th_client_keiki_name,埴安神袿姬
+th_client_yachie_name,吉吊八千慧
+th_hope_tip,按住举报秦心
+th_hope_service,丢了希望之面的是秦心。她要是来店里找面具，按住神社呼叫钮叫我。
+th_warrant_unpictured,尚无画像
+th_warrant_principal,主犯
+th_warrant_participant,参与
+th_hope_lead,有人在祭典散场后见过秦心。\n她一路询问失落的希望之面，最后消失在人里的旧戏台旁。
+th_hope_instruction,秦心到柜台后，按住神社呼叫钮举报她。\n神社受理后，翌日平息异变。
+th_hope_desc,双击查看通缉令。秦心到柜台后，按住神社呼叫钮举报她。
+th_bb_extra_0_brief0,本报观察　今日开门的店，绝大多数把门打开了。
+th_bb_extra_0_brief1,失物招领　拾得一张寻物启事，失主请另写一张。
+th_bb_extra_0_0_title,博丽神社听见一响
+th_bb_extra_0_0_source,【神社蹲点】
+th_bb_extra_0_0_0,清晨，赛钱箱里传出清脆的一声。灵梦从被炉里探出了头。
+th_bb_extra_0_0_1,记者应邀将硬币再投一次，以便核对两次声响是否相同。
+th_bb_extra_0_0_2,巫女认为样本太少。本报已向财务申请第三次采访。
+th_bb_extra_0_1_title,本店今日也有明日
+th_bb_extra_0_1_source,【当铺街访】
+th_bb_extra_0_1_0,记者问掌柜，门上那块「明日再来」的木牌，挂了多少天了。
+th_bb_extra_0_1_1,掌柜说记不清了，请我明日再来。
+th_bb_extra_0_1_2,次日追访，木牌仍在。掌柜指着木牌称，答复已经写得非常清楚。
+th_bb_extra_0_2_title,一碗茶水疑似变浅
+th_bb_extra_0_2_source,【参道特写】
+th_bb_extra_0_2_0,灵梦给记者倒了满满一碗茶。谈话间，茶水竟下降了半寸。
+th_bb_extra_0_2_1,经反复回想，期间只有记者喝过两口。
+th_bb_extra_0_2_2,巫女把茶壶收进了柜子。余下半碗现由本报记者严密看管。
+th_bb_extra_0_3_title,本报郑重刊登更正
+th_bb_extra_0_3_source,【校对室来信】
+th_bb_extra_0_3_0,昨日报中「神社今日无人来访」一句有误，特向读者致歉。
+th_bb_extra_0_3_1,记者昨日亲赴神社核实此事，理当也算一人。
+th_bb_extra_0_3_2,灵梦要求更正为「一位也没带钱来」。本报保留意见。
+th_bb_extra_1_brief0,天气快报　雾之湖能见度取决于您站得离湖有多近。
+th_bb_extra_1_brief1,本版水分充足，晾干后字数不变。
+th_bb_extra_1_0_title,湖底仍然位于水下
+th_bb_extra_1_0_source,【雾之湖调查】
+th_bb_extra_1_0_0,记者请大妖精在岸边扶好竹竿，亲自量了量湖水的深浅。
+th_bb_extra_1_0_1,每换一个地方，竿子下端都先湿，上端后湿。
+th_bb_extra_1_0_2,最后一次，上端也湿了。大妖精说，是记者把竿子拿反了。
+th_bb_extra_1_1_title,冰块失踪只留水迹
+th_bb_extra_1_1_source,【湖畔急电】
+th_bb_extra_1_1_0,琪露诺把一块冰放在太阳底下，命记者盯牢，自己转身去取证人。
+th_bb_extra_1_1_1,证人赶到时，现场只剩一摊水。
+th_bb_extra_1_1_2,琪露诺伸手一碰，冰块当场归案。证人认为此案可以再办一次。
+th_bb_extra_1_2_title,钓到鱼之前发生了什么
+th_bb_extra_1_2_source,【垂钓专栏】
+th_bb_extra_1_2_0,一位钓客从天亮起便坐在湖边，始终没有提竿。
+th_bb_extra_1_2_1,「在等鱼咬钩。」他解释道。记者于是蹲下来等他等到鱼。
+th_bb_extra_1_2_2,傍晚，两人一致认为，今天等得最久的，恐怕还是鱼饵。
+th_bb_extra_1_3_title,倒影拒绝单独受访
+th_bb_extra_1_3_source,【摄影手记】
+th_bb_extra_1_3_0,本报记者在水边发现另一位戴红帽的记者，动作十分可疑。
+th_bb_extra_1_3_1,我一举相机，她就把镜头对准了我。
+th_bb_extra_1_3_2,为避开同行，我退到树后。对方显然也不愿透露自己的行踪。
+th_bb_extra_2_brief0,馆内公告　本报不可外借，已经借走的请读完再说。
+th_bb_extra_2_brief1,夜间专递　红魔馆的早安，请酌情在傍晚使用。
+th_bb_extra_2_0_title,红魔馆今日准点报时
+th_bb_extra_2_0_source,【钟楼直击】
+th_bb_extra_2_0_0,钟楼敲了十二下。为查清这十二下是否准时，本报记者请咲夜再来一遍。
+th_bb_extra_2_0_1,她答应了。眨眼间，我又站在楼下，手里多了一份写完的稿子。
+th_bb_extra_2_0_2,翻开稿子，第一句是「钟楼敲了十二下」。
+th_bb_extra_2_1_title,门卫上班时身处门口
+th_bb_extra_2_1_source,【红魔馆门前】
+th_bb_extra_2_1_0,三名路人分别从东、西、正面看见红美铃站在门口。
+th_bb_extra_2_1_1,记者特意绕到门内，发现从背后看，她仍在门口。
+th_bb_extra_2_1_2,美铃问我怎么进来的。关于这一点，明日将从门外继续调查。
+th_bb_extra_2_2_title,厚书最后一页在最后
+th_bb_extra_2_2_source,【大图书馆书评】
+th_bb_extra_2_2_0,帕秋莉推荐了一本很厚的书，叮嘱记者切勿漏看结尾。
+th_bb_extra_2_2_1,我用一下午翻到最后一页，终于找到一行小字。
+th_bb_extra_2_2_2,「下卷待续。」馆员随后搬来了更厚的一本。
+th_bb_extra_2_3_title,茶会座位空出一个
+th_bb_extra_2_3_source,【洋馆社交版】
+th_bb_extra_2_3_0,大小姐在长桌尽头留了一个空位，称是给迟到的客人预备的。
+th_bb_extra_2_3_1,记者坐下试了试，空位立即消失。
+th_bb_extra_2_3_2,女仆长请我起来。失踪的空位就此找回，茶会照常进行。
+th_bb_extra_3_brief0,竹林路况　从原路返回的游客，普遍先到过别处。
+th_bb_extra_3_brief1,兔报平安　今日失踪的年糕已经找到了，详情不便公开。
+th_bb_extra_3_0_title,迷途者找到自己
+th_bb_extra_3_0_source,【竹林寻人处】
+th_bb_extra_3_0_0,一位旅人捡到寻人启事，发现纸上画的竟是自己。
+th_bb_extra_3_0_1,他大喜，立刻循着落款赶往失主家报信。
+th_bb_extra_3_0_2,家人喜极而泣，唯独报案的兔子坚持要领两份带路费。
+th_bb_extra_3_1_title,永远亭开出休息证明
+th_bb_extra_3_1_source,【诊室独家】
+th_bb_extra_3_1_0,永琳建议记者少熬夜，最好在子时前睡下。
+th_bb_extra_3_1_1,为观察早睡有何好处，我在床边守了整夜。
+th_bb_extra_3_1_2,今晨复诊，大夫默默把昨天那张药方又递给了我。
+th_bb_extra_3_2_title,满月缺了一小口
+th_bb_extra_3_2_source,【庭院观测】
+th_bb_extra_3_2_0,辉夜指着盘中月亮，邀记者欣赏这难得一见的天象。
+th_bb_extra_3_2_1,兔子们一拥而上。月面接连出现半圆形缺口，转眼消失。
+th_bb_extra_3_2_2,经查，盛放月亮的盘子里还剩一点豆沙。
+th_bb_extra_3_3_title,本次采访全程保密
+th_bb_extra_3_3_source,【因幡帝口述】
+th_bb_extra_3_3_0,帝收下采访费，凑到记者耳边，小声说了一件天大的秘密。
+th_bb_extra_3_3_1,按约定，记者不得向任何人透露。
+th_bb_extra_3_3_2,编者问这块空白怎么办。帝又付了一笔广告费，要求登出本文。
+th_bb_extra_4_brief0,林间预警　扫帚横放时，请留意扫帚的两头。
+th_bb_extra_4_brief1,读者问答　把这张报纸对折两次，里面的消息仍只有一份。
+th_bb_extra_4_0_title,魔法使归还借条
+th_bb_extra_4_0_source,【森林快讯】
+th_bb_extra_4_0_0,魔理沙今日专程前往红魔馆，将借书时写下的借条交还馆员。
+th_bb_extra_4_0_1,馆员接过借条，追问书在何处。
+th_bb_extra_4_0_2,「你看，借条都还在这儿，书当然还在借啊。」
+th_bb_extra_4_1_title,人偶剧谢幕多达六次
+th_bb_extra_4_1_source,【剧场后排】
+th_bb_extra_4_1_0,爱丽丝的人偶剧昨晚大获成功，台上演员足足鞠了六次躬。
+th_bb_extra_4_1_1,第七次，爱丽丝终于在后台解开了缠住的线。
+th_bb_extra_4_1_2,观众对这段幕后花絮尤为满意，又鼓起了掌。
+th_bb_extra_4_2_title,蘑菇图鉴增补一条
+th_bb_extra_4_2_source,【野外手册】
+th_bb_extra_4_2_0,记者捡到一只陌生蘑菇，特向魔理沙请教辨认方法。
+th_bb_extra_4_2_1,她翻到图鉴末页，用胶水把蘑菇粘在了空白处。
+th_bb_extra_4_2_2,「下回再碰见，跟这只长一样的就是这只。」
+th_bb_extra_4_3_title,香霖堂新品用途查明
+th_bb_extra_4_3_source,【外界奇物】
+th_bb_extra_4_3_0,霖之助断言，一只黄铜小铃的用途是叫店主前来。
+th_bb_extra_4_3_1,记者连按三次，店主果然从书堆后出现了三次。
+th_bb_extra_4_3_2,第四次，店主收走了铃。关于铃的第二种用途，他拒绝透露。
+th_bb_extra_5_brief0,冥界花讯　昨日落下的花瓣，今日没有一片飞回原枝。
+th_bb_extra_5_brief1,宴席通知　空盘可续，盘内食物须另行申请。
+th_bb_extra_5_0_title,赏花宴提前结束
+th_bb_extra_5_0_source,【白玉楼宴会】
+th_bb_extra_5_0_0,幽幽子致辞说，诸位不必等她讲完，可以先动筷子。
+th_bb_extra_5_0_1,妖梦把这句话从头到尾记在了簿子上。
+th_bb_extra_5_0_2,等她放下笔，桌上只剩一张写着「诸位不必等」的纸。
+th_bb_extra_5_1_title,庭师追查半个脚印
+th_bb_extra_5_1_source,【园艺周刊】
+th_bb_extra_5_1_0,妖梦清早发现，刚扫过的石阶上竟有半枚鞋印。
+th_bb_extra_5_1_1,她抬脚比了比，大小正好合适。
+th_bb_extra_5_1_2,现在阶上有一枚半。为免案情继续扩大，庭师决定改从草地走。
+th_bb_extra_5_2_title,摆渡船即将靠岸
+th_bb_extra_5_2_source,【三途河航讯】
+th_bb_extra_5_2_0,小町说，只要再划几桨，乘客就能看见对岸。
+th_bb_extra_5_2_1,乘客问还差几桨。她放下桨，掰着手指给大家算。
+th_bb_extra_5_2_2,据本报截稿时的消息，船与对岸的距离保持稳定。
+th_bb_extra_5_3_title,裁判当庭分出黑白
+th_bb_extra_5_3_source,【彼岸旁听】
+th_bb_extra_5_3_0,两名棋手为棋盘上的一颗棋子争得面红耳赤，特请映姬裁断。
+th_bb_extra_5_3_1,映姬只看一眼，便说这颗是白的。
+th_bb_extra_5_3_2,两人深表赞同。至于轮到谁下，双方还在争。
+th_bb_extra_6_brief0,地底气象　今日气温偏高，测量员离炉子近了一步。
+th_bb_extra_6_brief1,温泉告示　请先脱下本报，再行入浴。
+th_bb_extra_6_0_title,采访提纲被提前念完
+th_bb_extra_6_0_source,【地灵殿会客室】
+th_bb_extra_6_0_0,记者刚坐下，觉便说「是的」「偶尔」「这题我妹妹来答」。
+th_bb_extra_6_0_1,我取出采访本，发现问题排列顺序完全吻合。
+th_bb_extra_6_0_2,只有最后一题没问成。觉说，记者自己也还没有想好。
+th_bb_extra_6_1_title,寻人启事撤下又贴上
+th_bb_extra_6_1_source,【旧地狱街角】
+th_bb_extra_6_1_0,恋恋不见了。众人写好寻人启事，正巧碰见她来借浆糊。
+th_bb_extra_6_1_1,她热心帮忙，把自己的画像贴在了最醒目的地方。
+th_bb_extra_6_1_2,大家忙着揭下来还给她，转过身去，只好再贴一次。
+th_bb_extra_6_2_title,猫车准点通过第三次
+th_bb_extra_6_2_source,【车轮专访】
+th_bb_extra_6_2_0,阿燐推着空车绕过记者三次，每次都说马上就到。
+th_bb_extra_6_2_1,记者跟上去才发现，她正在找一个地方停车。
+th_bb_extra_6_2_2,最后她停在了起点。那里刚刚空出来，因为记者跟上去了。
+th_bb_extra_6_3_title,炉边烤薯外熟内烫
+th_bb_extra_6_3_source,【火力试吃】
+th_bb_extra_6_3_0,阿空问记者想吃几分熟的烤薯。记者答，拿得住就行。
+th_bb_extra_6_3_1,递到手里时，果然拿得住。
+th_bb_extra_6_3_2,只是手里多了一双厚手套。阿空说，这样就不用改炉温了。
+th_bb_extra_7_brief0,山路指引　迷路者可在路口等候另一位迷路者。
+th_bb_extra_7_brief1,今日风向　风车不同意旗子的说法，双方仍在转述。
+th_bb_extra_7_0_title,索道首班车拔得头筹
+th_bb_extra_7_0_source,【山麓交通】
+th_bb_extra_7_0_0,首班车今天又是第一辆到山顶的车。这已是它连续第七天夺冠。
+th_bb_extra_7_0_1,记者采访了紧随其后的第二班车乘客，问他们有何感想。
+th_bb_extra_7_0_2,「我本来把闹钟拨早了。」一位乘客说，「但我想坐着。」
+th_bb_extra_7_1_title,河童研制自动按键机
+th_bb_extra_7_1_source,【工房试用】
+th_bb_extra_7_1_0,荷取展示了一台新机器，只要按下左边的按钮，机械臂便会按下右边的按钮。
+th_bb_extra_7_1_1,记者问右边按钮有什么用。
+th_bb_extra_7_1_2,荷取按给我看。左边的按钮弹了起来。
+th_bb_extra_7_2_title,天狗拍到罕见背影
+th_bb_extra_7_2_source,【同业观察】
+th_bb_extra_7_2_0,果声称拍到了射命丸文工作时极少被人见到的一面。
+th_bb_extra_7_2_1,照片里，本报记者背朝镜头，在树下认真写稿。
+th_bb_extra_7_2_2,我请她再拍一张正面。她说，那一面就不稀奇了。
+th_bb_extra_7_3_title,哨兵视力再获肯定
+th_bb_extra_7_3_source,【远眺实录】
+th_bb_extra_7_3_0,椛从瀑布上看见记者在山脚举了一张白纸。
+th_bb_extra_7_3_1,「上面一个字也没写。」她准确说出。
+th_bb_extra_7_3_2,这本是我的采访提纲。她看得太早，我还没来得及动笔。
+th_bb_extra_8_brief0,寺子屋习题　若今天是今天，明天的昨天是哪一天？
+th_bb_extra_8_brief1,本栏答疑　上期征集的疑问已整理成一批新问题。
+th_bb_extra_8_0_title,寺子屋放学铃受期待
+th_bb_extra_8_0_source,【教育现场】
+th_bb_extra_8_0_0,慧音问孩子们，一天里最爱听见什么声音。全班安静下来。
+th_bb_extra_8_0_1,记者以为这个问题太难，正要代为解围，屋外的铃响了。
+th_bb_extra_8_0_2,孩子们齐声喊「就是这个」，随即结束了本次座谈。
+th_bb_extra_8_1_title,百年旧账又老了一天
+th_bb_extra_8_1_source,【稗田家档案】
+th_bb_extra_8_1_0,阿求昨日理出一本整整一百年前的旧账，邀记者今日前去查阅。
+th_bb_extra_8_1_1,不料一夜过去，账本已是一百年零一天前的旧账。
+th_bb_extra_8_1_2,为保报道准确，本报决定不再推迟刊登。
+th_bb_extra_8_2_title,借书人归还一片秋叶
+th_bb_extra_8_2_source,【铃奈庵失物栏】
+th_bb_extra_8_2_0,小铃从退回的书里抖出一片压平的枫叶，贴出招领告示。
+th_bb_extra_8_2_1,失主很快赶来，翻开书，把叶子夹了回去。
+th_bb_extra_8_2_2,「我上回就读到这儿。」他顺手把书又借走了。
+th_bb_extra_8_3_title,早市出现最后一只饼
+th_bb_extra_8_3_source,【人里食讯】
+th_bb_extra_8_3_0,老板大声吆喝，笼里只剩最后一只饼。记者当即买下。
+th_bb_extra_8_3_1,他掀开旁边一笼，又吆喝起来。
+th_bb_extra_8_3_2,对于本报记者的质疑，老板强调，每一笼都有权拥有自己的最后一只。
+th_bb_extra_9_brief0,守矢神签　若对本签不满意，可将纸翻面，背面无此说法。
+th_bb_extra_9_brief1,雨具广告　本伞撑开后，伞下自有一小块阴天。
+th_bb_extra_9_0_title,奇迹按约定准时出现
+th_bb_extra_9_0_source,【山顶连线】
+th_bb_extra_9_0_0,早苗预告，正午会有一张纸从空中落进记者手里。
+th_bb_extra_9_0_1,正午，她爬上台阶，松开了手。记者接住那张纸。
+th_bb_extra_9_0_2,纸条背面写着「谢谢配合，下次请站近一点」。
+th_bb_extra_9_1_title,神明募集许愿名额
+th_bb_extra_9_1_source,【信众之声】
+th_bb_extra_9_1_0,神奈子请参拜者写下最想实现的一个愿望。头一位信众写了「再许一个」。
+th_bb_extra_9_1_1,巫女只好又递给他一张纸。
+th_bb_extra_9_1_2,目前已有七张纸用于满足同一个愿望，队伍还没向前挪动。
+th_bb_extra_9_2_title,青蛙大会尚未散会
+th_bb_extra_9_2_source,【池边纪要】
+th_bb_extra_9_2_0,诹访子主持了一场池边大会，约定赞成的请叫一声，反对的请保持安静。
+th_bb_extra_9_2_1,池塘里立刻响成一片。
+th_bb_extra_9_2_2,大会不得不延长。记录员要等它们安静下来，才能听清有多少反对票。
+th_bb_extra_9_3_title,石阶数目各执一词
+th_bb_extra_9_3_source,【参拜指南】
+th_bb_extra_9_3_0,记者登山时数了九十九级石阶，下山时却只数到九十八。
+th_bb_extra_9_3_1,早苗问我少的那一级在哪儿。
+th_bb_extra_9_3_2,我回头一看。她说「你先从那一级上下来再说」。
+th_bb_extra_10_brief0,演出预告　今晚加演安可曲，观众务必记得先喊安可。
+th_bb_extra_10_brief1,邻里快报　隔壁传来的声音，经查来自另一面墙的那边。
+th_bb_extra_10_0_title,命莲寺山门传来回音
+th_bb_extra_10_0_source,【晨间唱和】
+th_bb_extra_10_0_0,记者在山门前喊了一声「有人吗」，远处也传来一声「有人吗」。
+th_bb_extra_10_0_1,我赶紧答「有」。对方也说「有」。
+th_bb_extra_10_0_2,响子扫完门前的地，特地谢谢我陪她练了半天嗓子。
+th_bb_extra_10_1_title,吓人计划惊动本人
+th_bb_extra_10_1_source,【雨巷见闻】
+th_bb_extra_10_1_0,小伞躲在拐角处，想给下一个路人一个惊喜。
+th_bb_extra_10_1_1,等待期间，身后突然传来一声喷嚏。小伞吓得跳了起来。
+th_bb_extra_10_1_2,她为此次惊吓打了满分，随后发现喷嚏是自己打的。
+th_bb_extra_10_2_title,演奏会静场曲大获好评
+th_bb_extra_10_2_source,【夜雀乐评】
+th_bb_extra_10_2_0,乐队试音前，请大家保持片刻安静。台下照办。
+th_bb_extra_10_2_1,一曲终了，邻居特地过来点曲，要求再来一遍最开始那段。
+th_bb_extra_10_2_2,米斯蒂娅问他要多长。他说，最好能唱到天亮。
+th_bb_extra_10_3_title,住持一言令全场点头
+th_bb_extra_10_3_source,【讲堂速记】
+th_bb_extra_10_3_0,白莲讲完一段很长的道理，抬头望了望，堂下人人都在点头。
+th_bb_extra_10_3_1,记者赶忙请身旁听众复述其中最打动他的一句。
+th_bb_extra_10_3_2,他揉揉眼睛说「方才讲到哪儿了？」
+th_bb_extra_11_brief0,本报销量　每送出一份免费报纸，库存恰好减少一份。
+th_bb_extra_11_brief1,截稿通知　没赶上本期的新闻，读者在本期将无法读到。
+th_bb_extra_11_0_title,本报独家获得本报
+th_bb_extra_11_0_source,【编辑部特讯】
+th_bb_extra_11_0_0,今晨，记者在印刷机旁取得一份尚未送到任何读者手中的《文文。新闻》。
+th_bb_extra_11_0_1,翻至头版，上面竟已登出记者取得这份报纸的消息。
+th_bb_extra_11_0_2,为抢在同行之前，本报决定立即把它送走。
+th_bb_extra_11_1_title,读者来信只有四个字
+th_bb_extra_11_1_source,【来信选登】
+th_bb_extra_11_1_0,一位热心读者寄来四个字「少写废话」。本报深受启发。
+th_bb_extra_11_1_1,为准确传达其本意，编辑召集记者开了两个时辰的会。
+th_bb_extra_11_1_2,会议记录较长，决定分上中下三篇刊载。敬请期待。
+th_bb_extra_11_2_title,独家专访拒绝受访者
+th_bb_extra_11_2_source,【深度人物】
+th_bb_extra_11_2_0,「请问您愿意接受采访吗？」记者问。
+th_bb_extra_11_2_1,「不愿意。」对方回答，并请记者将这句话原封不动地登出来。
+th_bb_extra_11_2_2,以上为本次专访全部内容。应受访者要求，文中未删一字。
+th_bb_extra_11_3_title,空白版面抢救成功
+th_bb_extra_11_3_source,【排版室手记】
+th_bb_extra_11_3_0,付印前夕，编辑发现本版右下方还缺一篇稿子，急命记者填补。
+th_bb_extra_11_3_1,我问空白有多大。她拿笔比了比，说再写两行就够。
+th_bb_extra_11_3_2,我写到这里，她喊了一声「停」。
+th_bb_extra_service,异变期间每天开门白送一份《文文。新闻》，无论是否订阅都只送异变版。勾选状态保留到异变结束。
+th_bb_extra_desc,文文亲自送来的异变专刊。两版满满当当，至于写了些什么……
+th_play_flow_test_press,文文新闻异变 · 测试／结束
+th_play_flow_test_hope,希望异变 · 测试／结束
+th_play_flow_test_beasts,兽灵异变 · 测试／结束
+th_play_flow_test_safe,请在店内放下手中的物品，再开始异变测试。
+th_play_flow_test_running,请先结束正在测试的异变。正常发生的异变须按原流程平息。
+th_beast_call_0,快点快点！
+th_beast_call_1,这块地盘归我！
+th_beast_call_2,九万九千九！
+item_th_lost_hope_mask_name,遗失的希望之面
+th_hope_mask_desc,秦心落在当铺的面具。成交时笑，生意没谈成就落泪。异变结束后由失主取回。
+th_beast_name_0,狼灵
+th_beast_call_0_2,磨蹭什么，开价呀！
+th_beast_call_0_3,我都绕柜台跑三圈了！
+th_beast_name_1,鹰灵
+th_beast_call_1_2,你藏的那件，我看见了。
+th_beast_call_1_3,站得高，挑货才准。
+th_beast_name_2,水獭灵
+th_beast_call_2_2,嫌贵？那就抹个九。
+th_beast_call_2_3,嘘，别告诉店主。
+th_client_aunn_name,高丽野阿吽
+th_shot_reply_aunn,呜……今天我不进这扇门了！
+th_friend_aunn_casual,借我坐坐门边的小凳子吧！
+th_friend_aunn_top,今天有人替我守门，我能多陪你一会儿啦！
+th_client_suika_name,伊吹萃香
+th_shot_reply_suika,这杯免了，咱们改日再谈！
+th_friend_suika_casual,嘿，借张矮凳歇歇脚！
+th_friend_suika_top,今儿只带了两只杯子，陪咱坐坐吧！
+th_client_three_fairies_name,光之三妖精
+th_shot_reply_three_fairies,露娜：桑尼、斯塔，回树屋！
+th_friend_three_fairies_casual,桑尼：猜猜我们三个藏在哪儿？
+th_friend_three_fairies_top,斯塔：四个人到齐啦，今天一起玩吧！
+th_client_doremy_name,哆来咪·苏伊特
+th_shot_reply_doremy,看来今天的梦该醒了。
+th_friend_doremy_casual,能借您的椅背靠一会儿吗？
+th_friend_doremy_top,今天我来听您讲个故事，好吗？
+th_client_akyuu_name,稗田阿求
+th_shot_reply_akyuu,今日便记到这里。恕我告辞。
+th_friend_akyuu_casual,劳驾，许我借窗边的光读两页书。
+th_friend_akyuu_top,今日的闲话，我只想说给挚友听。
+th_client_byakuren_name,圣白莲
+th_shot_reply_byakuren,南无三，今日就谈到这里吧。
+th_friend_byakuren_casual,施主，今日寺里的孩子们又闹了个笑话。
+th_friend_byakuren_top,今晚多添双筷子，容我陪您吃顿便饭可好？
+th_shot_reply_kokoro,落幕。今天不再加演。
+th_friend_kokoro_casual,可以借这里练一个转身吗？
+th_friend_kokoro_top,今天想让你看看我不戴面具时的笑。
+th_client_daiyousei_name,大妖精
+th_shot_reply_daiyousei,我自己能飞回去。再见！
+th_friend_daiyousei_casual,窗边还有地方让我歇歇翅膀吗？
+th_friend_daiyousei_top,雾散了，我带你去看湖边的秘密花丛吧！
+th_client_yamame_name,黑谷山女
+th_shot_reply_yamame,丝收好了，我这就走！
+th_friend_yamame_casual,借盏灯，帮你捞枚滚进柜底的铜钱！
+th_friend_yamame_top,我刚织好一张吊床，来试试稳不稳？
+th_client_chimata_name,天弓千亦
+th_shot_reply_chimata,今日闭市。交易到此为止。
+th_friend_chimata_casual,街口开市了，随我去转转如何？
+th_friend_chimata_top,今日不问价。来，与你分这只甜梨。
+th_client_tenshi_name,比那名居天子
+th_shot_reply_tenshi,哼！本小姐懒得再陪你了！
+th_friend_tenshi_casual,走，陪本小姐去街口瞧瞧热闹！
+th_friend_tenshi_top,给我挪半张凳子，我要待到你打烊！
+th_client_misumaru_name,玉造魅须丸
+th_shot_reply_misumaru,这件玉器我先收回，告辞。
+th_friend_misumaru_casual,借您窗边的日光，看一道玉纹。
+th_friend_misumaru_top,来，试一试这道弧度可还合您的掌心。
+th_client_seija_name,鬼人正邪
+th_shot_reply_seija,哼，我偏要先走！
+th_friend_seija_casual,我就爱站在「请勿停留」的地方！
+th_friend_seija_top,别给我留座！……喂，那张椅子不许搬走！
+th_incident_reply_kokoro,去神社吗？好。……如果那张面具来找我，记得告诉它我去了哪里。
+th_client_megumu_name,饭纲丸龙
+th_shot_reply_megumu,今天的生意就谈到这里。退下吧。
+th_friend_megumu_casual,窗边借我个座，正好能看见送报的队伍。
+th_friend_megumu_top,把报纸合上吧。山下的事，我想听你亲口讲。
+th_client_yorihime_name,绵月依姬
+th_shot_reply_yorihime,失礼了，今日的查验到此为止。
+th_friend_yorihime_casual,可否借你一张凳子？我想看看你是怎么打包的。
+th_friend_yorihime_top,今日公务已毕。上回那壶清茶，还能再煮一回吗？
+th_client_toyohime_name,绵月丰姬
+th_shot_reply_toyohime,哎呀，看来得换个地方歇脚了。
+th_friend_toyohime_casual,那张会响的旧椅子还空着吗？
+th_friend_toyohime_top,今天的桃子正好熟了。你挑一只，剩下的咱们慢慢分。
+th_alch_r0,灯芯果
+th_alch_r1,地狱鸦羽
+th_alch_r2,八卦炉渣
+th_alch_r3,肉桂
+th_alch_r4,风铃草
+th_alch_r5,雾湖薄荷
+th_alch_r6,天狗羽穗
+th_alch_r7,团扇叶
+th_alch_r8,月蛾鳞片
+th_alch_r9,隙间伞菇
+th_alch_r10,梦渡莲
+th_alch_r11,月宫桂脂
+th_alch_r12,雾湖铃兰
+th_alch_r13,河童水梨
+th_alch_r14,雨笠菇
+th_alch_r15,青柠片
+th_alch_r16,迷途竹笋
+th_alch_r17,白玉楼夜樱
+th_alch_r18,瓜子
+th_alch_r19,香草
+th_alch_r20,要石碎片
+th_alch_r21,丰穰芋
+th_alch_r22,人偶松脂
+th_alch_r23,橄榄
+th_alch_r24,暮炭层菇
+th_alch_r25,狱火余矿
+th_alch_r26,酒花
+th_alch_r27,红馆晚钟茶
+th_alch_r28,星屑伞菇
+th_alch_r29,梦见纸
+th_alch_r30,青铃簇菇
+th_alch_r31,雾湖冰晶
+th_alch_r32,天桃
+th_alch_r33,稻谷
+th_alch_r34,大麦
+th_alch_r35,冥宴樱盐
+th_alch_r36,妖山磁石
+th_alch_r37,金山云母
+th_alch_r38,铜铃花
+th_alch_r39,太阳田葵瓣
+th_alch_r40,扶桑橙
+th_alch_r41,晴光石
+th_alch_r42,玉兔草
+th_alch_r43,永夜葡萄
+th_alch_r44,竹林月石
+th_alch_r45,雷鼓豆
+th_alch_r46,绯云藤花
+th_alch_r47,雷击枣木
+th_alch_r48,雪女冬青
+th_alch_r49,冰瀑柿
+th_alch_r50,冻蛙石
+th_alch_r51,食梦貘绒
+th_alch_r52,梦枕花
+th_alch_r53,梦铃果
+th_alch_r54,冥界蝶翅
+th_alch_r55,彼岸花
+th_alch_r56,幽灵茸
+th_alch_r57,御柱小注连绳
+th_alch_r58,隙间紫晶
+th_alch_r59,两界枇杷
+th_alch_p5,薄荷馏液
+th_alch_p6,干羽穗
+th_alch_p7,扇叶浸液
+th_alch_p10,梦莲浸液
+th_alch_p11,月桂馏液
+th_alch_p12,铃兰浸液
+th_alch_p17,夜樱浸液
+th_alch_p18,焙瓜子
+th_alch_p19,香草馏液
+th_alch_p21,烘芋条
+th_alch_p22,松脂馏液
+th_alch_p26,干酒花
+th_alch_p27,晚钟茶汤
+th_alch_p34,焙大麦
+th_alch_p38,干铜铃花
+th_alch_p39,干葵瓣
+th_alch_p52,梦花馏液
+th_alch_p54,干蝶翅
+th_alch_element0,火
+th_alch_element1,风
+th_alch_element2,神秘
+th_alch_element3,水
+th_alch_element4,木
+th_alch_element5,土
+th_alch_element6,金
+th_alch_element7,日
+th_alch_element8,月
+th_alch_element9,雷
+th_alch_element10,冰
+th_alch_element11,梦
+th_alch_element12,幽
+th_alch_element13,境界
+th_alch_effect0,温热
+th_alch_effect1,烟雾
+th_alch_effect2,微光
+th_alch_effect3,浓香
+th_alch_effect4,轻盈
+th_alch_effect5,清凉
+th_alch_effect6,提神
+th_alch_effect7,安眠
+th_alch_effect8,黏附
+th_alch_effect9,润泽
+th_alch_effect10,防潮
+th_alch_effect11,定形
+th_alch_effect12,共鸣
+th_alch_effect13,余晖
+th_alch_effect14,留影
+th_alch_effect15,凝霜
+th_alch_effect16,消音
+th_alch_effect17,穿透
+th_alch_f9_stock,炼药材料 · 补充并开箱
+th_alch_need_store,请回到当铺并结束拖动或对话，再打开炼药室。
+th_alch_supplied,已补充测试药材和空药瓶。锅内的药液和已有的配方均已保留。
+th_alch_limited,部分材料无处存放。请先整理柜子再补充。
+th_alch_door,回到当铺
+th_alch_bench,炼药操作台
+th_alch_chest,搬运箱
+th_alch_tray,备料区
+th_alch_pot,坩埚
+th_alch_liquid,药液
+th_alch_flask,空药瓶
+th_alch_paper,药方笺
+th_alch_forward,顺搅
+th_alch_reverse,逆搅
+th_alch_original,旧瓶的药效和售价。重新投料会按现行配方计算。
+th_alch_remake,按新配方投料
+th_alch_discard,倒掉药液
+th_alch_clear,清空坩埚
+th_alch_heat,余火
+th_alch_purity,纯度
+th_alch_empty,尚未投料
+th_alch_main,主效
+th_alch_side,副效
+th_alch_blank,空药瓶
+th_alch_out,成品栏
+th_alch_seal,装瓶
+th_alch_done,已装瓶。双击成药可查看配方，自创方可抄入《药方簿》。
+th_alch_take_out,全部收药
+th_alch_empty_output,成品栏里还没有药。
+th_alch_bottle_in,放入空药瓶
+th_alch_tray_hint,双击药材投一份，也可以拖入坩埚。
+th_alch_pour_hint,拖入药材，或选中一味再点坩埚。每次自动搅一次。
+th_alch_pour,把药材拖入锅中
+th_alch_history,投料顺序与药效
+th_alch_prepare,加工素材
+th_alch_method0,原料
+th_alch_method3,浸泡
+th_alch_method4,烘干
+th_alch_method5,蒸馏
+th_alch_product,{0}药水
+th_alch_note,{0}配方 · {1}
+th_alch_recipe0,雾湖清凉方
+th_alch_recipe1,冰瀑凝霜方
+th_alch_recipe2,旧地狱暖身方
+th_alch_recipe3,魔法森林灯火方
+th_alch_recipe4,白玉楼入梦方
+th_alch_sequence,按图示顺序投料，每份自动搅一次
+th_alch_book,药方簿
+th_alch_rename,改名
+th_alch_save_name,保存
+th_alch_cancel_name,取消
+th_alch_bad_name,名字不能超过 24 个字符，也不能包含尖括号或换行。
+th_alch_name_hint,最多 24 个字符。留空保存可恢复原名。
+th_alch_write,抄入药方簿
+th_alch_written,已抄入药方簿。
+th_alch_already,这道药方已经收录。
+th_alch_fill,照方投料
+th_alch_wrong,请检查物品类型和目标位置。
+th_alch_space,空间不足，请腾出连续空格。
+th_alch_cold,余火不足，这一份没有投入。可以换用耗火更少的药材或装瓶。
+th_alch_other,锅里已有另一种配法，请先装瓶或清空坩埚。
+th_alch_missing,还缺「{0}」，本次没有扣料。
+th_alch_discard_hint,要倒掉整锅药液吗？已投入的药材不会退回，空药瓶会保留。
+th_alch_two,至少加两份药材才能装瓶。
+th_alch_occupied,成品栏放不下了，请先取走几瓶。
+th_alch_no_flask,请先放入空药瓶。
+th_alch_need_jar,需要一只空药瓶。
+th_alch_help,炼药室操作说明
+th_alch_help0,双击随身的《药方簿》查阅五道起步方。选中成品栏里的新药，点「抄入药方簿」，之后可在簿中改名。
+th_alch_help2,顺搅、逆搅决定取哪种药效。浸泡改变逆搅药效，烘干增强药力，蒸馏改变顺搅药效。相邻同元素省 4 点余火。
+th_alch_help3,投足两份即可装瓶。优先复用已倒空的药瓶。成品栏可放六瓶，点「全部收药」收进柜里。
+th_alch_help4,赠送的药材和六个空药瓶在左柜。点台面上方的小抽屉可打开额外储物格。
+th_five_rooms_key_name,须臾钥
+th_five_rooms_key_desc,辉夜做的须臾钥。灵梦把它交给你时，特意强调自己只是懒得解。\n在当铺内双击进入须臾五室。首次进入后，每在店里过一夜，便多开一扇门。
+th_five_rooms_relics_f9,第二永夜 · 领取须臾钥
+th_five_rooms_need_shop,请回到店内，先结束拖动和对话。
+th_five_rooms_relics_complete,须臾钥已在店内或库房中。
+th_five_rooms_relics_ready,获得「须臾钥」。第二次永夜异变开始。在当铺内双击钥匙进入须臾五室。
+th_five_rooms_relics_full,须臾钥需要竖着的 1×2 格空位，请在柜台或仓库腾出空间。
+th_five_rooms_relics_storage,搬运箱暂时打不开，稍后再来取钥匙吧。
+th_five_rooms_missing_scene,月影散了。请检查模组中的 EternalNight 文件夹。
+th_five_rooms_chest,公主把春天收在那只红匣里了。夜深时，我还听得见鱼尾拍水。
+th_five_rooms_wait1,鱼游回去了。今夜，梅枝上还没动静。回店睡一觉吧，明早我再陪你来。
+th_five_rooms_wait2,竹铃停了。隔壁那炉火，得等咱们在店里过一夜才肯醒。
+th_five_rooms_wait3,衣裳还暖着呢。今晚先回店吧，睡醒了，镜子那边的雾也该散了。
+th_five_rooms_wait4,你听，屋檐下空空的。再回店住一晚，燕子就认得路了。
+th_five_rooms_dawn,天亮的时候，公主还在。可她再也没问我，月亮去了哪儿。
+th_five_rooms_hidden,我把那五个夜晚，都还给她了。这一次，她叫了我的名字。
+th_brew_room_locked,酿酒室（未解锁）
+th_brew_room_alchemy,炼药室
+th_contacts_r6,炼药室
+th_contacts_s60,炼药室订阅
+th_contacts_d60,付 7500 信用点，立即开放炼药室，赠两本手册、药方簿、首批药材和空药瓶。山城高岭每周带货来。
+th_takane_lab_greet,掌柜，这周的药材到了。青铃簇菇、雾湖冰晶和薄荷照旧给您留着。空瓶在这边，拿的时候小心点。
+th_brew_room_alchemy_locked,炼药室（未解锁）
+th_alch_invalid,炼药记录暂时无法读取或保存。已保留原记录。
+th_alch_entry_failed,炼药室暂时无法打开。请稍后重试。若仍无法进入，请保留当次日志和存档。
+th_alch_help1,从空处拖出白框可多选。点台面打开操作台，双击药材或拖入锅里，每次投一份。
+th_alch_help5,拖动标题栏移动窗口。右下角的搬运箱与当铺、酿酒室共用。Esc 只关最上层窗口，点左门回店。
+th_five_rooms_relic_bowl,佛御石钵
+th_five_rooms_relic_bowl_desc,在当铺双击，开启第二永夜。此后每过一夜，便多开一扇门。
+th_five_rooms_relic_branch,蓬莱玉枝
+th_five_rooms_relic_branch_desc,在当铺双击，开启第二永夜。此后每过一夜，便多开一扇门。
+th_five_rooms_relic_pearl,龙首五色珠
+th_five_rooms_relic_pearl_desc,在当铺双击，开启第二永夜。此后每过一夜，便多开一扇门。
+th_five_rooms_relic_pelt,火鼠裘
+th_five_rooms_relic_pelt_desc,在当铺双击，开启第二永夜。此后每过一夜，便多开一扇门。
+th_five_rooms_relic_shell,燕之子安贝
+th_five_rooms_relic_shell_desc,在当铺双击，开启第二永夜。此后每过一夜，便多开一扇门。
+item_th_material_handbook_name,材料手册
+item_th_material_handbook_desc,收录 60 种原料和 18 种加工品，可查占格、元素、药效和拾荒机器的加工方法。
+item_th_potion_handbook_name,炼药说明
+item_th_potion_handbook_desc,从第一锅到自创药方。书后附五道起步方的用料、顺序、搅动方向和药效。
+item_th_formula_book_name,药方簿
+item_th_formula_book_desc,收有五道起步方和亲手抄录的药方。翻到自创方即可改名，带进炼药室可照方投料。各册共用记录，可在河童工坊补买。
+book_th_prep_formula_hint,起步方的名字是固定的。带进炼药室翻开，可照方投料。
+book_th_prep_formula_edit_hint,点「改名」给这道药方取名。带进炼药室翻开，可照方投料。
+th_prep_kit,领取材料手册、炼药说明和药方簿
+th_prep_shop,请先回到当铺，放下手里的物品。
+th_prep_given,已放到柜台或随身物品栏。
+th_prep_full,空间不足，没能放下全部三本书。
+book_th_prep_materials_first,怎样查一味素材
+book_th_prep_materials_step0,选料与收纳　·　第 2～3 页
+book_th_prep_materials0,先看配方需要原料还是加工品。需要浸液、干料或馏液时，提前自己备好。
+book_th_prep_materials_step1,查原料　·　第 4～18 页
+book_th_prep_materials1,按图查找素材，先对比顺搅和逆搅的药效，再决定是否加工。
+book_th_prep_materials_step2,查加工品　·　第 19～24 页
+book_th_prep_materials2,按工序查找成品。小图标对应原料，旁边标着每瓶的可用次数。
+book_th_prep_potions_first,先试一锅雾湖清凉方
+book_th_prep_potions_step0,进屋，备好空药瓶
+book_th_prep_potions0,在女苑处订阅炼药室，点当铺墙上的坩埚按钮进入。起步药材和六只空药瓶都在左柜。点整张台面打开操作台，点「放入空药瓶」。
+book_th_prep_potions_step1,逐味投料，选好搅动方向
+book_th_prep_potions1,先选顺搅，投入青铃簇菇。改为逆搅，投入雾湖冰晶。再选顺搅，投入雾湖薄荷。每味放一份。
+book_th_prep_potions_step2,核对药效，装瓶收药
+book_th_prep_potions2,余火应为 72，纯度 100%，清凉 25，凝霜 15。点「装瓶」，成药就会放进成品栏。点「全部收药」把药收进柜里。
+book_th_prep_index,原料图鉴  {0}–{1}
+book_th_prep_legend,图下为占格，数值按首次顺搅计算
+book_th_prep_numbers,药力 {0}   耗火 {1}
+book_th_prep_direct,可直接入锅
+book_th_prep_from,原料  {0}
+book_th_prep_yield3,一瓶四份，最后一份用完才空瓶
+book_th_prep_yield4,每批一份干料，无需容器
+book_th_prep_yield5,一瓶一份，加入坩埚后整瓶用完
+book_th_prep_chapter0,从当铺到坩埚
+book_th_prep_subtitle0,带上药方簿进炼药室
+book_th_prep_lesson0_title,先看药方
+book_th_prep_lesson0,把《药方簿》放入搬运箱。进入炼药室后双击这本书，选择「雾湖清凉方」。备齐原料，点「照方投料」。
+book_th_prep_lesson1_title,想试配就手动投料
+book_th_prep_lesson1,合上书，先选顺搅或逆搅，再双击药材或拖进锅里。每次投一份，自动搅一次。投下的药材不能取回，清空会倒掉整锅。
+book_th_prep_lesson2_title,准备空药瓶
+book_th_prep_lesson2,点「放入空药瓶」或手动拖入。每只占 2×3 格，竖放两排共六只。用完后可在玻璃制瓶机选「空药瓶」，每份玻璃制三只。
+book_th_prep_chapter1,怎样改变药效
+book_th_prep_subtitle1,同一味材料也能换个用法
+book_th_prep_lesson3_title,顺搅与逆搅
+book_th_prep_lesson3,先看《材料手册》的两种药效。顺搅取第一种，逆搅改取另一种，药力少 2。强度最高的是主效，同分时先入锅的排在前面。
+book_th_prep_lesson4_title,怎样省下余火
+book_th_prep_lesson4,每锅有 100 点余火。生料耗 12 点，浸液耗 8 点，干料耗 9 点，馏液耗 18 点。余火不够时，药材会留在原处。
+book_th_prep_lesson5_title,看相邻两味的元素
+book_th_prep_lesson5,相邻两味只要有一个共同元素，就省 4 点火；毫无关联时纯度减 2。同种原料重复投放会减弱药力，每多一份纯度再减 2。
+book_th_prep_chapter2,装瓶和留方
+book_th_prep_subtitle2,试着把清凉方的薄荷换成薄荷馏液
+book_th_prep_lesson6_title,取用加工品
+book_th_prep_lesson6,把清凉方的雾湖薄荷换成薄荷馏液，就得到第二道起步方。想试自创方，可只投前两味，青铃簇菇顺搅、雾湖冰晶逆搅，然后装瓶。
+book_th_prep_lesson7_title,一只瓶子接着用
+book_th_prep_lesson7,两份起就能装瓶。用完一瓶馏液或最后一份浸液，装瓶时优先用这只瓶子，多出的空瓶会退回。没有用空的瓶子才从空瓶格里取。
+book_th_prep_lesson8_title,把这锅写下来
+book_th_prep_lesson8,选中成品栏里的自创药，点「抄入药方簿」。相同做法只收一次。翻到自创方，点「改名」，输入名字后点「保存」。五道起步方不能改名。
+book_th_prep_sequence,药方  {0}/{1}     按编号各放一份
+book_th_prep_result,余火 {0}　纯度 {1}%　售价 {2} ¢
+book_th_prep_methods,用拾荒浸泡机、烘干机或蒸馏机加工
+book_th_prep_prep0,拾荒浸泡机每批用一份原料、一只空药瓶和 100 mL 纯水。浸液可用四次，逆搅药效会变。白玉楼夜樱逆搅防潮，浸液逆搅润泽。
+book_th_prep_prep1,拾荒烘干机每批用一份原料，无需药瓶。干料可堆叠，药效不变，药力更高、耗火更少。酒花顺搅安眠 12，干酒花为 18。
+book_th_prep_prep2,拾荒蒸馏机每批用一份原料和一只空药瓶。馏液每瓶一份，顺搅药效会变。雾湖薄荷顺搅清凉，薄荷馏液顺搅凝霜。
+book_th_prep_storage,看图与收纳
+book_th_prep_read,看左边的占格和右边的去向
+book_th_prep_tags,先比较两种搅法
+book_th_prep_compare,每味素材都有顺搅和逆搅两种药效。下方写着可用的工序。出现「可直接入锅」时，省去备料即可。
+book_th_prep_space,给瓶子留位置
+book_th_prep_stacks,同种原料和干料每叠最多 99 份。空药瓶占 2×3 格，不能叠放。浸液旁边的数字是这一瓶剩余的用量。
+book_th_prep_pickup,把材料带进来
+book_th_prep_ready,把素材放进当铺的搬运箱。进入炼药室，打开右下角的箱子，将素材拖进柜子或备料区。左柜、右柜、下柜和抽屉也能放其他物品。
+th_rift_dest_hakurei,博丽神社
+th_rift_food_hakurei_yinyang_name,博丽阴阳仙贝
+th_rift_food_hakurei_yinyang_desc,红白米饼拼成阴阳玉，边缘烤出一圈浅金色。
+th_rift_food_hakurei_jubako_name,博丽花见重箱
+th_rift_food_hakurei_jubako_desc,神社赏樱宴用的双层漆盒，盒前系着红绳和白纸垂。
+th_rift_dest_bamboo,迷途竹林
+th_rift_food_bamboo_mochi_name,因幡月见兔饼
+th_rift_food_bamboo_mochi_desc,把例月祭的团子捏成白兔，盛在一片新摘的竹叶上。
+th_rift_food_bamboo_rice_name,永远亭五色竹筒饭
+th_rift_food_bamboo_rice_desc,五色配菜排在剖开的青竹里，取意于辉夜的五道难题。
+th_rift_dest_human,人里
+th_rift_food_village_dango_name,铃瑚屋团子
+th_rift_food_village_dango_desc,人里路边摊的三色团子。粉、白、绿三颗穿在竹签上。
+th_rift_food_village_miso_name,鲵吞亭烤味噌
+th_rift_food_village_miso_desc,美宵端来的下酒菜。三把小木勺抹上味噌，在炭火边烤香。
+th_rift_treasure_human_bookmark_name,铃奈庵旧书签
+th_rift_treasure_human_bookmark_desc,书签上的桔梗花还很鲜艳，穿绳的孔边却已被翻书的手指磨得光滑。
+th_rift_treasure_human_inkstone_name,寺子屋百年砚
+th_rift_treasure_human_inkstone_desc,砚池边刻着一枚枫叶。洗净墨迹，还能看见历届学生留下的细小划痕。
+th_rift_treasure_human_brush_name,稗田家御阿礼笔
+th_rift_treasure_human_brush_desc,紫绳缠着朱漆笔杆，笔锋收得极细，适合把小字写进卷边的空白处。
+th_rift_treasure_human_chronicle_name,幻想乡缘起珍藏抄本
+th_rift_treasure_human_chronicle_desc,靛蓝书衣上压着金色云月，线订的抄本里夹着几张后人补写的小笺。
+th_rift_dest_forest,魔法森林
+th_rift_food_forest_cookie_name,星屑魔菇饼
+th_rift_food_forest_cookie_desc,蘑菇形烤饼戴着紫色菌帽，一颗黄油星嵌在帽沿。
+th_rift_food_forest_soup_name,魔理沙的蘑菇汤
+th_rift_food_forest_soup_desc,森林里采来的蘑菇炖成浓汤，配一片星形胡萝卜。
+th_rift_dest_higan,彼岸
+th_rift_food_higan_coins_name,三途河渡钱饼
+th_rift_food_higan_coins_desc,烤成方孔钱模样的脆饼用朱绳串起，不能拿来付船费。
+th_rift_food_higan_sushi_name,西行樱蝶散寿司
+th_rift_food_higan_sushi_desc,樱纹食盒里铺上散寿司，卷起的鱼片与一只紫蝶相映。
+th_rift_dest_beast,畜生界
+th_rift_food_beast_haniwa_name,灵长园埴轮烧
+th_rift_food_beast_haniwa_desc,烤得像赤陶一样的埴轮点心，高高举着一只手。
+th_rift_food_beast_rice_name,鬼杰组龟甲釜饭
+th_rift_food_beast_rice_desc,绿釉六角釜有金色龟甲纹，揭开是铺满山珍的焖饭。
+th_rift_treasure_beast_fang_name,狼灵牙饰
+th_rift_treasure_beast_fang_desc,弯牙的金托做成狼面，红绳绕了几道，走动时不会撞到旁边的玉珠。
+th_rift_treasure_beast_flute_name,鹫灵骨笛
+th_rift_treasure_beast_flute_desc,短笛尾端系着蓝羽。笛声在石壁间来回盘旋，听来像有同伴在远处应和。
+th_rift_treasure_beast_horse_name,灵长园埴轮马
+th_rift_treasure_beast_horse_desc,赤陶小马昂着头，鞍边的圆纹和灵长园里整队列阵的埴轮一模一样。
+th_rift_treasure_beast_plate_name,袿姬造物陶盘
+th_rift_treasure_beast_plate_desc,青釉陶盘上层层叠着菱纹。换个方向看，盘心的花仿佛浮了起来。
+th_rift_dest_lake,雾之湖
+th_rift_food_lake_popsicle_name,雾湖冰蛙棒
+th_rift_food_lake_popsicle_desc,把青蛙形软糖封在薄荷冰里，模仿琪露诺的冻蛙游戏。
+th_rift_food_lake_cake_name,红魔馆红月蛋糕
+th_rift_food_lake_cake_desc,红丝绒蛋糕顶端立着一弯红月，两翼用黑巧克力做成。
+th_rift_dest_earth,地灵殿
+th_rift_food_earth_egg_name,旧地狱温泉玉子
+th_rift_food_earth_egg_desc,剖开温泉煮的黑壳蛋，半熟蛋黄像地底的一轮太阳。
+th_rift_food_earth_hotpot_name,灼热地狱炉心锅
+th_rift_food_earth_hotpot_desc,辣汤里的金黄蛋心被三片海苔围住，锅底的火苗还没熄。
+th_rift_dest_summit,妖怪之山·顶
+th_rift_food_summit_monaka_name,洩矢青蛙最中
+th_rift_food_summit_monaka_desc,青蛙形的酥壳咧着嘴，露出厚厚一层红豆馅。
+th_rift_food_summit_soba_name,御柱祭荞麦面
+th_rift_food_summit_soba_desc,注连绳绕过碗边的小御柱，里面是荞麦面和炸虾。
+th_rift_dest_foothill,妖怪之山·麓
+th_rift_food_foot_kappa_name,玄武涧河童卷
+th_rift_food_foot_kappa_desc,三只黄瓜细卷沿着青叶排开，切面清脆碧绿。
+th_rift_food_foot_potatoes_name,秋姐妹红叶烤番薯
+th_rift_food_foot_potatoes_desc,静叶的红叶垫在底下，剥开穰子的紫皮番薯，露出金黄薯心。
+th_rift_dest_garden,太阳花田
+th_rift_food_garden_biscuit_name,花田葵籽酥
+th_rift_food_garden_biscuit_desc,花瓣烤得金黄，花心嵌满了葵花籽仁。
+th_rift_food_garden_tart_name,幽香的阳伞葵花挞
+th_rift_food_garden_tart_desc,向日葵形的蜜挞上撑着一把小白伞。
+th_rift_dest_myouren,命莲寺
+th_rift_food_temple_bun_name,命莲寺莲心素包
+th_rift_food_temple_bun_desc,素包捏成初开的莲花，正中嵌着一粒白莲子。
+th_rift_food_temple_ship_name,圣辇船素斋
+th_rift_food_temple_ship_desc,一艘扬帆的木船载着莲藕、豆腐、香菇和素卷。
+th_rift_dest_mausoleum,神灵庙
+th_rift_food_mausoleum_saucer_name,布都裂纹皿饼
+th_rift_food_mausoleum_saucer_desc,米饼上画了青花盘纹，沿着裂缝轻轻一掰就能分成两半。
+th_rift_food_mausoleum_ranks_name,神子十二阶彩糕
+th_rift_food_mausoleum_ranks_desc,两块六层彩糕在漆盘里错落排开，合起来正好十二层。
+th_rift_dest_heaven,天界
+th_rift_food_heaven_cloud_name,绯想天棉花糖
+th_rift_food_heaven_cloud_desc,细棒上绕着绯云，云顶冒出一颗嫩桃。
+th_rift_food_heaven_peach_name,天人蟠桃云盏
+th_rift_food_heaven_peach_desc,金边青瓷盏里，蟠桃片在白云般的奶霜中绽开。
+th_rift_dest_moon,月都
+th_rift_food_moon_mochi_name,月兔杵打年糕
+th_rift_food_moon_mochi_desc,小木臼内放着刚打好的白年糕，月牙刻在木臼外侧。
+th_rift_food_moon_jelly_name,绵月静海白桃冻
+th_rift_food_moon_jelly_desc,把薄切白桃斜插在海蓝果冻里，金色月牙倚着杯沿。
+th_rift_dest_dream,梦境世界
+th_rift_food_dream_pillow_name,哆来咪梦魂糖
+th_rift_food_dream_pillow_desc,枕头形紫糖纸上卷着一缕粉色梦魂。
+th_rift_food_dream_parfait_name,绯红噩梦芭菲
+th_rift_food_dream_parfait_desc,浆果和紫色果冻交叠成层，顶端的绯红奶霜卷成梦魂。
+th_alch_price,售价 {0} ¢
+th_alch_drawer,储物抽屉
+th_kw_prep_soak_name,拾荒浸泡机
+th_kw_prep_dry_name,拾荒烘干机
+th_kw_prep_still_name,拾荒蒸馏机
+th_kw_prep_keep_name,留样芯片
+th_kw_prep_rotate_name,轮换芯片
+th_kw_prep_flask_name,空药瓶
+th_kw_prep_bottles,空药瓶
+th_kw_prep_soak_desc,每批用一份原料、一个空药瓶、100 mL 纯水和 4 kJ 电，制成一瓶可用四次的浸液。贴边接净水器供水，接玻璃制瓶机或组装机供空药瓶。
+th_kw_prep_dry_desc,每批用一份原料和 6 kJ 电，制成一份干料。与水培母机贴边摆放，可接收大麦和酒花等适用作物。
+th_kw_prep_still_desc,每批用一份原料、一个空药瓶和 8 kJ 电，制成一份馏液。与玻璃制瓶机或组装机贴边摆放，可接收空药瓶。
+th_kw_prep_keep_desc,三台备料机通用。每种原料至少保留一份，可与轮换芯片同装。
+th_kw_prep_rotate_desc,三台备料机通用。每批换一种原料，过夜后接着轮换。
+th_kw_prep_rate,本夜可做 {0} 批 · 原料返还进度每批增加 {1}%
+th_machine_info_prep_bottle,缺少空药瓶
+th_machine_info_prep_reserved,只剩留样原料
+book_th_salvage_prep_title,炼药备料机
+book_th_salvage_chip_prep_keep,适用于浸泡机、烘干机和蒸馏机。把同种原料的几叠合起来数，最后一份留下不动。
+book_th_salvage_chip_prep_rotate,每做完一批就换下一种可加工原料。过夜、读档都能记住顺序，另一槽可装留样芯片。
+th_kw_f9_machines,领取三台备料机和芯片
+th_kw_f9_supplies,领取备料机测试物资
+th_kw_f9_given,已发放 {0}/{1} 件，请查看柜台和背包。
+th_kw_f9_partial,空间不足，已放下 {0}/{1} 件。请整理柜台和背包。
+item_th_bookshelf_name,香霖堂藏书架
+item_th_bookshelf_desc,一座从香霖堂购入的旧木书架，经过河童的简单改造，内部比看上去宽敞许多。可收纳 24 本手册与图鉴，双击架上的书籍即可阅读。可放在储存区或机器区。河童工坊每天有售。
+th_bookshelf_flavor,「书是用来读的，至于借出去的书什么时候能回来……这个问题最好去问魔理沙。」——森近霖之助
+th_bookshelf_sort,整理书架
+th_bookshelf_gather,收纳手册
+th_bookshelf_count,藏书 {0} / 24
+th_bookshelf_protected,请先取出藏书再出售书架。
+th_client_sagume_name,稀神探女
+th_client_momoyo_name,姬虫百百世
+th_client_iku_name,永江衣玖
+th_client_okina_name,摩多罗隐岐奈
+th_client_hecatia_name,赫卡提亚·拉碧斯拉祖利
+th_client_parsee_name,水桥帕露西
+th_incident_reply_keiki,我去把事情讲清楚。请照看一下窑里的火。
+th_incident_reply_yachie,单据我已过目。去神社的路上，还请容我问几句话。
+th_client_kosuzu_name,本居小铃
+th_client_yuuma_name,饕餮尤魔
+item_th_gensokyo_chronicle_name,幻想乡缘起
+item_th_gensokyo_chronicle_desc,稗田阿求整理的来客名录。按势力分卷，记录每位来客常买的东西。双击翻阅。
+th_rep_independent,特殊来客
+th_rep_interests,常购品类　{0}
+th_rep_supply,{0}送来的 {1} 件物品已放在柜台。
+th_rep_incident_forecast,幽幽子托人捎话，明天会发生{0}。
+th_rep_inspection,映姬查出价值 {0} 信用点的违禁品，犯罪值增加 {1}。
+th_rep_station_loss,流言传到了空间站。站内各势力声望下降 0.5。
+th_rep_beast_missing,夜里有兽灵闯进来，店里少了一件{0}。
+th_rep_beast_shop,一群兽灵夜里闯进店里，把店铺砸坏了。
+th_rep_th_sdm_ending,停摆的怀表
+th_rep_th_sdm_warning,红魔馆递来一封封着火漆的信。咲夜明早会来做最后的了结。
+th_rep_th_sdm_outcome,清晨，咲夜合上了怀表。大小姐的命令已经执行，店主再也没能打开店门。
+th_rep_th_beast_ending,最后的包裹
+th_rep_th_beast_warning,兽灵在门上留下字条。明早会有一件指名给店主的包裹。
+th_rep_th_beast_outcome,清早送来的包裹上没有寄件人。店主拆开了它，账本上从此再没添过一笔。
+th_rep_th_hakugyokurou_ending,彼岸的邀约
+th_rep_th_hakugyokurou_warning,门外飘进一张请柬。幽幽子明早会亲自来接店主。
+th_rep_th_hakugyokurou_outcome,晨雾中，幽幽子带你渡过了三途川。这一次，没有回程的船。
+th_rep_shrine_gift,这是从赛钱箱旁边找出来的。你比我用得上。
+th_rep_human_gift,村里人凑了一份薄礼，托我带给你。
+th_rep_beast_gift,收下吧。下回有好货，记得通知我们。
+th_rep_visit_inspect,今天要核对账目，柜台和暗格里的东西都得查一遍。
+th_rep_visit_junk,今天收废品！店里还有什么用不上的旧东西吗？
+th_rep_visit_loot,看看我们这回捡到了什么！打个批发折扣，一起拿走吧。
+th_rep_visit_spring,山上的水很清甜，给你也带了一瓶。
+th_rep_visit_medicine,师父让我捎来的这包材料，给你炼药用。
+th_five_rooms_reimu,掌柜，辉夜又把月亮藏起来了。她说，解开须臾五室的机关，天才会亮。我连头一个红匣子都没打开。须臾钥给你，这回就拜托你了。我先回神社啦。
+th_five_rooms_reimu_box,听说你把那个红匣子打开了。下回有空，教我转那两条鱼吧。
+th_five_rooms_reimu_later,我还得回神社一趟。钥匙的事，下回再说吧。
+th_five_rooms_reimu_known,须臾钥就在你这儿。辉夜那五间屋子，就拜托你了。
+th_five_rooms_reimu_full,辉夜又把月亮藏起来了。解开须臾五室的机关，天才会亮。钥匙给你留着，腾个地方就能收下。我先回神社啦。
+th_five_rooms_welcome,掌柜，公主吩咐我来迎你。五室各藏一件宝物，集齐了才能解最后一道题。每在店里过一夜，我就多开一扇门。先从红匣子开始吧。
+th_kw_press_wine,酒瓶
+th_kw_press_jar,大玻璃罐
+item_th_sign_kedama_name,毛玉灯牌
+item_th_sign_alchemy_name,炼药灯牌
+item_th_sign_brew_name,酿酒灯牌
+item_th_sign_kedama_desc,开门前摆进展示柜，需开通牧场人脉。大妖精带普通毛玉、毛玉屋或窝具，另带一只未招募的角色毛玉，招齐为止。有普通客位且能来访时，基础概率 75%。落空一次，下次免抽优先。等得久的先来，同分随机。同款不叠加。河童工坊每天有售。
+item_th_sign_alchemy_desc,开门前摆进展示柜，需开通炼药室。铃仙带药材、加工品和空药瓶。有普通客位且能来访时，基础概率 75%。落空一次，下次免抽优先。等得久的先来，同分随机。同款不叠加。河童工坊每天有售。
+item_th_sign_brew_desc,开门前摆进展示柜，需开通酿酒室。秋姐妹中的一人带酿造原料、调酒佐料和无酒精饮品。有普通客位且能来访时，基础概率 75%。落空一次，下次免抽优先。等得久的先来，同分随机。同款不叠加。河童工坊每天有售。
+th_seller_sign_forecast,{0} · 普通客位，基础概率 {1}%
+th_sign_kedama_greeting,看见门口的灯牌，我就带毛玉来啦。要不要挑个新伙伴？
+th_sign_alchemy_greeting,药材和加工好的那份我分开放了。还带了两只干净的空药瓶。
+th_sign_brew_greeting,酿酒的料带来了，还捎了些调酒用的小东西。看看缺哪样吧。
+item_th_fumo_guide_name,Fumo 互动图鉴
+item_th_fumo_guide_desc,点选目录，查看玩偶的摆放顺序与互动模样。纸样进度来自缝制机。可收进书架。
+book_th_fumo_choose,点选一组，看看它们凑在一起会做什么
+book_th_fumo_how,照图把玩偶紧挨着放在同一橱窗或柜台里。不要旋转或翻面，松手就能看到互动。
+book_th_fumo_pair,左右紧贴　·　共占 8 × 4 格
+book_th_fumo_square,两排各两只　·　共占 8 × 8 格
+book_th_fumo_pair_0,左
+book_th_fumo_pair_1,右
+book_th_fumo_square_0,左上
+book_th_fumo_square_1,右上
+book_th_fumo_square_2,左下
+book_th_fumo_square_3,右下
+book_th_fumo_patterns,缝制机已解锁纸样　{0} / {1}
+book_th_fumo_index,返回目录
+book_th_fumo_place,查看摆法
+book_th_fumo_scene,查看互动
+book_th_fumo_title_shizuha,一叶一穗
+book_th_fumo_line_shizuha,姐姐挑了最红的枫叶，妹妹挑了最沉的稻穗。
+book_th_fumo_title_reimu,神社茶歇
+book_th_fumo_line_reimu,灵梦刚捧起茶杯，魔理沙就往茶壶边挪了挪。
+book_th_fumo_title_sakuya,门前小憩
+book_th_fumo_line_sakuya,怀表走了一圈，美铃还没醒。咲夜伸出一根手指。
+book_th_fumo_title_youmu,三色团子
+book_th_fumo_line_youmu,妖梦刚端稳盘子，幽幽子手里就多了一串团子。
+book_th_fumo_title_satori,猜猜是谁
+book_th_fumo_line_satori,恋悄悄伸出手。姐姐忍住笑，等她先开口。
+book_th_fumo_title_ran,尾巴窝
+book_th_fumo_line_ran,橙挑了最暖和的位置。蓝要起身，只好再等一会儿。
+book_th_fumo_title_01,一起缝布偶
+book_th_fumo_line_01,爱丽丝还差一针，魔理沙已给布偶取好了名。
+book_th_fumo_title_02,借一角梦毯
+book_th_fumo_line_02,铃仙只想借个毯角，哆来咪顺手分了她半个好梦。
+book_th_fumo_title_03,堆雪兔
+book_th_fumo_line_03,四只玩偶围成一圈，正好给雪兔留了位置。
+book_th_fumo_title_04,干杯
+book_th_fumo_line_04,萃香说只喝一杯。勇仪笑着又碰了一次。
+book_th_fumo_title_05,一人半个
+book_th_fumo_line_05,桃子还没切，丰姬就和依姬说好一人一半。
+book_th_fumo_title_06,掌中陶马
+book_th_fumo_line_06,袿姬把小陶马递过来，磨弓小心地接住了。
+book_th_fumo_title_07,水轮试转
+book_th_fumo_line_07,荷取负责让水轮转起来，高岭负责数它转了几圈。
+book_th_fumo_title_08,再来一局
+book_th_fumo_line_08,才下了几手，辉夜和妹红就约好了下一局。
+book_th_fumo_title_09,互抢头条
+book_th_fumo_line_09,两声快门同时响起。明天的两张报纸都有了头条。
+book_th_fumo_title_10,该起床了
+book_th_fumo_line_10,映姬才叫了声名字，小町就已经在想今天的借口了。
+book_th_fumo_title_11,扫落叶
+book_th_fumo_line_11,灵梦刚扫完一边，阿吽就递来了簸箕。
+book_th_fumo_title_12,交换笑脸
+book_th_fumo_line_12,心试着摆出一个笑脸。恋立刻还了她一个。
+th_alch_hourai,蓬莱药
+th_alch_hourai_note,蓬莱药方笺
+th_alch_hourai_order,依次各投一份，每味按所示方向搅拌
+th_alch_hourai_guide,首瓶请手动投料。成功装瓶后，药方自动收入《药方簿》。
+th_alch_hourai_locked,先解开第二次永夜，领取蓬莱药方笺。
+th_alch_hourai_manual,第一瓶蓬莱药需要手动投料。
+th_alch_hourai_learned,炼成蓬莱药！配方已收入《药方簿》，下次可照方投料。
+th_five_rooms_hourai_epilogue,这张蓬莱药方归你了。回当铺看看纸条吧。
+th_five_rooms_hourai_full,蓬莱药方笺还没放下。请在柜台或背包腾出 2×3 格，稍后会自动送来。
+th_five_rooms_hourai_ready,获得蓬莱药方笺。双击纸条查看配方，亲手炼成一瓶后会自动收入《药方簿》。
+item_th_five_rooms_hourai_note_name,蓬莱药方笺
+item_th_five_rooms_hourai_note_desc,第二次永夜破晓时留下的纸条。双击查看十一味药材和搅拌顺序。第一次炼成蓬莱药并装瓶后，配方会自动收入《药方簿》。
+book_th_nest_edition,幻想乡当铺  /  {0}
+book_th_nest_index,窝具怎么选
+book_th_nest_use,把窝具拖进牧场的「窝具」格。每栏限一件，过夜不消耗。对应角色出勤才生效。右侧数字为详解页码。
+book_th_nest_shop,琪露诺每周从毛玉屋和六件窝具中随机带两种。开通牧场人脉后，开门前摆出毛玉灯牌，大妖精来时会带其中一种。她还卖普通毛玉，有未招募角色时另带一只。
+book_th_nest_ice_use,琪露诺长得快，邻居可能冻毛
+book_th_nest_warm_use,灵乌路空多用饲料，帮两只长绒
+book_th_nest_grain_use,秋姐妹省粮添绒，高岭储备口粮
+book_th_nest_sun_use,幽香适合少出勤，桑尼身旁留空位
+book_th_nest_lamp_use,看邻位和夜次，留意芙兰闹窝
+book_th_nest_shade_use,露米娅结伴，山女看左右产型
+book_th_nest_pair_ice,冰垫与暖垫
+book_th_nest_ice_1,琪露诺睡前不足 4 绒且有 48 kcal 时，吃饱后自己多长 4 绒。首个未满绒的邻居会暂停基础生长。
+book_th_nest_ice_2,让灵梦挨着要保护的毛玉。若至少三只纯毛球型出勤，红美铃也能替一只邻居挡冻毛或闹窝。
+book_th_nest_ice_3,每第三夜，妹红从 0 绒起步的奖励由 4 绒降为 2 绒。诹访子也无法接续神奈子的御柱加成。
+book_th_nest_warm_1,灵乌路空在场时，按槽位顺序选前两只吃到粮、睡前不足 4 绒的毛玉，各加 2 绒。只够一只也能用。
+book_th_nest_warm_2,全栏喂过后通常还要留 48 kcal，只扣一次。若只有两只从 0 绒开始，各吃 48，再留 48，共备 144 kcal。
+book_th_nest_warm_3,额外长绒要先吃到粮。每只每晚最多额外长 4 绒，全栏合计最多加 8 绒。单只长满 8 绒就停。
+book_th_nest_pair_grain,谷垫与晒垫
+book_th_nest_grain_1,有两只以上需要进食，秋穰子可省 24 kcal。有两只以上吃到粮，秋静叶的第一邻位加 2 绒。
+book_th_nest_grain_2,秋姐妹同栏且至少两只吃到粮，穰子再给静叶的第一邻位加 2 绒。每栏每晚合计最多省 48 kcal。
+book_th_nest_grain_3,高岭在存粮达到 192 kcal 时攒两次减免，每晚至多用一次，省 24 kcal。降到 72 kcal 或以下再补满可重攒。
+book_th_nest_sun_1,出勤总数不超过两只时，幽香自己多长 3 绒。单独出勤也行，第三只上场就失去这项加成。
+book_th_nest_sun_2,桑尼吃饱后，同排紧邻有空位，自己加 1 绒。另一侧紧邻若也吃饱，再给对方加 1 绒。排外不算空位。
+book_th_nest_sun_3,试试上排只放两只。桑尼放中间，幽香坐左边，右边空着。两只都从 0 绒吃饱，幽香可长满 8 绒。
+book_th_nest_pair_lamp,夜灯与遮光帘
+book_th_nest_lamp_1,芙兰睡前 0 绒且有 48 kcal，自己加 4，首个未满绒的邻居停长。两晚至多一次。
+book_th_nest_lamp_2,咲夜的第一邻位从 4 绒靠基础生长长满，第二邻位加 2 绒。两晚至多一次。
+book_th_nest_lamp_3,至少三只吃饱，含幽幽子和她的第一邻位，通常再花 48 kcal，两只各加 2 绒。
+book_th_nest_lamp_4,皮丝吃饱后，奇数夜给同排左邻、偶数夜给右邻加 2 绒。接力的邻居也要吃饱。
+book_th_nest_shade_1,露米娅恰好只有一只邻居，且两只都吃饱，各加 1 绒。上下排贴边的也算邻居。
+book_th_nest_shade_2,铃仙可让第一邻位因冻毛或闹窝损失的基础绒减至 2。第一邻位优先同排，再看槽号。
+book_th_nest_shade_3,山女和同排左右紧邻都吃饱，且左右两只产型不同，左右各加 1 绒。
+book_th_nest_shade_4,哆来咪吃饱后记住槽号最小的留绒邻居。次夜两只仍在原栏相邻且她吃饱，她加 3 绒。
+book_th_nest_shared,换窝具与临时搭配
+book_th_nest_yorihime_title,绵月依姬  ·  按产型挑邻居
+book_th_nest_yorihime,冰垫或暖垫选纯毛球型，夜灯或遮光帘选纯 P 点型，谷垫或晒垫选双产型。依姬吃饱后，给符合条件、已吃饱且绒最少的邻居加 2 绒。同量选槽号小的。
+book_th_nest_patchouli_title,帕秋莉  ·  换一件试试
+book_th_nest_patchouli,上次出勤时装过窝具，这次换成别的或取下，第一邻位可多长 3 绒。每两晚至多一次。第一次从空栏装上窝具不触发。
+book_th_nest_rinnosuke_title,霖之助  ·  临时借用
+book_th_nest_rinnosuke,每第三夜可临时满足一次窝具条件。按上排到下排、从左到右数，依次是冰垫、暖垫、谷垫、夜灯、遮光帘、晒垫，之后循环。遇到已装的同款就顺延一件。
+th_seller_sign_priority,{0} · 优先候位，已等 {1} 次
+th_room_shutter_wait,当铺暂时忙碌，等卷帘门按钮恢复后再进入。

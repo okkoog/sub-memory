@@ -38,7 +38,7 @@ Brew beer and make new wines from new crops in this expansion mod. Automate your
 
 All settings are under the gear button in the Mods menu.
 
-### What's new in 1.5.0:
+### What's new in 1.5.2:
 - Beer ferments like wine, Brewery Speed Module
 - 4 new pages in the wine book
 - Brew beer by hand in a Beer Bottle

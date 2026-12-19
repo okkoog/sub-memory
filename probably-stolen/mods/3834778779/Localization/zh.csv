@@ -5,7 +5,8 @@ mother_rat_sick,患病期间，产量与新奶纯度减半。
 mother_rat_storage,鼠奶储量：{0:0} / {1} 毫升
 milk_purity,鼠奶纯度：{0:0}%
 original_cheese_name,半硬质奶酪
-original_cheese_desc,比合成奶酪更像奶酪一点，但还是合成的。
+original_cheese_desc,淡黄色的奶酪，质地紧实富有弹性，居然散发着奶香。
+original_cheese_flavor,尽管还是合成的，但是吃破不说破。
 finisher_cheese_option,鼠奶制酪
 config_simple_mode_label,简易鼠奶模式
 config_simple_mode_tooltip,开启后，怀孕母鼠每晚有概率产出一罐250毫升封装鼠奶，不再在体内储奶。概率为预期产仔数除以8。
@@ -16,6 +17,8 @@ packaged_milk_name,封装鼠奶
 packaged_milk_desc,富含蛋白质的鼠奶，已经密封装罐。
 packaged_milk_flavor,令人遗憾的是，共和国严令奶的蛋白质含量不得低于20%。
 hard_cheese_name,硬质奶酪
+hard_cheese_desc,深褐色的硬皮包裹着金黄色的奶酪，奶香浓郁，几乎不含水分。
+hard_cheese_flavor,上层区的老爷们只要知道它的价格就好了，而治安部为查禁偷渡奶牛要考虑的事情就很多了。
 advanced_chem_module_name,蒸发化学设备模组
 advanced_chem_module_desc,可替代普通化学设备模组。每装一块，加热板内超过沸点的液体成分蒸发量额外增加 100%。
 loose_milk_purity,鼠奶纯度（蛋白质＋水）：{0:0.##}%
@@ -48,11 +51,16 @@ gouda_tag,高达
 blue_tag,蓝纹
 valencay_tag,瓦朗塞
 pule_tag,普乐
-parmesan_desc,金褐色的硬皮上留着一圈压印。
-gouda_desc,切开金黄色的轮状外皮，里面是细腻的浅黄色奶酪。
-blue_desc,一道道蓝绿色的纹路穿过松脆的乳白色切面。
-valencay_desc,一层植物灰覆盖着平顶锥形的奶酪，表面细密皱褶。
-pule_desc,象牙白的奶酪留下了篮筐的压纹，切面细碎而松软。
+parmesan_desc,一圈又一圈的压印，奶酪里布满细小的结晶，咸香浓郁。
+parmesan_flavor,顾客把口袋翻了又翻，终于揉出了皱巴巴的纸币。
+gouda_desc,金蜡质外皮的内部是顺滑的浅黄奶酪，仿佛能闻到坚果香气。
+gouda_flavor,不过这可不算贿赂，毕竟他真的付了很多钱。
+blue_desc,蓝绿色的霉纹在切面肆意蔓延，散发出浓烈的气味。
+blue_flavor,闻到味道之后顾客突然变得很好说话，肯定是给他吸美了。
+valencay_desc,灰黑色的植物炭粉覆盖着平顶锥形的奶酪，细密的皱褶下藏着柔软的乳白色内芯。
+valencay_flavor,老鼠和拿破仑都喜欢它，大概。
+pule_desc,象牙白的外表，整齐细密的篮筐压纹，截然不同的风味又互相调和，这些全部融为一体，奶酪历史的结晶。
+pule_flavor,谁能想象一只老鼠身上会有如此多的剩余价值。
 parmesan_effect,帕玛森：卖给有预算的顾客后，为其补充付款前剩余预算的 10%，向下取整。每次来访限一次。
 gouda_effect,高达：每售出一块，额外获得顾客所属阵营的 3 点声望。
 blue_effect,蓝纹：售出后，本次来访的后续交易对你有利 5%。可与香水叠加，蓝纹自身不叠加。
@@ -65,6 +73,7 @@ parmesan_starter_name,乳酸菌接种剂
 gouda_starter_name,氯化钙与硝酸钾制剂
 blue_starter_name,青霉菌接种剂
 valencay_starter_name,植物碳化粉末
+valencay_refill,选中含木炭的液体容器，对植物碳化粉末使用。每 10 ml 木炭恢复 1 次，一次最多补满 10 次。
 parmesan_targets,硬质奶酪
 gouda_targets,软质、半硬质或硬质奶酪
 blue_targets,硬质或半硬质奶酪
@@ -126,10 +135,11 @@ guide_trap_bait_body,所有奶酪都能作诱饵。空夹每晚有 1% 概率捕�
 guide_trap_valencay,瓦朗塞奶酪
 guide_trap_valencay_body,对任意奶酪使用植物碳化粉末，接种后再陈化 2 天。成熟后放入捕鼠夹，每晚必定捕获，捕获后有 50% 概率把诱饵退回库存。
 guide_trap_sellers,购买捕鼠夹与接种剂
-guide_trap_sellers_body,退休养鼠人有 50% 概率带捕鼠夹。接种剂卖家有 30% 概率带一份、25% 带两份。每买走一份，有 50% 概率随机补一份。
+guide_trap_sellers_body,退休养鼠人有 50% 概率带捕鼠夹。接种剂卖家带 1、2、3 瓶的概率依次为 60%、25%、15%。每买一瓶有 50% 概率补一瓶。优先缺少的品种，空瓶不算拥有，在售不重复。
 milk_curds_name,奶疙瘩
 milk_curds_tag,奶疙瘩
 milk_curds_desc,晒干的奶块呈淡黄色，掰开时露出细碎的乳白色断面。
+milk_curds_flavor,忘关鼠笼门的代价不光是老鼠逃跑，还有到处都是的奶疙瘩碎块。
 milk_curds_effect,奶疙瘩：捕获的鼠有四个不同的等位基因得到改善。捕获后有 50% 概率返还诱饵，与瓦朗塞叠加时必定返还。
 milk_curds_starter_name,旧奶疙瘩
 milk_curds_targets,任意奶酪
@@ -140,14 +150,19 @@ guide_milk_curds,奶疙瘩
 guide_milk_curds_body,任意奶酪用旧奶疙瘩接种，3 天成熟。捕获的鼠有四个等位基因改善，一项 50%、三项 20%。捕获后 50% 返还，与瓦朗塞叠加必定返还。
 guide_prion_title,普乐、补种与朊病毒
 guide_starter_refill,补充接种剂
-guide_starter_refill_body,所有接种剂用空后保留。对旧奶疙瘩使用一块成熟奶疙瘩可补满 10 次，并消耗这块奶疙瘩。
+guide_starter_refill_body,空接种剂会保留。一块成熟奶疙瘩能补满旧奶疙瘩。用含木炭的液体容器对植物碳化粉末使用，每 10 ml 木炭补 1 次，最多补至 10 次。
 guide_prion_milk,朊病毒蛋白质
 guide_prion_milk_body,感染的母鼠新产的奶含朊病毒蛋白质。它计入总蛋白质，并随倒液和制酪转移。紫外线和巴氏消毒无法清除。
+guide_prion_conversion,加热转化
+guide_prion_conversion_body,先把封装奶倒出。液温达到 90°C 且低于 100°C 时，每秒转化剩余朊病毒蛋白质的 10%，至少 1 ml，不足则全部转化。每 1 ml 生成 2 ml 普通蛋白质，超出容量的部分溢出。
 guide_prion_feed,感染与销售
 guide_prion_feed_body,小鼠吃到含朊病毒蛋白质的食物或分配器饲料会感染。卖出含该成分的制品，按实收金额计入危害消费者安全。
 synthetic_cheese_name,合成奶酪
+synthetic_cheese_desc,奶酪上钻了孔以模仿经典的造型，顺便还能降低生产成本。
+synthetic_cheese_flavor,味道如同污泥饲料粒加上一点点奶
 soft_cheese_name,软质奶酪
-soft_cheese_desc,柔软的浅色外皮包裹着细腻的奶酪。
+soft_cheese_desc,软色外皮包着细腻的奶酪，冷藏后口感更佳。
+soft_cheese_flavor,唯一的优点，大概只有软了。
 extractor_name,奶酪抽取机
 extractor_desc,夜间按目标纯度抽取液体成分。每攒满 400 ml 制成一块奶酪。
 extractor_purity,目标纯度
@@ -159,8 +174,8 @@ extractor_idle,待机
 extractor_collecting,本批收集中
 extractor_ready,等待出料
 extractor_note_name,使用说明：奶酪抽取机
-extractor_note,装上电池，放入装有原液的容器。封装鼠奶需先倒出。\n选择目标纯度（蛋白质占比）。超出机器上限时，按上限制酪。\n每晚先抽蛋白质，再按比例抽取其余成分。缺料时可换瓶续抽。\n每抽满 400 ml 制成一块奶酪。合成、软质、半硬质和硬质奶酪的纯度门槛依次为 25%、40%、60% 和 80%。\n拆下模组会清空进度。原料退回槽内容器，装不下的部分报废。
-extractor_note_modules,模组影响：\n效率：降低功耗，基础耗电为每晚 4 点。\n性能：每晚可抽 200 ml，每提高 100% 多抽 200 ml。\n质量：加成 0%、100%、200% 时，纯度上限分别为 40%、70%、100%。\n加装模组后，效率和性能立即生效。质量加成和切档从下一批生效。
+extractor_note,装上电池，放入装有原液的容器。\n选择蛋白质纯度档位。每晚先抽蛋白质，再抽取其余成分。\n每抽满400ml制成一块奶酪。合成、软质、半硬质和硬质奶酪的纯度依次为25%、\n40%、60%和80%。\n拆下模组会清空进度。原料退回容器。
+extractor_note_modules,[模组影响]：\n效率：降低功耗。\n性能：每晚基础抽200ml，每提高100%增加200ml。\n质量：直到200%，纯度达到上限。\n效率和性能立即生效；质量加成和切档在下一次生效。
 auto_milker_name,自动挤奶器
 auto_milker_desc,放入鼠笼并装上液体容器。每晚产奶后自动挤奶，也可主动触发。
 auto_milker_collect,立即挤奶
@@ -173,4 +188,4 @@ guide_equipment_throughput_body,性能 0%、100%、200% 时，每晚可抽 200�
 guide_equipment_quality,品质与切档
 guide_equipment_quality_body,品质 0%、100%、200% 时，纯度最高为 40%、70%、100%。超限自动降低目标。切档和新模组的品质从下一批生效。
 guide_equipment_reset,拆卸模组
-guide_equipment_reset_body,装入模组立即应用效率。拆下模组清空当前批次，按原比例把原料退回槽内容器，装不下的部分报废。
+guide_equipment_reset_body,装入模组立即应用效率和性能。拆下模组清空当前批次，按原比例把原料退回槽内容器，装不下的部分报废。

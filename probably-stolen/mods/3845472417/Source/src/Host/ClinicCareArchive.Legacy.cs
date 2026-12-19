@@ -199,7 +199,7 @@ namespace ProbablyStolenDoctor.Host
             var archive=ClinicCareJournal.CreateLegacy(day,receipt==SilvaChart ? "Dr. Silva" : "",ReadLegacyOutcome(receipt),
                 pressureAt>=0 && systolic>=diastolic && diastolic>0 ?
                 new CareRecord(0,CareRecordKind.CuffReading,pressureAt,BodyPart.None,MeasurementValidity.Reliable,systolic,diastolic) : (CareRecord?)null);
-            archive.RestoreLegacyStrip(ReadLegacyPaper(receipt),ReadLegacyNumber(receipt,".strip-at"));
+            archive.RestoreLegacyStrip(ModHelper.GetModData(DoctorMod.ModId,receipt+".strip-samples",""),ReadLegacyNumber(receipt,".strip-at"));
             return archive;
         }
     }

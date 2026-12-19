@@ -1,7 +1,7 @@
 # 深空探索：可能是飞船 —— 中文文案。UTF-8，无 BOM；行格式 key,value；# 开头为注释。
 # 键前缀 mod_ 用于 mod 自身文案,item_<id>_name 用于物品名（见 06-design/02-内容/13-本地化与文案.md、01-物品定义规范.md）。
 mod_deep_space_name,深空探索：可能是飞船（测试版）
-mod_deep_space_desc,当铺太空扩展测试版。装船出航、采掘和打捞、商船贸易、船件制造与修复。
+mod_deep_space_desc,驾驶和改装飞船，探索行星与星云，经营水培和气体化学。周四登上曜货号参加拍卖，或跟随青澜星线索调查未知危机。
 item_cuprite_ore_name,赤铜矿
 item_galena_ore_name,方铅矿
 item_ilmenite_ore_name,钛铁矿
@@ -84,7 +84,7 @@ ui_cabin_thruster,等离子推进器
 ui_cabin_bay,通用槽
 ui_cabin_sleep,睡觉
 ui_cabin_nav_offline,星图台未安装或供电不足。
-ui_cabin_status,第 {0} 日  ·  {1}  ·  燃料 {2}  ·  {3}
+ui_cabin_status,第 {0} 日  {4}  ·  {1}  ·  燃料 {2}  ·  {3}
 ui_cabin_docked,主港停靠
 ui_cabin_away,航行中
 ui_cabin_state_failed,航程存档无法读入，原数据已保留。
@@ -95,7 +95,7 @@ ui_space_return_home,返航
 ui_space_close,回船舱
 ui_space_instruments,{0}    燃料 {1}    返港储备 {2}
 ui_space_map_expand,M 展开 · 雷达 {0}
-ui_space_map_collapse,M 收起 · 雷达 {0}
+ui_space_map_collapse,M 收起  ·  雷达 {0}  ·  上北下南，左西右东
 ui_space_port_short,主港 · {0}
 ui_space_unidentified_short,未识别信号 · {0}
 ui_space_controls,W/S 推进与反推 · A/D 转向 · Q/E 横移 · Shift 冲刺 · 双击锁定 · F 主炮 · 空格副炮 · 点击矿石小行星选中
@@ -106,6 +106,7 @@ ui_berth_debug_available,泊船坞已在夜间地图开放。
 ui_ship_none,当前存档尚未登记飞船。
 ui_ship_load_failed,船只库存恢复失败。原始存档数据已保留。
 ui_ship_summary,船体 {0}/{1} · 载荷 {2}/{3} · 电力 {4}/{5} · 燃料 {6}
+ui_ship_equipment_cost,装配后　载荷占用 {0} · 电力消耗 {1}
 ui_ship_offline, · 离线，供电不足：{0}
 ui_ship_slot_SYSTEM_TAG_HULL,船体位
 ui_ship_slot_SYSTEM_TAG_PROPULSION,推进器位
@@ -151,7 +152,7 @@ item_hold_module_mk2_desc,装入通用槽的中型模块化货舱，额外提供
 item_hold_module_mk3_name,货舱段 III
 item_hold_module_mk3_desc,装入通用槽的大型模块化货舱，额外提供 21×12 格载货空间。
 item_general_bay_name,通用槽
-item_general_bay_desc,舰船的多功能扩展舱位，可安装各类功能模块、扩展货舱或存放备用燃料罐。
+item_general_bay_desc,可安装扩展设备，存放机器和货物。舰炮放在这里无法开火。不能放入背包、原版储藏区或机器区。
 item_superconducting_coil_name,超导线圈
 item_superconducting_coil_desc,精密绕制的低温超导线圈。拖到通用槽上可增高槽位。
 item_sensor_array_name,传感器阵列
@@ -172,7 +173,6 @@ site_wreck_belt,残骸场
 site_derelict_hauler,弃置货轮
 site_ice_field,冰屑带
 site_mineral_asteroid,矿石小行星
-site_void_anomaly,失联考察站
 site_raider_patrol,海盗巡逻船
 site_high_asteroid,高速小行星
 site_raider_wreck,海盗残骸
@@ -183,19 +183,17 @@ site_region_sw,西南
 site_desc_red_shelf,风化岩台与冰盖环绕赤道。断层切开原始岩层，露出矿脉、晶洞与原生冰壁。
 site_desc_tidal_film,潮汐在原始浅海与礁岛之间涨落，退潮时露出荧光苔群、盐池和低级群体生命。
 site_desc_glass_nebula,星云遮蔽内部信号。勘测可在雷达标出内部地点。
-site_desc_silent_relay,中继站终端保存考察站方位和一格航测物资。
+site_desc_silent_relay,民用航讯中继。可从最后一次应答定位医疗船，也可解码琉璃星云的航测图。
 site_desc_wreck_belt,可检查外壳、线路和仍可拆取的面板。
 site_desc_derelict_hauler,维修柜适合常规回收。备有真空回收索具时可深拆货舱。
 site_desc_ice_field,不同尺寸的冰块留在密集的碎屑带中。
 site_desc_mineral_asteroid,勘探后可找到松散碎块和一条适合在原地钻取的矿脉。
-site_desc_void_anomaly,遗弃的观测舱仍有仪器与勘测耗材。
 site_desc_raider_wreck,残骸的燃料架与维修储物格尚可打捞。
 work_ds_red_shelf_quarry,露天矿区采集
 work_ds_red_shelf_icecap,冰盖采集
 work_ds_red_shelf_core,回收坑道样芯
 work_ds_tidal_film_outpost,回收探测站物资
 work_ds_silent_relay_terminal,解码并回收终端储物格
-work_ds_lost_survey_station_salvage,回收观测舱
 item_hull_seal_patch_name,船体封堵片
 item_hull_seal_patch_desc,舰用应急船体修补片。双击使用，可为当前飞船恢复 20 点船体耐久。
 item_core_assay_plate_name,矿芯刻度板
@@ -208,7 +206,7 @@ ui_site_follow,跟随 / 停止
 ui_site_marker,布设 / 撤除航标
 ui_site_unknown,未识别信号
 ui_site_distance,{0} · {1} 单位
-ui_site_thursday_forecast,曜货号预报 · 周四 · {0}区域 · 待开发
+ui_site_thursday_forecast,曜货号预报 · 周四在{0}区域巡航
 ui_site_following,已跟随 {0} 单位 · 返港储备 {1}
 ui_site_no_intercept,当前无法规划会合航线。
 ui_site_pending,待领取 {0} 件
@@ -219,7 +217,7 @@ ui_site_survey,勘测 · {0} 分钟
 ui_site_survey_tool,用记录匣勘测 · {0} 分钟
 ui_site_work,{0} · {1} 分钟
 ui_site_requires,需要 {0} · 
-ui_site_nebula_report,内部航标已记录。回到星图后可查看考察站位置。
+ui_site_nebula_report,星云航标已记录。可前往静默中继站解码气袋航测图。
 ui_site_missing_tool,船舱里没有所需的工具或耗材。
 ui_site_bad_table,当前产出或商品不可用。
 ui_site_no_room,货舱或许可槽没有足够空间。
@@ -240,6 +238,7 @@ ui_loot_destination,装入 {0} · 切换
 ui_loot_drag,拖入货舱。燃料罐只能装入推进器或通用槽。
 ui_site_route,航段 {0} 单位 · 预计至少 {1} 分钟 · 返港储备 {2}
 ui_site_route_fuel,燃料不足以完成路线或返港。
+ui_flight_range_fuel,剩余燃料不足以飞完当前航段。
 ui_site_signal_lost,目标已失联，飞船已停止自动导航。
 ui_site_last_seen,{0} · 最后位置 ({1} / {2}) · 第 {3} 日 {4} 秒
 ui_site_reward_preview,必得 {0} · 随机一组 {1}
@@ -318,11 +317,11 @@ gas_chemist_referral,引荐气体化学家
 gas_chemist_referral_desc,王尔德会介绍一位气体化学家。她明天上门，此后每周来一次，出售气体化学设备、气瓶和耗材。立即获得《气体化学操作手册》和大、中、小空瓶各一个。
 gas_chemist_referred,已引荐。气体化学家每周到访。
 gas_chemist_name,气体化学家
-gas_chemist_greeting,王尔德说你这儿能腾出一张工作台。我带了几台设备，还有一批空瓶，看看缺什么？
+gas_chemist_greeting,王尔德说你后院还能腾张桌子？
 gas_fuel_buyer_name,燃料收购商
-gas_fuel_buyer_greeting,我来收等离子燃料罐，按成色和余量照价收。标准满罐 170，空罐也收，给 50。
+gas_fuel_buyer_greeting,收等离子燃料罐，按成色和余量现结。
 gas_collector_name,上层区藏家
-gas_collector_greeting,你橱窗里的东西很合我的口味。琉璃辉光管、棱辉管，还有生物催化安瓿，我都收。
+gas_collector_greeting,你橱窗里那几件光管，我盯着好几天了。
 gas_collector_budget,今天我能出到 {0}。
 ui_nebula_prev_pump,上一个采气泵
 ui_nebula_next_pump,下一个采气泵
@@ -503,7 +502,7 @@ ui_flight_guide_body,从船舱打开星图台开始驾驶。\nW / S 前进和后
 ui_flight_guide_done,明白了
 story_jackson_1,嗨！最近手头怎么样？
 story_jackson_2,跟你说件稀罕事，我前两天意外淘到了一个宝贝！
-story_jackson_3,是一艘飞船待修复的轻型龙骨——一艘停着的带了整套船体架子的飞船呢！
+story_jackson_3,一艘轻型船。龙骨得修，架子倒还齐全。
 story_jackson_4,看着挺唬人的，可惜我平时只捣鼓些小装置……
 story_jackson_5,这么大个的飞船玩意儿，留在我这儿实在没啥用。
 story_jackson_6,我想了想，也许你会对它感兴趣！
@@ -520,7 +519,7 @@ story_wilde_6,空间站的航道管得严，没个正经证件，你连泊船坞
 story_wilde_7,好在，你认识我！
 story_wilde_8,只要价钱合适，我可以帮忙给你搞到一张<i>飞行执照</i>。
 story_wilde_9,另外，飞船这行水深得很——修船、供油、跑航线，处处都得有人脉。
-story_wilde_10,我顺便还能给你引荐几个专门倒腾飞船门路的中间商。
+story_wilde_10,修船加油，找谁划算？我替你牵个线。
 story_wilde_11,新门路我已经给你记上了，来看看我能为你做些什么吧……
 ui_starter_refill,加满燃料罐 · {0}
 ui_starter_refill_title,燃料加注
@@ -692,12 +691,11 @@ ui_trade_hull_1,中型商船
 ui_trade_hull_2,大型商船
 ui_flight_sleep_countdown,距休息还有 {0} 分钟
 ui_trade_supplier_markup,供货加价 +{0}%
-ui_trade_thursday_pricing,矿石、电子元件收购 −15% · 封箱 +40%
 ui_meridian_directory_title,子午线贸易中心导览
 ui_meridian_directory,综合市场\n固定供应饮水、少量常规电池、绷带、药膏、加工食品、电子元件和打印塑料。轮换其他合法药品、零食、自充电电池及工具耗材。收补给及消费品。\n\n工业区\n固定供应压合机、修复台、精密加工机、赤铜锭、结构玻璃和电子元件。轮换板材、锭和精密件。收矿石、锭、板材及工业货。\n\n船务区\n每天有一罐燃料，并提供装配台、钻头、回收设备和封堵片。轮换合规船件。收完好合规船件。\n\n科研区待开发。采购按各柜台余额结算。
 ui_meridian_directory_close,关闭
-weekly_rent_anger,你死哪儿去了？我敲了半天门。你以为把铺子一关，这周房租就不用交了？
-weekly_player_reply,我出航了，没赶回来。该交的我会补上。
+weekly_rent_anger,你死哪儿去了？门都快被我敲烂了！
+weekly_player_reply,跑了趟远航，没赶回来。该交的这就补上。
 weekly_rent_advance,先把这次的结清。以后出航前留一笔房租，我下次来就从那笔里扣。只抵一次。
 weekly_cartel_anger,约好的时候店门锁着。我们的货不能跟着你的飞船一起消失。
 weekly_cartel_advance,这次照常交。以后出航前把足量、达标的梦尘交给接货点，只抵下一次收货。
@@ -720,7 +718,7 @@ paper_flight_manual_2_heading,2. 配装与离港检查
 paper_flight_manual_2_s1_title,<b>出航必备条件</b>
 paper_flight_manual_2_s1_body,在泊船坞核对以下四项，缺一不可：\n- 持有飞行执照，且龙骨完好\n- 已装齐龙骨、推进器、反应堆、星图台与主货舱段\n- 推进器<b>内部</b>至少装有一罐可用等离子燃料\n- 反应堆供电足以驱动推进器与星图台
 paper_flight_manual_2_s2_title,<b>通用槽与部件存放点</b>
-paper_flight_manual_2_s2_body,通用槽可装入扩展货舱、护盾、传感器、作业设备或备用燃料罐。拖入<b>钛玻璃层压板</b>或<b>超导线圈</b>可分别扩宽或增高槽位。\n\n点击「从当铺调入部件」，可把店里的船件直接移进部件存放点。
+paper_flight_manual_2_s2_body,通用槽可装设备、机器和货物，不收背包、原版储藏区或机器区。舰炮须装入对应炮位才能开火。拖入<b>钛玻璃层压板</b>或<b>超导线圈</b>可分别扩宽或增高槽位。\n\n点击「从当铺调入部件」，可把店里的船件直接移进部件存放点。
 paper_flight_manual_3_heading,3. 驾驶、导航与停靠
 paper_flight_manual_3_s1_title,<b>基础键位</b>
 paper_flight_manual_3_s1_body,在船舱打开星图台即可进入驾驶画面：\n- <b>W / S</b>：推进与反推    <b>A / D</b>：转向\n- <b>Q / E</b>：左右横移    <b>Shift</b>：短程冲刺\n- <b>M</b>：展开或收起星图\n- <b>F</b>：主舰炮    <b>空格</b>：副舰炮    <b>双击目标</b>：锁定
@@ -759,7 +757,7 @@ paper_industry_manual_1_heading,1. 机器与模组获取
 paper_industry_manual_1_s1_title,<b>各类机器购买地点</b>
 paper_industry_manual_1_s1_body,- <b>熔炉</b>：杰克逊博士夜间工坊。\n- <b>船材压合机</b>：杰克逊夜间工坊或子午线工业区。\n- <b>部件修复台、精密部件加工机</b>：子午线工业区固定供应。\n- <b>舰船部件装配台</b>：子午线船务区固定供应。
 paper_industry_manual_1_s2_title,<b>特种熔炉模组</b>
-paper_industry_manual_1_s2_body,常规熔炉只能冶炼废金属、普通矿石、赤铜矿、方铅矿与硅砂。\n\n熔炼<b>钛铁矿与铎矿</b>需加装<b>合金熔炼模组</b>，熔炼<b>金矿</b>需加装<b>贵金属熔炼模组</b>。这两类模组可从完好的船务检修箱中获得。
+paper_industry_manual_1_s2_body,"普通熔炉可炼废金属、普通矿石、赤铜矿、方铅矿和硅砂。\n<b>贵金属熔炼模组</b>用于金矿，<b>合金熔炼模组</b>用于钛铁矿和铎矿。杰克逊夜间工坊出售这两种模组，子午线工业区也会轮换上架。\n<b>高级提纯模组</b>使单轮产出翻倍。可在曜货号拍卖会上竞得，也可能从完好的稀有商品贸易箱中开出。\n完好的<b>船务检修箱</b>有机会开出上述任一模组。\n原矿和硅砂没有纯度。全矿料熔炼的金属锭和结构玻璃以高纯度起算。熔炉质量每增加 100 点提升一级，鼓风降低一级。\n助熔剂可将成品至少提至极高纯度。高级助熔剂优先且可重复使用，普通助熔剂仅在提纯生效时每炉消耗 1 份。板材保留纯度分级。"
 paper_industry_manual_2_heading,2. 供电、工作量与模组
 paper_industry_manual_2_s1_title,<b>机器运作方式</b>
 paper_industry_manual_2_s1_body,1. 装入有电的电池，并在原料区放入配方所需材料。\n2. 为成品区留出空位，点击按钮切换到目标配方。\n3. 机器每晚推进一次<b>工作量</b>；重型配方需连续数夜累积，攒满后即产出成品并消耗材料。
@@ -783,10 +781,10 @@ item_deep_space_black_gold_card_desc,一张没有任何署名的黑金卡片，�
 item_deep_space_wilde_reward_note_name,王尔德的纸条
 item_deep_space_wilde_reward_note_desc,一张随手折起的便条，上面留着王尔德潦草的字迹。
 smuggling_wilde_1,嘿，邻居！方便借一步说话吗？
-smuggling_wilde_2,听说你的船已经能出港跑航线了——正好，我手头有趟不走明面的急货想托给你。
-smuggling_wilde_3,把这个包裹带上，帮我亲手送一趟。
+smuggling_wilde_2,听说你的船能出港了？巧了，我有趟急货，不好走明面。
+smuggling_wilde_3,包裹我放卷帘门外，帮我亲手送一趟。
 smuggling_wilde_4,目的地是<u>子午线贸易中心</u>，就在咱们这座空间站的<u>西北方</u>。
-smuggling_wilde_5,到了那儿别走正门货栈，也别去大厅登记，直接找停泊区背面的<u>暗门</u>。
+smuggling_wilde_5,货栈别进，登记就免了。绕到停泊区背后，找那扇<u>暗门</u>。
 smuggling_wilde_6,把货从暗门递进去，自然会有人接应。
 smuggling_wilde_7,不过出发前，我有句话得丑话说在前面——
 smuggling_wilde_8,<u>这包裹里装着非常重要的东西。</u>
@@ -796,7 +794,7 @@ smuggling_wilde_11,封口要是动过，出了什么岔子，连我在下层区�
 smuggling_wilde_12,货安全送到，酬劳少不了你的。一路顺风，邻居！
 smuggling_reward_message,干得漂亮，邻居！那边已经给我回信了。没多问、没手痒，把货稳稳当当送到了暗门——我就喜欢跟聪明人做买卖。这是答应你的酬劳。往后有这种跑腿的好事，我还会优先想着你的！
 smuggling_counter_delivery,交付委托
-smuggling_delivered,暗门已收下包裹。回当铺查看王尔德的回信和酬劳。
+smuggling_delivered,包裹已送达。王尔德的「船务服务」现可购买曜货号拍卖资格。回港后留意回信和酬劳。
 smuggling_pick_up_parcel,王尔德的包裹还在这里。请带走包裹，或在暗门柜台完成交付。
 smuggling_market_markup,走私供货加价
 
@@ -952,27 +950,22 @@ planet_surface_takeoff_title,起飞返轨
 planet_surface_takeoff_loot,地表暂存区还有物品。离境 {0} 天后地点会刷新，届时未取回的物品会消失。确认起飞？
 planet_surface_takeoff_confirm,确认起飞
 
-bio_jackson_discovery,刚跑了趟青澜星，轨道扫描扫出点活物动静。头顶挂着生态保护法，我可不想吃罚单，先来你这儿打听打听，认不认识懂这行的人？
-bio_jackson_referral,活物？哈，这事儿找我算你找对人了。我有个老同学叫海伦·科尔，专门满宇宙钻泥坑研究这些玩意儿的。我今晚给她带句话，明天她准登门。
 bio_cole_jackson_unavailable,杰克逊的诊所眼下不待见你。不过风声已经传出去了，科尔博士会直接找来当铺聊青澜星的事。
 bio_cole_name,科尔博士
-bio_cole_intro,你好，我是海伦·科尔，老杰克逊让我过来的。你带回来的轨道读数我瞄了一眼——十有八九是潮间带的原始群体生物。正好我手里攥着一份科考采样豁免，不用怕巡逻队找麻烦。
-bio_cole_invitation,怎么样，老板，愿不愿意开船捎我跑一趟青澜星？不用折腾太久，下地记下两种不一样的活物就够交差。等你凑齐燃料、收拾利索了，晚上到泊船坞喊我一声，咱俩一块儿走。
 bio_cole_roundtrip_fuel,飞青澜星一来一回至少得备足 {0} 单位等离子燃料，你船舱里眼下只有 {1} 单位，咱可别漂半道上。
 bio_cole_launch_title,与科尔博士共同启航
 bio_cole_launch_confirm,明早 08:00 和科尔博士一块儿出发，今晚直接歇下并结算当天账目。这趟是包船科考，航线只去青澜星。
 bio_cole_launch_accept,行，明早出发
-bio_cole_surface_arrival,总算踩实了——这片就是{0}。走吧，从着陆点往外摸，先找齐两种不一样的活物再说。
-bio_cole_surface_observation,顺手把周遭地貌也拍进记录里……{0}
-bio_cole_first_organism,哎，看这边——是{0}！真鲜活，先记进本子里。再来一种不一样的，这趟科考就圆满了。
-bio_cole_samples_complete,妥了，两种生物都录得明明白白！你想再四处转转淘点货随便你，逛够了咱就回船起飞。
-bio_cole_samples_incomplete,还差一点，两种生物没凑齐呢。趁着还在轨道上可以再降一次找找；要是这趟非得回港，下次晚间泊船坞再约我就是。
-bio_cole_head_home,数据都在盒子里锁好了，回主港靠岸之后我赶紧整理出来。
-bio_cole_retry_expedition,这趟没找齐两种活物，有点可惜。等你哪天重整好补给，晚上去泊船坞再叫科尔博士一块儿走吧。
-bio_cole_return_thanks,老板，忙着呢？多亏你上回开船跑那一趟青澜星，那两种生物的采样数据我都归档利索了。
-bio_cole_manual_delivered,这本《栖地记录》里写了三种青澜星作物的水培方法，记得翻翻。长期采集许可我也替你办好了，往后你可以自己去青澜星了。
-bio_cole_manual_retry,店里连一本《栖地记录》都放不下了。我先替你收着，下次开店再送来。
-bio_cole_foreshadow,对了，走之前顺嘴提一茬……带回来的样本里有一份进了培养皿后不太安分，跟野外那副温顺样儿不太对得上。我先盯着看阵子，回头有动静再说。
+bio_cole_surface_arrival,总算踩实了……这片就是{0}。走吧，往外摸一摸。
+bio_cole_surface_observation,先顺手记一笔地貌。{0}
+bio_cole_first_organism,别动！看那边——是{0}！还差一种就能交差了。
+bio_cole_samples_complete,太好了，两种都录齐了！想再淘点货随便你，逛够了咱就起飞。
+bio_cole_samples_incomplete,还差一种活物没录齐呢。回港前还能再降一次，或者下次再约。
+bio_cole_head_home,样本数据都锁好盒了。回主港靠岸，我回去整理。
+bio_cole_retry_expedition,这趟没找齐两种活物。等补给齐了，晚上去泊船坞再叫科尔博士吧。
+bio_cole_manual_delivered,这本《栖地记录》里写着三种青澜星作物的水培门道，留给你翻。
+bio_cole_manual_replacement,我又带了一本《栖地记录》给你。原先的采集许可还有效。
+bio_cole_manual_retry,卷帘门外放不下《栖地记录》了。我先替你收着，下次开店再送来。
 bio_cole_choice_trigger,好的。（触发未知危机）
 bio_cole_choice_no_trigger,好的。（不触发未知危机）
 ui_berth_cole_launch,与科尔博士共同启航
@@ -1146,7 +1139,7 @@ paper_gas_manual_2_s1_body,氢气与氦气按 1∶1 配气，分压各达 7 bar�
 paper_gas_manual_2_s2_title,<b>提纯与灌装</b>
 paper_gas_manual_2_s2_body,有氮气等杂气时，先设 -215°C 分出重组分。换空接收罐，设 <b>-220°C</b> 收集燃料气，氢和氦留在原罐。每次灌装需 <b>10 bar·L 和 1 个空燃料罐</b>。
 paper_gas_manual_2_s3_title,<b>航程、收购与加注</b>
-paper_gas_manual_2_s3_body,低于 70% 无法点火。纯度达到 70/90/95/99% 时，每单位燃料航程为 18/24/27/30，满罐值 134/170/230/290。\n空罐 50，标准燃料 120。陈列燃料罐可引来收购商。船件中间商每次收 150 补满，余气与新气混合。
+paper_gas_manual_2_s3_body,低于 70% 无法点火。纯度达到 70/90/95/99% 时，每单位燃料航程为 18/24/27/30，满罐价值 134/170/230/290。\n空罐 50，标准燃料 120。陈列燃料罐可引来收购商。船件中间商每次收 150 补满，余气与新气混合。
 paper_gas_manual_3_heading,3. 琉璃辉光管
 paper_gas_manual_3_fig_1,琉璃蒸气\n: 氩 3:2
 paper_gas_manual_3_fig_a1,350–500°C
@@ -1239,5 +1232,259 @@ ui_nebula_pump_off,采气泵离线，请调整供电。
 ui_gas_mode_on,开启
 ui_gas_machine_filter,滤芯
 ui_gas_split_rate,{0}°C · 每晚 {1}
-bio_cole_manual_owned,《栖地记录》已经在你那儿了，里面有三种作物的水培方法。长期采集许可也办好了，往后你可以自己去青澜星了。
-deep_space_save_failed,飞船数据保存失败，本次未写入存档。请保留当前游戏并重试保存。
+auc_door,进入曜货号
+auc_lobby,迎宾大厅
+auc_boutique,精品货舱
+auc_boutique_only,本柜只售 · 出售请去寄拍
+auc_hall,曜货拍卖厅
+auc_available,今晚共 {0} 件拍品 · 还可寄拍 {1} 件
+auc_collect,请先收好柜台上的已购商品。
+auc_space,所选舱位放不下。请切换收货位置，或离场腾出空间后再来领取。
+auc_overflow,入账金额超出余额上限，本件撤拍，原物保留。
+auc_missing,寄拍物已移走或发生变化，本件撤拍。
+auc_credit,信用点不足
+auc_save_failed,飞船数据保存失败，本次未写入存档。请保留当前游戏并重试保存。
+auc_closed,今晚拍卖已结束
+auc_resume,拍卖已开场 · 返回原席继续
+auc_you,你
+auc_guest0,乐因
+auc_guest1,阿洛
+auc_guest2,西芙
+auc_guest3,维恩
+auc_guest4,弥洛
+auc_guest5,克莱
+auc_guest6,萨芙
+auc_guest7,诺恩
+auc_guest8,薇拉
+auc_guest9,戴恩
+auc_guest10,珂拉
+auc_guest11,伊凡
+auc_sealed_own,寄拍封箱 · 候场中
+auc_finale,压轴保密拍品（???）
+auc_military,军规密封武器箱
+auc_stone,稀罕矿石与原石样本
+auc_cold,恒温保藏箱
+auc_industry,工业高压封存件
+auc_tech,精密设备防震箱
+auc_now,{0} 在拍
+auc_done,{0} 已拍
+auc_own,寄 {0}
+auc_exit,离场
+auc_catalogue,曜货夜拍 / 拍品册
+auc_receipt,本场账单
+auc_totals,购入支出 {0}  ·  寄拍净收入 {1}
+auc_farewell,今晚的最后一槌已经落下。下周四见。
+auc_terms,整场耗时 {0} 分钟。入座后停止寄拍。
+auc_join,持牌入座
+auc_consign,寄拍登记  /  余 {0} 席
+auc_full,今晚的三件寄拍品均已登记。请持牌入座。
+auc_empty,暂无合格拍品。自有、合法、完好的单件，基价至少 250 或列入拍品池。气态制品须最高档、足量且标实相符。
+auc_fee,基价 {0}  ·  挂牌费 5%（{1}）
+auc_net,底价 {0}，成交至少净得 {1}。登记即扣 {2} 信用点。流拍原物留在原位，不退挂牌费，不扣声望。
+auc_list,登记寄拍
+auc_purity,纯度 {0}%
+auc_value,参考价 {0}–{1}   ·   起拍 {2}
+auc_high,当前最高价
+auc_log,出价记录  /  最新在上
+auc_pending,{0} 待拍
+auc_seal_note,封箱标签只提示类别，轮到该件时才会揭晓实物。
+auc_floor,底价 {0}
+auc_item_index,可寄拍物品  {0} / {1}
+auc_reserve,选择底价    /    基价 {0}
+auc_fee_due,登记扣费  5%  ·  {0}
+auc_take_home,成交最低净得  {0}
+auc_pass_note,流拍留原物，挂牌费照收。
+auc_after_fee,登记后可用信用点  {0}
+auc_main_hold,主货舱
+auc_switch,{0} / 切换
+auc_opening,起拍  {0}
+auc_spread,较起拍价  +{0}
+auc_seconds,{0} 秒
+auc_my_bid,我的出价  {0}     /     成交后剩余  {1} 信用点
+auc_bid_summary,最低出价 {0}  ·  每次至少加价 5%  ·  按输入价成交后剩余 {1} 信用点
+auc_to,收货位置
+auc_pack,随船背包
+auc_hold,扩展舱 {0}
+auc_seller,寄拍人席位
+auc_paddle,举牌席  #05
+auc_side,小声点……{0} 信用点拿走，咱们就当没见过。
+auc_collect_bid,请选好收货位置，支付 {0} 信用点领取拍品。
+auc_price,{0} 信用点
+auc_buy,买下捡漏
+auc_pay,付款收货
+auc_decline,笑拒离开
+auc_fast,快进至落槌
+auc_skip,跳过本件
+auc_sealed,封条正在拆开，请稍候……
+auc_custom,自由出价
+auc_raise,举牌
+auc_sold,成交 {0} · 挂牌费 {1} · 净得 {2}
+auc_pass,流拍，原物保留 · 已付挂牌费 {0}
+auc_unsold,无人应价，流拍
+auc_bought,已入库 · {0}
+auc_hammer,第三次，成交！{0} 信用点
+auc_out,已弃权
+auc_wait,等待首口报价
+auc_leader,领跑 · {0}
+auc_flush,财力 · 充裕
+auc_ok,财力 · 尚可
+auc_low,财力 · 吃紧
+auc_bluff,完了完了！掌柜只叫我抬价，没叫我真买啊……
+auc_tell,（偷瞄拍卖师，擦汗）怎么没人再跟了？！
+auc_call0,我再加一口。
+auc_call1,这件我要了。
+auc_call2,这个价我还跟得起。
+auc_reveal,第 {0} 号拍品揭幕——
+auc_once,第一次——
+auc_twice,第二次——
+auc_last,最后一次——
+auc_whisper,有人悄悄递来一张便条……
+auc_won,落槌！请办理交割。
+auc_estimate,底价 {0}  ·  挂牌费 {1}  ·  预计净得 {2}
+auc_ahead,当前由你领跑 · 等待落槌
+auc_too_low,加价不得低于 5%（最低 {0}）
+auc_min,最低出价 {0}  ·  每口至少加价 5%
+cr_status,青澜警报  {0} / 100   ·   预计今夜 +{1}
+cr_patient,奇怪的病人
+cr_symptom0,老板……快，帮个忙！
+cr_symptom1,别靠太近……我怕过给你。
+cr_symptom2,咳……咳咳！大热天的，我穿三层衣服还在发抖……
+cr_moran,莫兰医师
+site_moran_medical_ship,莫兰医疗船
+cr_contact,我是莫兰。病原在老家也有天敌，不然它早就占满青澜星了。线索指向<u>荧光菌原</u>——我的医疗船跟着你，先回港补给也行，到了青澜星地面再联络。
+cr_agree,行，跟我走
+cr_follow,医疗船已跟随。前往青澜星的荧光菌原。
+cr_field,看地图标出的蓝环菌丛。周围全带孢斑，唯独那一圈干干净净——过去看看。
+cr_elsewhere,我留在轨道上待命。线索在荧光菌原，换那片降落吧。
+cr_marker,待查样区
+cr_patch,未辨认的菌丛
+cr_found,就是它！边缘有活体菌种，连根带走——你的水培机养得活。
+cr_harvested,菌种你带回去先种上。我回船做提取验证，三天后去你店里送药方。
+cr_due,带走菌种。莫兰最早第 {0} 天到店。
+cr_received,卷帘门外已放好净孢安瓶 ×3 和《净孢药方》。制剂机配方已解锁。
+cr_gift_full,卷帘门外放不下整套物品。莫兰下次开店再来。
+cr_cured,蓝斑消退，危机已经解除。
+cr_over,青澜星危机失控
+cr_loss,最后一家诊所也关了门。港区全面封锁，没有人再来当铺。
+cr_essence,蓝环素
+cr_essence_mush,蓝环菌浆
+cr_recipe,净孢安瓶
+item_blue_ring_spore_name,蓝环菌种
+item_blue_ring_spore_desc,来自青澜星荧光菌原。可在水培机种植并留种。
+item_blue_ring_fungus_name,蓝环菌
+item_blue_ring_fungus_desc,可放入搅拌机榨出蓝环菌浆。菌体越大，得到的菌浆与杂质越多。
+item_spore_clear_ampoule_name,净孢安瓶
+item_spore_clear_ampoule_desc,莫兰配制的靶向药。可出售给求购医疗品的顾客。
+item_spore_antidote_manual_name,净孢药方
+item_spore_antidote_manual_desc,莫兰医师留下的药方和病例记录。
+paper_spore_antidote_manual_1_heading,荧光菌原的蓝环
+paper_spore_antidote_manual_1_body,那圈苔没有蓝斑。我把观察记录带回了医疗船，你带走的菌种则能在水培机里继续生长。收成有大有小，记得留种。菌种丢失后可以重访青澜星，去荧光苔群和野生植株丛找找。
+paper_spore_antidote_manual_2_heading,净孢安瓶
+paper_spore_antidote_manual_2_body,将蓝环菌用搅拌机榨出蓝环菌浆，收进液体容器。加入乙醇在加热板 40–54°C 下萃取为蓝环素（乙醇与菌浆不少于 2:1 时收率最高；55°C 起菌浆热解，65°C 起蓝环素分解）。蛋白可用少量酸或碱沉淀，再用提纯机去杂、蒸发机蒸干水与乙醇。制剂机每支消耗 5 毫升干燥浓缩液。成品走化学品分级。淀粉级和垃圾级无效，掺兑级只阻止当夜恶化。街头级、近药用级、药用级、实验室级会同时将进度立即降低 2、4、6、8。
+cr_paused,青澜星地点、作物或药方未载入。危机已暂停，请检查模组文件。
+cr_legacy,这份存档缺少手册交付日期，危机从第 {0} 天开始。
+bio_cole_manual_owned,你手里那本《栖地记录》写着三种青澜星作物的水培门道，记得翻翻。
+auc_host,拍卖师
+auc_log_short,叫价簿
+cr_relay_search,定位莫兰医疗船（12 分钟）
+cr_relay_found,已从中继记录定位莫兰的医疗船，位置已标在星图上。
+ui_relay_charts,解码气袋航测图（16 分钟）
+ui_relay_charts_done,航测图已解码，星图已标出气袋。
+cr_contact_report,你把主港的蓝斑怪病和科尔的采样记录发了过去。普通药只能拖延，病例还在蔓延。
+
+bio_jackson_1,博士，打听个事。
+bio_jackson_2,我刚跑了趟青澜星，扫描仪扫出活物动静了。
+bio_jackson_3,活物？
+bio_jackson_4,那块破烂地方居然真长出东西了？
+bio_jackson_5,这事儿问我，你算找对人了。
+bio_jackson_6,我有个老同学叫海伦·科尔——
+bio_jackson_7,天天满星系钻研水坑，就爱研究这种黏糊糊的玩意儿。
+bio_jackson_8,我今晚给她带个信。
+bio_jackson_9,明天她准登门找你。
+bio_intro_1,你好，我是海伦·科尔。
+bio_intro_2,杰克逊让我过来找你的。
+bio_intro_3,你在青澜星测到的轨道读数，我刚才瞄了一眼——
+bio_intro_4,波形太规整了，绝不是普通地质噪声。
+bio_intro_5,十有八九是潮间带的原始群体生命！
+bio_intro_6,可根据星际保护法，擅自降落要吃官司的。
+bio_intro_7,放心，我带了家伙。
+bio_intro_8,我手里有份正式的科考采样豁免，巡逻队管不着。
+bio_intro_9,老板，能开船捎我跑一趟青澜星吗？
+bio_intro_10,不用耽搁太久，下地记下两种不一样的活物就够交差。
+bio_intro_11,备好燃料后，打烊去泊船坞喊我——咱俩明早一块儿出发。
+bio_cole_samples_none,两种活物都还没录呢。回港前还能再降一次，或者下次再约。
+bio_return_1,忙着呢，老板？
+bio_return_2,上回真多亏你肯跑那趟青澜星。
+bio_return_3,那两种活物的记录已经归档了，我顺手整理了本小册子。
+bio_return_5,对了，长期采集许可我也替你盖好章了——
+bio_return_6,往后不用等我，你自己就能随时降落青澜星。
+bio_return_7,……对了，临走前还有件怪事。
+bio_return_8,我带回实验室的那批冷柜样本，昨晚自己长出新菌丝了。
+bio_return_9,活性高得有点邪门，跟我们在野外测的完全不一样……
+bio_return_10,我打算接着查下去。这事搞不好会惹出大麻烦——
+bio_return_11,这事先别声张，等我查清楚再说。
+cr_detail0,昨晚冷得我牙齿直打颤，手背这片蓝斑又长大了……
+cr_request0,给我拿点药吧！上次用了{0}，至少那一宿没再往下烂。
+cr_detail1,码头那几个搬货的全中招了，连指甲盖都发蓝！
+cr_request1,有正经药卖吗？{0}也行，多少钱我都给！
+cr_detail2,诊所全排满号了，根本挤不进去。
+cr_request2,求你了，给我点医疗用品吧——最好是{0}那种管用的！
+cr_immunivax,免疫宁注射剂
+cr_warning_1,老板！出大事了！
+cr_warning_2,青澜星中转仓的培养样本可能出现了泄漏！
+cr_warning_3,码头那几个起蓝斑的病人，大概率就是接触了泄漏的样本。
+cr_warning_4,店里刚才也来了人，普通药压根治不好。
+cr_warning_5,压不住的——正规抗菌药最多拖住一晚不恶化。
+cr_warning_6,这是全新的变异株，没人手里有现成药方。
+cr_warning_7,不过我认识一个人——莫兰医师。
+cr_warning_8,以前专攻外环生态毒理的狠角色，脾气臭，但真有本事。
+cr_warning_9,先去主港东南方的静默中继站找到莫兰医疗船的坐标——
+cr_warning_10,然后开船去找他——再拖下去，整座港都要封了！
+cr_gift_1,蓝环菌里的活性物测通了——能直接拆掉那种变异微孢的胞壁。
+cr_gift_2,我按约定带来了三支净孢安瓶，还有一份《净孢药方》。
+cr_gift_3,往后这药我自己在店里就能做？
+cr_gift_4,能。把你种出来的蓝环菌提成蓝环素，走你后院的化学制剂机就行。
+cr_gift_5,记住，纯度别太低，太低的压不住病。
+cr_gift_6,把安瓶卖给那些长蓝斑的病人，港区的势头很快就能压回去。
+cr_gift_7,药方和安瓶我放卷帘门外。
+cr_gift_8,那儿给我腾点地方，一共四件。
+cr_gift_9,剩下的，就看你这间铺子撑不撑得住了。
+gas_chemist_offer,我带了些气态家伙和空钢瓶，看看缺哪件。
+gas_fuel_buyer_offer,标准满罐 170，空罐我也收，给 50。
+gas_collector_offer,琉璃辉光管、棱辉管，还有催化安瓿——有货尽管摆上来。
+weekly_rent_door,以为把卷帘门一拉，这周房租就能赖掉？
+cr_warning_unseen,要是有人来店里求药，普通药能治好吗？
+ui_map_ship,本船  {0}
+ui_map_cursor,光标  {0}
+ui_map_target,目标  {0}
+ui_map_waypoint,航点  {0}
+ui_comms_relay,民用航讯  /  中继终端
+ui_comms_report,已发送  /  主港病例
+ui_comms_destination,目的地  ·  荧光菌原
+ui_comms_beacon,医疗信标
+ui_comms_charts,琉璃星云
+ui_comms_idle,暂无待查信标
+ui_comms_fixed,已定位  ·  {0}
+ui_comms_online,{0}  /  中继链路在线
+cr_thanks_1,……老板，早。
+cr_thanks_2,我刚从主港检疫处出来。
+cr_thanks_3,封锁线撤了，码头那边总算重新放人进出。
+cr_thanks_4,莫兰医师走之前还专门托我给你带句话——
+cr_thanks_5,说你这间当铺，比上层区那帮穿白大褂的管用多了。
+cr_thanks_6,客气了，我也就是不想铺子关门。
+cr_thanks_7,别这么说……这次本来就是我实验室惹出来的祸。
+cr_thanks_8,要不是你肯跑外环、又撑着铺子把药卖出去，我真不知道怎么收场。
+cr_thanks_9,我一个做调查的，也没什么值钱门路……
+cr_thanks_10,这个给你。算是我的一点谢礼，顺便贴补这阵子铺子的亏空。
+cr_thanks_11,往后要是再有这种样本……我一定先好好隔离处理。保重，老板！
+cr_thanks_retry,老板，上回没放下的谢礼，我又给你带来了。
+cr_thanks_full,卷帘门外放不下了。我先替你收着，等你下次开店再来。
+auc_first_low,首口出价不能低于起拍价 {0}
+auc_first_summary,起拍价 {0}  ·  按输入价成交后剩余 {1} 信用点
+auc_cancelled,撤拍 · 已付挂牌费 {0}
+smuggling_parcel_full,卷帘门外请留出 5×3 的空位。王尔德下次开店再送包裹。
+auc_service,曜货号拍卖资格
+auc_service_desc,王尔德替你办妥曜货号的长期入场资格。每周四可进拍卖厅竞价、寄拍。精品货舱无需资格。
+auc_admitted,已取得曜货号长期拍卖资格。
+auc_need_pass,入场需拍卖资格。请到王尔德服务网的「船务服务」购买。
+auc_need_parcel,拍卖厅仅限受邀者。先帮王尔德送达包裹。
