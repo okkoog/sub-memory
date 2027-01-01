@@ -1,0 +1,246 @@
+﻿{
+  "id": "relic_encyclopedia",
+  "title": "遗物收藏图鉴",
+  "background": "notebook_manual",
+  "width": 628.0,
+  "height": 804.0,
+  "item": {
+    "id": "relic_encyclopedia",
+    "name": "遗物收藏图鉴",
+    "nameLoc": "item_relic_encyclopedia_name",
+    "description": "记录寒星遗迹与地脉遗迹全遗物的收藏图鉴，切开机获得遗物后自动解锁对应条目。",
+    "descriptionLoc": "item_relic_encyclopedia_desc",
+    "sprite": "relic_encyclopedia",
+    "value": 80
+  },
+  "locales": [],
+  "designWidth": 314.0,
+  "designHeight": 402.0,
+  "chrome": [
+    {
+      "type": "button",
+      "id": "close",
+      "x": 297.0,
+      "y": 2.5,
+      "w": 14.0,
+      "h": 15.0,
+      "action": "close",
+      "sprite": "relic_archive:paper_btn_close",
+      "locked": true
+    },
+    {
+      "type": "button",
+      "id": "zoom",
+      "x": 273.5,
+      "y": 3.5,
+      "w": 14.0,
+      "h": 15.0,
+      "action": "zoom",
+      "sprite": "relic_archive:paper_btn_zoom",
+      "locked": true
+    },
+    {
+      "type": "button",
+      "id": "flip_left",
+      "x": 110.0,
+      "y": 380.0,
+      "w": 16.0,
+      "h": 16.0,
+      "action": "flip_left",
+      "sprite": "relic_archive:paper_btn_left",
+      "locked": true
+    },
+    {
+      "type": "button",
+      "id": "flip_right",
+      "x": 192.0,
+      "y": 380.0,
+      "w": 16.0,
+      "h": 16.0,
+      "action": "flip_right",
+      "sprite": "relic_archive:paper_btn_right",
+      "locked": true
+    },
+    {
+      "type": "text",
+      "id": "page_indicator",
+      "style": "page_number",
+      "fontSize": 13.0,
+      "align": "center",
+      "valign": "middle",
+      "wrap": false,
+      "action": "page_indicator",
+      "x": 128.0,
+      "y": 374.0,
+      "w": 60.0,
+      "h": 25.0,
+      "locked": true
+    }
+  ],
+  "templates": [],
+  "pages": [
+    {
+      "name": "封面",
+      "elements": [
+        {
+          "x": 23,
+          "y": 36,
+          "w": 268,
+          "h": 28,
+          "autoHeight": false,
+          "fontSize": 21,
+          "align": "center",
+          "text": "遗物收藏图鉴",
+          "style": "header",
+          "loc": "enc_cover_title"
+        },
+        {
+          "x": 23,
+          "y": 66,
+          "w": 268,
+          "h": 18,
+          "autoHeight": false,
+          "fontSize": 10,
+          "align": "center",
+          "text": "寒星遗迹 × 地脉遗迹 · 全遗物档案",
+          "style": "caption",
+          "color": "#2a5f6e",
+          "loc": "enc_cover_subtitle"
+        },
+        {
+          "type": "image",
+          "x": 104.5,
+          "y": 92,
+          "w": 105,
+          "h": 105,
+          "sprite": "relic_archive:relic_cutter_machine",
+          "fit": "fit"
+        },
+        {
+          "x": 23,
+          "y": 208,
+          "w": 268,
+          "h": 155,
+          "autoHeight": false,
+          "fontSize": 9.5,
+          "align": "center",
+          "text": "已收录遗物：0 / 29\n\n第 2～5 页　寒星遗迹（科技遗物）\n第 6～9 页　地脉遗迹（历史收藏）\n\n未收录的遗物仅显示轮廓，通过遗物切开机获得对应遗物后自动解锁。",
+          "id": "encyclopedia_progress"
+        }
+      ]
+    },
+    {
+      "name": "特殊古代装置",
+      "elements": [
+        {
+          "x": 23,
+          "y": 30,
+          "w": 268,
+          "h": 22,
+          "autoHeight": false,
+          "fontSize": 15,
+          "align": "left",
+          "text": "特殊古代装置",
+          "style": "header",
+          "loc": "enc_p10_header"
+        },
+        {
+          "type": "image",
+          "x": 23,
+          "y": 66,
+          "w": 38,
+          "h": 38,
+          "sprite": "relic_archive:relic_charger_machine",
+          "fit": "fit"
+        },
+        {
+          "x": 68,
+          "y": 60,
+          "w": 223,
+          "h": 16,
+          "autoHeight": false,
+          "fontSize": 10.5,
+          "align": "left",
+          "text": "古代充能炉　[特殊装置]",
+          "style": "subheader",
+          "loc": "enc_relic_charger_machine_title"
+        },
+        {
+          "x": 68,
+          "y": 77,
+          "w": 223,
+          "h": 54,
+          "autoHeight": false,
+          "fontSize": 8.3,
+          "align": "left",
+          "text": "功能：高阶冰块有概率开出；无需电网，放入完美高能量核心（或永恒之火）后，每晚为电池区内的全部电池各充能（基础 +10/晚）；可拖入真品古代合金锭升级扩容与提速。\n介绍：一半铭刻着地脉魔纹，一半焊接了冷核导流管的神秘供能装置。",
+          "loc": "enc_relic_charger_machine_desc"
+        },
+        {
+          "type": "image",
+          "x": 23,
+          "y": 142,
+          "w": 38,
+          "h": 38,
+          "sprite": "relic_archive:relic_furnace_machine",
+          "fit": "fit"
+        },
+        {
+          "x": 68,
+          "y": 136,
+          "w": 223,
+          "h": 16,
+          "autoHeight": false,
+          "fontSize": 10.5,
+          "align": "left",
+          "text": "古代地脉熔炉　[特殊装置]",
+          "style": "subheader",
+          "loc": "enc_relic_furnace_machine_title"
+        },
+        {
+          "x": 68,
+          "y": 153,
+          "w": 223,
+          "h": 54,
+          "autoHeight": false,
+          "fontSize": 8.3,
+          "align": "left",
+          "text": "功能：高阶土块有概率开出；无需电网，放入完美永恒之火（或高能量核心）后，每晚高速熔炼 3 次矿石/废金属（额外产出 +1，纯度规则同原版）。\n介绍：以地脉余烬为核心驱动的古代高炉，炉膛内壁铭刻着耐高温符文。",
+          "loc": "enc_relic_furnace_machine_desc"
+        },
+        {
+          "type": "image",
+          "x": 23,
+          "y": 218,
+          "w": 38,
+          "h": 38,
+          "sprite": "relic_archive:relic_leyline_infuser_machine",
+          "fit": "fit"
+        },
+        {
+          "x": 68,
+          "y": 212,
+          "w": 223,
+          "h": 16,
+          "autoHeight": false,
+          "fontSize": 10.5,
+          "align": "left",
+          "text": "古代地脉重铸仪　[特殊装置]",
+          "style": "subheader",
+          "loc": "enc_relic_leyline_infuser_machine_title"
+        },
+        {
+          "x": 68,
+          "y": 229,
+          "w": 223,
+          "h": 54,
+          "autoHeight": false,
+          "fontSize": 8.3,
+          "align": "left",
+          "text": "功能：伊芙琳追加线解锁；免电 3 合 1 同阶重铸，常驻真品「重铸台核心」并消耗「古代聚灵晶露」与 3 件同档次满耐久真品，立即炼成 1 件更高档次真品（品质取 3 件原料中位数，3 传世换不同传世并附带满 10 晚做旧）；完美核心 35% 概率省下晶露。\n介绍：以重铸台核心汇聚地脉灵力、将冗余遗物重铸新生的古代炼成仪。",
+          "loc": "enc_relic_leyline_infuser_machine_desc"
+        }
+      ]
+    }
+  ]
+}
